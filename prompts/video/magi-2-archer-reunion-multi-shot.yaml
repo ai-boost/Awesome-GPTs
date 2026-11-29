@@ -1,0 +1,81 @@
+id: magi-2-archer-reunion-multi-shot
+title:
+  en: Woman aims bow at wounded man in mansion
+  zh: 女子在废弃大宅中拉弓瞄准受伤的男子
+model: MAGI-2
+mode: text-to-video
+category: cinematic
+tags:
+- multi-shot
+- character-consistency
+- romance
+- hard-cut
+source:
+  name: '@AIwithkhan on X'
+  url: https://x.com/AIwithkhan/status/2125640284830835088
+  credit: Smiling Khan
+  likes: 174
+  captured: '2026-11-29'
+  posted: '2026-11-25'
+video: https://x.com/AIwithkhan/status/2125640284830835088
+notes:
+  en: Numbered shots with a HARD CUT label and a separate character block keep the same two actors across the mansion to garden change. Repeating the shot 4 camera angle in shot 5 makes the cut read as a time jump, and the audio block limits the soundtrack to diegetic sound.
+  zh: 用编号分镜加 HARD CUT 标记，并单独列出人物一致性段落，让同一对演员在大宅到花园的转场中保持不变。第 5 镜沿用第 4 镜的机位，使切换读作时间跳跃；音频段限定只有环境声，没有配乐。
+prompt: |
+  Create an ultra-realistic, emotional, cinematic multi-shot sequence with hard cuts between shots. Maintain perfect character consistency throughout. No background music or score — only natural diegetic sound.
+
+  SHOT 1
+
+  A young woman in her mid-20s, with messy dark brown hair, warm brown eyes, a dusty beige jacket, dark trousers and worn boots, stands inside an abandoned ornate mansion. She holds a traditional wooden bow with an arrow drawn, aiming toward someone standing in the shadows. Her face is exhausted, covered in dirt and tears. Her hands tremble. Just as she prepares to release the arrow, she notices something and slowly lowers her bow, visibly shocked and heartbroken.
+
+  SHOT 2
+
+  Over her shoulder, a wounded young man in his late 20s sits against a broken marble pillar on the debris-covered floor. His clothes are torn, his face is bruised, and blood stains his shirt. He looks weak and barely conscious. Their eyes meet. He tries to smile despite his injuries.
+
+  SHOT 3
+
+  She slowly approaches him, places the bow and arrow on the floor, kneels beside him and gently touches his face. Tears roll down her cheeks. He raises his trembling hand and wipes one of her tears. She smiles through her sadness and embraces him tightly.
+
+  SHOT 4
+
+  Extreme close-up of their hands holding each other on the dusty marble floor. A single tear falls onto their joined hands. Hold for a moment before a hard cut.
+
+  HARD CUT / TRANSFORMATION
+
+  SHOT 5
+
+  Same camera angle and composition, but now inside a beautiful sunlit garden surrounded by flowering trees. The man's hand is now healthy, clean and gently holding hers. Both are wearing elegant, clean casual outfits. Warm afternoon sunlight illuminates their hands.
+
+  SHOT 6
+
+  Wide shot of the peaceful garden. The same couple walks slowly along a flower-lined pathway, smiling and looking into each other's eyes. The woman gently rests her head against his shoulder. He wraps his arm around her.
+
+  SHOT 7
+
+  Close-up of their faces. They stop walking, look into each other's eyes, smile emotionally and slowly lean toward each other.
+
+  SHOT 8 — FINAL KISS
+
+  A beautiful cinematic medium close-up as the couple gently kisses. She places both hands on his cheeks while he wraps his arms around her waist. Their kiss feels intimate, emotional and genuine. The camera slowly moves around them as sunlight filters through the trees. End with them embracing, smiling and resting their foreheads together.
+
+  CHARACTER CONSISTENCY
+
+  Same woman throughout: dark brown messy hair in the mansion, warm brown eyes, beige jacket, dark trousers and brown boots. Same facial features and body proportions after transformation.
+
+  Same man throughout: late 20s, short dark hair, light stubble, warm brown eyes and identical facial features. Injured and exhausted in the mansion, completely healthy after transformation.
+
+  MANSION ENVIRONMENT
+
+  Abandoned ornate mansion, tall arched windows, torn dark-red curtains, peeling wallpaper, shattered mirrors, broken furniture, marble pillars, dust particles and dramatic sunlight beams.
+
+  GARDEN ENVIRONMENT
+
+  Beautiful romantic garden, flowering trees, lush green grass, stone pathway, soft golden sunlight, gentle breeze and warm late-afternoon atmosphere.
+
+  VISUAL STYLE
+
+  Ultra-realistic, photorealistic, natural human movement, realistic facial expressions, emotional storytelling, handheld camera, shallow depth of field, ARRI Alexa 35 cinematic look, warm cinematic colour grading, subtle film grain.
+
+  AUDIO
+
+  ONLY natural breathing, footsteps, clothing movement, wind, birds chirping and subtle environmental sounds. Include realistic kissing and embrace sounds. ABSOLUTELY NO BACKGROUND MUSIC OR MUSICAL SCORE.

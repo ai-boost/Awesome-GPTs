@@ -1,0 +1,26 @@
+id: magi-2-tiny-delivery-girl-giant-city
+title:
+  en: Tiny courier girl on a giant New York street
+  zh: 微缩快递女孩走在巨大的纽约街道上
+model: MAGI-2
+mode: text-to-video
+category: vfx
+tags:
+- mixed-reality
+- new-york
+- animation
+- scale
+source:
+  name: '@AIwithSynthia on X'
+  url: https://x.com/AIwithSynthia/status/2125574502285529485
+  credit: Synthia
+  likes: 199
+  captured: '2026-11-29'
+  posted: '2026-11-25'
+video: https://x.com/AIwithSynthia/status/2125574502285529485
+notes:
+  en: The prompt fixes the character outfit and contrasts a flat 2D figure with a photoreal city, so the scale gag reads at once. Listing each beat in order with its sound design gives the model a clear shot sequence to follow.
+  zh: 提示词先固定角色的服装细节，再把平面手绘人物放进照片级的城市里，比例反差一眼就能看懂。按顺序列出每个情节和对应音效，让模型有清晰的镜头顺序可循。
+prompt: |
+  Create a whimsical mixed-reality animation featuring a miniature hand-drawn 2D young woman with long black hair, a pink hoodie, denim shorts, white sneakers, and a tiny red delivery backpack exploring a gigantic photorealistic New York street. She encounters a massive pedestrian crossing where passing cars create powerful gusts of wind that nearly blow her away, climbs onto a giant sneaker left on the pavement, slides down a newspaper stand, discovers a giant hot-dog cart where she narrowly escapes a rolling pickle, sails across a huge puddle using a discarded coffee cup lid as a boat, and gets lifted into the air by a gust of wind using her delivery bag as an improvised parachute. Finally, she lands on top of a giant pizza slice and celebrates triumphantly until a human hand suddenly picks up the slice, leaving her dangling in disbelief.
+  Combine expressive hand-drawn 2D animation with photorealistic urban environments, exaggerated scale, playful physics, cinematic macro close-ups, smooth camera movements, and seamless mixed-media compositing. Include realistic city ambience, traffic, footsteps, car horns, street vendor sounds, water splashes, wind, and playful comedic sound effects. No dialogue. Ultra-detailed visuals, consistent character design, cinematic depth of field, and high-end commercial animation quality.

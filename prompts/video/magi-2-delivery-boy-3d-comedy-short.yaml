@@ -1,0 +1,47 @@
+id: magi-2-delivery-boy-3d-comedy-short
+title:
+  en: Animated delivery boy rides bicycle through colorful street
+  zh: 送货男孩骑自行车穿过彩色街道
+model: MAGI-2
+mode: text-to-video
+category: cinematic
+tags:
+- 3d-animation
+- comedy
+- slapstick
+- storytelling
+source:
+  name: '@AIwithkhan on X'
+  url: https://x.com/AIwithkhan/status/2125811678889791810
+  credit: Smiling Khan
+  likes: 166
+  captured: '2026-11-29'
+  posted: '2026-11-26'
+video: https://x.com/AIwithkhan/status/2125811678889791810
+notes:
+  en: The prompt runs as an ordered story of beats, then one block of style cues covering camera, lighting, pacing and music. Naming the staging, such as tracking shots, slapstick and a crowd reaction, keeps a multi scene idea readable as a single arc.
+  zh: 提示词按顺序写出完整的故事节拍，最后用一段风格说明集中给出镜头、光线、节奏和配乐。点名运镜、滑稽动作和人群反应，让多场景的创意在一个片段里保持清晰的走向。
+prompt: |
+  Create a Pixar-inspired 3D animated comedy short set in a colorful seaside city on a beautiful sunny morning.
+
+  A clumsy young delivery boy riding a small bicycle accidentally crashes into a street magician's performance. His delivery bag flies into the air, scattering dozens of colorful balloons. One balloon gets tangled around a wealthy man's wrist, pulling him away just as a giant runaway wedding cake rolls down the street.
+
+  The delivery boy panics and jumps onto his bicycle, chasing the runaway cake. In the chaos, he accidentally saves a little girl standing in its path. The crowd gasps, then cheers.
+
+  But the adventure is far from over.
+
+  The runaway cake crashes into a fruit stall, sending hundreds of watermelons bouncing across the street. The delivery boy slips on one, flies into the air, and lands perfectly inside a passing parade float shaped like a giant golden eagle.
+
+  The float suddenly takes off down the main street. The boy grabs its wings, accidentally steering it through a spectacular parade. The audience believes he is performing an incredible stunt. Cameras flash, people cheer, and the crowd starts chanting his name.
+
+  Finally, the float stops directly in front of the city's mayor. The mayor, completely impressed, presents the terrified delivery boy with a giant golden medal for bravery.
+
+  Just as everyone celebrates, the little girl he saved runs forward and gives him a warm hug. His worried mother arrives, sees the medal, and bursts into tears of happiness.
+
+  Final scene: The boy rides his tiny bicycle home proudly, wearing his oversized golden medal. His delivery bag is still empty, but his face is glowing with happiness. A little puppy runs alongside him as golden sunlight fills the street.
+
+  On-screen text appears:
+
+  "Sometimes, you don't need a plan to become someone's hero." ❤️
+
+  Visual style: High-end Pixar-inspired 3D animation, expressive facial expressions, hilarious slapstick comedy, exaggerated physics, colorful environments, cinematic tracking shots, dynamic camera movements, seamless scene transitions, emotional storytelling, playful orchestral music, beautiful lighting, polished animated short-film quality, 16: 9 aspect ratio.

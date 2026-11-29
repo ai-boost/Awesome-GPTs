@@ -1,0 +1,29 @@
+id: magi-2-london-rainy-day-slapstick
+title:
+  en: Woman with coffee on a rainy London street
+  zh: 雨天伦敦街头端着咖啡的女子
+model: MAGI-2
+mode: text-to-video
+category: cinematic
+tags:
+- comedy
+- london
+- slapstick
+- multi-shot
+source:
+  name: '@AIwithkhan on X'
+  url: https://x.com/AIwithkhan/status/2125945816229859418
+  credit: Smiling Khan
+  likes: 188
+  captured: '2026-11-29'
+  posted: '2026-11-26'
+video: https://x.com/AIwithkhan/status/2125945816229859418
+notes:
+  en: The prompt splits the video into seven timed sequences of about 4 seconds each, with one location per sequence and hard cuts between locations, which gives the model a clear beat structure. It also fixes the format, frame rate and a no dialogue, no subtitles, no music rule, and asks for character consistency and realistic physics so the slapstick stays believable.
+  zh: 提示词把视频拆成七段约 4 秒的时间段，每段一个地点，段与段之间硬切，给模型清晰的节奏结构。同时固定画幅、帧率，并要求无对白、无字幕、无配乐，强调角色一致性与真实物理，让滑稽动作保持可信。
+prompt: |
+  Create one 30-second ultra-photorealistic live-action British comedy short in 16:9 landscape, 60 fps. a stylish young woman spending an ordinary rainy day exploring central London. She is enjoying her coffee, admiring the city and casually going about her day. However, everywhere she goes, a ridiculous chain of unexpected accidents unfolds around her. Sometimes she accidentally causes the chaos; sometimes she becomes its unfortunate victim.
+
+  The comedy should feel like a high-budget British comedy film, featuring perfectly timed visual gags, believable slapstick, realistic physics, natural human reactions and unexpected comedic payoffs.
+
+  Make this short, cinematic and entertaining, with seven fast-paced London sequences, each lasting approximately 4 seconds. Maintain perfect character consistency throughout. Use seamless scene continuity within each location and hard cuts between locations. No dialogue, narration, subtitles or background music.
