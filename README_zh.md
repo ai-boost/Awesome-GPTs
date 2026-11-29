@@ -10,7 +10,7 @@
 
 <p><a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a> <a href="mailto:noahbenjamin1994@gmail.com?subject=Sponsorship%3A%20awesome-image-video-prompts"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor"></a></p>
 
-<a href="#seedance-seoul-subway-revenge"><img src="previews/seedance-seoul-subway-revenge.gif" height="150"></a> <a href="pages/zh/video-scifi-fantasy.md#wan-time-space-train"><img src="previews/wan-time-space-train.gif" height="150"></a> <a href="pages/zh/video-scifi-fantasy.md#h3-starship-hyperspace-jump"><img src="previews/h3-starship-hyperspace-jump.gif" height="150"></a> <a href="pages/zh/video-vfx.md#omni-four-style-progression"><img src="previews/omni-four-style-progression.gif" height="150"></a> <a href="pages/zh/video-cinematic.md#kling-moonlit-garden-run"><img src="previews/kling-moonlit-garden-run.gif" height="150"></a> <a href="pages/zh/video-action-3.md#veo-off-road-rally"><img src="previews/veo-off-road-rally.gif" height="150"></a> 
+<a href="#seedance-seoul-subway-revenge"><img src="previews/seedance-seoul-subway-revenge.gif" height="150"></a> <a href="pages/zh/video-scifi-fantasy.md#wan-time-space-train"><img src="previews/wan-time-space-train.gif" height="150"></a> <a href="pages/zh/video-scifi-fantasy.md#h3-starship-hyperspace-jump"><img src="previews/h3-starship-hyperspace-jump.gif" height="150"></a> <a href="pages/zh/video-vfx.md#omni-four-style-progression"><img src="previews/omni-four-style-progression.gif" height="150"></a> <a href="pages/zh/video-cinematic.md#kling-moonlit-garden-run"><img src="previews/kling-moonlit-garden-run.gif" height="150"></a> <a href="pages/zh/video-action-4.md#veo-off-road-rally"><img src="previews/veo-off-road-rally.gif" height="150"></a> 
 
 </div>
 
@@ -104,18 +104,18 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 - [Seedream 5.5](#spotlight)
 - [最近新增](#recent)
 - [按模型](#bymodel)
-- [视频提示词](#video) (1201 条)
-  - [电影感场景与短片](#vid-cinematic) (182)
-  - [动作、追逐与运动](#vid-action) (242)
+- [视频提示词](#video) (1215 条)
+  - [电影感场景与短片](#vid-cinematic) (188)
+  - [动作、追逐与运动](#vid-action) (245)
   - [科幻与奇幻](#vid-scifi-fantasy) (105)
   - [动漫与动画](#vid-anime) (84)
-  - [广告与产品](#vid-commercial) (140)
+  - [广告与产品](#vid-commercial) (141)
   - [对白与口播](#vid-dialogue) (59)
   - [音乐与舞蹈](#vid-music-dance) (51)
-  - [手机实拍与 Vlog](#vid-vlog) (195)
+  - [手机实拍与 Vlog](#vid-vlog) (198)
   - [自然、旅行与航拍](#vid-nature) (12)
   - [动物与萌宠](#vid-animal) (33)
-  - [特效与变身转场](#vid-vfx) (98)
+  - [特效与变身转场](#vid-vfx) (99)
 - [图片提示词](#image) (1481 条)
   - [海报与编辑排版](#img-poster) (222)
   - [信息图与幻灯片](#img-infographic) (95)
@@ -141,22 +141,23 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 <a id="recent"></a>
 ## 最近新增
 
-- 2026-11-27 · [穿粉色西装的女子站在粉彩装饰艺术风酒店门前](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-art-deco-hotel) · GPT Image 2.6
-- 2026-11-27 · [男子清晨驾驶气垫船穿过大沼泽](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-everglades-airboat) · GPT Image 2.6
-- 2026-11-27 · [男子倚着紫色肌肉车，罪恶都市的日落](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-muscle-car) · GPT Image 2.6
-- 2026-11-27 · [穿机车夹克的女子站在雨后霓虹街头的摩托旁](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-neon-motorcycle) · GPT Image 2.6
-- 2026-11-27 · [男子扮作霓虹夜店老板，半身像](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-nightclub-owner) · GPT Image 2.6
-- 2026-11-27 · [情侣在日落的海洋大道上散步，GTA VI 风格](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-ocean-drive-couple) · GPT Image 2.6
-- 2026-11-27 · [穿白色亚麻西装的女子在顶层无边泳池边](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-penthouse-pool) · GPT Image 2.6
-- 2026-11-27 · [情侣乘快艇疾驰，背后是罪恶都市天际线](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-speedboat-couple) · GPT Image 2.6
-- 2026-11-27 · [穿牛仔外套的女子站在游艇码头，黄昏](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-yacht-marina) · GPT Image 2.6
-- 2026-11-24 · [动漫女仆 macOS 桌面与应用图标](#h3-anime-maid-macos-desktop) · MiniMax H3
-- 2026-11-24 · [土狼在悬崖上涂画假隧道](#seedance-coyote-fake-tunnel-roller) · Seedance 2.5
-- 2026-11-24 · [辣酱水手与西装枪手在纽约街头搏斗](pages/zh/video-action.md#seedance-hot-sauce-sailor-nyc-fight) · Seedance 2.5
+- 2026-11-29 · [女孩端着热可可走出家门看雪](pages/zh/video-vlog.md#magi-2-snowy-morning-camcorder-diary) · MAGI-2
+- 2026-11-29 · [惊慌的女学生冲下首尔地铁楼梯](pages/zh/video-cinematic.md#magi-2-last-train-home-zombies) · MAGI-2
+- 2026-11-29 · [黑大衣女子手持咖啡走在雨中的巴黎街头](pages/zh/video-cinematic.md#magi-2-gentlewoman-02-paris-vignettes) · MAGI-2
+- 2026-11-29 · [年轻女子独自在纽约地铁站台等车](pages/zh/video-cinematic.md#magi-2-nyc-subway-zombie-horror) · MAGI-2
+- 2026-11-29 · [女子抱猫坐在里斯本有轨电车上](pages/zh/video-vlog.md#magi-2-cat-lisbon-tram-vlog) · MAGI-2
+- 2026-11-29 · [女子茫然盯着打开的冰箱](pages/zh/video-vlog.md#magi-2-korean-home-video-montage) · MAGI-2
+- 2026-11-29 · [微距镜头下刀切番茄的美食广告](pages/zh/video-commercial.md#magi-2-macro-knife-slices-tomato) · MAGI-2
+- 2026-11-29 · [小女孩在巨型橄榄球上奔跑](pages/zh/video-action.md#magi-2-tiny-athlete-giant-football) · MAGI-2
+- 2026-11-29 · [微缩快递女孩走在巨大的纽约街道上](pages/zh/video-vfx.md#magi-2-tiny-delivery-girl-giant-city) · MAGI-2
+- 2026-11-29 · [雨天伦敦街头端着咖啡的女子](pages/zh/video-cinematic.md#magi-2-london-rainy-day-slapstick) · MAGI-2
+- 2026-11-29 · [女子在废弃大宅中拉弓瞄准受伤的男子](pages/zh/video-cinematic.md#magi-2-archer-reunion-multi-shot) · MAGI-2
+- 2026-11-29 · [白衣女侠与黑衣山贼在客栈后院对打](pages/zh/video-action.md#magi-2-wuxia-inn-courtyard-fight) · MAGI-2
 
 <a id="bymodel"></a>
 ## 按模型
 
+- [MAGI-2](https://agentcraft.dev/zh/prompts/video/magi-2/): 14 条提示词，每条附成品和出处
 - [Seedance 2.5](https://agentcraft.dev/zh/prompts/video/seedance-2-5/): 697 条提示词，每条附成品和出处
 - [MiniMax H3](https://agentcraft.dev/zh/prompts/video/minimax-h3/): 316 条提示词，每条附成品和出处
 - [Wan 3.0](https://agentcraft.dev/zh/prompts/video/wan-3-0/): 66 条提示词，每条附成品和出处
@@ -249,7 +250,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[全部 182 条](pages/zh/video-cinematic.md)**
+**[全部 188 条](pages/zh/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## 动作、追逐与运动
@@ -305,7 +306,7 @@ Shot 4: A dramatic, low-angle shot focusing on the basketball hoop as the man, s
 
 </details>
 
-**[全部 242 条](pages/zh/video-action.md)**
+**[全部 245 条](pages/zh/video-action.md)**
 
 <a id="vid-scifi-fantasy"></a>
 ## 科幻与奇幻
@@ -654,7 +655,7 @@ hypnotic, mechanical, intimate.
 
 </details>
 
-**[全部 140 条](pages/zh/video-commercial.md)**
+**[全部 141 条](pages/zh/video-commercial.md)**
 
 <a id="vid-dialogue"></a>
 ## 对白与口播
@@ -1032,7 +1033,7 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 </details>
 
-**[全部 195 条](pages/zh/video-vlog.md)**
+**[全部 198 条](pages/zh/video-vlog.md)**
 
 <a id="vid-nature"></a>
 ## 自然、旅行与航拍
@@ -1487,7 +1488,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 
 </details>
 
-**[全部 98 条](pages/zh/video-vfx.md)**
+**[全部 99 条](pages/zh/video-vfx.md)**
 
 <a id="image"></a>
 ## 图片提示词
@@ -3074,9 +3075,9 @@ ffmpeg -i samples/night-train-ticket.mp4 -filter_complex "
 <a id="tags"></a>
 ## 按标签浏览
 
-[`portrait`](pages/zh/tags.md#tag-portrait) 247 · [`fashion`](pages/zh/tags.md#tag-fashion) 163 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 135 · [`anime`](pages/zh/tags.md#tag-anime) 133 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 117 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 113 · [`handheld`](pages/zh/tags.md#tag-handheld) 109 · [`editorial`](pages/zh/tags.md#tag-editorial) 99 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 95 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 93 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 87 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 82 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 79 · [`christmas`](pages/zh/tags.md#tag-christmas) 78 · [`macro`](pages/zh/tags.md#tag-macro) 75 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`vlog`](pages/zh/tags.md#tag-vlog) 67 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 64 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 64 · [`collage`](pages/zh/tags.md#tag-collage) 62 · [`selfie`](pages/zh/tags.md#tag-selfie) 60 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 55 · [`miniature`](pages/zh/tags.md#tag-miniature) 55 · [`comedy`](pages/zh/tags.md#tag-comedy) 53 · [`food`](pages/zh/tags.md#tag-food) 50 · [`travel-poster`](pages/zh/tags.md#tag-travel-poster) 50
+[`portrait`](pages/zh/tags.md#tag-portrait) 247 · [`fashion`](pages/zh/tags.md#tag-fashion) 164 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 138 · [`anime`](pages/zh/tags.md#tag-anime) 133 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 117 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 113 · [`handheld`](pages/zh/tags.md#tag-handheld) 111 · [`editorial`](pages/zh/tags.md#tag-editorial) 99 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 95 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 95 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 88 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 83 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 79 · [`christmas`](pages/zh/tags.md#tag-christmas) 78 · [`macro`](pages/zh/tags.md#tag-macro) 76 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`vlog`](pages/zh/tags.md#tag-vlog) 68 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 64 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 64 · [`collage`](pages/zh/tags.md#tag-collage) 62 · [`selfie`](pages/zh/tags.md#tag-selfie) 60 · [`miniature`](pages/zh/tags.md#tag-miniature) 56 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 55 · [`comedy`](pages/zh/tags.md#tag-comedy) 55 · [`food`](pages/zh/tags.md#tag-food) 51 · [`travel-poster`](pages/zh/tags.md#tag-travel-poster) 50
 
-**[全部 3163 个标签](pages/zh/tags.md)**
+**[全部 3166 个标签](pages/zh/tags.md)**
 
 <a id="contributing"></a>
 ## 投稿

@@ -104,18 +104,18 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Seedream 5.5](#spotlight)
 - [Recently added](#recent)
 - [By model](#bymodel)
-- [Video prompts](#video) (1201 entries)
-  - [Cinematic scenes and short films](#vid-cinematic) (182)
-  - [Action, chases and sports](#vid-action) (242)
+- [Video prompts](#video) (1215 entries)
+  - [Cinematic scenes and short films](#vid-cinematic) (188)
+  - [Action, chases and sports](#vid-action) (245)
   - [Sci-fi and fantasy](#vid-scifi-fantasy) (105)
   - [Anime and animation](#vid-anime) (84)
-  - [Ads and product videos](#vid-commercial) (140)
+  - [Ads and product videos](#vid-commercial) (141)
   - [Dialogue and talking heads](#vid-dialogue) (59)
   - [Music and dance](#vid-music-dance) (51)
-  - [Phone footage and vlogs](#vid-vlog) (195)
+  - [Phone footage and vlogs](#vid-vlog) (198)
   - [Nature, travel and aerial](#vid-nature) (12)
   - [Animals and pets](#vid-animal) (33)
-  - [VFX and transformations](#vid-vfx) (98)
+  - [VFX and transformations](#vid-vfx) (99)
 - [Image prompts](#image) (1481 entries)
   - [Posters and editorial layouts](#img-poster) (222)
   - [Infographics and slides](#img-infographic) (95)
@@ -141,22 +141,23 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
-- 2026-11-27 · [Woman in a pink suit outside a pastel Art Deco hotel](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-art-deco-hotel) · GPT Image 2.6
-- 2026-11-27 · [Man steers an airboat through the Everglades at dawn](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-everglades-airboat) · GPT Image 2.6
-- 2026-11-27 · [Man leans on a purple muscle car at Vice City sunset](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-muscle-car) · GPT Image 2.6
-- 2026-11-27 · [Woman in a biker jacket beside a motorcycle on a wet neon street](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-neon-motorcycle) · GPT Image 2.6
-- 2026-11-27 · [Man as a neon nightclub owner, waist-up portrait](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-nightclub-owner) · GPT Image 2.6
-- 2026-11-27 · [Couple strolls palm-lined Ocean Drive at sunset, GTA VI style](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-ocean-drive-couple) · GPT Image 2.6
-- 2026-11-27 · [Woman in white linen by a penthouse infinity pool](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-penthouse-pool) · GPT Image 2.6
-- 2026-11-27 · [Couple on a speeding boat with the Vice City skyline behind](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-speedboat-couple) · GPT Image 2.6
-- 2026-11-27 · [Woman in a denim jacket at a yacht marina, golden hour](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-yacht-marina) · GPT Image 2.6
-- 2026-11-24 · [Anime maid macOS desktop with app icons](#h3-anime-maid-macos-desktop) · MiniMax H3
-- 2026-11-24 · [Coyote paints fake tunnel on cliff face](#seedance-coyote-fake-tunnel-roller) · Seedance 2.5
-- 2026-11-24 · [Sailor with hot sauce fights suited gunman in NYC](pages/en/video-action.md#seedance-hot-sauce-sailor-nyc-fight) · Seedance 2.5
+- 2026-11-29 · [Woman steps out into snow with hot cocoa](pages/en/video-vlog.md#magi-2-snowy-morning-camcorder-diary) · MAGI-2
+- 2026-11-29 · [Terrified student runs down Seoul subway stairs](pages/en/video-cinematic.md#magi-2-last-train-home-zombies) · MAGI-2
+- 2026-11-29 · [Woman in black coat holding coffee on rainy Paris street](pages/en/video-cinematic.md#magi-2-gentlewoman-02-paris-vignettes) · MAGI-2
+- 2026-11-29 · [Woman waits alone on a New York subway platform](pages/en/video-cinematic.md#magi-2-nyc-subway-zombie-horror) · MAGI-2
+- 2026-11-29 · [Woman holds cat on a Lisbon tram](pages/en/video-vlog.md#magi-2-cat-lisbon-tram-vlog) · MAGI-2
+- 2026-11-29 · [Woman stares blankly into open refrigerator](pages/en/video-vlog.md#magi-2-korean-home-video-montage) · MAGI-2
+- 2026-11-29 · [Macro knife slices a tomato in food commercial](pages/en/video-commercial.md#magi-2-macro-knife-slices-tomato) · MAGI-2
+- 2026-11-29 · [Tiny girl sprints across giant football](pages/en/video-action.md#magi-2-tiny-athlete-giant-football) · MAGI-2
+- 2026-11-29 · [Tiny courier girl on a giant New York street](pages/en/video-vfx.md#magi-2-tiny-delivery-girl-giant-city) · MAGI-2
+- 2026-11-29 · [Woman with coffee on a rainy London street](pages/en/video-cinematic.md#magi-2-london-rainy-day-slapstick) · MAGI-2
+- 2026-11-29 · [Woman aims bow at wounded man in mansion](pages/en/video-cinematic.md#magi-2-archer-reunion-multi-shot) · MAGI-2
+- 2026-11-29 · [Swordswoman duels bearded bandit in wuxia inn yard](pages/en/video-action.md#magi-2-wuxia-inn-courtyard-fight) · MAGI-2
 
 <a id="bymodel"></a>
 ## By model
 
+- [MAGI-2](https://agentcraft.dev/en/prompts/video/magi-2/): 14 prompts, each with its output and source
 - [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 697 prompts, each with its output and source
 - [MiniMax H3](https://agentcraft.dev/en/prompts/video/minimax-h3/): 316 prompts, each with its output and source
 - [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 66 prompts, each with its output and source
@@ -249,7 +250,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[All 182 entries](pages/en/video-cinematic.md)**
+**[All 188 entries](pages/en/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## Action, chases and sports
@@ -305,7 +306,7 @@ Shot 4: A dramatic, low-angle shot focusing on the basketball hoop as the man, s
 
 </details>
 
-**[All 242 entries](pages/en/video-action.md)**
+**[All 245 entries](pages/en/video-action.md)**
 
 <a id="vid-scifi-fantasy"></a>
 ## Sci-fi and fantasy
@@ -654,7 +655,7 @@ hypnotic, mechanical, intimate.
 
 </details>
 
-**[All 140 entries](pages/en/video-commercial.md)**
+**[All 141 entries](pages/en/video-commercial.md)**
 
 <a id="vid-dialogue"></a>
 ## Dialogue and talking heads
@@ -1032,7 +1033,7 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 </details>
 
-**[All 195 entries](pages/en/video-vlog.md)**
+**[All 198 entries](pages/en/video-vlog.md)**
 
 <a id="vid-nature"></a>
 ## Nature, travel and aerial
@@ -1487,7 +1488,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 
 </details>
 
-**[All 98 entries](pages/en/video-vfx.md)**
+**[All 99 entries](pages/en/video-vfx.md)**
 
 <a id="image"></a>
 ## Image prompts
@@ -3074,9 +3075,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 247 · [`fashion`](pages/en/tags.md#tag-fashion) 163 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 135 · [`anime`](pages/en/tags.md#tag-anime) 133 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 117 · [`cinematic`](pages/en/tags.md#tag-cinematic) 113 · [`handheld`](pages/en/tags.md#tag-handheld) 109 · [`editorial`](pages/en/tags.md#tag-editorial) 99 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 95 · [`dialogue`](pages/en/tags.md#tag-dialogue) 93 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 87 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 82 · [`fantasy`](pages/en/tags.md#tag-fantasy) 79 · [`christmas`](pages/en/tags.md#tag-christmas) 78 · [`macro`](pages/en/tags.md#tag-macro) 75 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`vlog`](pages/en/tags.md#tag-vlog) 67 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 64 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 64 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 60 · [`reference-images`](pages/en/tags.md#tag-reference-images) 55 · [`miniature`](pages/en/tags.md#tag-miniature) 55 · [`comedy`](pages/en/tags.md#tag-comedy) 53 · [`food`](pages/en/tags.md#tag-food) 50 · [`travel-poster`](pages/en/tags.md#tag-travel-poster) 50
+[`portrait`](pages/en/tags.md#tag-portrait) 247 · [`fashion`](pages/en/tags.md#tag-fashion) 164 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 138 · [`anime`](pages/en/tags.md#tag-anime) 133 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 117 · [`cinematic`](pages/en/tags.md#tag-cinematic) 113 · [`handheld`](pages/en/tags.md#tag-handheld) 111 · [`editorial`](pages/en/tags.md#tag-editorial) 99 · [`dialogue`](pages/en/tags.md#tag-dialogue) 95 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 95 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 88 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 83 · [`fantasy`](pages/en/tags.md#tag-fantasy) 79 · [`christmas`](pages/en/tags.md#tag-christmas) 78 · [`macro`](pages/en/tags.md#tag-macro) 76 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`vlog`](pages/en/tags.md#tag-vlog) 68 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 64 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 64 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 56 · [`reference-images`](pages/en/tags.md#tag-reference-images) 55 · [`comedy`](pages/en/tags.md#tag-comedy) 55 · [`food`](pages/en/tags.md#tag-food) 51 · [`travel-poster`](pages/en/tags.md#tag-travel-poster) 50
 
-**[All 3163 tags](pages/en/tags.md)**
+**[All 3166 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing
