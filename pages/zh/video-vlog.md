@@ -444,11 +444,7 @@ MAGI-2 · 文生视频 · 出处: [@Ciri_ai on X](https://x.com/Ciri_ai/status/2
 <details><summary><b>提示词</b></summary>
 
 ```text
-Just another winter day through her camera roll.
-
-Created with MAGI-2 at @higgsfield
-
-Prompt: Create a 30-second, 1080p ultra-realistic personal home-video of a naturally pretty young Korean woman in her early 20s, with straight black hair in two loose low pigtails, wearing a thick red knit beanie, a cream puffer jacket, a gray wool scarf, dark jeans, and brown winter boots. She carries a paper cup of hot cocoa.
+Create a 30-second, 1080p ultra-realistic personal home-video of a naturally pretty young Korean woman in her early 20s, with straight black hair in two loose low pigtails, wearing a thick red knit beanie, a cream puffer jacket, a gray wool scarf, dark jeans, and brown winter boots. She carries a paper cup of hot cocoa.
 
 Start immediately with her stepping out of her front door into fresh snowfall. She pulls her scarf up, turns to the camera, smiles, and says, "It snowed overnight!" She walks down a quiet residential street, boots crunching in untouched snow. Partway down, she glances at the person holding the camera, laughs, and says, "Stop filming me, it's so early!" She holds her cocoa toward the lens like a toast.
 
