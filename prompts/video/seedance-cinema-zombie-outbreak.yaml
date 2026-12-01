@@ -1,0 +1,101 @@
+id: seedance-cinema-zombie-outbreak
+title:
+  en: Cinema audience with popcorn before the zombie outbreak
+  zh: 影院观众席，女子手持爆米花，丧尸爆发前
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- horror
+- zombie
+- korean
+- cinema
+source:
+  name: '@john_my07 on X'
+  url: https://x.com/john_my07/status/2125121857737388449
+  credit: john_my07
+  captured: '2026-12-01'
+  posted: '2026-11-24'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/john_my07/status/2125121857737388449
+notes:
+  en: The prompt splits the 30 seconds into five timed beats, so the escalation builds in order. It locks one character's face, hair and outfit across every beat and limits audio to room ambience and whispers, leaving the scare to rely on silence and image.
+  zh: 提示词把30秒分成五个带时间段的镜头，让恐怖感层层递进。全程锁定主角的脸、发型和服装，音频只写影院环境声和低语，不加配乐，让惊吓靠静默和画面本身来完成。
+prompt: |
+  THE LAST SHOWING | KOREAN ZOMBIE HORROR
+
+  Create an exactly 30-second ultra-photorealistic live-action Korean zombie-horror sequence set inside a fictional modern cinema complex during a busy evening screening. The environment, architecture, characters and events must be entirely original. No references to existing films, franchises, celebrities, public personalities or recognizable real-world entertainment properties.
+
+  FORMAT: 16:9 widescreen, cinematic live-action, photorealistic, realistic human performances, high-end practical horror effects.
+
+  MAIN CHARACTER:
+  A beautiful adult Korean woman in her early twenties with long naturally flowing black hair, wearing a fitted dark burgundy knit top, a charcoal-grey pleated mini skirt, black tights and casual black sneakers. Maintain her exact facial identity, hairstyle, outfit and body proportions throughout the entire sequence.
+
+  SCENE 1 — SOMETHING IN THE DARK (0–6 SECONDS)
+
+  Inside a large modern cinema auditorium, a movie screening is underway. Rows of people sit facing a huge illuminated screen. Soft screen light moves across their faces as they quietly eat snacks and whisper.
+
+  The Korean girl sits beside her female friend, holding a paper popcorn container. She leans over to whisper something and laughs quietly.
+
+  A few seats behind them, a young male audience member begins coughing violently. His popcorn spills onto the floor. He grips the armrest as his body begins trembling.
+
+  The girl notices him from the corner of her eye.
+
+  SCENE 2 — THE FIRST ATTACK (6–12 SECONDS)
+
+  The coughing man suddenly stands up, knocking his drink onto the seats. His face looks unnaturally pale, with dark veins spreading from his neck toward his jaw. His eyes gradually turn completely black.
+
+  A nearby audience member tries to help him.
+
+  Without warning, the infected man violently lunges forward and knocks the person into the row of seats.
+
+  People scream and jump out of their chairs. Popcorn flies through the air. Someone drops a phone. The cinema erupts into chaos.
+
+  The girl grabs her friend's hand and rushes toward the side exit.
+
+  SCENE 3 — THE LOBBY OUTBREAK (12–20 SECONDS)
+
+  The camera follows the girl as she pushes through the auditorium exit into a dimly illuminated cinema lobby.
+
+  Emergency lights begin flashing red.
+
+  People are running in every direction. A cinema employee stands frozen near the concession counter as another infected person slowly approaches him.
+
+  The girl turns toward the main entrance, but a group of panicked people suddenly rushes past her.
+
+  An infected woman crawls over the counter and crashes onto the floor.
+
+  The girl stumbles backward. Her friend disappears into the crowd.
+
+  She runs toward a narrow emergency staircase while hearing aggressive growls and footsteps behind her.
+
+  SCENE 4 — THE INFECTION (20–27 SECONDS)
+
+  She reaches the staircase and pulls the heavy fire door shut.
+
+  Breathing heavily, she looks down and notices bloodless dark scratch marks on her forearm. Thin black veins slowly spread outward beneath her skin.
+
+  Her fingers begin twitching.
+
+  She looks at the small rectangular safety mirror mounted beside the staircase.
+
+  Her reflection appears normal for a moment.
+
+  Then her pupils disappear into complete darkness.
+
+  She slowly raises her face toward the mirror. Her frightened expression changes into a strange, unnatural smile.
+
+  SCENE 5 — FINAL HORROR REVEAL (27–30 SECONDS)
+
+  A distant banging sound echoes from the other side of the door.
+
+  The girl slowly turns toward it.
+
+  Her head tilts unnaturally. Her smile widens.
+
+  Suddenly, she rushes directly toward the camera with a terrifying infected expression.
+
+  CUT TO BLACK.
+
+  AUDIO DESIGN:
+  Use immersive, realistic environmental audio only: muffled cinema screening ambience, audience whispers.

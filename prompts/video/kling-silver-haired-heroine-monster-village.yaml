@@ -1,0 +1,45 @@
+id: kling-silver-haired-heroine-monster-village
+title:
+  en: Woman with silver hair stands in mountain village
+  zh: 银发女子站在群山环绕的村庄中
+model: Kling 4.0
+mode: text-to-video
+category: scifi-fantasy
+tags:
+- fantasy
+- monster
+- cinematic-action
+- village
+source:
+  name: '@LettyVesper on X'
+  url: https://x.com/LettyVesper/status/2120077374012477615
+  credit: Letty
+  likes: 243
+  captured: '2026-12-01'
+  posted: '2026-11-10'
+video: https://x.com/LettyVesper/status/2120077374012477615
+notes:
+  en: Timed scene beats (0 to 5 seconds, 5 to 10 seconds and so on) give the model a shot-by-shot plan, and a closing line locks the character and monster design across cuts. Sound and camera cues sit inside each beat, and the negative clauses (no children, no cartoon style, no subtitles) keep the look live action.
+  zh: 用带时间码的分段节拍（0到5秒、5到10秒等）给模型一份逐镜头的规划，结尾一句锁定角色与怪兽设计，使各镜头保持一致。每段都写明镜头与声音提示，并用否定条款（不要儿童、卡通风格、字幕）把画面固定为真人电影质感。
+prompt: |
+  Create a breathtaking 30-second ultra-realistic cinematic fantasy action film in 8K quality.
+
+  Scene 1 (0–5 Seconds):
+  A beautiful magical young woman with long flowing silver hair, glowing blue eyes, and an elegant sparkling fantasy dress stands in a peaceful, tiny medieval village surrounded by mountains, forests, and beautiful cottages. Suddenly, the ground shakes, birds fly away, and a gigantic terrifying shadow appears behind the mountains.
+
+  Scene 2 (5–10 Seconds):
+  A colossal dark monster, approximately 100 feet tall, emerges from the mountains and approaches the village, destroying trees and buildings with every step. Villagers run away in panic. The magical woman realizes that her beloved village is in danger. Her eyes begin glowing with magical energy.
+
+  Scene 3 (10–17 Seconds):
+  The giant monster attacks the village with a powerful energy blast. The magical woman flies into the sky and creates an enormous glowing blue magical shield around the entire village. The monster strikes the shield repeatedly. Thunder, lightning, magical particles, and powerful cinematic sound effects create an incredible atmosphere.
+
+  Scene 4 (17–24 Seconds):
+  The monster launches its strongest attack. The magical woman struggles, falls to her knees in midair, and tears roll down her face. She whispers, "I will never let you destroy my home!" Suddenly, her entire body transforms into brilliant golden and blue magical energy. She unleashes an enormous magical explosion that defeats the giant monster.
+
+  Scene 5 (24–30 Seconds):
+  The monster disappears into thousands of glowing particles. The storm ends, sunlight breaks through the clouds, and the beautiful village is saved. The magical woman gently lands in the middle of the village. Villagers come out, looking at her with tears of happiness and gratitude. She smiles emotionally as magical golden flowers bloom around her.
+
+  Visual Style:
+  Ultra-photorealistic CGI, Hollywood blockbuster quality, breathtaking fantasy cinematography, realistic facial expressions, detailed character design, spectacular magical VFX, enormous monster scale, volumetric lighting, dramatic camera movements, realistic physics, emotional orchestral soundtrack, powerful cinematic sound design, 8K detail.
+
+  Important: Maintain the same female character and monster design throughout all scenes. No little girl, no children, no cartoon style, no subtitles, no watermark. Make it look like a real Hollywood fantasy movie trailer.

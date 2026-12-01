@@ -1,6 +1,6 @@
 # Portraits
 
-[Back to the list](../../README.md) · All 291 entries · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
+[Back to the list](../../README.md) · All 297 entries · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
 
 <a id="chatgpt-bw-editorial-portrait-hand-on-chin"></a>
 ### Black and white portrait, man with hand on chin
@@ -2858,6 +2858,39 @@ The final composition should clearly communicate: the big girl is proudly pointi
 
 </details>
 
+<a id="gpt-image-2-6-bw-meadow-denim-portrait"></a>
+### Black and white meadow portrait in denim jacket
+
+<a href="https://x.com/divahere_ngl/status/2127445499171205200"><img src="../../previews/gpt-image-2-6-bw-meadow-denim-portrait.jpg" width="360"></a>
+
+The prompt sets the look with a film and camera spec (full frame, 85mm lens, analog grain) and fixes the light direction as warm sun from the upper right, so the backlight and lens flare read as intentional. The long negative list targets plastic skin and malformed hands, the usual failure points for portraits.
+
+GPT Image 2.6 · Text-to-image · Source: [@divahere_ngl on X](https://x.com/divahere_ngl/status/2127445499171205200) · 183 likes on 2026-12-01
+
+[`portrait`](tags.md#tag-portrait) [`black-and-white`](tags.md#tag-black-and-white) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`film-look`](tags.md#tag-film-look)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a highly photorealistic black-and-white fashion editorial portrait of a beautiful young adult woman in her early 20s, seated naturally in a sunlit meadow surrounded by tall, wild grass.
+
+She has long, thick, naturally wavy dark hair loosely gathered into a high ponytail, with soft, wispy strands falling around her face. Her facial features are delicate and naturally striking, with defined brows, softly full lips, subtle winged eyeliner, and a calm, dreamy expression. Her eyes are gently closed as she leans her head back against one hand, her elbow resting comfortably on her raised knee.
+
+Outfit & styling: She wears a fitted white ribbed tank top with a subtle scoop neckline, layered with an oversized, vintage-textured denim jacket casually slipping off both shoulders. Loose-fitting denim jeans and small silver hoop earrings complete the effortlessly relaxed look.
+
+Pose & composition: Vertical 3:4 portrait with an intimate, slightly low-angle medium-close framing. She is sitting comfortably in the tall meadow grass, one knee raised closer to the camera, creating natural foreground depth. Her face is angled slightly toward the sunlight, eyes closed, with a relaxed, candid posture that feels spontaneous rather than posed. The framing feels personal, soft, and editorial.
+
+Lighting & atmosphere: Strong, warm afternoon sunlight entering from the upper-right side of the frame, creating luminous highlights on her cheekbones, hair, shoulders, and denim. Natural backlighting, subtle lens flare, delicate light reflections, soft shadows, and a bright open sky with scattered clouds. The light should feel authentic, imperfect, and naturally cinematic.
+
+Photography style: Timeless black-and-white fashion photography with an authentic analog film aesthetic. Rich monochromatic tones, deep blacks, luminous whites, beautifully balanced contrast, subtle film grain, realistic pores and skin texture, naturally detailed strands of hair, soft atmospheric depth, and shallow depth of field. The overall mood is dreamy, nostalgic, intimate, effortless, and elegant, like a candid photograph from a vintage fashion magazine.
+
+Camera & quality: Captured with a professional full-frame camera and an 85mm portrait lens, natural perspective, exceptional detail, realistic photographic imperfections, sophisticated composition, and true-to-life photorealism.
+
+Negative prompt: Color photography, CGI, 3D rendering, artificial skin, plastic facial features, over-smoothed skin, excessive retouching, heavy makeup, unnatural pose, stiff body language, distorted anatomy, malformed hands, extra fingers, missing fingers, blurry facial features, unnatural lighting, oversharpening, text, watermark, logo.
+```
+
+</details>
+
 <a id="gpt-image-rainy-car-window-cream-sweater-portrait"></a>
 ### Rainy car window portrait in cream sweater
 
@@ -4787,50 +4820,6 @@ Emphasize ultra-realistic skin texture, visible pores, natural complexion detail
 Portrait style
 
 Style: Hyper-realistic, cinematic luxury beauty photography, high-end fashion editorial, premium magazine cover, sophisticated and emotionally captivating.
-```
-
-</details>
-
-<a id="nano-banana-christmas-1970s-shoebox-family-photo"></a>
-### Woman in Fair Isle sweater at 1970s Christmas tree
-
-<a href="https://x.com/icreatelife/status/2004107926412407147"><img src="../../previews/nano-banana-christmas-1970s-shoebox-family-photo.jpg" width="360"></a>
-
-Naming a specific era and the goal of resembling an old family photo from a shoebox sets the film grain, warm color cast and flash snapshot look. Portrait resolution gives a vertical framing that matches a printed keepsake.
-
-Nano Banana Pro · Edit · Source: [@icreatelife on X](https://x.com/icreatelife/status/2004107926412407147) · 115 likes on 2026-10-29
-
-[`christmas`](tags.md#tag-christmas) [`vintage`](tags.md#tag-vintage) [`retro`](tags.md#tag-retro) [`portrait`](tags.md#tag-portrait)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Make a vintage Christmas photo of you and your family with Nano Banana Pro + Adobe Firefly
-
-prompt: Turn me into Al-generated Christmas mornings imagined in the late 1970s and early 1980s. Created to resemble old family photo found in a shoebox in the attic. Portrait resolution
-```
-
-</details>
-
-<a id="nano-banana-teen-suit-supercar-sunset-skyline"></a>
-### Teen in black suit on supercar at sunset
-
-<a href="https://x.com/Zarlish_Shahid/status/2078634279895248920"><img src="../../previews/nano-banana-teen-suit-supercar-sunset-skyline.jpg" width="360"></a>
-
-A single subject, a clear location and a short list of props set the scene, and a golden hour skyline adds depth. Photographic cues such as shallow depth of field, glossy reflections and a magazine cover finish keep the render realistic. Asking for no logos keeps the car generic.
-
-Nano Banana 2 · Text-to-image · Source: [@Zarlish_Shahid on X](https://x.com/Zarlish_Shahid/status/2078634279895248920) · 114 likes on 2026-10-28
-
-[`fashion-editorial`](tags.md#tag-fashion-editorial) [`supercar`](tags.md#tag-supercar) [`golden-hour`](tags.md#tag-golden-hour) [`cityscape`](tags.md#tag-cityscape) [`luxury`](tags.md#tag-luxury)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Luxury Has No Age
-
-A confident 16-year-old boy sitting on the roof of a futuristic luxury supercar (Bugatti-inspired, no logos), wearing an expensive black tailored suit, premium designer sneakers, a luxury watch, and stylish sunglasses. Surrounded by luxury shopping bags, high-end fashion accessories, and elegant designer clothing. A modern city skyline with golden sunset lighting in the background. Ultra-realistic, cinematic composition, glossy reflections, shallow depth of field, dramatic lighting, luxury lifestyle, rich colors, 8K, hyper-detailed, magazine cover quality, photorealistic, premium fashion editorial style.
-
-If you could create your dream luxury lifestyle with AI, what would be the first thing you'd add?
 ```
 
 </details>

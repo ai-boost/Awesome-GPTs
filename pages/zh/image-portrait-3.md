@@ -1,6 +1,181 @@
 # 人像
 
-[返回目录](../../README_zh.md) · 全部 291 条 · [1](image-portrait.md) · [2](image-portrait-2.md) · **3**
+[返回目录](../../README_zh.md) · 全部 297 条 · [1](image-portrait.md) · [2](image-portrait-2.md) · **3**
+
+<a id="gpt-image-cherry-blossom-over-shoulder-portrait"></a>
+### 樱花小径回眸电影感人像
+
+<a href="https://x.com/SheBuildsAI_/status/2092431090095149533"><img src="../../previews/gpt-image-cherry-blossom-over-shoulder-portrait.jpg" width="360"></a>
+
+提示词用 JSON 字段把场景、主体、细节、光线和构图分开，方便逐层调整。85mm 镜头、浅景深和逆光花瓣加体积雾，营造出电影感的杂志人像。
+
+GPT Image 2 · 文生图 · 出处: [@SheBuildsAI_ on X](https://x.com/SheBuildsAI_/status/2092431090095149533) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`cherry-blossom`](tags.md#tag-cherry-blossom) [`portrait`](tags.md#tag-portrait) [`cinematic`](tags.md#tag-cinematic) [`85mm`](tags.md#tag-85mm) [`json-prompt`](tags.md#tag-json-prompt)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+{
+  "title": "WHISPERS OF SPRING",
+
+  "scene": "A peaceful pathway beneath blooming cherry blossom trees during a warm spring afternoon. Pink blossoms fill the canopy overhead while delicate petals drift gracefully through the air. Soft sunlight filters through the branches, creating a dreamy and enchanting atmosphere.",
+
+  "subject": "A young woman walks away from the camera before gently turning her head over her shoulder with a soft, mysterious smile. She wears a flowing natural linen dress that moves gracefully with the breeze, highlighting her delicate facial features and effortless elegance.",
+
+  "detail": "Wind carries countless pink cherry blossom petals across the frame while warm sunlight creates glowing highlights throughout the scene. Every strand of hair moves naturally in the breeze, with ultra realistic skin texture, lifelike fabric folds, soft floral surroundings, and subtle atmospheric haze enhancing the cinematic realism.",
+
+  "atmosphere": "Elegant, peaceful, romantic, dreamy, timeless, cinematic, graceful, and enchanting.",
+
+  "lighting": "Warm spring sunlight filtering through cherry blossom branches, soft natural illumination, glowing highlights, volumetric light rays, gentle ambient shadows, and subtle atmospheric haze.",
+
+  "composition": "Cinematic editorial portrait captured with an 85mm lens, featuring the subject in a three-quarter over-the-shoulder pose. Shallow depth of field, creamy bokeh, balanced framing with flowering trees, soft leading lines, and immersive visual storytelling.",
+
+  "style": "Photorealistic, masterpiece, editorial fashion photography, analog film aesthetic, dreamy pastel color palette, ultra realistic skin texture, highly detailed, shallow depth of field, creamy bokeh, atmospheric haze, HDR, cinematic realism, 8K."
+}
+```
+
+</details>
+
+<a id="gpt-image-cinematic-night-car-backseat-portrait"></a>
+### 夜晚车后座的电影感人像
+
+<a href="https://x.com/AiwithElisia/status/2089221808436531381"><img src="../../previews/gpt-image-cinematic-night-car-backseat-portrait.jpg" width="360"></a>
+
+横向的暖色街灯光带落在脸上形成戏剧性明暗,后窗外虚化的城市光斑增加景深层次。提示词写明85mm、f/1.4等相机参数和构图,并用否定词避免塑料感皮肤,保证真实质感。
+
+GPT Image 2 · 文生图 · 出处: [@AiwithElisia on X](https://x.com/AiwithElisia/status/2089221808436531381) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`portrait`](tags.md#tag-portrait) [`night`](tags.md#tag-night) [`cinematic`](tags.md#tag-cinematic) [`bokeh`](tags.md#tag-bokeh) [`low-light`](tags.md#tag-low-light)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A cinematic, photorealistic close-up portrait of a young East Asian woman sitting in the back seat of a car at night. She has long, naturally straight, glossy black hair with a few loose strands falling softly across her face, delicate facial features, smooth natural skin texture, dark expressive eyes, subtle eyeliner, soft natural eyebrows, and muted rosy-red lips. She is looking directly toward the camera with a calm, neutral, slightly melancholic expression.
+
+Warm golden horizontal bands of streetlight pass naturally across her face, creating dramatic cinematic light and shadow. The lighting should softly illuminate her eyes, nose, cheeks, and lips while leaving parts of her face and hair in deep natural shadow. Preserve realistic skin pores and fine facial details without excessive retouching or plastic-looking skin.
+
+She is seated inside a dark luxury car, with black leather seats and interior surrounding her. Through the rear window, a nighttime city scene is visible with heavily blurred colorful lights, warm yellow bokeh, white headlights, subtle red traffic lights, and dark urban buildings. Strong shallow depth of field separates her from the background.
+
+Shot on a professional full-frame camera, 85mm portrait lens, f/1.4 aperture, cinematic depth of field, realistic low-light photography, soft filmic contrast, subtle warm highlights, deep blacks, natural color grading, high dynamic range, crisp eyes, detailed hair strands, realistic skin texture, soft bokeh, atmospheric nighttime mood.
+
+Composition: vertical portrait, subject centered slightly below the middle of the frame, head and shoulders visible, natural perspective, intimate close-up framing, cinematic negative space, realistic car interior framing in the foreground.
+
+Ultra-realistic photography, high detail, sharp facial focus, natural imperfections, realistic lighting, premium editorial photography, cinematic movie still, subtle film grain, professional color grading, 8K detail, no artificial beauty filter, no over-sharpening, no distorted facial features, no extra fingers, no text, no watermark.
+```
+
+</details>
+
+<a id="gpt-image-digicam-lcd-nostalgic-portrait-comic-shelf"></a>
+### 数码相机屏幕里的2012年漫画书架旁怀旧人像
+
+<a href="https://x.com/Ciri_ai/status/2055876982630686956"><img src="../../previews/gpt-image-digicam-lcd-nostalgic-portrait-comic-shelf.jpg" width="360"></a>
+
+提示词采用画中画结构：先拍相机LCD屏幕特写，再在屏幕里呈现2010年代初的抓拍照片。直闪、颗粒、动态模糊，加上时间戳、曝光参数和电池图标等界面元素，让画面像真实的数码相机成像。
+
+GPT Image 2 · 文生图 · 出处: [@Ciri_ai on X](https://x.com/Ciri_ai/status/2055876982630686956) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`digicam`](tags.md#tag-digicam) [`nostalgic`](tags.md#tag-nostalgic) [`flash-photography`](tags.md#tag-flash-photography) [`candid-portrait`](tags.md#tag-candid-portrait) [`camera-ui`](tags.md#tag-camera-ui)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A realistic close-up shot of a small digital camera screen glowing brightly in a dark indoor environment. Displayed on the LCD is a candid early-2010s style photograph of a young East Asian woman with long dark wavy hair standing beside a wooden shelf packed tightly with colorful comic books and magazines.
+
+She wears a black spaghetti-strap top with a loose white cardigan hanging casually from both shoulders and faded blue jeans. Captured mid-laugh while turning her face slightly sideways, her expression feels spontaneous and natural, with hair falling softly across part of her cheek.
+
+The harsh direct flash from the compact camera creates strong highlights on her face and cardigan while flattening shadows in the background, producing an authentic nostalgic digicam aesthetic. Slight motion blur and digital grain enhance the candid realism.
+
+Camera UI overlays are visible across the LCD screen, including the timestamp “8. 1. 2012 3:15 AM,” exposure data “1/30 F3.4 ISO 100,” focus indicators, and a small green battery symbol in the corner.
+
+The image preserves visible screen pixel structure, slight glare reflections, chromatic softness, and compressed digital texture. Outside the LCD, the surrounding darkness fades smoothly into blur, emphasizing the glowing nostalgic screen.
+
+Shot to resemble an authentic Sony Cyber-shot point-and-shoot camera from the early 2010s using a CCD sensor with vintage digital rendering and imperfect flash exposure.
+```
+
+</details>
+
+<a id="gpt-image-double-exposure-aviator-fashion-portrait"></a>
+### 戴飞行员墨镜的双重曝光时尚肖像
+
+<a href="https://x.com/Anaya_Ai12/status/2062191518975508678"><img src="../../previews/gpt-image-double-exposure-aviator-fashion-portrait.jpg" width="360"></a>
+
+用半透明的大尺寸侧脸叠加全身站姿构成双重曝光，并锁定上传人脸作为参考。暖调棕褐与炭灰配色、一角的金橙漏光以及 85mm 镜头描述，共同营造电影感。
+
+GPT Image 2 · 上传图改图 · 出处: [@Anaya_Ai12 on X](https://x.com/Anaya_Ai12/status/2062191518975508678) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`double-exposure`](tags.md#tag-double-exposure) [`fashion`](tags.md#tag-fashion) [`portrait`](tags.md#tag-portrait) [`sepia`](tags.md#tag-sepia) [`light-leak`](tags.md#tag-light-leak)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A cinematic double-exposure fashion portrait featuring a woman with the uploaded face used 100% as reference, wearing stylish metallic aviator sunglasses. The composition artfully blends a large, semi-transparent close-up profile of her face on the left with her full-body figure standing confidently on the right. She wears an open, light-grey textured corduroy shirt layered over a dark grey fitted t-shirt and dark denim jeans, posing naturally with her hands in her pockets. She has long, flowing dark hair, flawless skin, elegant feminine features, and a confident, sophisticated expression.
+
+The background is a minimalist neutral studio setting, allowing the double-exposure composition to remain the visual focus. The color grading features a sophisticated warm desaturated sepia and charcoal palette, enhanced by a soft golden-orange light-leak flare in the upper-right corner. Professional 85mm lens photography with high-contrast yet soft cinematic lighting accentuates the fabric textures, facial details, and layered portrait effect.
+
+Ultra-realistic skin texture, luxury fashion-editorial aesthetic, premium magazine-cover quality, subtle film grain, cinematic depth, elegant shadows, refined color grading, modern retro-inspired styling, masterpiece composition, ultra-sharp focus, visually striking storytelling, high-end commercial fashion campaign look.
+```
+
+</details>
+
+<a id="gpt-image-fairycore-butterfly-floral-crown-portrait"></a>
+### 蝴蝶环绕的花冠仙境肖像
+
+<a href="https://x.com/HaniaAi12/status/2062696495741391006"><img src="../../previews/gpt-image-fairycore-butterfly-floral-crown-portrait.jpg" width="360"></a>
+
+提示词先写具体的发饰和纱裙细节，如玫瑰、水晶、羽毛和刺绣薄纱，再限定粉彩色调与柔和晨光，最后用虚化、体积光、柔焦高光等摄影术语收束。
+
+GPT Image 2 · 文生图 · 出处: [@HaniaAi12 on X](https://x.com/HaniaAi12/status/2062696495741391006) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`fairycore`](tags.md#tag-fairycore) [`fantasy-portrait`](tags.md#tag-fantasy-portrait) [`pastel`](tags.md#tag-pastel) [`butterflies`](tags.md#tag-butterflies) [`soft-light`](tags.md#tag-soft-light)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Ultra-realistic ethereal fantasy portrait of a breathtaking young woman with delicate porcelain skin, soft grey-blue eyes, and natural rosy lips. She gazes gently toward the viewer with a serene, dreamy expression, her fingertips lightly touching her chin. Wispy ash-brown hair flows softly in the breeze, styled in a loose romantic updo adorned with pastel blush roses, shimmering crystal ornaments, delicate feathers, and intricate floral accessories. She wears elegant dangling crystal earrings and a translucent, flowing gown made of sheer iridescent fabric embroidered with tiny sparkling flowers.
+
+The scene is bathed in soft diffused morning light, creating a luminous glow around her face and shoulders. Surrounded by floating butterflies, sparkling dust particles, translucent petals, and dreamy floral textures, the background blends pastel lavender, pearl white, blush pink, and silver tones. Cinematic fine-art photography, fairycore aesthetic, enchanted garden atmosphere, magical realism, ultra-detailed skin texture, soft focus highlights, volumetric lighting, bokeh, masterpiece quality, highly detailed, 8K resolution, delicate feminine beauty, romantic fantasy artwork, elegant composition, dreamy color grading, soft glow, celestial ambiance.
+```
+
+</details>
+
+<a id="gpt-image-fisheye-mirror-retro-cafe-portrait"></a>
+### 鱼眼镜面复古青绿咖啡馆人像
+
+<a href="https://x.com/harboriis/status/2049044698900361241"><img src="../../previews/gpt-image-fisheye-mirror-retro-cafe-portrait.jpg" width="360"></a>
+
+点明鱼眼镜头、圆形镜框和前倾近距离姿势，画面畸变感与亲密感都很强。青绿地铁砖、吊灯、黄色镜片等具体布景细节加上暖调氛围词，让色调保持统一。
+
+GPT Image 2 · 上传图改图 · 出处: [@harboriis on X](https://x.com/harboriis/status/2049044698900361241) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`fisheye`](tags.md#tag-fisheye) [`retro-cafe`](tags.md#tag-retro-cafe) [`mirror`](tags.md#tag-mirror) [`portrait`](tags.md#tag-portrait) [`warm-moody`](tags.md#tag-warm-moody)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A fish-eye lens close-up of [your photo as reference] sipping from a teal/turquoise coffee mug, leaning forward intimately toward camera. Shot through or near a round mirror. Retro café interior with glossy teal subway tiles, vintage appliances, pendant lights. Black t-shirt, yellow-tinted round glasses. Warm moody tones.
+```
+
+</details>
+
+<a id="gpt-image-futuristic-office-businesswoman-portrait"></a>
+### 未来感玻璃办公室中的职场女性肖像
+
+<a href="https://x.com/NadzuAI/status/2087901626891940013"><img src="../../previews/gpt-image-futuristic-office-businesswoman-portrait.jpg" width="360"></a>
+
+提示词依次叠加服装、场景、光线和镜头线索（柔和电影光、浅景深、真实皮肤质感），并把色调限定为蓝白。同时指定4:5竖构图，并加入无文字无水印的约束，让成图更干净。
+
+GPT Image 2 · 文生图 · 出处: [@NadzuAI on X](https://x.com/NadzuAI/status/2087901626891940013) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`corporate-portrait`](tags.md#tag-corporate-portrait) [`business`](tags.md#tag-business) [`photorealistic`](tags.md#tag-photorealistic) [`futuristic-office`](tags.md#tag-futuristic-office) [`vertical`](tags.md#tag-vertical)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a hyper-realistic HD portrait of a confident young professional businesswoman, elegant modern black blazer over a white blouse, standing in a premium futuristic office with glass walls, subtle AI technology screens and a city skyline in the background. Natural makeup, polished hairstyle, confident expression, professional corporate appearance, cinematic soft lighting, realistic skin texture, shallow depth of field, luxury business atmosphere, sophisticated blue-and-white tones, ultra-detailed, photorealistic, 8K quality, sharp focus, premium LinkedIn and AI startup branding aesthetic, vertical 4:5 composition, no text, no watermark.
+```
+
+</details>
 
 <a id="gpt-image-golden-hour-couple-cinematic-closeup"></a>
 ### 日落黄金时刻情侣特写

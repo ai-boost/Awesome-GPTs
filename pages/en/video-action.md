@@ -1,6 +1,6 @@
 # Action, chases and sports
 
-[Back to the list](../../README.md) · All 245 entries · **1** · [2](video-action-2.md) · [3](video-action-3.md) · [4](video-action-4.md)
+[Back to the list](../../README.md) · All 252 entries · **1** · [2](video-action-2.md) · [3](video-action-3.md) · [4](video-action-4.md)
 
 <a id="seedance-seoul-subway-revenge"></a>
 ### Seoul subway revenge comedy
@@ -959,6 +959,57 @@ Create a 15-second ultra-photorealistic cinematic action sequence. A young woman
 12–15 sec: The camera pulls rapidly backward into a huge cinematic wide shot, revealing the woman skating alone along the impossibly dangerous mountain ridge, surrounded by enormous cliffs, distant waterfalls, heavy clouds, mist, and a seemingly endless valley below.
 Style: documentary-level realism, physically accurate human movement, realistic roller-skating physics, natural facial expressions, authentic skin texture, individual hair strands, detailed fabric, real rock formations, atmospheric perspective, natural sunlight breaking through clouds, volumetric mountain mist, realistic wind and dust, subtle handheld camera movement, cinematic lens, realistic depth of field, natural motion blur, high dynamic range, 4K photorealism, premium live-action cinematography.
 Negative: CGI appearance, cartoon look, artificial textures, unrealistic physics, floating objects, distorted anatomy, extra fingers, extra limbs, face changes, identity changes, flickering, warped wheels, duplicated objects, oversaturated colors, excessive slow motion, unnatural camera movement.
+```
+
+</details>
+
+<a id="kling-ice-heroine-garage-action"></a>
+### Ice heroine fights hunters in Seoul parking garage
+
+<a href="https://x.com/itxabdullaa/status/2118202412058198119"><img src="../../previews/kling-ice-heroine-garage-action.jpg" width="360"></a>
+
+Timed beats from 0:00 to 0:30 structure the action, and an identity lock names the two reference images so the heroine and puppy stay consistent. A separate negative prompt keeps the puppy unharmed, while camera terms like tracking shots, whip pans and 120fps slow motion set the pacing.
+
+Kling 4.0 · Reference-to-video · Source: [@itxabdullaa on X](https://x.com/itxabdullaa/status/2118202412058198119) · 272 likes on 2026-12-01
+
+[`martial-arts`](tags.md#tag-martial-arts) [`supernatural`](tags.md#tag-supernatural) [`character-consistency`](tags.md#tag-character-consistency) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+30-SECOND PHOTOREALISTIC KOREAN SUPERNATURAL ACTION FILM
+
+IDENTITY LOCK: Same Korean heroine from <<<image_1>>>, identical face, pink hair, physique and outfit. Same tiny white puppy from <<<image_3>>>. Preserve character consistency throughout.
+
+LOCATION: Dark underground Seoul parking garage at midnight, flickering lights, wet concrete, parked cars and drifting smoke.
+
+0:00–0:05 — THE AMBUSH
+
+The heroine carries her puppy through the garage. Lights suddenly go out. An explosion erupts behind her. She instantly creates an enormous ice shield, protecting herself and the puppy. Four masked attackers emerge. Their mysterious leader says, "Give me the creature."
+
+0:05–0:11 — COUNTERATTACK
+
+She places the puppy inside a protective ice sphere. Two attackers charge. She freezes one attacker's weapon, delivers a spinning back kick, then slides beneath the second attacker and launches him into a concrete pillar with a powerful ice wave.
+
+0:11–0:17 — AWAKENING
+
+Her eyes ignite pink. Crystalline armor forms across her arms. She stomps the ground, releasing a massive freezing shockwave. Ice pillars erupt beneath three attackers, throwing them into the air. She follows with a spectacular spinning aerial kick surrounded by cyan energy.
+
+0:17–0:24 — FINAL HUNTER
+
+The elite hunter attacks with a glowing mechanical blade. She blocks his strikes, catches the weapon and freezes it completely. With one powerful twist, she shatters it. A gigantic supernatural ice dragon erupts from the floor, spirals around him and traps him inside a towering crystalline prison.
+
+0:24–0:30 — THE SECRET
+
+Silence. She retrieves her unharmed puppy. Suddenly, its eyes glow pink. A mysterious magical symbol appears beneath them. Behind her, the frozen hunter whispers:
+
+"She's not the source of the power..."
+
+CUT TO BLACK.
+
+CINEMATOGRAPHY: Hyper-realistic Korean action cinema, aggressive tracking shots, dynamic whip-pans, realistic martial arts, 120fps impact slow motion, cinematic lighting, realistic ice physics, cyan-pink supernatural effects and powerful orchestral sound design.
+
+NEGATIVE PROMPT: No cartoon, anime, inconsistent faces, outfit changes, extra limbs, unrealistic physics, duplicate puppy, puppy injuries, gore, subtitles or logos. Puppy must remain unharmed throughout.
 ```
 
 </details>
@@ -3435,74 +3486,6 @@ Character reference: Use the uploaded knight image as the strict visual referenc
 25–30 seconds: The knight lowers his shield slightly and turns toward the fortress gate as it begins to open behind him. Warm sunlight spills through the opening, illuminating his armor and revealing reinforcements arriving inside the fortress.
 Audio: No music. Metal armor clanking, swords colliding, boots striking stone, wind, distant battle ambience, and natural breathing.
 Negative prompt: Cartoon armor, inconsistent weapons, changing character appearance, extra limbs, floating swords, graphic gore, dismemberment, exaggerated fighting, unrealistic physics, background music, text, watermark.
-```
-
-</details>
-
-<a id="h3-hover-bike-race-mountain-pass-anime"></a>
-### Two-Rider Hover-Bike Race Down Mountain Pass
-
-<a href="https://x.com/yourPlugAI/status/2086528067019698388"><img src="../../previews/h3-hover-bike-race-mountain-pass-anime.jpg" width="360"></a>
-
-An entity lock fixes exactly two racers and two bikes, with a livery description for each to keep them consistent. Timed camera and action blocks cover the whole 15 seconds and run from a supplied first frame.
-
-MiniMax H3 · Image-to-video · Source: [@yourPlugAI on X](https://x.com/yourPlugAI/status/2086528067019698388) · 50 likes on 2026-10-28 · found via [SkyNotSilent/awesome-MiniMax-H3-cases](https://github.com/SkyNotSilent/awesome-MiniMax-H3-cases)
-
-[`anime`](tags.md#tag-anime) [`racing`](tags.md#tag-racing) [`sci-fi`](tags.md#tag-sci-fi) [`action`](tags.md#tag-action) [`entity-lock`](tags.md#tag-entity-lock)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Cinematic Anime Video Scene
-
-Generate a 15-second horizontal 16:9 original high-speed hover-bike racing anime video from the provided first frame.
-
-CRITICAL ENTITY LOCK:
-There must be exactly 2 racers and 2 bikes in the entire video: RENJI on VALKYRIE-01 (cyan/black drift bike) and ELENA on AERO-X (crimson/white draft bike).
-Do not add extra racers, drone support vehicles, spectators, or traffic.
-Maintain total visual consistency for both bikes, helmet visors, suit patterns, repulsor spark colors, and bike liveries throughout the sequence.
-
-Entity identity:
-VALKYRIE-01: Matte-black and cyan angular hover-bike, exposed repulsor pads, lateral drift brakes, blue plasma exhaust trails, ridden by Renji (cyan trim suit).
-AERO-X: Pearl-white and neon-crimson aerodynamic hover-bike, enclosed canopy, crimson energy draft aura, white-hot central booster, ridden by Elena (crimson/gold visor suit).
-
-Video style:
-High-budget modern sports anime, sakuga-level velocity animation, crisp line art, vibrant neon lighting contrast, high-speed camera tracking, hyper-realistic friction and energy particle effects. Set on a wet downhill mountain pass at dawn.
-
-Camera and pacing:
-Continuous forward velocity, zero slow-motion interruptions:
-0.0s - 3.0s: High-speed rear-tracking shot diving into the first downhill hairpin curve; instant drift initiation.
-3.0s - 7.5s: Tight side-parallel tracking shot as bikes navigate rock debris and trade positions through S-curves.
-7.5s - 11.5s: Close camera lock on the draft-slingshot maneuver; high-energy particle displacement as booster ignition occurs.
-11.5s - 15.0s: Low-angle front-facing camera lock on the final sprint to the finish line bridge, ending on a hyper-speed photo-finish freeze.
-
-Action timing:
-0.0s - 1.5s:
-Sequence begins at speed. VALKYRIE-01 leads downhill; AERO-X locks onto its rear bumper. Anti-gravity repulsors spray road water and blue sparks into the frame.
-
-1.5s - 4.0s:
-First sharp hairpin. VALKYRIE-01 deploys lateral drift airbrakes with a burst of blue thruster fire, sliding sideways at 300 km/h. AERO-X stays glued inside its slipstream aura.
-
-4.0s - 7.0s:
-Mountain debris hazard. VALKYRIE-01 hops over a boulder using a repulsor burst. AERO-X ducks under it, scraping the neon magenta guardrail in a cloud of friction sparks.
-
-7.0s - 10.0s:
-S-Curve exchange. Bikes lean side-by-side; their repulsor fields collide, creating a bright electrical shockwave. ELENA pulls the overdrive lever; AERO-X's rear fins extend.
-
-10.0s - 13.0s:
-Slingshot maneuver. AERO-X bursts out of VALKYRIE-01's draft, igniting its central white plasma booster. Both bikes roar down the final straightaway side-by-side.
-
-13.0s - 15.0s:
-Final sprint toward the finish light gate. Water sprays violently behind them. Both nose cones cross the finish line simultaneously in a flash of light. Final freeze frame.
-
-Motion quality:
-Fluid 2D animation, extreme speed-line integration, stable bike geometry, flawless vehicle reflection rendering, zero limb or body clipping, high-frame-rate kinetic realism.
-
-Environment:
-Wet mountain pass asphalt, sheer cliff walls, neon cyan and magenta guardrail lights, early dawn sky with pink/purple clouds, water spray, floating spark particles.
-
-Final output:
-15 seconds, horizontal 16:9, original high-budget sports racing anime, exactly 2 racers, relentless kinetic pacing, dynamic cinematography, no subtitles, no watermarks, no logos.
 ```
 
 </details>

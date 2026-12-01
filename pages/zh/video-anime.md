@@ -1,6 +1,6 @@
 # 动漫与动画
 
-[返回目录](../../README_zh.md) · 全部 84 条 · **1** · [2](video-anime-2.md)
+[返回目录](../../README_zh.md) · 全部 85 条 · **1** · [2](video-anime-2.md)
 
 <a id="seedance-two-friends-bedsheet-ghost-prank"></a>
 ### 手机镜头拍下两个朋友和床单鬼的恶作剧
@@ -4058,6 +4058,25 @@ Create a 15-second cinematic fantasy slice-of-life sequence following a young bo
 
 </details>
 
+<a id="seedance-snowy-cottage-chicks-cat-meal"></a>
+### 雪夜手绘动漫风小屋与动物
+
+<a href="https://x.com/ZarnishNael/status/2124737082237309297"><img src="../../previews/seedance-snowy-cottage-chicks-cat-meal.jpg" width="360"></a>
+
+提示词先定画风和总场景，再按顺序列出每个镜头的内容，让多段场景保持同一种视觉语言。结尾用光线、降雪和角色一致性的说明固定色调，让动物在各镜头间保持辨识度。
+
+Seedance 2.5 · 文生视频 · 出处: [@ZarnishNael on X](https://x.com/ZarnishNael/status/2124737082237309297) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`anime`](tags.md#tag-anime) [`winter`](tags.md#tag-winter) [`animals`](tags.md#tag-animals) [`cozy`](tags.md#tag-cozy)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A peaceful snowy countryside cottage in beautiful hand-drawn anime style. A person in a green winter coat feeds adorable yellow chicks, prepares a delicious meal with fresh vegetables and mushrooms in a cozy wooden kitchen, while a cute black cat sleeps near the fireplace and a mother cow stays with her calf in a warm barn. Soft snowfall, warm lighting, beautiful watercolor details, smooth cinematic animation, cozy winter atmosphere, consistent characters.
+```
+
+</details>
+
 <a id="seedance-sun-wukong-painted-scroll-war"></a>
 ### 金甲孙悟空立于水墨卷轴画面中
 
@@ -4453,65 +4472,6 @@ Use only one main action per shot.
 Keep text large and readable.
 Do not overcrowd scenes.
 No character morphing, extra fingers, duplicated objects, inconsistent clothing, flickering, warped fruit, or sudden background changes.
-```
-
-</details>
-
-<a id="seedance-toddler-fruit-names-classroom"></a>
-### 3D教室里幼儿认识水果名称
-
-<a href="https://x.com/Zarnab_with_Ai/status/2108381024417993043"><img src="../../previews/seedance-toddler-fruit-names-classroom.jpg" width="360"></a>
-
-提示词把20秒拆成八个编号场景，每个场景只配一种水果、一个宝宝反应和一个屏幕单词。结尾的风格段落统一锁定角色、服装、机位、配音和音乐。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2108381024417993043) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`kids-education`](tags.md#tag-kids-education) [`multi-scene`](tags.md#tag-multi-scene) [`voiceover`](tags.md#tag-voiceover) [`vertical`](tags.md#tag-vertical)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 20-second ultra-realistic, adorable 3D animated educational video for toddlers. A cute baby girl with big sparkling brown eyes, rosy cheeks, soft brown hair, and a white colorful kids' T-shirt sits at a small table in a beautiful preschool classroom. The classroom features pastel-colored walls, rainbow decorations, clouds, stars, colorful toys, pencils, and soft natural sunlight coming through the window.
-
-Scene 1 – Banana 🍌: A hand gently presents a fresh yellow banana to the baby. She looks at it with curiosity and smiles happily. Display the word “BANANA” in large, colorful, playful 3D letters at the top of the screen, with a banana emoji.
-
-Scene 2 – Apple 🍎: The hand presents a shiny red apple. The baby opens her mouth in excitement and reaches toward the fruit. Display “APPLE” in bright, multicolored 3D letters.
-
-Scene 3 – Orange 🍊: A fresh orange is presented. The baby makes a cute surprised expression with her lips forming an O. Display “ORANGE” in bold, colorful letters.
-
-Scene 4 – Grapes 🍇: Show a bunch of fresh purple grapes on the table. The baby looks down at the grapes and laughs joyfully. Display “GRAPES” in large purple 3D letters.
-
-Scene 5 – Watermelon 🍉: A hand presents a juicy red watermelon slice with black seeds and green rind. The baby smiles excitedly and points toward it. Display “WATERMELON” in bright, playful letters.
-
-Scene 6 – Mango 🥭: Present a ripe golden-yellow mango. The baby opens her mouth with excitement and smiles at the fruit. Display “MANGO” in colorful 3D letters.
-
-Scene 7 – Strawberry 🍓: Show a fresh, bright red strawberry with green leaves. The baby raises her finger happily and smiles. Display “STRAWBERRY” in large, attractive letters.
-
-Scene 8 – Pineapple 🍍: Present a beautiful golden pineapple with green spiky leaves. The baby claps her hands with delight. Display “PINEAPPLE” in colorful 3D letters.
-
-Final Scene: The baby looks directly at the camera, smiles warmly, and gives a cute thumbs-up gesture.
-
-🎨 Visual Style & Animation
-
-Ultra-cute, high-quality 3D animation with a Pixar-inspired aesthetic.
-
-Soft, realistic lighting and vibrant pastel colors.
-
-Adorable facial expressions, natural blinking, and smooth hand movements.
-
-Keep the same baby character, outfit, classroom, and camera angle throughout.
-
-Each fruit must be clearly visible and recognizable.
-
-Display each fruit's English name in large, bold, colorful 3D letters at the top.
-
-Gentle camera movements, smooth transitions, and cheerful children's background music.
-
-Add a friendly female voice pronouncing each fruit's English name clearly.
-
-Vertical 9:16 format, high resolution, suitable for YouTube Shorts and children's educational content.
-
-No scary elements, no distorted faces, no extra fingers, and no character changes.
 ```
 
 </details>

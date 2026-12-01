@@ -1,0 +1,55 @@
+id: seedance-grumpy-cat-in-handbag
+title:
+  en: Grumpy orange cat peeking from a handbag
+  zh: 一只生气的橘猫从手提包里探出头
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- cat
+- 3d-animation
+- storytelling
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2125054727545385263
+  credit: Zarnab_with_Ai
+  captured: '2026-12-01'
+  posted: '2026-11-24'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2125054727545385263
+notes:
+  en: Timestamped scene beats repeat each character's full appearance so the cat and woman stay consistent across cuts. The closing style block sets the look (Pixar style 3D, warm light) and bans subtitles, text and watermarks.
+  zh: 带时间码的分镜逐段描述场景，并在每段重复完整的角色外观，让猫和女主在切镜后保持一致。结尾的风格段统一为皮克斯风格3D与暖光，并明确禁止字幕、文字和水印。
+prompt: |
+  Create a 40-second high-quality cinematic 3D animated short film with expressive characters, realistic lighting, detailed environments, and emotional storytelling.
+
+  Main Characters:
+
+  - A cute, chubby orange tabby cat with expressive green eyes, wearing a light blue bandana with a small flower.
+  - A beautiful young woman with long, wavy dark brown hair, wearing a white fitted top and white trousers.
+
+  Scene 1 (0–6 seconds):
+  Show the orange cat sitting inside a stylish makeup vanity area, looking grumpy and annoyed. Cut to the young woman getting ready in her bathroom, fixing her hair and preparing to leave.
+
+  Scene 2 (6–12 seconds):
+  The cat sits alone near the bedroom, looking up with sad eyes. The woman notices the cat but continues getting ready. Show her surprised and slightly worried expression.
+
+  Scene 3 (12–18 seconds):
+  Show a beautiful sunny city skyline with warm morning sunlight. Cut to the woman bending down and looking at something near her vanity, with a concerned expression.
+
+  Scene 4 (18–23 seconds):
+  Close-up shots of the woman's emotional face as she realizes her cat is upset. Show her gently reaching toward the cat and trying to comfort it.
+
+  Scene 5 (23–30 seconds):
+  The woman travels through a modern subway train, holding onto a metal handrail. Show cinematic close-ups of her thoughtful expression and the busy city moving outside.
+
+  Scene 6 (30–35 seconds):
+  Show a close-up of her hand holding a small white remote control device. Use dramatic cinematic lighting and shallow depth of field.
+
+  Scene 7 (35–40 seconds):
+  The woman returns home, opens the door, and sees her adorable orange cat. She smiles warmly, kneels down, and hugs the cat tightly. End with a beautiful emotional close-up of them together.
+
+  Visual Style:
+  Premium 3D animated movie quality, Pixar-inspired character design, expressive facial animations, realistic hair and fur details, cinematic camera movements, warm lighting, smooth transitions, emotional storytelling, beautiful composition, and consistent character appearance throughout.
+
+  Format: Vertical 9:16, 1080p, approximately 40 seconds. No subtitles, no text, no watermark.

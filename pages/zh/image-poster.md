@@ -1,6 +1,6 @@
 # 海报与编辑排版
 
-[返回目录](../../README_zh.md) · 全部 222 条 · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
+[返回目录](../../README_zh.md) · 全部 225 条 · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
 
 <a id="gpt-image-flat-vector-city-travel-poster-template"></a>
 ### 适用任意城市的扁平矢量旅行海报模板
@@ -3254,6 +3254,62 @@ Mood:
 fresh, minimal, elegant, calm, refined, high-end travel postcard and lifestyle branding.
 
 No realism, no watercolor, no painterly effects, no photorealism, no shading, no gradients, no texture, no dense background.
+```
+
+</details>
+
+<a id="gpt-image-2-6-rome-colosseum-nested-arches"></a>
+### 透过双层拱门看罗马斗兽场
+
+<a href="https://x.com/Naiknelofar788/status/2122546769049624715"><img src="../../previews/gpt-image-2-6-rome-colosseum-nested-arches.jpg" width="360"></a>
+
+固定模板规定了双层拱门框架、独行旅人、月牙和标语，只替换地标与配色。暖色陶土前景与蓝色黄昏天空形成对比，让内层的斗兽场更突出。
+
+GPT Image 2.6 · 文生图 · 出处: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2122546769049624715) · 233 赞，统计于 2026-12-01
+
+[`travel-poster`](tags.md#tag-travel-poster) [`architecture`](tags.md#tag-architecture) [`italy`](tags.md#tag-italy) [`surrealist`](tags.md#tag-surrealist)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create an exceptionally beautiful surrealist architectural travel artwork featuring LANDMARK NAME, CITY, COUNTRY.
+
+1. THE SIGNATURE COMPOSITION
+
+Create a monumental architectural arch or doorway as the dominant foreground frame.
+Inside the arch, reveal a breathtaking surreal landscape featuring the iconic landmark.
+Add a second, smaller nested arch in the centre, creating an illusion of infinite depth.
+Position the landmark naturally within this inner portal, preserving its recognisable architectural details.
+
+2. DREAMLIKE LANDSCAPE
+
+Surround the landmark with abstract rolling landscapes inspired by the destination.
+Add a tiny solitary traveller walking towards the inner arch.
+Create a delicate trail of footprints leading towards the landmark.
+Introduce a crescent moon or oversized sun in the distant sky.
+Use beautiful gradients, dramatic shadows and atmospheric lighting.
+
+3. COLOUR IDENTITY
+
+Every destination must have its own distinctive palette. Never repeat colours.
+
+4. ART DIRECTION
+
+Surrealist architectural photography.
+Minimalist geometric composition.
+Cinematic colour grading.
+Monumental arches and nested frames.
+Dreamlike scale and perspective.
+Rich textures and soft atmospheric gradients.
+Deep, sophisticated shadows.
+
+5. TYPOGRAPHY
+
+Add the country and landmark name in elegant minimal typography, with a tiny poetic tagline.
+
+No clutter, no unnecessary decorations, no random buildings. Premium collectible travel-art aesthetic. Vertical 4:5
+
+Keep the nested arches as the signature element in every poster, but change the landscape, lighting, colour palette and architectural details for every destination. That will make the collection instantly recognisable while keeping every artwork unique.
 ```
 
 </details>
@@ -6610,36 +6666,6 @@ Nano Banana 2 · 文生图 · 出处: [@sipteaandcoffee on X](https://x.com/sipt
 "aspect_ratio": "4:5",
 "prompt": "Ultra-premium cinematic double-exposure poster featuring an elite football icon Lionel Messi, captured in a powerful three-quarter pose with a calm yet determined gaze. The portrait dominates the composition, showcasing striking facial features, expressive eyes, and ultra-realistic skin detail. Inside his silhouette unfolds an immersive world of travel, culture, and football excellence. Seamlessly integrate a breathtaking Argentina panorama within the portrait, featuring elegant boulevards, illuminated bridges, modern architectural masterpieces, historic districts, vibrant waterfronts, cultural landmarks, and a world-class football arena. The cityscape should feel organically woven into the athlete's identity, symbolizing ambition, movement, and global influence. Atmospheric dawn lighting with warm amber sunlight breaking through soft clouds, cinematic haze, volumetric beams, subtle lens reflections, and realistic environmental depth. Dynamic layers of architecture, urban textures, and distant skylines create a sense of scale and discovery. Flowing motion elements, wind-swept hair, and subtle energy trails add elegance and momentum. Luxury fashion campaign aesthetic combined with elite sports storytelling, premium tourism advertisement quality, sophisticated editorial art direction, minimal high-fashion typography placement, refined composition, rich contrast, cinematic color grading, photorealistic rendering, hyper-detailed textures, realistic reflections, magazine-cover sophistication, global superstar energy, inspiring travel narrative, contemporary luxury branding, blockbuster promotional artwork, award-winning visual design, masterpiece quality, ultra-high resolution, 8K."
 }
-```
-
-</details>
-
-<a id="gpt-image-split-editorial-poster-photo-to-cutout"></a>
-### 风车照片变成上下分栏的编辑海报
-
-<a href="https://x.com/AiwithLariab/status/2109302875629478374"><img src="../../previews/gpt-image-split-editorial-poster-photo-to-cutout.jpg" width="360"></a>
-
-提示词固定3:4画幅并在正中分成两半，上半保留原照片。下半在近白底上重建主体，并让它穿过一块取自照片的低饱和色带。
-
-GPT Image 2.5 · 上传图改图 · 出处: [@AiwithLariab on X](https://x.com/AiwithLariab/status/2109302875629478374) · 106 赞，统计于 2026-10-28
-
-[`editorial-poster`](tags.md#tag-editorial-poster) [`split-layout`](tags.md#tag-split-layout) [`color-field`](tags.md#tag-color-field) [`negative-space`](tags.md#tag-negative-space) [`photo-reconstruction`](tags.md#tag-photo-reconstruction)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Premium Editorial Poster Instructions
-Each uploaded photo must be transformed into a separate, independent premium editorial poster. Never combine multiple photos into one design. Use a strict 3:4 vertical canvas divided horizontally at the exact center into two equal halves, each occupying 50% of the total height and full width, without altering proportions.
-
-The upper half must use the original photo directly without regeneration. Preserve the main subject's identity, human anatomy or architectural structure, proportions, perspective, spatial relationships, textures, natural lighting, shadows, colors, and environment exactly as shown. Only slight cropping and restrained premium color grading are permitted. Do not redraw the main subject, introduce artificial lighting, apply excessive HDR or saturation, create plastic textures, or add fictional elements. If necessary, extend only environmental areas such as the sky, water, ground, walls, plants, or background.
-
-The lower half must reconstruct the photo's central narrative, whether it is a single primary subject or a connected group of elements representing the image's identity, scale, action, or story. Preserve realistic appearance, recognizable identity, proportions, internal structure, texture, and relative positioning. Do not remove important related elements or use a rectangular photo cutout. The reconstructed subject should occupy approximately 55%–80% of the lower half's width. Extend the subject naturally according to the scene's direction, maintaining believable ground contact, waterlines, realistic shadows, or softly fading edges. Integrate it seamlessly into the background without a sticker-like or floating appearance.
-
-Place one narrow, low-saturation geometric color field behind or partially through the subject, creating a subtle transition between photographic realism and editorial abstraction. Extract the color from the original photo and choose a horizontal, vertical, or diagonal orientation according to the scene's narrative direction. The subject must visibly cross the color field's boundary, with part overlapping the colored area and another part extending into the open negative space. Create natural occlusion, overlap, and spatial depth. The color field must not act as a frame or card and must never completely enclose the subject. Use only one primary geometric window. Do not add multiple color blocks, thick borders, rounded corners, strong gradients, or drop shadows.
-
-Use a white, cool-white, very light gray, or near-white background in the lower half, coordinated with the original photograph. Maintain a restrained asymmetrical composition with generous negative space and a clear visual hierarchy: the reconstructed subject as the primary focus, the low-saturation geometric window as the secondary element, and the clean background as supporting space.
-
-The final poster must look premium, refined, realistic, and editorial while preserving the original photo's visual identity, exact two-half composition, original proportions, and overall artistic direction.
 ```
 
 </details>

@@ -1,0 +1,121 @@
+id: gpt-image-2-6-city-skyline-soft-light-miniature
+title:
+  en: City skyline photo above watercolor miniature
+  zh: 城市天际线照片与水彩微缩插画
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- architecture
+- watercolor
+- minimalist
+- miniature
+source:
+  name: '@Maercihh on X'
+  url: https://x.com/Maercihh/status/2127394792141476137
+  credit: Maercih
+  likes: 1317
+  captured: '2026-12-01'
+  posted: '2026-11-30'
+notes:
+  en: 'The prompt uses a two-part structure: a photo reference fixes the real landmarks in the top 60 percent, then a much smaller watercolor version of the same skyline sits in the lower section with wide empty paper. Explicit constraints on preserving architecture, keeping the miniature faithful and avoiding borders or extra text keep the two halves matched.'
+  zh: 提示词采用双段结构：上方约占六成的区域以照片参考固定真实地标，下方则用一幅小得多的水彩画呈现同一天际线，周围留出大片空白纸面。关于保留建筑、让微缩画忠于照片、不加边框和多余文字的明确约束，使上下两部分保持一致。
+prompt: |
+  {
+    "aspect_ratio": "3:4",
+    "style": "minimalist architectural editorial poster, cinematic photography paired with fine-art print design",
+    "reference_instructions": {
+      "use_uploaded_image": true,
+      "preserve_subject": true,
+      "preserve_architecture": true,
+      "preserve_recognizable_landmarks": true,
+      "preserve_original_composition": false,
+      "instruction": "Use the uploaded photograph as the primary reference. Accurately preserve the recognizable buildings, architecture, skyline, structures, and distinctive visual identity of the location while transforming it into a sophisticated minimalist poster composition."
+    },
+    "composition": {
+      "layout": "vertical editorial poster",
+      "structure": "two-part visual composition",
+      "top_section": {
+        "size": "approximately 60 percent of the canvas",
+        "content": "a realistic photographic view of the uploaded location",
+        "treatment": "warm late-afternoon sunlight, subtle film grain, natural atmospheric perspective, muted cinematic colors",
+        "framing": "wide architectural composition with the main landmark clearly visible",
+        "photographic_style": "35mm film photography, realistic textures, natural imperfections, soft sunlight and gentle shadows"
+      },
+      "middle_section": {
+        "transition": "large uninterrupted area of warm ivory textured paper",
+        "spacing": "generous negative space",
+        "divider": "no visible hard border, clean separation between photograph and artwork"
+      },
+      "bottom_section": {
+        "size": "approximately 35 percent of the canvas",
+        "content": "a miniature artistic reconstruction of the same cityscape or architecture",
+        "placement": "small, centered horizontally and positioned within the lower half",
+        "scale": "tiny architectural diorama-like composition surrounded by expansive empty space",
+        "style": "soft watercolor, gouache, muted architectural illustration, slightly faded vintage print",
+        "details": "retain the recognizable silhouettes and relative positions of the important structures while simplifying minor details"
+      }
+    },
+    "background": {
+      "color": "warm cream, ivory, pale beige",
+      "texture": "subtle fine-grain handmade paper texture, delicate fibers, vintage print imperfections",
+      "appearance": "matte, elegant, tactile, minimal"
+    },
+    "color_palette": {
+      "primary": [
+        "warm ivory",
+        "sand beige",
+        "muted terracotta",
+        "dusty blue",
+        "soft gray",
+        "faded olive"
+      ],
+      "saturation": "low to moderate",
+      "grading": "warm nostalgic film color grading"
+    },
+    "typography": {
+      "text": "CITY IN SOFT LIGHT.",
+      "placement": "centered beneath the miniature illustration",
+      "font_style": "elegant serif typography",
+      "letter_spacing": "wide tracking",
+      "font_size": "small and understated",
+      "color": "muted dark brown",
+      "alignment": "center",
+      "additional_text": "none"
+    },
+    "visual_mood": [
+      "quiet",
+      "nostalgic",
+      "minimalist",
+      "architectural",
+      "poetic",
+      "editorial",
+      "museum-quality"
+    ],
+    "lighting": {
+      "photographic_section": "soft golden-hour sunlight",
+      "illustration_section": "diffused warm light",
+      "shadows": "gentle and natural"
+    },
+    "rendering": {
+      "photorealism": "high in the upper photograph",
+      "illustration": "painterly and subtly imperfect in the lower miniature",
+      "texture": "visible paper grain throughout",
+      "quality": "premium art print, refined visual storytelling, sophisticated design magazine aesthetic"
+    },
+    "constraints": [
+      "Do not invent or replace the main architecture",
+      "Do not distort recognizable buildings",
+      "Keep the upper photograph realistic",
+      "The lower illustration must depict the same location as the photograph",
+      "The lower illustration should be significantly smaller than the upper photograph",
+      "Maintain large amounts of negative space",
+      "Avoid clutter",
+      "Avoid excessive decorative elements",
+      "Avoid modern graphic design clutter",
+      "No borders",
+      "No watermark",
+      "No extra text",
+      "No logos"
+    ]
+  }

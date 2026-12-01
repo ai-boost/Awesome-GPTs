@@ -1,0 +1,175 @@
+id: seedance-atm-lobby-disarm-fight
+title:
+  en: Calm fighter disarms robber in ATM lobby
+  zh: 提款机大厅中镇定女子制服抢劫犯
+model: Seedance 2.5
+mode: reference-to-video
+category: action
+tags:
+- action
+- martial-arts
+- reference-image
+- multi-scene
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2124793660151603212
+  credit: Just_sharon7
+  captured: '2026-12-01'
+  posted: '2026-11-23'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Just_sharon7/status/2124793660151603212
+notes:
+  en: A reference image locks the lead's look while a timestamped scene list sets the pacing, with camera moves, SFX cues and a line of dialogue for each beat. Marking the impact beats as 120 FPS slow motion gives the model a clear rhythm for the fight.
+  zh: 用图片参考锁定女主角形象，再以带时间码的分场清单写明每段的运镜、音效提示和台词，控制节奏。在击打节点标注 120 FPS 慢动作，让模型清楚掌握打斗的节拍。
+prompt: |
+  CHARACTERS
+  FEMALE LEAD — BO RA (25 Years Old)
+
+  Reference: image_1
+
+  An exceptionally beautiful 25-year-old Korean woman with sharp facial features, cold expressive eyes, and a slim, athletic physique.
+
+  At first glance, she appears innocent, harmless, and vulnerable. In reality, she is an extremely dangerous, highly trained fighter with lightning-fast reflexes and extraordinary combat instincts. Even in life-threatening situations, she remains completely calm and fearless.
+
+  ROBBER — KOREAN GANGSTER (32 Years Old)
+
+  An aggressive 32-year-old Korean man with short black hair, a muscular build, a brown tactical jacket, black pants, and heavy combat boots.
+
+  He carries a black semi-automatic pistol. His personality is violent, arrogant, intimidating, and dangerously overconfident.
+  LOCATION
+  The story takes place late at night inside an isolated ATM lobby of a modern Korean bank.
+
+  Three illuminated blue ATM machines line the left wall. White fluorescent ceiling lights reflect against the polished gray marble floor. Large glass sliding doors lead outside to deserted city streets illuminated by distant neon signs.
+
+  The entire location feels eerily silent and abandoned.
+  DETAILED CINEMATIC VIDEO PROMPT
+  SCENE 1 (00:00–00:04) — THE PERFECT TARGET
+  Camera: Wide establishing shot transitioning into a slow cinematic dolly-in.
+
+  Bo Ra image_1 stands alone in front of an ATM, calmly withdrawing cash.
+
+  The soft tapping of her heels echoes through the empty lobby as the ATM produces quiet electronic beeps.
+
+  The camera gradually shifts toward the glass entrance.
+
+  Suddenly, a man wearing a brown tactical jacket enters through the sliding doors.
+
+  He slowly approaches Bo Ra from behind, carefully watching her movements.
+
+  SFX: ATM beeps, distant traffic, heavy footsteps, low suspense bass.
+  SCENE 2 (00:04–00:08) — GUN TO THE BACK
+  Camera: Extreme close-up with over-the-shoulder tracking.
+
+  The robber suddenly pulls out his pistol and points it toward Bo Ra's lower back.
+
+  ROBBER (English, aggressive whisper): "Don't move. Give me everything."
+
+  The camera cuts to a tight close-up of Bo Ra's face.
+
+  There is absolutely no fear in her expression.
+
+  She slowly shifts her eyes sideways without turning her head.
+
+  BO RA (English, cold whisper): "Hahaha."
+
+  Her quiet laughter makes the robber hesitate.
+
+  SFX: Metallic gun click, deep cinematic heartbeat.
+  SCENE 3 (00:08–00:12) — LIGHTNING-FAST DISARM
+  Camera: Ultra-fast side tracking shot with a 120 FPS slow-motion impact insert.
+
+  The robber moves his pistol closer.
+
+  Without warning, Bo Ra @image_1 reacts with explosive speed.
+
+  She rapidly changes her body angle, controls the robber's armed wrist, and uses a powerful twisting movement to break his balance.
+
+  The pistol slips from his grip and crashes onto the polished marble floor.
+
+  It slides several feet away.
+
+  The robber stumbles backward, completely shocked by her speed.
+
+  SFX: Sharp fabric movement, metallic gun clatter, powerful bass impact.
+  SCENE 4 (00:12–00:17) — THE FIRST ATTACK
+  Camera: Dynamic handheld medium shot with aggressive whip pans.
+
+  Furious, the robber throws a powerful punch toward Bo Ra's face.
+
+  She dodges with a lightning-fast head movement.
+
+  Without hesitation, she delivers a devastating close-range elbow strike.
+
+  She immediately follows with an explosive spinning kick that connects with his upper body.
+
+  The robber crashes backward against the side panel of an ATM.
+
+  The camera captures the impact in dramatic 120 FPS slow motion.
+
+  ROBBER (English, shocked): "Who the hell are you?!"
+
+  SFX: Heavy punch impacts, shoe friction, metallic ATM vibration.
+  SCENE 5 (00:17–00:22) — THE DESPERATE MOVE
+  Camera: Low-angle tracking shot.
+
+  The robber notices his pistol lying on the floor and desperately reaches toward it.
+
+  Bo Ra immediately notices his movement.
+
+  She takes one explosive running step and kicks the pistol farther away, completely out of his reach.
+
+  The robber jumps back to his feet and charges toward her.
+
+  Bo Ra blocks his incoming punch, delivers several rapid body strikes, and finishes with a powerful takedown that sends him crashing onto the marble floor.
+
+  Every movement is fast, aggressive, and physically believable.
+
+  SFX: Rapid footsteps, sharp impact sounds, heavy body landing.
+  SCENE 6 (00:22–00:27) — FINAL WARNING
+  Camera: Extreme close-up of Bo Ra's eyes, followed by a dramatic low-angle shot.
+
+  The robber lies on the floor, breathing heavily.
+
+  Despite being injured and exhausted, he attempts to attack again.
+
+  Bo Ra stands calmly in front of him.
+
+  She effortlessly stops his aggressive movement and forcefully pins him against the floor.
+
+  BO RA (English, icy calm): "You should've stayed home, my baby."
+
+  The robber's expression transforms from arrogance into genuine terror.
+
+  SFX: Sudden music drop, heavy breathing, deep sub-bass.
+  SCENE 7 (00:27–00:32) — THE FINAL HUMILIATION
+  Camera: Wide cinematic shot with rapid close-up inserts.
+
+  In one final desperate attempt, the robber launches another attack.
+
+  Bo Ra reacts instantly.
+
+  She deflects his attack and delivers an explosive spinning back kick that sends him stumbling into the nearby wall.
+
+  He crashes against the wall and collapses onto the floor.
+
+  Small particles of dust and plaster debris fall around him.
+
+  Bo Ra remains perfectly composed.
+
+  SFX: Massive cinematic impact, wall vibration, falling debris.
+  SCENE 8 (00:32–00:35) — JUST ANOTHER NIGHT
+  Camera: Slow cinematic dolly-out.
+
+  The robber lies defeated on the floor.
+
+  Bo Ra casually fixes her hair, walks back toward the ATM, and calmly collects her cash.
+
+  She turns toward the camera with a cold, confident expression.
+
+  BO RA (English, softly): "Next time, pick someone else. Muah."
+
+  She gives a subtle, mocking air kiss.
+
+  The camera freezes on her expression.
+
+  FINAL SOUND: ATM confirmation beep followed by a dramatic bass hit.

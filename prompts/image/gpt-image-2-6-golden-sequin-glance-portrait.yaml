@@ -1,0 +1,35 @@
+id: gpt-image-2-6-golden-sequin-glance-portrait
+title:
+  en: Golden sequin portrait looking back over shoulder
+  zh: 金色亮片肩后回眸人像
+model: GPT Image 2.6
+mode: image-edit
+category: portrait
+tags:
+- portrait
+- fashion
+- golden-hour
+source:
+  name: '@mehvishs25 on X'
+  url: https://x.com/mehvishs25/status/2127771926378742095
+  credit: Meem
+  likes: 21
+  captured: '2026-12-01'
+  posted: '2026-12-01'
+notes:
+  en: A identity-lock sentence that keeps facial structure and forbids reinterpreting the face, combined with a fixed layout that puts the face in the upper frame and the sequin outfit across the lower frame, keeps the result predictable. Warm backlight, lens flares and bokeh are named as separate lighting cues so the glow lands on the hair and shoulders.
+  zh: 用一句身份锁定指令（保留五官结构、不重新诠释面部），加上固定构图（人脸在画面上部、亮片服装铺满下部），让结果稳定可控。暖色逆光、镜头光晕和虚化光斑分别作为独立的光线指令，使光感集中落在头发和肩部。
+prompt: |
+  Create a luxurious, high-fashion beauty editorial portrait of the same woman from the provided reference image. Preserve her exact facial identity, facial structure, eyes, nose, lips, skin tone, and natural proportions. Do not change or reinterpret her face.
+
+  Give her a short, tousled dark espresso-brown bob with soft, wispy bangs falling naturally across her forehead and partially framing her eyes. Her expression is intense, mysterious, and effortlessly glamorous, with deep expressive eyes, softly smoked eye makeup, subtle eyeliner, luminous realistic skin, and glossy deep rose-red lips slightly parted.
+
+  She wears an extravagant golden-bronze sequin outfit with a high neckline and long sleeves, densely covered in shimmering metallic embellishments. Her upper body faces slightly away from the camera while she looks back directly over her shoulder.
+
+  A few wet-look strands of hair fall naturally across her face, creating a dramatic editorial effect. Frame the image as an intimate vertical close-up, with her face dominating the upper portion and the sparkling golden outfit filling the lower frame.
+
+  Use dramatic warm golden backlighting, glowing highlights around her hair and shoulders, beautiful circular golden lens flares, and dreamy golden bokeh against a dark, softly blurred studio background.
+
+  Photography style: Ultra-realistic luxury fashion magazine photography, cinematic golden-hour lighting, sophisticated retro glamour, shallow depth of field, rich warm tones, natural skin pores, realistic hair strands, intricate sequin reflections, professional editorial photography, exceptionally detailed face, sharp focus, 8K quality, vertical 9:16 composition.
+
+  Negative prompt: Cartoon, anime, illustration, CGI, 3D render, doll-like face, artificial skin, plastic texture, excessive beauty filters, distorted facial features, altered identity, blurry face, unnatural eyes, extra limbs, text, logos, watermarks.

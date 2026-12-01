@@ -1,6 +1,582 @@
 # Action, chases and sports
 
-[Back to the list](../../README.md) · All 245 entries · [1](video-action.md) · [2](video-action-2.md) · [3](video-action-3.md) · **4**
+[Back to the list](../../README.md) · All 252 entries · [1](video-action.md) · [2](video-action-2.md) · [3](video-action-3.md) · **4**
+
+<a id="seedance-two-heroes-seal-temporal-rift"></a>
+### Combat Boots Walk Across a Neon Rooftop
+
+<a href="https://x.com/Zyrellix/status/2095067315608158324"><img src="../../previews/seedance-two-heroes-seal-temporal-rift.jpg" width="360"></a>
+
+The prompt is written as a shot list, opening on a low angle track of boots that pans up to the face before cutting to an aerial and a macro shot. Lens and film terms such as 35mm anamorphic and film grain set the look more reliably than adjectives.
+
+Seedance 2.5 · Text-to-video · Source: [@Zyrellix on X](https://x.com/Zyrellix/status/2095067315608158324) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`sci-fi`](tags.md#tag-sci-fi) [`time-portal`](tags.md#tag-time-portal) [`neon-city`](tags.md#tag-neon-city) [`rooftop`](tags.md#tag-rooftop)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A cinematic sci-fi action scene set on a skyscraper rooftop overlooking a glowing futuristic night city reminiscent of Times Square. A blonde woman wearing a black leather crop jacket, black turtleneck, high-waisted shorts, and tactical combat boots stands alongside a man in a long dark leather trench coat. Cool-toned night lighting mixed with vibrant blue and warm orange neon backlighting from surrounding digital billboards.The sequence begins with a low-angle tracking shot focusing on combat boots walking forward, panning up to a sharp close-up of the woman's face. The camera quickly transitions to an ultra-wide aerial shot looking down at the illuminated, crowded city streets below, then cuts to an extreme macro close-up of her eye reflecting a glowing temporal portal.Dynamic visual effects feature glowing holographic wrist interfaces, shimmering glass-like time distortions, and glowing white energy particles emanating from her outstretched palm as she projects a spherical forcefield. A giant fracture anomaly in the night sky glimmers overhead. Fast-paced camera movement, 35mm anamorphic lens framing, shallow depth of field, dramatic motion blur, dynamic action stances, ending with a blinding flash of white light that seals the portal, leaving the two heroes standing triumphantly on the ledge. Cinematic, hyper-realistic, 8k resolution, photorealistic film grain.
+```
+
+</details>
+
+<a id="seedance-underground-parking-enforcer"></a>
+### Black Rose confronts three attackers in parking garage
+
+<a href="https://x.com/ChillaiKalan__/status/2119303534537822246"><img src="../../previews/seedance-underground-parking-enforcer.jpg" width="360"></a>
+
+A reference image locks the face, outfit and each attacker's jacket, and fixed screen left, centre and right positions with a single camera axis keep the six shots continuous. One 0.25 second micro slow motion at contact gives the impact weight without tipping into excess slow motion.
+
+Seedance 2.5 · Reference-to-video · Source: [@ChillaiKalan__ on X](https://x.com/ChillaiKalan__/status/2119303534537822246) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`martial-arts`](tags.md#tag-martial-arts) [`korean-action`](tags.md#tag-korean-action) [`multi-shot`](tags.md#tag-multi-shot) [`reference-image`](tags.md#tag-reference-image)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+THE UNDERGROUND PARKING ENFORCER
+
+30 SECONDS | 9:16 | 4K | 60 FPS
+ULTRA-PHOTOREALISTIC KOREAN ACTION CINEMA
+COMBAT SAMBO × DIRTY BOXING × SAVATE
+6 SHOTS / EXACTLY 5 CUTS
+ONE 0.25S MICRO SLOW-MOTION MOMENT
+
+01 — ABSOLUTE CHARACTER & ENEMY LOCK
+
+Image 1  — BLACK ROSE:
+Preserve the exact reference face, pale natural skin, messy black updo, black fitted clothing, black floral embroidered outerwear, necklaces and heeled lace-up boots. Cold, rebellious tomboy attitude, relaxed half-lidded eyes and restrained arrogant smirk. No face, hair, body or outfit changes.
+
+VICTIM:
+Adult Japanese female motorcycle courier, approximately 26, short dark-brown hair, black riding jacket, dark jeans and motorcycle helmet held in one hand.
+
+EXACTLY THREE ATTACKERS:
+
+A — Tall muscular man, black leather jacket, aggressive leader.
+B — Stocky man, gray bomber jacket, heavy punching style.
+C — Lean man, olive-green jacket, fast grappler.
+
+All three remain individually recognizable. No additional attackers, clones or replacement characters.
+
+02 — FIXED GEOGRAPHY & ENVIRONMENT
+
+Location: Spacious underground parking garage in Tokyo at night.
+
+- SCREEN-LEFT: Black motorcycle and parked black sedan.
+- CENTER: Female courier standing beside her motorcycle.
+- SCREEN-RIGHT: Three attackers confronting her.
+- BACKGROUND: Concrete pillars, overhead fluorescent lights, painted parking lines and a distant exit ramp.
+
+Maintain the same 180-degree camera axis. Never mirror or reverse the geography.
+
+03 — SIX-SHOT ACTION SEQUENCE
+
+SHOT 1 | 0–5S — THE CONFRONTATION
+
+CAMERA: 35mm medium-wide tracking shot from beside the black sedan.
+
+The courier holds her helmet close to her chest. A blocks her path while B and C stand behind him.
+
+VICTIM:
+「通してください。」
+Please let me pass.
+
+A steps closer and knocks her helmet from her hand. It rolls across the concrete.
+
+At SCREEN-LEFT, Image 1 closes the door of the black sedan and looks toward the confrontation.
+
+CUT 1 — ON BLACK ROSE TURNING HER HEAD.
+
+SHOT 2 | 5–10S — THE WARNING
+
+CAMERA: 40mm low three-quarter tracking shot.
+
+Image 1 walks toward the group with a relaxed posture.
+
+BLACK ROSE:
+「三人で一人を囲むの？」
+Three against one?
+
+A turns toward her with an arrogant smile.
+
+A:
+「お前には関係ない。」
+None of your business.
+
+A moves toward her with an aggressive right-hand swing.
+
+BLACK ROSE slips outside his punch, redirects his arm and drives a compact body strike into his torso.
+
+A folds forward and stumbles toward SCREEN-RIGHT.
+
+CUT 2 — ON B CHARGING.
+
+SHOT 3 | 10–15S — THE BOXER
+
+CAMERA: 35mm lateral action tracking.
+
+B launches a committed left hook.
+
+Image 1 ducks underneath, pivots and delivers a sharp knee strike to his midsection, followed by a controlled shove that sends him stumbling backward.
+
+B loses his balance and falls onto the clear concrete.
+
+B IS DOWN — remains down.
+
+C circles toward her from SCREEN-RIGHT.
+
+CUT 3 — ON C REACHING FOR HER SHOULDERS.
+
+SHOT 4 | 15–20S — THE GRAPPLER
+
+CAMERA: 50mm medium close tracking shot.
+
+C attempts a two-handed grab.
+
+Image 1 pivots outside his arms, breaks his grip and uses a shoulder-control rotation to redirect his momentum.
+
+C stumbles into a concrete pillar, rebounds and falls onto the floor.
+
+C IS DOWN — remains down.
+
+A struggles back to his feet in the background.
+
+CUT 4 — ON A'S SECOND ATTACK.
+
+SHOT 5 | 20–25S — THE FINAL COUNTER
+
+CAMERA: 35mm low three-quarter frontal angle.
+
+A rushes toward @Image 1 with a desperate straight punch.
+
+She parries his arm outward, pivots and delivers one explosive spinning back kick into his torso.
+
+ONE 0.25-SECOND MICRO SLOW-MOTION AT CONTACT.
+
+Her boot compresses his jacket. His body moves backward in the direction of the kick.
+
+INSTANT RETURN TO REAL-TIME.
+
+A loses balance and falls onto the open concrete.
+
+A IS DOWN — remains down.
+
+CUT 5 — FOLLOW BLACK ROSE'S TURN TOWARD THE COURIER.
+
+SHOT 6 | 25–30S — THE QUIET ENDING
+
+CAMERA: 35mm slow reverse dolly.
+
+Image 1 adjusts her embroidered outerwear and calmly looks toward the courier.
+
+The courier retrieves her helmet and looks at BLACK ROSE with relief.
+
+VICTIM:
+「助けてくれて、ありがとう。」
+Thank you for helping me.
+
+BLACK ROSE gives a small sideways glance and replies:
+
+「気をつけて。」
+Be careful.
+
+She turns and walks toward the black sedan.
+
+Exactly three attackers remain down in their established positions.
+
+04 — ABSOLUTE CONTINUITY RULES
+
+ENEMY LEDGER:
+A: Stumbles in Shot 2, falls in Shot 5.
+B: Falls in Shot 3.
+C: Falls in Shot 4.
+
+FINAL COUNT: EXACTLY THREE ATTACKERS. All three remain down in Shot 6.
+
+POSITION LOCK:
+B lies near the center-right parking line.
+C lies beside the right-side concrete pillar.
+A lies farther toward the right-side exit lane.
+
+No teleportation, duplicate bodies, disappearing attackers or rearranged positions.
+
+CAMERA AXIS:
+Maintain screen-left / center / screen-right geography throughout. Camera never crosses the 180-degree axis.
+
+CONTACT PHYSICS:
+Every strike requires visible contact, force transfer, realistic recoil and directionally correct balance loss. No floating bodies, instant collapses or impossible movement.
+
+WORLD REACTIONS:
+The victim steps away from the fight and stays safe. The fallen helmet remains on the floor until she retrieves it. Background remains stable.
+
+AUDIO:
+Natural Japanese dialogue, underground ventilation, footsteps, helmet rolling, clothing movement and realistic non-graphic fight impacts. No music.
+
+NEGATIVE:
+Extra attackers, cloned characters, incorrect eyelines, reversed geography, disappearing objects, distorted anatomy, excessive slow motion, blood, gore, weapons, subtitles, text overlays, cartoon physics, abrupt cut
+```
+
+</details>
+
+<a id="seedance-warrior-cat-bamboo-battle"></a>
+### Warrior cat in samurai armor on bamboo arch
+
+<a href="https://x.com/Elvorya/status/2106237323046486362"><img src="../../previews/seedance-warrior-cat-bamboo-battle.jpg" width="360"></a>
+
+A numbered beat list with arrows and a named camera move for each shot gives the model a clear shot order. Locking the character design in the prompt and listing identity drift and deformed faces in the negative prompt helps the cat stay consistent across cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@Elvorya on X](https://x.com/Elvorya/status/2106237323046486362) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`cat`](tags.md#tag-cat) [`samurai`](tags.md#tag-samurai) [`bamboo-forest`](tags.md#tag-bamboo-forest) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 15-second photorealistic cinematic fantasy action sequence featuring a small anthropomorphic warrior cat battling masked ninjas in a mysterious moonlit bamboo forest. Begin with a wide low-angle establishing shot moving slowly through tall dark bamboo stalks, mist-covered ground, glowing warm Japanese lanterns hanging between the trees, and a huge full moon illuminating the fog → reveal the small warrior cat standing confidently on a curved bamboo arch, wearing detailed dark-blue samurai armor, a flowing dark cape, leather accessories, and a wide traditional straw hat, with a katana at his side → transition into a dynamic tracking shot as multiple masked black-clad ninjas emerge from the surrounding mist, forming a threatening circle around the tiny warrior → cut to a dramatic close-up of the cat as his eyes become intensely focused and he draws his sword, a brilliant electric-blue magical energy beginning to glow along the blade → suddenly transition into a fast cinematic action shot as the warrior cat leaps high into the air above the ninjas, cape and clothing reacting naturally to the movement, swinging his glowing blue sword in a powerful arc → follow with a low-angle tracking shot through the bamboo as the cat rapidly moves between attacking ninjas, leaving elegant blue energy trails through the mist → cut to a wide shot showing multiple ninjas being knocked backward while the warrior remains centered and controlled → transition into a slow-motion heroic landing as the cat lands on a moss-covered rock, glowing sword held low at his side while the surrounding enemies stagger behind him → final shot becomes a heroic low-angle wide shot of the tiny warrior standing proudly beneath the enormous full moon, bamboo trees towering around him, mist drifting across the forest floor, cape gently moving in the wind, and the brilliant blue sword glowing against the dark night.
+
+Visual style: ultra-photorealistic fantasy film, realistic fur and facial details, detailed samurai armor, believable fabric and fur movement, realistic sword physics, atmospheric volumetric moonlight, natural fog, cinematic depth of field, dramatic composition, high-detail bamboo forest, realistic shadows, premium VFX, smooth character animation, dynamic camera movement, epic fantasy adventure atmosphere, 4K detail.
+
+Negative prompt: cartoon, anime, low resolution, plastic fur, deformed face, extra limbs, extra weapons, duplicate characters, distorted hands or paws, inconsistent armor, changing character design, identity drift, floating objects, unrealistic sword movement, excessive motion blur, oversaturated colors, text, subtitles, watermark, logo, frame glitches, unnatural physics.
+```
+
+</details>
+
+<a id="seedance-warrior-faces-zombie-horde-bridge"></a>
+### Warrior faces zombie horde on sunset bridge
+
+<a href="https://x.com/laviniavelle/status/2121460273374802326"><img src="../../previews/seedance-warrior-faces-zombie-horde-bridge.jpg" width="360"></a>
+
+The prompt sets the location, subject and threat in its first sentence, then orders the action as setup, rifle raise and blast, giving the model a clear sequence to follow. Camera, lighting and texture terms such as smooth camera movement and dramatic lighting lock in the cinematic look.
+
+Seedance 2.5 · Text-to-video · Source: [@laviniavelle on X](https://x.com/laviniavelle/status/2121460273374802326) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`zombies`](tags.md#tag-zombies) [`plasma-rifle`](tags.md#tag-plasma-rifle) [`energy-blast`](tags.md#tag-energy-blast) [`cinematic`](tags.md#tag-cinematic)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Cinematic action shot in 4K, photorealistic style a fierce East Asian female warrior with long dark hair wearing a tactical black leather jacket stands alone in the middle of a jammed abandoned multi lane bridge resembling the Brooklyn Bridge at sunset with a city skyline in the background Abandoned cars and debris are scattered everywhere with fallen zombies on the ground She faces a massive horde of approaching zombies, suddenly raises a futuristic high-tech sci-fi plasma rifle that glows with intense blue electrical energy rings, and fires a massive expanding shockwave blast that knocks back and clears the zombie horde. Smooth camera movement, dramatic lighting, highly detailed textures, cinematic blockbuster look.
+```
+
+</details>
+
+<a id="seedance-water-game-show-platform-fall"></a>
+### Live water game show contestant falls into pool
+
+<a href="https://x.com/Inshrah_ali_/status/2098621065039647016"><img src="../../previews/seedance-water-game-show-platform-fall.jpg" width="360"></a>
+
+The prompt splits the 15 seconds into timed beats, each with one clear action, so the model paces the run from race to fall to reaction. Named broadcast camera language (handheld, crane, quick TV cuts) and crowd and contestant reactions make it read as a real live show instead of a single flat clip.
+
+Seedance 2.5 · Text-to-video · Source: [@Inshrah_ali_ on X](https://x.com/Inshrah_ali_/status/2098621065039647016) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`live-show`](tags.md#tag-live-show) [`water`](tags.md#tag-water) [`game-show`](tags.md#tag-game-show) [`obstacle-course`](tags.md#tag-obstacle-course)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+15-Second Ultra-Realistic Live Water Game Show Scene
+
+Create a high-energy live television water game show, filmed like a premium international sports-entertainment broadcast. A confident young female contestant competes on a huge outdoor obstacle course above a massive swimming pool. Large audience stands, other contestants, cheering, dramatic stadium lighting, multiple broadcast cameras, realistic water physics, and authentic live-TV atmosphere.
+
+0–3 sec — Game 1:
+She races across floating platforms, jumping quickly from one platform to another while the audience and contestants cheer. She nearly slips but regains balance and reaches the checkpoint.
+
+3–6 sec — Game 2:
+She immediately faces a rotating obstacle and carefully times her movement, ducking under the spinning bar and climbing over a wet ramp. She lands safely, visibly determined.
+
+6–9 sec — Game 3:
+She tackles a narrow balance beam above the pool while moving toward the final platform. The camera cuts between her focused face, nervous contestants watching, and the cheering crowd.
+
+9–12 sec — Game 4 / Near Victory:
+She is only one step away from the finish platform, reaching toward the victory marker. At the last moment, the final obstacle suddenly moves, causing her to lose balance and fall dramatically into the pool. Capture a realistic splash in slow motion as the crowd reacts.
+
+12–15 sec — Emotional Ending:
+She resurfaces in the pool, clearly frustrated and disappointed. The other contestants look genuinely sad and shocked for her, some shaking their heads sympathetically. She angrily slaps the surface of the water several times, creating dramatic splashes, then looks toward the finish platform with determination. End on a close-up of her frustrated expression as the live-TV camera pulls back.
+
+Visual style: photorealistic, authentic live game-show broadcast, realistic human movements, natural facial expressions, physically accurate water and obstacle reactions, dynamic handheld and crane-camera shots, quick professional TV editing, crowd reactions, dramatic but realistic lighting, 4K HDR, no CGI-looking characters, no artificial/fake appearance, no text or subtitles, no watermark.
+```
+
+</details>
+
+<a id="seedance-water-warrior-ice-shards-waterfall"></a>
+### Water warrior summons ice shards before waterfall
+
+<a href="https://x.com/AvelyrahnAI/status/2109502116712820840"><img src="../../previews/seedance-water-warrior-ice-shards-waterfall.jpg" width="360"></a>
+
+One dense paragraph pins the costume, the elemental abilities and the camera move together, so the character and the choreography stay bound to each other. Phrases like photorealistic VFX and epic fantasy lighting steer the render toward a film look rather than game art.
+
+Seedance 2.5 · Text-to-video · Source: [@AvelyrahnAI on X](https://x.com/AvelyrahnAI/status/2109502116712820840) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`martial-arts`](tags.md#tag-martial-arts) [`fantasy`](tags.md#tag-fantasy) [`vfx`](tags.md#tag-vfx) [`waterfall`](tags.md#tag-waterfall)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A hyper realistic cinematic action sequence set on wet stone cliffs in front of a massive, roaring tropical waterfall. A fierce female warrior in a dark teal and green combat outfit wields powerful water-bending abilities, summoning swirling rings of sharp ice shards and a spiraling water shield. She faces an aggressive male warrior in dark tactical armor with glowing blue elemental bracers who hurls blasts of lightning and energy. Dynamic camera movement, fast-paced martial arts choreography, splashing water, mist, flying debris, epic fantasy lighting, 8k resolution, photorealistic VFX.
+```
+
+</details>
+
+<a id="seedance-waterbending-ambush-jungle-temple"></a>
+### Waterbender fights five armored enemies in jungle temple
+
+<a href="https://x.com/itxsarmadd/status/2103694941260222603"><img src="../../previews/seedance-waterbending-ambush-jungle-temple.jpg" width="360"></a>
+
+Three labeled reference images lock the hero, the location and the enemies, then four timed beats of 2.5 seconds each chain cause to effect so the fight never pauses. Explicit rules against glow and anime effects, a reactive handheld camera and a raw sound list with no music keep the water and ice grounded and photoreal.
+
+Seedance 2.5 · Reference-to-video · Source: [@itxsarmadd on X](https://x.com/itxsarmadd/status/2103694941260222603) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`fantasy-action`](tags.md#tag-fantasy-action) [`waterbending`](tags.md#tag-waterbending) [`jungle-temple`](tags.md#tag-jungle-temple) [`handheld`](tags.md#tag-handheld) [`timed-beats`](tags.md#tag-timed-beats)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+SCENE — WATERBENDING AMBUSH
+DURATION: exactly 10 seconds
+FORMAT: 16:9
+STYLE: ultra-photorealistic live-action fantasy action, grounded CGI, realistic water physics, Hollywood stunt choreography, practical jungle-temple location, handheld cinematography, seamless VFX integration, no digital-art appearance.
+PACE: extremely fast continuous combat, zero pauses, zero idle moments, action already in progress.
+
+REFERENCES
+
+IMAGE 1 — ARMAN
+Preserve facial identity, hairstyle, body proportions, costume, and appearance exactly.
+
+IMAGE 2 — MASTER ENVIRONMENT SHEET
+Preserve environment, architecture, vegetation, atmosphere, and location identity exactly.
+
+IMAGE 3 — ENEMY REFERENCE
+Preserve enemy armor, silhouette, proportions, and visual identity exactly.
+
+ACTION
+
+0.0–2.5 SECONDS — SURROUNDED
+Fight begins mid-combat. Five armored enemies attack from multiple directions. Arman pivots beneath a frontal strike while a large mass of water is already orbiting around him. He redirects the flow to deflect Enemy A. Several sections split from the moving water, instantly freeze into sharp ice shards, and fire toward attacking enemies. Camera performs fast handheld lateral tracking.
+
+2.5–5.0 SECONDS — ROTATING PRESSURE
+Enemy C closes from behind. Arman ducks beneath an attack and transitions into a continuous spinning movement. The main water mass whips around him with believable inertia, striking, deflecting, and creating openings. Multiple ice shards separate from the flowing water and launch toward different attackers, forcing evasions and interrupting attacks. Camera reacts with quick pans and target switching.
+
+5.0–7.5 SECONDS — WATER IMPACT
+Enemy A attacks again. Arman redirects the entire water mass into a powerful lateral strike. Water impact throws the enemy sideways onto wet stone. While the enemy falls, additional ice shards fire toward advancing attackers. Arman immediately turns toward the next threat without stopping.
+
+7.5–10.0 SECONDS — COMBO CONTINUES
+Enemies close from opposite directions. Arman performs rapid circular footwork while continuously controlling the moving water flow. Fresh ice shards split from the leading edge and fire toward multiple enemies. Enemy C charges directly into range. Arman pivots and accelerates the main water mass toward him.
+
+END BEFORE IMPACT.
+
+SMASH CUT. ACTION INTERRUPTED MID-COMBO. END.
+
+VISUAL RULES
+
+- Five active enemies remain engaged throughout.
+- No enemy stands and watches.
+- Combat never slows down.
+- Water remains a single continuous moving mass.
+- Ice shards separate from the moving water, instantly freeze, and launch as sharp translucent projectiles.
+- No glowing effects, energy beams, neon trails, or anime aura.
+- Grounded CGI integrated into live-action photography.
+- Every action directly causes the next event.
+- Continuous movement, zero pauses, zero dead frames.
+- Final frame preserves active combat momentum for Scene 02.
+
+CAMERA
+
+Reactive handheld Hollywood action camera. Fast but readable movement, medium-wide coverage, brief wider shots for major impacts, natural motion blur, occasional water spray crossing lens. No floating virtual camera.
+
+ENVIRONMENT
+
+Ancient jungle temple ruins. Wet stone, moss, roots, ferns, waterfalls, dense tropical vegetation, humid atmosphere, realistic live-action location photography.
+
+SOUND
+
+Raw action only. Footsteps, armor movement, weapons cutting air, rushing water, splashes, ice projectiles, impact sounds, bodies hitting wet ground, distant waterfalls and jungle ambience.
+
+NO MUSIC.
+```
+
+</details>
+
+<a id="seedance-webrunner-superhero-comic-edit"></a>
+### Woman films selfie while running through city plaza
+
+<a href="https://x.com/Rosey_watson/status/2087024849839587451"><img src="../../previews/seedance-webrunner-superhero-comic-edit.jpg" width="360"></a>
+
+Timed beats with a shot and transition cue in each block give the model a clear pacing plan for the 15 second multi-shot edit. The style stack names linework, halftone and speed lines, and a separate AVOID list blocks franchise costumes and copied animation styles.
+
+Seedance 2.5 · Text-to-video · Source: [@Rosey_watson on X](https://x.com/Rosey_watson/status/2087024849839587451)
+
+[`superhero`](tags.md#tag-superhero) [`comic-book`](tags.md#tag-comic-book) [`multi-shot`](tags.md#tag-multi-shot) [`hybrid-animation`](tags.md#tag-hybrid-animation)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a fast-paced cinematic 15-second vertical 9:16 superhero edit blending photorealistic live action with an original comic-book animation aesthetic.
+
+0–4 SEC — CITY RUN
+A young woman with long brown hair, oversized light-pink shirt, white tank top, light-blue jeans, and white sneakers runs through a modern European-inspired city. She films herself with a pink smartphone, smiling at the camera. Smooth tracking shot suddenly transitions into bold comic-book linework, halftone textures, vibrant colors, and speed lines.
+
+4–8 SEC — HERO ACTION
+She jumps between rooftops as two completely original masked web-slinging heroes appear. One wears a white, charcoal, and teal suit; the other wears crimson and midnight blue. No recognizable existing superhero designs. Energy webs shoot from their gloves as they swing between skyscrapers.
+
+8–12 SEC — COMIC CHAOS
+First-person web-swinging POV through a futuristic city at golden hour. Neon signs, floating debris, graphic panels, motion blur, and an original “WHOOSH!” graphic create explosive comic energy. She lands dramatically on a rooftop.
+
+12–15 SEC — FINAL HERO SHOT
+She crouches on a rooftop with her hair blowing in the wind as the camera pulls back to reveal a vast fictional city skyline glowing pink and orange.
+
+Final text:
+
+WEBRUNNER
+RISE. SWING. RUN.
+
+STYLE: Premium cinematic live action, original graphic-novel animation, bold outlines, halftone textures, vibrant colors, realistic hair and fabric physics, dynamic camera movement, dramatic lighting, seamless transitions, photorealistic detail, 4K, vertical 9:16.
+
+AVOID: Existing superhero characters, recognizable costumes, logos, franchise imagery, real-world landmarks, copied animation styles, distorted faces, warped hands, inconsistent characters, random text, cheap CGI.
+```
+
+</details>
+
+<a id="seedance-werewolf-jungle-behemoth-brawl"></a>
+### Werewolf hero clashes with jungle behemoth
+
+<a href="https://x.com/Xaroon_x/status/2116895635114717388"><img src="../../previews/seedance-werewolf-jungle-behemoth-brawl.jpg" width="360"></a>
+
+A CHARACTER LOCK block ties each reference image to what it must preserve, and the 30 second timeline is split into timed beats with fixed left and right geography so the creature stays consistent across shots.
+
+Seedance 2.5 · Reference-to-video · Source: [@Xaroon_x on X](https://x.com/Xaroon_x/status/2116895635114717388) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`werewolf`](tags.md#tag-werewolf) [`creature`](tags.md#tag-creature) [`character-lock`](tags.md#tag-character-lock) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+FANGS OF THE EMERALD DUSK
+
+[ENGINE DIRECTIVE]
+Create an exactly 30-second, 16:9 photorealistic Hollywood creature-action film. 60fps where supported, realistic textures, cinematic lighting, volumetric mist and natural motion blur.
+
+CHARACTER LOCK: @image1 is the human hero. Preserve his exact face, skin tone, hair, beard, body, black outfit and props. @image2 is his werewolf form; match its fur, muzzle, eyes, ears, claws and proportions exactly in every shot. No human features or clothing remain in werewolf form. One consistent creature, no identity drift. Antagonist: a 4-meter muscular jungle behemoth with moss-covered bark armor, cracked antler-like skull crest, curved tusks and massive arms.
+
+LOCATION: Rain-soaked ancient jungle clearing at dusk, giant buttress-root trees, hanging vines, fallen mossy log on the left, rocky muddy center and golden light shafts through mist. Fixed geography; hero enters from left, behemoth from right. Broken trees and environmental damage persist.
+
+[30-SECOND TIMELINE]
+
+00–05s | STANDOFF: Wide establishing shot, hero left and behemoth right, 30 meters apart. Boot and eye close-ups, beast eye close-up, chest heaving. They roar and sprint toward each other, splashing mud.
+
+05–10s | TRANSFORMATION: Fast tracking shot. Both leap. In dramatic slow motion, the hero transforms completely into @image2: bones shift, muscles expand, fur erupts, face forms a wolf muzzle, claws extend, clothes vanish. They collide mid-air, blasting mist and leaves outward, then crash into mud.
+
+10–15s | BRAWL: Werewolf claws the beast's shoulder and dodges its swing. The beast backhands him into a tree, cracking the trunk. The werewolf rebounds, lunges with both claws, and the beast slams the ground, spraying mud.
+
+15–20s | REVERSAL: The beast pins the werewolf and thrusts its tusks downward. Werewolf catches its jaw, braces against its chest and kicks it into the fallen log. He rises and roars.
+
+20–25s | FINAL COMBO: The beast charges. Werewolf runs up the broken leaning trunk, leaps over it, slashes its back mid-spin, then lands a knee strike and spinning kick. The beast staggers, knees buckling.
+
+25–30s | FINISH: Slow motion: werewolf leaps and smashes both fists onto the beast's skull, driving it into cracked mud. The beast collapses motionless. Werewolf breathes heavily; in close-up, fur recedes, muzzle shortens, and he becomes exactly @image1 with original outfit restored. He smiles calmly and walks into golden mist. Hard cut at 30 seconds.
+
+AUDIO: Original tribal orchestral score, war drums, low strings, taiko percussion, choir swell during transformation, synchronized bone cracks, fabric tearing, claws, roars, splintering wood and heavy impacts. Brief silence before final blow, thunderous kill impact, then warm strings and rain fading at exactly 30 seconds.
+```
+
+</details>
+
+<a id="seedance-white-dragon-ascension"></a>
+### White hooded ninja fights smoke dragon in white void
+
+<a href="https://x.com/Xaroon_x/status/2095458733136462234"><img src="../../previews/seedance-white-dragon-ascension.jpg" width="360"></a>
+
+A reference image pins the character, and the prompt fixes one prop state (a single katana with the empty saya kept visible) so the weapon stays consistent across cuts. A timed beat sheet with named camera moves and a freeze frame sets the rhythm of the fight.
+
+Seedance 2.5 · Reference-to-video · Source: [@Xaroon_x on X](https://x.com/Xaroon_x/status/2095458733136462234) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`ninja`](tags.md#tag-ninja) [`dragon`](tags.md#tag-dragon) [`sword-fight`](tags.md#tag-sword-fight)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+WHITE DRAGON ASCENSION | 10s | 16:9
+
+Use image1 as SANZO. Keep his exact face, hair, skin tone, physique, tattoos and outfit.
+
+Ultra-realistic live-action Hollywood action. Practical stunts, real katana combat, realistic physics, natural smoke and cinematic lighting. No CGI, anime, cartoon or game look.
+
+LOCATION: Infinite white cyclorama with glossy reflective floor, soft diffused light, no horizon or props.
+
+OUTFIT: All-white tactical shinobi outfit with hood, half-mask, layered robes, armor, belt, tabi boots and flowing fabric.
+
+WEAPON: ONE white-handled katana on LEFT WAIST, fully sheathed. SANZO draws it once. Blade and handle leave the saya together. Saya becomes EMPTY and remains visible. No duplicate weapon or handle. Katana never returns.
+
+CREATURE: Giant aggressive celestial dragon made of dense swirling white smoke, with horns, whiskers, mane and bright white eyes.
+
+0–2s: SANZO runs through the white void as the smoke dragon chases him. FPV and low tracking shots. Jaws snap behind him. He combat-slides beneath the jaws. Slow motion, eye close-up, 2-frame freeze.
+
+2–3.5s: During the slide, SANZO draws the katana. Empty saya stays visible. He performs cartwheel → butterfly twist → forward somersault and lands low.
+
+3.5–8.8s: SANZO unleashes KAGE RYUJIN GIRI — CELESTIAL EXECUTION. The dragon coils, dives, bites and tail-whips. SANZO counters with flash steps, flips, twists and aerial slashes. Each slash tears through the smoke; the dragon instantly reforms. Use fast camera moves, crash zooms, speed ramps and heavy impacts.
+
+8.8–10s: Final dive. SANZO performs an aerial corkscrew, somersault and butterfly motion, then delivers a powerful upward diagonal slash. 2-frame freeze. Dragon breaks into white smoke ribbons and disappears. SANZO lands in a strong ninja stance, katana in RIGHT hand, blade down. EMPTY saya visible on LEFT WAIST. Fade white.
+
+NEGATIVE: CGI, anime, cartoon, game graphics, glow, beams, duplicate katana, duplicate handle, sheathing, clipping, floating weapon, blur, plastic skin, watermark, logo, subtitles, text.
+```
+
+</details>
+
+<a id="seedance-white-haired-agent-corridor-chase"></a>
+### White-haired agent fights pursuers in marble corridor
+
+<a href="https://x.com/AvelyrahnAI/status/2093190933256733095"><img src="../../previews/seedance-white-haired-agent-corridor-chase.jpg" width="360"></a>
+
+The prompt sequences the action beat by beat, from sprint to flying side-kick to costume reveal, and sets the lighting and location first so the corridor stays consistent through the fight.
+
+Seedance 2.5 · Text-to-video · Source: [@AvelyrahnAI on X](https://x.com/AvelyrahnAI/status/2093190933256733095) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`martial-arts`](tags.md#tag-martial-arts) [`chase`](tags.md#tag-chase) [`night`](tags.md#tag-night) [`fight-choreography`](tags.md#tag-fight-choreography)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A fierce female secret agent with white hair styled in a bun, wearing a grey maid uniform and a white face mask, runs at full speed down a luxurious dark marble corridor with warm vertical LED strip lighting and floor-to-ceiling glass windows overlooking a moonlit ocean at night, tightly clutching an antique wooden box. Two burly bodyguards in black suits chase her. She leaps into the air and delivers a powerful flying side-kick into the chest of the lead guard, sending him crashing backward. She lands gracefully, turns sharply, kneels to place the wooden box on the floor, and stands up. In a dramatic motion, she pulls off her white face mask and flings it away, tearing off her maid uniform jacket to reveal a sleek white athletic crop top and shorts. She engages in high-speed martial arts combat, leaping into mid-air splits, dodging sword strikes, and executing dynamic counter-attacks against multiple armed opponents in a flurry of motion.
+```
+
+</details>
+
+<a id="seedance-white-quarry-martial-arts-battle"></a>
+### Woman fights red-clad warriors in white quarry
+
+<a href="https://x.com/Zoyavelle/status/2111690502412390875"><img src="../../previews/seedance-white-quarry-martial-arts-battle.jpg" width="360"></a>
+
+The prompt splits the clip into timed scenes with a fixed shot list, then repeats the character, outfit and set in a consistency block so the fighter and quarry stay the same across cuts. Camera moves and sound design are spelled out so the choreography reads as continuous action.
+
+Seedance 2.5 · Text-to-video · Source: [@Zoyavelle on X](https://x.com/Zoyavelle/status/2111690502412390875) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`martial-arts`](tags.md#tag-martial-arts) [`wuxia`](tags.md#tag-wuxia) [`timed-shots`](tags.md#tag-timed-shots) [`consistency`](tags.md#tag-consistency)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create an ultra-realistic, cinematic martial arts battle scene set inside a massive abandoned white stone quarry. A fierce young Asian woman with long black hair tied in a high ponytail, wearing a fitted black martial arts outfit, fights against a large group of muscular male warriors dressed in dark red traditional combat uniforms.
+
+Scene 1 (0–3 seconds): Wide-angle establishing shot of multiple warriors surrounding the female fighter across a vast white stone arena. The fighters rush toward her as dust rises from the cracked ground. The camera moves low and dynamically through the battlefield.
+
+Scene 2 (3–6 seconds): Medium close-up of the female warrior blocking a powerful punch, twisting her body, and delivering a fast counterattack. Her long black ponytail swings naturally through the air. Use realistic martial arts choreography, precise body movements, and intense facial expressions.
+
+Scene 3 (6–9 seconds): The female fighter performs a spectacular spinning kick, sending several opponents flying backward. One warrior leaps into the air while another crashes onto the dusty stone floor. Add dramatic slow motion, realistic physics, flying dust, and subtle debris.
+
+Scene 4 (9–12 seconds): Fast tracking shots follow the woman as she dodges punches, sweeps an opponent's legs, and executes a powerful spinning attack. Show dynamic camera movement, low-angle shots, and brief close-ups of her determined expression.
+
+Scene 5 (12–15 seconds): A high aerial crane shot reveals the entire white quarry battlefield, with numerous defeated warriors scattered across the cracked ground and the female fighter standing confidently in the center. Finish with a dramatic cinematic pullback.
+
+Visual Style: Photorealistic live-action martial arts movie, Hollywood action cinematography, epic wuxia-inspired combat, natural overcast daylight, desaturated colors, realistic skin textures, detailed black and dark-red costumes, volumetric dust, subtle motion blur, high dynamic range, 4K detail, professional anamorphic lens look.
+
+Camera: Dynamic tracking shots, low-angle perspectives, wide establishing shots, fast pans, smooth crane movements, controlled slow motion during major impacts.
+
+Sound Design: Heavy footsteps, realistic punch and kick impacts, rushing wind, stone debris, clothing movement, deep cinematic impacts, subtle epic orchestral background music.
+
+Consistency Requirements: Maintain the same female character, facial features, hairstyle, black outfit, male opponents, red uniforms, and white quarry environment throughout the entire video. Natural anatomy, realistic balance, continuous motion, coherent fight choreography, no duplicated limbs, no distorted faces, no sudden scene changes, no text, no subtitles, no logos.
+
+Duration: 15 seconds. Aspect ratio: 16:9. Quality: Ultra-realistic cinematic 4K.
+```
+
+</details>
 
 <a id="seedance-woman-earphones-car-lift-rescue"></a>
 ### Woman with earphones walking a city street

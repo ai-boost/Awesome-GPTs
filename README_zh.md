@@ -104,34 +104,34 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 - [Seedream 5.5](#spotlight)
 - [最近新增](#recent)
 - [按模型](#bymodel)
-- [视频提示词](#video) (1215 条)
-  - [电影感场景与短片](#vid-cinematic) (188)
-  - [动作、追逐与运动](#vid-action) (245)
-  - [科幻与奇幻](#vid-scifi-fantasy) (105)
-  - [动漫与动画](#vid-anime) (84)
-  - [广告与产品](#vid-commercial) (141)
+- [视频提示词](#video) (1241 条)
+  - [电影感场景与短片](#vid-cinematic) (196)
+  - [动作、追逐与运动](#vid-action) (252)
+  - [科幻与奇幻](#vid-scifi-fantasy) (108)
+  - [动漫与动画](#vid-anime) (85)
+  - [广告与产品](#vid-commercial) (142)
   - [对白与口播](#vid-dialogue) (59)
-  - [音乐与舞蹈](#vid-music-dance) (51)
-  - [手机实拍与 Vlog](#vid-vlog) (198)
+  - [音乐与舞蹈](#vid-music-dance) (52)
+  - [手机实拍与 Vlog](#vid-vlog) (199)
   - [自然、旅行与航拍](#vid-nature) (12)
-  - [动物与萌宠](#vid-animal) (33)
-  - [特效与变身转场](#vid-vfx) (99)
-- [图片提示词](#image) (1481 条)
-  - [海报与编辑排版](#img-poster) (222)
+  - [动物与萌宠](#vid-animal) (36)
+  - [特效与变身转场](#vid-vfx) (100)
+- [图片提示词](#image) (1499 条)
+  - [海报与编辑排版](#img-poster) (225)
   - [信息图与幻灯片](#img-infographic) (95)
   - [手机与界面截图](#img-ui-mockup) (30)
-  - [产品图与电商](#img-product) (79)
+  - [产品图与电商](#img-product) (80)
   - [标志、广告与包装](#img-brand) (28)
   - [写实照片](#img-realism) (138)
-  - [人像](#img-portrait) (291)
+  - [人像](#img-portrait) (297)
   - [角色与手办](#img-character) (115)
   - [插画](#img-illustration) (124)
   - [漫画与分镜](#img-comic) (21)
-  - [照片转艺术风格](#img-photo-to-art) (123)
+  - [照片转艺术风格](#img-photo-to-art) (130)
   - [建筑与室内](#img-architecture) (24)
   - [地图](#img-map) (16)
   - [拼贴](#img-collage) (109)
-  - [照片编辑](#img-edit) (66)
+  - [照片编辑](#img-edit) (67)
 - [Agent 配方：剪视频](#recipes) (5 条)
 - [指南与 skill](#guides)
 - [用 Agent 做 3D](#threed)
@@ -141,28 +141,28 @@ Authentic luxury fashion campaign photography, bold editorial framing, natural p
 <a id="recent"></a>
 ## 最近新增
 
-- 2026-11-29 · [女孩端着热可可走出家门看雪](pages/zh/video-vlog.md#magi-2-snowy-morning-camcorder-diary) · MAGI-2
-- 2026-11-29 · [惊慌的女学生冲下首尔地铁楼梯](pages/zh/video-cinematic.md#magi-2-last-train-home-zombies) · MAGI-2
-- 2026-11-29 · [黑大衣女子手持咖啡走在雨中的巴黎街头](pages/zh/video-cinematic.md#magi-2-gentlewoman-02-paris-vignettes) · MAGI-2
-- 2026-11-29 · [年轻女子独自在纽约地铁站台等车](pages/zh/video-cinematic.md#magi-2-nyc-subway-zombie-horror) · MAGI-2
-- 2026-11-29 · [女子抱猫坐在里斯本有轨电车上](pages/zh/video-vlog.md#magi-2-cat-lisbon-tram-vlog) · MAGI-2
-- 2026-11-29 · [女子茫然盯着打开的冰箱](pages/zh/video-vlog.md#magi-2-korean-home-video-montage) · MAGI-2
-- 2026-11-29 · [微距镜头下刀切番茄的美食广告](pages/zh/video-commercial.md#magi-2-macro-knife-slices-tomato) · MAGI-2
-- 2026-11-29 · [小女孩在巨型橄榄球上奔跑](pages/zh/video-action.md#magi-2-tiny-athlete-giant-football) · MAGI-2
-- 2026-11-29 · [微缩快递女孩走在巨大的纽约街道上](pages/zh/video-vfx.md#magi-2-tiny-delivery-girl-giant-city) · MAGI-2
-- 2026-11-29 · [雨天伦敦街头端着咖啡的女子](pages/zh/video-cinematic.md#magi-2-london-rainy-day-slapstick) · MAGI-2
-- 2026-11-29 · [女子在废弃大宅中拉弓瞄准受伤的男子](pages/zh/video-cinematic.md#magi-2-archer-reunion-multi-shot) · MAGI-2
-- 2026-11-29 · [白衣女侠与黑衣山贼在客栈后院对打](pages/zh/video-action.md#magi-2-wuxia-inn-courtyard-fight) · MAGI-2
+- 2026-12-01 · [狙击猫用鱼投喂流浪猫](pages/zh/video-animal.md#seedance-sniper-cat-fish-rescue) · Seedance 2.5
+- 2026-12-01 · [城市天际线照片与水彩微缩插画](#gpt-image-2-6-city-skyline-soft-light-miniature) · GPT Image 2.6
+- 2026-12-01 · [粉发女孩骑扫帚飞越韩国宫殿屋顶](pages/zh/video-scifi-fantasy.md#wan-pink-haired-broomstick-korea-flight) · Wan 3.0
+- 2026-12-01 · [GTA VI 风格角色揭幕海报，带加载条与原照片插图](pages/zh/image-photo-to-art.md#gpt-image-2-6-gta-vi-character-reveal-poster) · GPT Image 2.6
+- 2026-12-01 · [首尔地下停车场中的冰系女主角与猎人对战](pages/zh/video-action.md#kling-ice-heroine-garage-action) · Kling 4.0
+- 2026-12-01 · [银发女子站在群山环绕的村庄中](pages/zh/video-scifi-fantasy.md#kling-silver-haired-heroine-monster-village) · Kling 4.0
+- 2026-12-01 · [透过双层拱门看罗马斗兽场](pages/zh/image-poster.md#gpt-image-2-6-rome-colosseum-nested-arches) · GPT Image 2.6
+- 2026-12-01 · [Hello Kitty 贴纸变成云朵雕塑](pages/zh/image-photo-to-art.md#gpt-image-2-6-hello-kitty-cloud-sculpture) · GPT Image 2.6
+- 2026-12-01 · [草地中穿牛仔外套的黑白人像](pages/zh/image-portrait.md#gpt-image-2-6-bw-meadow-denim-portrait) · GPT Image 2.6
+- 2026-12-01 · [石榴植物图版与几何徽记](pages/zh/image-photo-to-art.md#gpt-image-2-6-pomegranate-visual-dna-poster) · GPT Image 2.6
+- 2026-12-01 · [露营场景上半照片下半复古版画](pages/zh/image-photo-to-art.md#gpt-image-2-6-camping-split-photo-to-poster) · GPT Image 2.6
+- 2026-12-01 · [奶油色背景上的情侣照与手绘街景涂鸦](pages/zh/image-photo-to-art.md#gpt-image-2-6-couple-street-doodle-split) · GPT Image 2.6
 
 <a id="bymodel"></a>
 ## 按模型
 
 - [MAGI-2](https://agentcraft.dev/zh/prompts/video/magi-2/): 14 条提示词，每条附成品和出处
-- [Seedance 2.5](https://agentcraft.dev/zh/prompts/video/seedance-2-5/): 697 条提示词，每条附成品和出处
+- [Seedance 2.5](https://agentcraft.dev/zh/prompts/video/seedance-2-5/): 720 条提示词，每条附成品和出处
 - [MiniMax H3](https://agentcraft.dev/zh/prompts/video/minimax-h3/): 316 条提示词，每条附成品和出处
-- [Wan 3.0](https://agentcraft.dev/zh/prompts/video/wan-3-0/): 66 条提示词，每条附成品和出处
-- [Kling 4.0](https://agentcraft.dev/zh/prompts/video/kling-4-0/): 40 条提示词，每条附成品和出处
-- [GPT Image 2.6](https://agentcraft.dev/zh/prompts/image/gpt-image-2-6/): 125 条提示词，其中 43 条是 GIF 动图，每条附成图和出处
+- [Wan 3.0](https://agentcraft.dev/zh/prompts/video/wan-3-0/): 67 条提示词，每条附成品和出处
+- [Kling 4.0](https://agentcraft.dev/zh/prompts/video/kling-4-0/): 42 条提示词，每条附成品和出处
+- [GPT Image 2.6](https://agentcraft.dev/zh/prompts/image/gpt-image-2-6/): 142 条提示词，其中 43 条是 GIF 动图，每条附成图和出处
 - [Nano Banana 2.1](https://agentcraft.dev/zh/prompts/image/nano-banana-2-1/): 99 条提示词，每条附成品和出处
 - [Seedream 5.5](https://agentcraft.dev/zh/prompts/image/seedream-5-5/): 20 条提示词，每条附成品和出处
 
@@ -250,7 +250,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[全部 188 条](pages/zh/video-cinematic.md)**
+**[全部 196 条](pages/zh/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## 动作、追逐与运动
@@ -306,7 +306,7 @@ Shot 4: A dramatic, low-angle shot focusing on the basketball hoop as the man, s
 
 </details>
 
-**[全部 245 条](pages/zh/video-action.md)**
+**[全部 252 条](pages/zh/video-action.md)**
 
 <a id="vid-scifi-fantasy"></a>
 ## 科幻与奇幻
@@ -446,7 +446,7 @@ SFX: <alarm rattle, slap, blanket rustle, water splash, braid tug, boot thud, bu
 
 </details>
 
-**[全部 105 条](pages/zh/video-scifi-fantasy.md)**
+**[全部 108 条](pages/zh/video-scifi-fantasy.md)**
 
 <a id="vid-anime"></a>
 ## 动漫与动画
@@ -568,7 +568,7 @@ Render the desktop directly edge to edge. No physical computer, monitor bezel, p
 
 </details>
 
-**[全部 84 条](pages/zh/video-anime.md)**
+**[全部 85 条](pages/zh/video-anime.md)**
 
 <a id="vid-commercial"></a>
 ## 广告与产品
@@ -655,7 +655,7 @@ hypnotic, mechanical, intimate.
 
 </details>
 
-**[全部 141 条](pages/zh/video-commercial.md)**
+**[全部 142 条](pages/zh/video-commercial.md)**
 
 <a id="vid-dialogue"></a>
 ## 对白与口播
@@ -876,7 +876,7 @@ Only drawings, contour lines and graphic shapes. No text, typography, letters, n
 
 </details>
 
-**[全部 51 条](pages/zh/video-music-dance.md)**
+**[全部 52 条](pages/zh/video-music-dance.md)**
 
 <a id="vid-vlog"></a>
 ## 手机实拍与 Vlog
@@ -1033,7 +1033,7 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 </details>
 
-**[全部 198 条](pages/zh/video-vlog.md)**
+**[全部 199 条](pages/zh/video-vlog.md)**
 
 <a id="vid-nature"></a>
 ## 自然、旅行与航拍
@@ -1423,7 +1423,7 @@ Sound: a sly villain brass sting, a grunt of strain, a slow creak and a heavy ro
 
 </details>
 
-**[全部 33 条](pages/zh/video-animal.md)**
+**[全部 36 条](pages/zh/video-animal.md)**
 
 <a id="vid-vfx"></a>
 ## 特效与变身转场
@@ -1488,7 +1488,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 
 </details>
 
-**[全部 99 条](pages/zh/video-vfx.md)**
+**[全部 100 条](pages/zh/video-vfx.md)**
 
 <a id="image"></a>
 ## 图片提示词
@@ -1700,7 +1700,7 @@ PHASE 5: MINIMALIST BRANDING.
 
 </details>
 
-**[全部 222 条](pages/zh/image-poster.md)**
+**[全部 225 条](pages/zh/image-poster.md)**
 
 <a id="img-infographic"></a>
 ## 信息图与幻灯片
@@ -2047,7 +2047,7 @@ Ultra-realistic liquid detail, sharp reflections, premium commercial photography
 
 </details>
 
-**[全部 79 条](pages/zh/image-product.md)**
+**[全部 80 条](pages/zh/image-product.md)**
 
 <a id="img-brand"></a>
 ## 标志、广告与包装
@@ -2314,7 +2314,7 @@ GPT Image 2 · 上传图改图 · 出处: [@tadasgedgaudas on X](https://x.com/t
 
 </details>
 
-**[全部 291 条](pages/zh/image-portrait.md)**
+**[全部 297 条](pages/zh/image-portrait.md)**
 
 <a id="img-character"></a>
 ## 角色与手办
@@ -2587,46 +2587,123 @@ Portrait orientation, clean composition, premium art direction, no clutter, no b
 
 </details>
 
-<a id="gpt-image-pet-papercraft-cube-template"></a>
-### 高地牛纸模立方体玩具展开图
+<a id="gpt-image-2-6-city-skyline-soft-light-miniature"></a>
+### 城市天际线照片与水彩微缩插画
 
-<a href="https://x.com/icreatelife/status/2101353488408006830"><img src="previews/gpt-image-pet-papercraft-cube-template.jpg" width="360"></a>
+<a href="https://x.com/Maercihh/status/2127394792141476137"><img src="previews/gpt-image-2-6-city-skyline-soft-light-miniature.jpg" width="360"></a>
 
-提示词把上传照片限定为动物外观的唯一来源，并逐一列出平铺的各个部件及折线、粘合片和裁切边。结尾列出不得更改的内容，用来保住动物的身份特征和毛发质感。
+提示词采用双段结构：上方约占六成的区域以照片参考固定真实地标，下方则用一幅小得多的水彩画呈现同一天际线，周围留出大片空白纸面。关于保留建筑、让微缩画忠于照片、不加边框和多余文字的明确约束，使上下两部分保持一致。
 
-GPT Image 2.5 · 上传图改图 · 出处: [@icreatelife on X](https://x.com/icreatelife/status/2101353488408006830) · 1,178 赞，统计于 2026-10-27
+GPT Image 2.6 · 上传图改图 · 出处: [@Maercihh on X](https://x.com/Maercihh/status/2127394792141476137) · 1,317 赞，统计于 2026-12-01
 
-[`papercraft`](pages/zh/tags.md#tag-papercraft) [`cube-toy`](pages/zh/tags.md#tag-cube-toy) [`pet`](pages/zh/tags.md#tag-pet) [`template`](pages/zh/tags.md#tag-template) [`fur-texture`](pages/zh/tags.md#tag-fur-texture)
+[`architecture`](pages/zh/tags.md#tag-architecture) [`watercolor`](pages/zh/tags.md#tag-watercolor) [`minimalist`](pages/zh/tags.md#tag-minimalist) [`miniature`](pages/zh/tags.md#tag-miniature)
 
 <details><summary><b>提示词</b></summary>
 
 ```text
-Use my uploaded pet photo as the only source of the animal’s appearance. Create a realistic printable papercraft cube toy template of my pet, preserving 100% its identity and unique features: fur color, fur pattern, eyes, face shape, ears, body proportions, markings and expression.
-
-Transform my pet into a handmade paper craft 3D model (low-poly cube style) like a DIY papercraft template. Show the unfolded cut-out template pieces laid flat on a white background: head, body, legs, ears and tail separated, with folding lines, tabs and cutting edges clearly visible.
-
-The printed texture on the paper pieces must use my pet’s real fur texture and colors, so when assembled it becomes a small cube-shaped 3D figure of my exact pet.
-
-Include:
-
-cube-shaped head with my pet’s real face on it
-
-cube-shaped body with realistic fur texture
-
-four legs matching my pet’s appearance
-
-ears with correct shape and inner ear details
-
-tail matching my pet’s size and color pattern
-
-Style: realistic papercraft template, high-quality product photography, clean white background, detailed printable craft design, sharp edges, realistic fur texture printed on paper.
-
-Do not change my pet’s appearance. Do not turn it into a different animal, cartoon, plush toy or generic cat/dog. It must look like my actual pet converted into a cube papercraft model
+{
+  "aspect_ratio": "3:4",
+  "style": "minimalist architectural editorial poster, cinematic photography paired with fine-art print design",
+  "reference_instructions": {
+    "use_uploaded_image": true,
+    "preserve_subject": true,
+    "preserve_architecture": true,
+    "preserve_recognizable_landmarks": true,
+    "preserve_original_composition": false,
+    "instruction": "Use the uploaded photograph as the primary reference. Accurately preserve the recognizable buildings, architecture, skyline, structures, and distinctive visual identity of the location while transforming it into a sophisticated minimalist poster composition."
+  },
+  "composition": {
+    "layout": "vertical editorial poster",
+    "structure": "two-part visual composition",
+    "top_section": {
+      "size": "approximately 60 percent of the canvas",
+      "content": "a realistic photographic view of the uploaded location",
+      "treatment": "warm late-afternoon sunlight, subtle film grain, natural atmospheric perspective, muted cinematic colors",
+      "framing": "wide architectural composition with the main landmark clearly visible",
+      "photographic_style": "35mm film photography, realistic textures, natural imperfections, soft sunlight and gentle shadows"
+    },
+    "middle_section": {
+      "transition": "large uninterrupted area of warm ivory textured paper",
+      "spacing": "generous negative space",
+      "divider": "no visible hard border, clean separation between photograph and artwork"
+    },
+    "bottom_section": {
+      "size": "approximately 35 percent of the canvas",
+      "content": "a miniature artistic reconstruction of the same cityscape or architecture",
+      "placement": "small, centered horizontally and positioned within the lower half",
+      "scale": "tiny architectural diorama-like composition surrounded by expansive empty space",
+      "style": "soft watercolor, gouache, muted architectural illustration, slightly faded vintage print",
+      "details": "retain the recognizable silhouettes and relative positions of the important structures while simplifying minor details"
+    }
+  },
+  "background": {
+    "color": "warm cream, ivory, pale beige",
+    "texture": "subtle fine-grain handmade paper texture, delicate fibers, vintage print imperfections",
+    "appearance": "matte, elegant, tactile, minimal"
+  },
+  "color_palette": {
+    "primary": [
+      "warm ivory",
+      "sand beige",
+      "muted terracotta",
+      "dusty blue",
+      "soft gray",
+      "faded olive"
+    ],
+    "saturation": "low to moderate",
+    "grading": "warm nostalgic film color grading"
+  },
+  "typography": {
+    "text": "CITY IN SOFT LIGHT.",
+    "placement": "centered beneath the miniature illustration",
+    "font_style": "elegant serif typography",
+    "letter_spacing": "wide tracking",
+    "font_size": "small and understated",
+    "color": "muted dark brown",
+    "alignment": "center",
+    "additional_text": "none"
+  },
+  "visual_mood": [
+    "quiet",
+    "nostalgic",
+    "minimalist",
+    "architectural",
+    "poetic",
+    "editorial",
+    "museum-quality"
+  ],
+  "lighting": {
+    "photographic_section": "soft golden-hour sunlight",
+    "illustration_section": "diffused warm light",
+    "shadows": "gentle and natural"
+  },
+  "rendering": {
+    "photorealism": "high in the upper photograph",
+    "illustration": "painterly and subtly imperfect in the lower miniature",
+    "texture": "visible paper grain throughout",
+    "quality": "premium art print, refined visual storytelling, sophisticated design magazine aesthetic"
+  },
+  "constraints": [
+    "Do not invent or replace the main architecture",
+    "Do not distort recognizable buildings",
+    "Keep the upper photograph realistic",
+    "The lower illustration must depict the same location as the photograph",
+    "The lower illustration should be significantly smaller than the upper photograph",
+    "Maintain large amounts of negative space",
+    "Avoid clutter",
+    "Avoid excessive decorative elements",
+    "Avoid modern graphic design clutter",
+    "No borders",
+    "No watermark",
+    "No extra text",
+    "No logos"
+  ]
+}
 ```
 
 </details>
 
-**[全部 123 条](pages/zh/image-photo-to-art.md)**
+**[全部 130 条](pages/zh/image-photo-to-art.md)**
 
 <a id="img-architecture"></a>
 ## 建筑与室内
@@ -2904,7 +2981,7 @@ The overall vibe should feel fun, energetic, and feminine.
 
 </details>
 
-**[全部 66 条](pages/zh/image-edit.md)**
+**[全部 67 条](pages/zh/image-edit.md)**
 
 <a id="recipes"></a>
 ## Agent 配方：剪视频
@@ -3075,9 +3152,9 @@ ffmpeg -i samples/night-train-ticket.mp4 -filter_complex "
 <a id="tags"></a>
 ## 按标签浏览
 
-[`portrait`](pages/zh/tags.md#tag-portrait) 247 · [`fashion`](pages/zh/tags.md#tag-fashion) 164 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 138 · [`anime`](pages/zh/tags.md#tag-anime) 133 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 117 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 113 · [`handheld`](pages/zh/tags.md#tag-handheld) 111 · [`editorial`](pages/zh/tags.md#tag-editorial) 99 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 95 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 95 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 88 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 83 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 79 · [`christmas`](pages/zh/tags.md#tag-christmas) 78 · [`macro`](pages/zh/tags.md#tag-macro) 76 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`vlog`](pages/zh/tags.md#tag-vlog) 68 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 64 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 64 · [`collage`](pages/zh/tags.md#tag-collage) 62 · [`selfie`](pages/zh/tags.md#tag-selfie) 60 · [`miniature`](pages/zh/tags.md#tag-miniature) 56 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 55 · [`comedy`](pages/zh/tags.md#tag-comedy) 55 · [`food`](pages/zh/tags.md#tag-food) 51 · [`travel-poster`](pages/zh/tags.md#tag-travel-poster) 50
+[`portrait`](pages/zh/tags.md#tag-portrait) 251 · [`fashion`](pages/zh/tags.md#tag-fashion) 167 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 143 · [`anime`](pages/zh/tags.md#tag-anime) 136 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 117 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 113 · [`handheld`](pages/zh/tags.md#tag-handheld) 111 · [`editorial`](pages/zh/tags.md#tag-editorial) 99 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 95 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 91 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 85 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 82 · [`christmas`](pages/zh/tags.md#tag-christmas) 81 · [`macro`](pages/zh/tags.md#tag-macro) 78 · [`vlog`](pages/zh/tags.md#tag-vlog) 69 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 65 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 64 · [`collage`](pages/zh/tags.md#tag-collage) 62 · [`selfie`](pages/zh/tags.md#tag-selfie) 60 · [`miniature`](pages/zh/tags.md#tag-miniature) 59 · [`comedy`](pages/zh/tags.md#tag-comedy) 57 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 56 · [`3d-animation`](pages/zh/tags.md#tag-3d-animation) 54 · [`martial-arts`](pages/zh/tags.md#tag-martial-arts) 52
 
-**[全部 3166 个标签](pages/zh/tags.md)**
+**[全部 3188 个标签](pages/zh/tags.md)**
 
 <a id="contributing"></a>
 ## 投稿

@@ -1,6 +1,6 @@
 # Product shots and e-commerce
 
-[Back to the list](../../README.md) · All 79 entries
+[Back to the list](../../README.md) · All 80 entries
 
 <a id="gpt-image-giant-pepsi-can-seated-model-ad"></a>
 ### Woman leaning on giant Pepsi can ad
@@ -1665,6 +1665,37 @@ GPT Image 2.6 · Text-to-image · Source: [@DeepBlueX0 on X](https://x.com/DeepB
 竪版 9:16。
 
 左下簽名：深藍色實心圓點在前，白色手寫體 DeepBlue 在後
+
+n=10
+```
+
+</details>
+
+<a id="gpt-image-2-6-enamel-teapot-lily-aerith"></a>
+### Aerith painted on enamel teapot with real lily
+
+<a href="https://x.com/DeepBlueX0/status/2127733435414515983"><img src="../../previews/gpt-image-2-6-enamel-teapot-lily-aerith.jpg" width="360"></a>
+
+The painted character's hands appear to hold the real yellow lily, so the print and the physical flower read as one scene. Low side light on worn enamel with chipped rims and glossy glaze makes the vintage object feel real.
+
+GPT Image 2.6 · Text-to-image · Source: [@DeepBlueX0 on X](https://x.com/DeepBlueX0/status/2127733435414515983) · 5 likes on 2026-12-01
+
+[`enamelware`](tags.md#tag-enamelware) [`still-life`](tags.md#tag-still-life) [`anime`](tags.md#tag-anime) [`game-character`](tags.md#tag-game-character)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+動漫遊戲女角色 × 搪瓷日用品 × 角色世界的日常 × 實物靜物攝影。
+
+每張隨機抽取一位不同的熱門成年動漫遊戲女角色，優先跨作品抽取。從她的性格、能力、身份或故事裡找一個粉絲一眼能懂的細節，搭配一件適合這個細節的搪瓷日用品。臉盆、碟子、水杯、飯盒、茶壺、托盤等皆可入選，同組器物各異。
+
+把角色畫在搪瓷釉面上，保留她最具辨識度的髮型、神態與衣裝。利用器物的形狀、用法或使用痕跡，讓印花在日常使用中多出一層意思。可以讓倒入的水接上盆裡的一筆，也可以讓碟中的食物剛好接住角色的動作。自由發明，每張只做一個一眼看得懂的巧思。
+
+拍下巧思剛好成立的瞬間，像在生活中偶然發現這件東西。釉面反光和薄金屬捲邊清楚可見。器物新舊、配色、環境與機位依創意變化。有需要才加短字，讓文字也像器物原有的一部分。
+
+2:3 直式，每張分別生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
 
 n=10
 ```

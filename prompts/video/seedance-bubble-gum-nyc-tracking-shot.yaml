@@ -1,0 +1,49 @@
+id: seedance-bubble-gum-nyc-tracking-shot
+title:
+  en: Blonde woman blows giant pink bubble on NYC street
+  zh: 金发女子在纽约街头吹出巨大粉色泡泡
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- one-take
+- tracking-shot
+- new-york
+- bubble-gum
+source:
+  name: '@AIwithSynthia on X'
+  url: https://x.com/AIwithSynthia/status/2125224171328479697
+  credit: AIwithSynthia
+  captured: '2026-12-01'
+  posted: '2026-11-24'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/AIwithSynthia/status/2125224171328479697
+notes:
+  en: The prompt locks the wardrobe and a single tracking shot 40 cm behind the bubble, with a low angle and no cuts, so the subject and bubble stay stable across the clip. Translucent surface tension, natural motion blur and a negative prompt against morphing and duplicated people keep the physics and character consistent.
+  zh: 提示词把服装和单镜头跟随（泡泡后方40厘米、低角度、无剪切）写死，人物和泡泡在整段视频中保持稳定。透明泡泡的表面张力、自然运动模糊，以及针对变形和人物重复的负面提示词，共同保证了物理效果和角色一致。
+prompt: |
+  Create a 30-second photorealistic cinematic one-take chase through a colorful, crowded New York street during a sunny afternoon. A stylish young adult woman with long blonde hair, wearing a pink leather jacket, white crop top, blue jeans, and white sneakers, blows a giant pink bubble gum bubble. The bubble suddenly detaches from her mouth and floats down the street.
+
+  The camera follows just 40 cm behind the floating bubble in one continuous uninterrupted shot.
+
+  ACTION:
+
+  - 0–5s: The woman blows an enormous pink bubble gum bubble. It suddenly detaches and floats away above the pavement.
+
+  - 5–10s: The bubble glides through a crowded outdoor café, passing between tables and narrowly avoiding people's heads.
+
+  - 10–15s: It floats through an open bakery window, passes over freshly baked pastries, and exits through the opposite window.
+
+  - 15–20s: The bubble squeezes through a narrow gap between two moving delivery scooters without popping.
+
+  - 20–25s: It floats into a busy shopping mall, circling around an escalator while surprised shoppers point at it.
+
+  - 25–30s: The bubble rises toward the mall's glass ceiling, suddenly expands to an enormous size, and gently bursts into thousands of tiny pink bubbles. The woman appears below, laughing and making a surprised expression toward the camera.
+
+  CAMERA: One continuous tracking shot, always approximately 40 cm behind the bubble. Smooth low-angle movement, realistic tracking, natural motion blur, no cuts or teleportation.
+
+  VISUALS: Photorealistic pink translucent bubble gum, realistic reflections and surface tension, colorful city storefronts, detailed pedestrians, natural sunlight, cinematic depth of field, realistic environments.
+
+  AUDIO: Bubble gum chewing, soft popping sounds, city traffic, café ambience, scooter engines, surprised pedestrian reactions, and thousands of tiny bubbles bursting. No added music.
+
+  NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing objects, bubble changing colors, character morphing, cartoon visuals, animation, subtitles, logos, or watermarks.

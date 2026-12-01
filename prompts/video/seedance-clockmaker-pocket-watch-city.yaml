@@ -1,0 +1,119 @@
+id: seedance-clockmaker-pocket-watch-city
+title:
+  en: Miniature medieval city inside a brass pocket watch
+  zh: 怀表里的微缩中世纪城镇
+model: Seedance 2.5
+mode: text-to-video
+category: vfx
+tags:
+- miniature
+- macro
+- clockwork
+- tilt-shift
+source:
+  name: '@itxabdullaa on X'
+  url: https://x.com/itxabdullaa/status/2125206906918838398
+  credit: itxabdullaa
+  captured: '2026-12-01'
+  posted: '2026-11-24'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/itxabdullaa/status/2125206906918838398
+notes:
+  en: A timestamped timeline with a fixed macro camera brief keeps one miniature scene coherent through the whole transformation. Explicit lines like identical hand throughout and seamless transformations without cuts hold continuity, and per-beat sound cues tie the mechanical motion to the audio.
+  zh: 分时段的时间线加上固定的微距镜头说明，让模型在整个变形过程中保持同一个微缩场景的连贯。文中明确要求双手外观一致、变形无切换，并为每个时间段给出机械音效，使运动与声音对应。
+prompt: |
+  "title": "THE CLOCKMAKER OF TIME",
+    "duration": "10 seconds",
+    "aspect_ratio": "16:9",
+    "resolution": "4K",
+    "style": "Ultra-photorealistic cinematic miniature diorama, intricate mechanical craftsmanship",
+    "camera": {
+      "style": "Macro tilt-shift photography",
+      "depth_of_field": "Very shallow",
+      "focus": "Sharp miniature details, realistic bokeh",
+      "movement": "Smooth continuous motion"
+    },
+    "environment": {
+      "surface": "Dark walnut workbench with brass gears and precision tools",
+      "world": "Living miniature civilization inside an antique brass pocket watch",
+      "materials": "Aged brass, copper, glass and realistic miniature textures"
+    },
+    "main_subject": "A giant realistic human hand controlling time inside a miniature civilization",
+    "timeline": [
+      {
+        "time": "0-2s",
+        "scene": "An open pocket watch contains a frozen medieval city with castles and tiny villagers.",
+        "action": "A giant hand rotates a brass winding key. An electric-blue pulse activates the golden gears, bringing the city to life.",
+        "camera": "Extreme macro tracking shot."
+      },
+      {
+        "time": "2-4s",
+        "scene": "The medieval civilization accelerates through centuries.",
+        "action": "Castles unfold into Renaissance buildings. Wooden bridges become iron structures. Steam trains emerge along assembling tracks.",
+        "camera": "Smooth clockwise orbit."
+      },
+      {
+        "time": "4-6s",
+        "scene": "The civilization evolves into a futuristic metropolis.",
+        "action": "Buildings telescope into glass skyscrapers. Blue transportation tracks assemble. Magnetic trains glide between towers. A glowing crystalline tower rises.",
+        "camera": "Continuous macro push-in."
+      },
+      {
+        "time": "6-8s",
+        "scene": "The giant fingertip touches the brass rim, reversing time.",
+        "action": "Skyscrapers retract, tracks coil backward and buildings dissolve into golden sand, forming a glowing blue seed above the central gear.",
+        "camera": "Smooth cinematic pull-back."
+      },
+      {
+        "time": "8-10s",
+        "scene": "The hand closes the transparent watch cover.",
+        "action": "The camera pulls backward, revealing the entire workbench inside a much larger antique clock. An enormous second hand sweeps across the foreground.",
+        "camera": "Continuous macro-to-wide hero shot."
+      }
+    ],
+    "lighting": {
+      "style": "Cinematic volumetric lighting",
+      "effects": [
+        "Warm amber reflections",
+        "Electric-blue energy",
+        "Realistic glass refraction",
+        "Illuminated windows",
+        "Atmospheric dust"
+      ]
+    },
+    "hand_details": {
+      "appearance": "Photorealistic human hand",
+      "skin": "Natural pores and wrinkles",
+      "interaction": "Physically believable contact",
+      "continuity": "Identical hand throughout"
+    },
+    "motion": {
+      "style": "Satisfying mechanical transformations",
+      "physics": "Realistic gravity and gear rotation",
+      "feel": "Cinematic ASMR",
+      "transitions": "Seamless transformations without cuts"
+    },
+    "final_frame": {
+      "subject": "Colossal antique clock containing the miniature workbench and glowing pocket watch",
+      "composition": "Symmetrical nested-scale illusion",
+      "hold": "Brief cinematic hold"
+    },
+    "audio": {
+      "style": "Mechanical ASMR",
+      "sound_effects": "Winding clicks, ticking gears, electrical resonance and deep final clock tick",
+      "music": "Mysterious orchestral ambience",
+      "dialogue": "None"
+    },
+    "negative_prompt": [
+      "Cartoon visuals",
+      "Plastic textures",
+      "Extra fingers",
+      "Broken anatomy",
+      "Inconsistent watch design",
+      "Random cuts",
+      "Camera shaking",
+      "Blurry subjects",
+      "Text overlays",
+      "Watermarks"
+    ]
+  }

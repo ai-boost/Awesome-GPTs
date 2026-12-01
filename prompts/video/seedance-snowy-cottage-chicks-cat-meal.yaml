@@ -1,0 +1,25 @@
+id: seedance-snowy-cottage-chicks-cat-meal
+title:
+  en: Hand drawn anime cottage under winter snowfall
+  zh: 雪夜手绘动漫风小屋与动物
+model: Seedance 2.5
+mode: text-to-video
+category: anime
+tags:
+- anime
+- winter
+- animals
+- cozy
+source:
+  name: '@ZarnishNael on X'
+  url: https://x.com/ZarnishNael/status/2124737082237309297
+  credit: ZarnishNael
+  captured: '2026-12-01'
+  posted: '2026-11-23'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/ZarnishNael/status/2124737082237309297
+notes:
+  en: The prompt opens with the art style and one establishing location, then lists each scene in order so the model keeps a single visual language across cuts. The closing line on lighting, snowfall and consistent characters fixes the palette and keeps the animals recognisable from shot to shot.
+  zh: 提示词先定画风和总场景，再按顺序列出每个镜头的内容，让多段场景保持同一种视觉语言。结尾用光线、降雪和角色一致性的说明固定色调，让动物在各镜头间保持辨识度。
+prompt: |
+  A peaceful snowy countryside cottage in beautiful hand-drawn anime style. A person in a green winter coat feeds adorable yellow chicks, prepares a delicious meal with fresh vegetables and mushrooms in a cozy wooden kitchen, while a cute black cat sleeps near the fireplace and a mother cow stays with her calf in a warm barn. Soft snowfall, warm lighting, beautiful watercolor details, smooth cinematic animation, cozy winter atmosphere, consistent characters.

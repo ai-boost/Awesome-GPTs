@@ -1,6 +1,6 @@
 # 电影感场景与短片
 
-[返回目录](../../README_zh.md) · 全部 188 条 · [1](video-cinematic.md) · **2**
+[返回目录](../../README_zh.md) · 全部 196 条 · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-blonde-girl-pouts-cheek-poke"></a>
 ### 金发女孩被戳脸后撒娇委屈
@@ -92,6 +92,90 @@ A terrifying Halloween night unfolds on a rain-soaked wooden porch, where a real
 Production: Photorealistic live-action visuals, real human actors, consistent character identity, practical pumpkin movement, realistic condensation, natural rain, believable shadows, subtle handheld cinematography, shallow depth of field, cinematic horror lighting, and restrained color grading. Sound design includes rainfall, distant wind, wooden footsteps, soft breathing, subtle fabric movement, a low suspenseful musical rise, and sudden silence before the final reveal.
 
 Negative prompt: No animation, cartoon visuals, CGI-looking characters, artificial environments, changing faces, inconsistent clothing, distorted anatomy, unrealistic pumpkin movement, exaggerated jump scares, gore, dialogue, narration, subtitles, text, logos, watermarks, black bars, or abrupt transitions before the final cut.
+```
+
+</details>
+
+<a id="seedance-bride-groom-golden-park-kiss"></a>
+### 新人在金色公园树下亲吻
+
+<a href="https://x.com/ZaraIrahh/status/2124736942377972169"><img src="../../previews/seedance-bride-groom-golden-park-kiss.jpg" width="360"></a>
+
+用两张标注的参考图锁定两人面部，再以带时间码的30秒分镜依次推进跟拍、远景和近景。只保留环境音而没有音乐和对白，让画面更真实。
+
+Seedance 2.5 · 参考生视频 · 出处: [@ZaraIrahh on X](https://x.com/ZaraIrahh/status/2124736942377972169) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`wedding`](tags.md#tag-wedding) [`romance`](tags.md#tag-romance) [`golden-hour`](tags.md#tag-golden-hour) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+SEEDANCE 2.5 — 30 seconds, 16:9.
+
+<<image1 = woman; <<image2 = man. Lock and preserve both characters' facial identities, hairstyles, ages, skin tones, and body proportions.
+
+A lush, tree-filled park near sunset, with green grass, large tree trunks, and golden sunlight filtering through the leaves. Long shadows, warm color tones, and a softly blurred background.
+
+The woman wears a white satin off-shoulder wedding gown, featuring a lace-up corset back, a voluminous skirt, and a long train. The man wears a black suit, white shirt, black bow tie, and black shoes.
+
+00–07 seconds:
+Full shot from behind the woman. The camera slowly follows her as she walks across the grass, then slightly turns her head to the side. The wedding dress train sweeps across the ground with realistic fabric weight and movement. The golden evening light illuminates her hair and the folds of the satin dress.
+
+07–15 seconds:
+Cut to a wide shot. The man is on the right, leaning against a tree with one knee bent. The woman approaches from the left, leaning slightly toward him, with her dress flowing behind her. They smile at each other, move closer, and share a brief kiss. The man then straightens up, no longer leaning against the tree.
+
+15–22 seconds:
+Cut to a wide shot filmed through softly blurred foreground leaves. They stand together on the grass near the tree. The man stands behind the woman, wrapping both arms around her waist. The woman places her hands over his and turns her head with a smile. The leaves move gently, naturally framing the couple.
+
+22–30 seconds:
+Cut to a medium close-up. The woman turns to face the man. The man supports her waist and back as she gently leans backward. The woman places her palm against the side of his head. They share a soft, romantic kiss with their eyes closed. Hold this pose until the end, keeping all movements natural and realistic.
+
+Audio: No music, dialogue, or narration. Only gentle wind, rustling leaves, distant birds, footsteps on grass, the subtle rustling of satin fabric, and soft breathing. Maintain continuous ambient sound across all shots.
+
+Maintain consistent character identities, hands, wedding dress details, and lighting throughout the entire video. No subtitles or watermarks.
+```
+
+</details>
+
+<a id="seedance-bubble-gum-nyc-tracking-shot"></a>
+### 金发女子在纽约街头吹出巨大粉色泡泡
+
+<a href="https://x.com/AIwithSynthia/status/2125224171328479697"><img src="../../previews/seedance-bubble-gum-nyc-tracking-shot.jpg" width="360"></a>
+
+提示词把服装和单镜头跟随（泡泡后方40厘米、低角度、无剪切）写死，人物和泡泡在整段视频中保持稳定。透明泡泡的表面张力、自然运动模糊，以及针对变形和人物重复的负面提示词，共同保证了物理效果和角色一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@AIwithSynthia on X](https://x.com/AIwithSynthia/status/2125224171328479697) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`one-take`](tags.md#tag-one-take) [`tracking-shot`](tags.md#tag-tracking-shot) [`new-york`](tags.md#tag-new-york) [`bubble-gum`](tags.md#tag-bubble-gum)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second photorealistic cinematic one-take chase through a colorful, crowded New York street during a sunny afternoon. A stylish young adult woman with long blonde hair, wearing a pink leather jacket, white crop top, blue jeans, and white sneakers, blows a giant pink bubble gum bubble. The bubble suddenly detaches from her mouth and floats down the street.
+
+The camera follows just 40 cm behind the floating bubble in one continuous uninterrupted shot.
+
+ACTION:
+
+- 0–5s: The woman blows an enormous pink bubble gum bubble. It suddenly detaches and floats away above the pavement.
+
+- 5–10s: The bubble glides through a crowded outdoor café, passing between tables and narrowly avoiding people's heads.
+
+- 10–15s: It floats through an open bakery window, passes over freshly baked pastries, and exits through the opposite window.
+
+- 15–20s: The bubble squeezes through a narrow gap between two moving delivery scooters without popping.
+
+- 20–25s: It floats into a busy shopping mall, circling around an escalator while surprised shoppers point at it.
+
+- 25–30s: The bubble rises toward the mall's glass ceiling, suddenly expands to an enormous size, and gently bursts into thousands of tiny pink bubbles. The woman appears below, laughing and making a surprised expression toward the camera.
+
+CAMERA: One continuous tracking shot, always approximately 40 cm behind the bubble. Smooth low-angle movement, realistic tracking, natural motion blur, no cuts or teleportation.
+
+VISUALS: Photorealistic pink translucent bubble gum, realistic reflections and surface tension, colorful city storefronts, detailed pedestrians, natural sunlight, cinematic depth of field, realistic environments.
+
+AUDIO: Bubble gum chewing, soft popping sounds, city traffic, café ambience, scooter engines, surprised pedestrian reactions, and thousands of tiny bubbles bursting. No added music.
+
+NEGATIVE PROMPT: No cuts, distorted physics, duplicated people, disappearing objects, bubble changing colors, character morphing, cartoon visuals, animation, subtitles, logos, or watermarks.
 ```
 
 </details>
@@ -214,6 +298,101 @@ Seedance 2.5 · 文生视频 · 出处: [@noorlewisx on X](https://x.com/noorlew
 
 ```text
 A young female chef in a white double-breasted chef’s coat stands in the middle of a busy professional kitchen, holding a large white plate with medium-rare steak, roasted potatoes, yellow sauce, and microgreens. Suddenly the food slowly levitates and floats in mid-air above the plate in dramatic slow motion while she looks shocked. The pieces gently land back perfectly on the plate. She then presents the dish to a stern older male head chef behind the pass who inspects it and says “It’s a go.” Cinematic lighting, steam, open flames, copper pans, highly detailed, realistic, film still style.
+```
+
+</details>
+
+<a id="seedance-cinema-zombie-outbreak"></a>
+### 影院观众席，女子手持爆米花，丧尸爆发前
+
+<a href="https://x.com/john_my07/status/2125121857737388449"><img src="../../previews/seedance-cinema-zombie-outbreak.jpg" width="360"></a>
+
+提示词把30秒分成五个带时间段的镜头，让恐怖感层层递进。全程锁定主角的脸、发型和服装，音频只写影院环境声和低语，不加配乐，让惊吓靠静默和画面本身来完成。
+
+Seedance 2.5 · 文生视频 · 出处: [@john_my07 on X](https://x.com/john_my07/status/2125121857737388449) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`horror`](tags.md#tag-horror) [`zombie`](tags.md#tag-zombie) [`korean`](tags.md#tag-korean) [`cinema`](tags.md#tag-cinema)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+THE LAST SHOWING | KOREAN ZOMBIE HORROR
+
+Create an exactly 30-second ultra-photorealistic live-action Korean zombie-horror sequence set inside a fictional modern cinema complex during a busy evening screening. The environment, architecture, characters and events must be entirely original. No references to existing films, franchises, celebrities, public personalities or recognizable real-world entertainment properties.
+
+FORMAT: 16:9 widescreen, cinematic live-action, photorealistic, realistic human performances, high-end practical horror effects.
+
+MAIN CHARACTER:
+A beautiful adult Korean woman in her early twenties with long naturally flowing black hair, wearing a fitted dark burgundy knit top, a charcoal-grey pleated mini skirt, black tights and casual black sneakers. Maintain her exact facial identity, hairstyle, outfit and body proportions throughout the entire sequence.
+
+SCENE 1 — SOMETHING IN THE DARK (0–6 SECONDS)
+
+Inside a large modern cinema auditorium, a movie screening is underway. Rows of people sit facing a huge illuminated screen. Soft screen light moves across their faces as they quietly eat snacks and whisper.
+
+The Korean girl sits beside her female friend, holding a paper popcorn container. She leans over to whisper something and laughs quietly.
+
+A few seats behind them, a young male audience member begins coughing violently. His popcorn spills onto the floor. He grips the armrest as his body begins trembling.
+
+The girl notices him from the corner of her eye.
+
+SCENE 2 — THE FIRST ATTACK (6–12 SECONDS)
+
+The coughing man suddenly stands up, knocking his drink onto the seats. His face looks unnaturally pale, with dark veins spreading from his neck toward his jaw. His eyes gradually turn completely black.
+
+A nearby audience member tries to help him.
+
+Without warning, the infected man violently lunges forward and knocks the person into the row of seats.
+
+People scream and jump out of their chairs. Popcorn flies through the air. Someone drops a phone. The cinema erupts into chaos.
+
+The girl grabs her friend's hand and rushes toward the side exit.
+
+SCENE 3 — THE LOBBY OUTBREAK (12–20 SECONDS)
+
+The camera follows the girl as she pushes through the auditorium exit into a dimly illuminated cinema lobby.
+
+Emergency lights begin flashing red.
+
+People are running in every direction. A cinema employee stands frozen near the concession counter as another infected person slowly approaches him.
+
+The girl turns toward the main entrance, but a group of panicked people suddenly rushes past her.
+
+An infected woman crawls over the counter and crashes onto the floor.
+
+The girl stumbles backward. Her friend disappears into the crowd.
+
+She runs toward a narrow emergency staircase while hearing aggressive growls and footsteps behind her.
+
+SCENE 4 — THE INFECTION (20–27 SECONDS)
+
+She reaches the staircase and pulls the heavy fire door shut.
+
+Breathing heavily, she looks down and notices bloodless dark scratch marks on her forearm. Thin black veins slowly spread outward beneath her skin.
+
+Her fingers begin twitching.
+
+She looks at the small rectangular safety mirror mounted beside the staircase.
+
+Her reflection appears normal for a moment.
+
+Then her pupils disappear into complete darkness.
+
+She slowly raises her face toward the mirror. Her frightened expression changes into a strange, unnatural smile.
+
+SCENE 5 — FINAL HORROR REVEAL (27–30 SECONDS)
+
+A distant banging sound echoes from the other side of the door.
+
+The girl slowly turns toward it.
+
+Her head tilts unnaturally. Her smile widens.
+
+Suddenly, she rushes directly toward the camera with a terrifying infected expression.
+
+CUT TO BLACK.
+
+AUDIO DESIGN:
+Use immersive, realistic environmental audio only: muffled cinema screening ambience, audience whispers.
 ```
 
 </details>
@@ -612,6 +791,41 @@ Keep the Mickey Mouse ears headband clearly visible and consistent throughout th
 
 </details>
 
+<a id="seedance-father-brushes-baby-hair-comedy"></a>
+### 胖爸爸用粉色梳子给宝宝梳头
+
+<a href="https://x.com/Zarnab_with_Ai/status/2124820386949009778"><img src="../../previews/seedance-father-brushes-baby-hair-comedy.jpg" width="360"></a>
+
+将71秒的故事拆成六个带时间码的场景段，每段只写一个动作节拍；结尾的视觉风格段和一致性要求能让角色外形、服装和发型在多次切镜后保持不变。竖版9:16构图放在最后，适用于每个镜头。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2124820386949009778) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`family-comedy`](tags.md#tag-family-comedy) [`multi-scene`](tags.md#tag-multi-scene)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a high-quality 3D animated family comedy video in a colorful Pixar-inspired style. Use consistent character designs, expressive facial animations, realistic movements, cinematic lighting, and smooth camera transitions.
+
+Scene 1 (0–10 seconds): A funny, chubby father with thick dark hair and an orange shirt is trying to brush and style his adorable baby daughter's hair. The baby has big expressive eyes and a cute round face. She looks annoyed and makes hilarious facial expressions while her father struggles to make her look pretty.
+
+Scene 2 (10–22 seconds): The mischievous baby starts moving around the house, creating a funny situation. Show her playful movements, adorable reactions, and the father desperately trying to keep up with her.
+
+Scene 3 (22–32 seconds): A female doctor or nurse arrives and examines the baby while the father holds her. The baby looks curious and slightly confused. The father reacts with exaggerated, funny facial expressions.
+
+Scene 4 (32–43 seconds): Show the father and baby enjoying a cozy family moment, reading a colorful picture book together in a beautifully decorated living room. Warm lighting creates a heartwarming atmosphere.
+
+Scene 5 (43–55 seconds): Introduce a mysterious, serious-looking older girl with dark hair and a dramatic expression. Cut to the baby dressed in a beautiful pink outfit with a matching pink bow, confidently walking and posing like a little princess. The family reacts with surprise and laughter.
+
+Scene 6 (55–71 seconds): The whole family gathers together, laughing and celebrating. The father holds the baby proudly. End with a funny moment where the baby plays independently with a small pink suitcase while her father watches in surprise.
+
+Visual Style: Premium Pixar-inspired 3D animation, highly detailed characters, exaggerated comedic expressions, realistic skin and fabric textures, cinematic depth of field, vibrant colors, smooth character animation, expressive eyes, professional animated movie quality.
+
+Important: Maintain consistent character appearances, clothing, hairstyles, and proportions throughout the video. Use vertical 9:16 framing and make every scene visually engaging and entertaining.
+```
+
+</details>
+
 <a id="seedance-favorite-song-street-vibe"></a>
 ### 城市街头男子听到最爱歌曲
 
@@ -844,6 +1058,56 @@ Seedance 2.5 · 文生视频 · 出处: [@churvikv on X](https://x.com/churvikv/
 
 ```text
 Textured golden art style, gold foil texture preserved. The golden sky gradually transitions from bright morning gold to deep sunset bronze. Shadows lengthen across the water. Windows light up one by one as evening approaches. Gondolier rows at a normal steady pace, moving from the center toward the distant horizon, gradually becoming smaller and eventually disappearing into the darkening background as night falls. Seagulls return to roost. The clock tower silhouette becomes more pronounced against the darkening sky. Water reflections shift from bright to warm amber. Peaceful time progression, 10 seconds.
+```
+
+</details>
+
+<a id="seedance-grumpy-cat-in-handbag"></a>
+### 一只生气的橘猫从手提包里探出头
+
+<a href="https://x.com/Zarnab_with_Ai/status/2125054727545385263"><img src="../../previews/seedance-grumpy-cat-in-handbag.jpg" width="360"></a>
+
+带时间码的分镜逐段描述场景，并在每段重复完整的角色外观，让猫和女主在切镜后保持一致。结尾的风格段统一为皮克斯风格3D与暖光，并明确禁止字幕、文字和水印。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2125054727545385263) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`cat`](tags.md#tag-cat) [`3d-animation`](tags.md#tag-3d-animation) [`storytelling`](tags.md#tag-storytelling)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 40-second high-quality cinematic 3D animated short film with expressive characters, realistic lighting, detailed environments, and emotional storytelling.
+
+Main Characters:
+
+- A cute, chubby orange tabby cat with expressive green eyes, wearing a light blue bandana with a small flower.
+- A beautiful young woman with long, wavy dark brown hair, wearing a white fitted top and white trousers.
+
+Scene 1 (0–6 seconds):
+Show the orange cat sitting inside a stylish makeup vanity area, looking grumpy and annoyed. Cut to the young woman getting ready in her bathroom, fixing her hair and preparing to leave.
+
+Scene 2 (6–12 seconds):
+The cat sits alone near the bedroom, looking up with sad eyes. The woman notices the cat but continues getting ready. Show her surprised and slightly worried expression.
+
+Scene 3 (12–18 seconds):
+Show a beautiful sunny city skyline with warm morning sunlight. Cut to the woman bending down and looking at something near her vanity, with a concerned expression.
+
+Scene 4 (18–23 seconds):
+Close-up shots of the woman's emotional face as she realizes her cat is upset. Show her gently reaching toward the cat and trying to comfort it.
+
+Scene 5 (23–30 seconds):
+The woman travels through a modern subway train, holding onto a metal handrail. Show cinematic close-ups of her thoughtful expression and the busy city moving outside.
+
+Scene 6 (30–35 seconds):
+Show a close-up of her hand holding a small white remote control device. Use dramatic cinematic lighting and shallow depth of field.
+
+Scene 7 (35–40 seconds):
+The woman returns home, opens the door, and sees her adorable orange cat. She smiles warmly, kneels down, and hugs the cat tightly. End with a beautiful emotional close-up of them together.
+
+Visual Style:
+Premium 3D animated movie quality, Pixar-inspired character design, expressive facial animations, realistic hair and fur details, cinematic camera movements, warm lighting, smooth transitions, emotional storytelling, beautiful composition, and consistent character appearance throughout.
+
+Format: Vertical 9:16, 1080p, approximately 40 seconds. No subtitles, no text, no watermark.
 ```
 
 </details>
@@ -1889,6 +2153,53 @@ Character Consistency: Maintain exactly the same female face, long dark hair, re
 Negative Prompt: Cartoon, animation, CGI look, unrealistic anatomy, deformed hands, extra fingers, extra limbs, duplicate animals, changing faces, changing clothes, different motorcycles, flickering, unnatural movements, distorted objects, low resolution, excessive motion blur, inconsistent backgrounds.
 
 #AI #AiArt #VisualArt
+```
+
+</details>
+
+<a id="seedance-noah-trex-egg-ark-ramp"></a>
+### 霸王龙衔蛋走向方舟，长颈鹿登上跳板
+
+<a href="https://x.com/Viniai_/status/2126281185588555807"><img src="../../previews/seedance-noah-trex-egg-ark-ramp.jpg" width="360"></a>
+
+每段都重复同一段风格说明和角色锁定，让霸王龙、诺亚、蛋和方舟在所有镜头里保持一致。按时间划分的分段，配合明确的机位（低角度远景、特写、高空航拍）和每段的声音提示，相当于一份逐镜头的剧本。
+
+Seedance 2.5 · 文生视频 · 出处: [@Viniai_ on X](https://x.com/Viniai_/status/2126281185588555807) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`biblical`](tags.md#tag-biblical) [`dinosaur`](tags.md#tag-dinosaur) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+STYLE + CHARACTER LOCK
+
+Style: photorealistic epic biblical film, dark moody overcast sky, muted desaturated grey-brown colour grade, soft diffused stormy light, light drizzle and mist, a flat muddy wet plain stretching to the horizon, anamorphic 35mm cinematic look, shallow depth of field, slow deliberate camera moves, 16:9, 24fps, no text, no subtitles.
+Characters (keep identical in every shot):
+NOAH – old man around 70, long wavy grey hair, long thick grey-white beard, weathered wrinkled face, pale blue eyes, rough beige-grey woven linen tunic, wooden walking staff.
+T-REX – huge realistic Tyrannosaurus rex, dark grey-brown scaly skin with bumpy ridges over the eyes, glowing amber-orange eyes with slit pupils, rows of sharp teeth, gentle sad behaviour (not aggressive).
+EGG – one big smooth cream-white dinosaur egg, about the size of a large beach ball.
+ARK – enormous dark weathered wooden ark with iron-studded planks, a big wooden ramp to a doorway, a small square shuttered window, a warm lantern glow inside.
+Sound (always): loud, crisp, full-range cinematic sound design — heavy dinosaur footsteps that shake the ground, deep breathing and soft rumbling purrs, wood creaking, rain and wind, rolling thunder, a huge emotional roar, crashing waves, an emotional orchestral score with low strings, choir and solo cello, deep clean bass, no muffled audio, no dialogue.
+
+Clip 1 (0:00–0:15)
+
+Low wide shot at the base of the ARK: the T-REX's huge legs walk past camera toward the wooden ramp, carrying the EGG gently in its mouth, while a pair of giraffes and an elephant walk up the ramp into the ark's doorway. NOAH steps into the doorway. Medium shot: NOAH leans on the door frame with one arm, looking up, staff in hand, awed. Extreme close-up of the T-REX's amber eye blinking slowly, soft and emotional. Close-up: the T-REX lowers its head to the doorway and gently places the EGG into NOAH's arms; NOAH hugs the egg, looking at the dinosaur with tears in his eyes, the teeth just inches from his face.
+Sound: earth-shaking footsteps, ramp wood creaking, animal hooves, low dinosaur breathing, a soft emotional rumble, rising cello melody.
+
+Clip 2 (0:15–0:24)
+
+Over-the-shoulder shot from behind NOAH standing in the dark doorway holding the EGG: the T-REX turns and slowly walks away across the muddy plain, looking back once. Inside the dark ark, NOAH closes the door, holding the EGG next to a warm oil lantern, only the egg and his face lit. Wide shot: under a dark stormy sky, the T-REX climbs alone up a tall pointed mound of dark rocks in the middle of the empty plain.
+Sound: slow heavy footsteps fading, a soft sad rumble, the heavy wooden door slamming shut and echoing, lantern flicker, wind, distant thunder, strings swelling.
+
+Clip 3 (0:24–0:37)
+
+Low-angle shot: the T-REX on the rock looks up at the storm and lets out a huge long roar into the dark clouds. High shot over the plain: dark floodwater spreads fast across the land toward the rock, mist rolling. The T-REX turns its head in fear as spray and mist hit it. Wide shot: the ARK sits on the wet plain with a warm lit window, the T-REX tiny on top of the rock behind it; a big wave crashes against the rock as the water rises.
+Sound: a massive emotional roar echoing, booming thunder, rushing floodwater rumble, waves crashing, choir rising.
+
+Clip 4 (0:37–0:48)
+
+High drone shot circling: the T-REX stands alone on top of a small rock pillar in the middle of an endless grey sea, waves hitting the rock, it roars at the sky. Close-up of the ARK wall: the small wooden window shutter opens and NOAH looks out with sad eyes. His view through the dark window frame: far away on the grey sea, a white splash rises where the rock and the dinosaur go under, then the sea goes calm. Final extreme close-up: NOAH's wet face, beard dripping, blue eyes full of tears, mouth slightly open in grief.
+Sound: wind and waves, a last fading roar, window latch creak, a distant splash, silence with soft rain, a single cello note and deep low swell ending the film.
 ```
 
 </details>
@@ -3885,6 +4196,53 @@ End with survivors huddled together beneath flashing red emergency lights, prote
 
 </details>
 
+<a id="seedance-snow-village-sled-race-hud"></a>
+### 雪村雪橇竞速，画面叠加游戏HUD界面
+
+<a href="https://x.com/Just_sharon7/status/2099820658880548879"><img src="../../previews/seedance-snow-village-sled-race-hud.jpg" width="360"></a>
+
+用颜色和服装逐一锁定三个孩子的造型，让角色在镜头中保持一致。HUD、日文任务文字和时间被写成固定叠加层，加上跟随式背后镜头与24fps的运动节奏，带出雪橇竞速的游戏感。
+
+Seedance 2.5 · 文生视频 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2099820658880548879) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`game-trailer`](tags.md#tag-game-trailer) [`winter`](tags.md#tag-winter) [`children`](tags.md#tag-children)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A 30-second cinematic third-person open-world game trailer in a photorealistic Japanese animated-film aesthetic, blending hand-painted winter fantasy, luminous skies, and modern AAA game presentation.
+
+A snowbound mountain village in late January. Three elementary-school children: a boy in a red knit cap, cream winter jacket, navy snow pants, and blue backpack as the player character; a boy in a green puffer vest and wool scarf; and a girl with a ponytail, lavender coat, pink backpack, and knitted mittens.
+
+Soft blue winter light, sparkling snow crystals, visible breath, drifting powder, warm window glow, distant mountain peaks, frozen streams, and quiet snowfall. Always keep a GTA-style HUD: top-left snowflake icon + green/blue stamina and warmth bars, top-center objective banner in Japanese, top-right date/time (1月27日), bottom-left circular mini-map with player arrow, bottom-right context button prompts (走る / 調べる / のぼる / ライト). Smooth tracking camera behind the player, slight handheld game-feel, 24fps cinematic motion, high-fidelity skin, wool, snow, ice, wood, and foliage.
+
+Sequence:
+
+0–4s: Snow-covered mountain village street between wooden houses, glowing paper windows, stacked firewood, snow-covered roofs, and tall cedar trees. The player boy races downhill on a wooden sled while another child speeds ahead, kicking up powder. The girl waves from the roadside. They pass a small shrine gate half-buried in snow as the camera sweeps toward a vast frozen valley. Objective: 「雪山のてっぺんまで競争！」 Time 10:24.
+
+5–8s: Cut to a frozen waterfall deep in a cedar forest. Massive blue ice columns hang over a crystal-clear pool, with tiny trapped bubbles beneath the surface. The player stands on slippery rocks, peering into the ice. A strange warm glow moves behind the frozen waterfall, and a question-mark prompt appears. Objective: 「凍った滝の秘密を探せ」 Time 14:10. Camera glides close to the ice, briefly dipping beneath the translucent frozen pool as a mysterious shadow passes below.
+
+9–12s: Secret treehouse base built inside an enormous snow-covered cedar overlooking the village and mountain slopes. Inside, a glowing kotatsu, steaming mugs of cocoa, folded blankets, paper snow maps, and small lanterns create a cozy refuge. The player climbs a wooden ladder while the two friends sit around a hand-drawn map. A glowing red “?” marks an impossible railway line leading to a station that does not appear on any village map. Objective: 「秘密基地をあたためよう」 Time 16:32.
+
+13–17s: Blue-hour winter festival in the village square. Snow lanterns line the paths, children carry warm taiyaki, a small yakiimo stall sends smoke into the cold air, and distant taiko drums echo between the mountains. The three children race through the falling snow, then stop at an old wooden sign reading 「この先、存在しない駅」 pointing toward a closed mountain trail. Far above, a faint train whistle sounds through the clouds. Objective: 「存在しない駅への道を探そう」 Time 19:15.
+
+18–23s: Night. Abandoned railway platform hidden in a narrow mountain pass. Rusted rails disappear beneath snowdrifts, a broken sign reads 「立入禁止」, and the moon shines over silent pine trees. The three children approach cautiously. The player switches on a flashlight; its beam cuts through falling snow and mist. At the end of the tracks, a warm amber platform light flickers where no station should be. A distant train bell rings once. Objective: 「夜の線路を追え」 Time 20:08. Quiet, mysterious, and slightly eerie, but wholesome and magical rather than frightening.
+
+24–27s: Dawn at a high mountain overlook. The children stand beside a snow-covered signal tower as golden sunlight breaks across the peaks. The snow suddenly shifts, revealing the roof of an entire buried railway station beneath the mountain. An old station clock begins ticking. A notification appears: 「雪の下の駅を発見！」 Time 05:12. Location: 雪見ヶ峰.
+
+28–30s: Title card over the same sunrise mountain valley, with the newly revealed station glowing beneath the snow:
+
+ぼくらの冬休み
+
+— 雪の下の駅 —
+
+小さな字幕: 冬休みは、まだ終わらない。
+
+Mood: nostalgic Japanese childhood winter, friendship, warmth, discovery, and an impossible railway mystery that never becomes horror. Audio: excited Japanese children’s chatter, sled runners scraping over snow, wind through cedar trees, distant taiko drums, soft train bells, crackling firewood, gentle piano and strings swelling during the buried-station reveal. No violence, no adult characters in focus.
+```
+
+</details>
+
 <a id="seedance-snowy-upper-west-side-couple-walk"></a>
 ### 情侣在雪夜的上西区街头漫步
 
@@ -4335,6 +4693,37 @@ Important Requirements: Maintain the same toddler's face, hairstyle, clothing, p
 
 </details>
 
+<a id="seedance-toddler-peeks-behind-curtain"></a>
+### 小女孩躲在窗帘后探头，父亲把她抱起
+
+<a href="https://x.com/Zarnab_with_Ai/status/2104541346711343205"><img src="../../previews/seedance-toddler-peeks-behind-curtain.jpg" width="360"></a>
+
+单独的 Camera 段按顺序列出每次切镜（推近、跟拍、特写、手持推进、远景收尾），给模型明确的剪辑方案。角色外观在每段重复描述，结尾的无文字、无多余手指等约束保持人物在切镜间一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2104541346711343205) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`family`](tags.md#tag-family) [`golden-hour`](tags.md#tag-golden-hour) [`pixar-style`](tags.md#tag-pixar-style)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a heartwarming cinematic 3D animated scene in a warm, cozy family living room during golden hour. A cute toddler girl with curly light-brown hair, wearing a simple white sleeveless dress and white socks, stands shyly behind a sheer white curtain near a large sunlit window. She looks playful and curious, gently peeking through the curtain.
+
+Cut to her young father, a handsome brown-haired man wearing a light beige button-up shirt with rolled sleeves and blue jeans, sitting in the living room. He suddenly notices his little daughter and looks surprised and concerned. He quickly gets up from the sofa, moves around it, and searches for her with expressive facial reactions.
+
+The father walks toward the bright window and suddenly spots the little girl. His expression changes from worry to pure happiness. He smiles warmly, reaches toward her, gently picks her up in his arms, and lifts her slightly into the air.
+
+The little girl laughs joyfully with her eyes closed while her father looks at her lovingly. He hugs her close and spins gently in place. End with a beautiful wide shot of the father holding his laughing daughter in front of the glowing window, warm sunlight streaming through the curtains, soft lens flare, peaceful family atmosphere.
+
+Style: high-quality cinematic 3D animation, expressive Pixar-inspired character animation, adorable child expressions, realistic fabric and hair movement, detailed cozy living-room environment, warm golden-hour lighting, soft volumetric sunlight, shallow depth of field, smooth natural character motion, emotional storytelling, polished animated-film quality, cinematic composition, 4K detail.
+
+Camera: start with a close-up of the toddler behind the curtain, slowly push in, cut to a medium shot of the father noticing her, follow his movement with smooth tracking shots, use expressive close-ups for his facial reactions, then transition to a gentle handheld-style push-in as he picks her up, finishing with a wide cinematic shot.
+
+No text, no subtitles, no watermark, no distorted hands, no extra fingers, no duplicate characters, consistent character identity throughout.
+```
+
+</details>
+
 <a id="seedance-toddler-sister-crayon-brother-hug"></a>
 ### 姐姐用蜡笔画画，弟弟在旁边爬行
 
@@ -4726,182 +5115,4 @@ Editing should feel premium and fast-paced with cinematic hard cuts, dramatic pu
 
 </details>
 
-<a id="seedance-vintage-4x4-desert-sunset-music-video"></a>
-### 黄昏时分扬起沙尘的老式越野车
-
-<a href="https://x.com/ZaraIrahh/status/2095736444245479557"><img src="../../previews/seedance-vintage-4x4-desert-sunset-music-video.jpg" width="360"></a>
-
-提示词把视频拆分为带硬切的分镜，并将风格、音频与负面提示分别列出。开头一句将人物身份锁定到上传图片，使其在多次切镜中保持一致。
-
-Seedance 2.5 · 参考生视频 · 出处: [@ZaraIrahh on X](https://x.com/ZaraIrahh/status/2095736444245479557)
-
-[`desert`](tags.md#tag-desert) [`golden-hour`](tags.md#tag-golden-hour) [`music-video`](tags.md#tag-music-video) [`identity-lock`](tags.md#tag-identity-lock)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a photorealistic cinematic adventure music video following a young traveler on an unforgettable journey through the desert at night and sunrise. Use the uploaded image as the exact identity reference and maintain the same face, hair, skin tone and proportions throughout. Keep the character visually consistent in every shot.
-
-The video begins at golden hour with the traveler driving an old vintage 4x4 across a vast desert highway, wearing a black oversized jacket, white T-shirt and dark jeans. Show close-ups of hands on the steering wheel, sunlight passing across the windshield, dust rising behind the vehicle and wide cinematic shots of endless sand dunes.
-
-Hard cut to night. The traveler sets up a small campsite beneath a massive star-filled sky. Show a glowing campfire, boots walking across the sand, sparks floating upward and the traveler sitting beside the fire while looking toward the stars.
-
-Cut to a dramatic desert canyon at first light. The traveler hikes through towering red-rock formations, climbs over rocky terrain and pauses at a high viewpoint overlooking the landscape.
-
-Hard cut to a sand-dune sequence. The traveler runs down a steep dune, laughs naturally, spins in the wind and watches a distant 4x4 drive across the horizon. Capture realistic wind movement in the clothing and hair.
-
-Cut to a remote desert road during sunrise. The traveler stands beside the vehicle as the first sunlight illuminates the mountains. Include quick atmospheric shots of tire tracks, desert plants, dust particles, distant birds, rock formations and sunlight moving across the landscape.
-
-The final sequence shows the traveler driving toward the sunrise on an empty road. The camera slowly pulls back into an enormous aerial-style landscape shot as the vehicle becomes tiny against the desert.
-
-End with a bold cinematic white title reading “WANDER” over the final sunrise shot.
-
-Style: Premium cinematic adventure music video, photorealistic live-action, 35mm/50mm cinematic lens look, subtle film grain, natural skin texture, realistic hair and fabric movement, handheld camera mixed with smooth tracking shots, dramatic golden-hour lighting, deep blue night tones, realistic firelight, atmospheric dust, natural motion blur, realistic depth of field, 24fps, hard cuts only.
-
-Audio: Energetic cinematic electronic music with atmospheric percussion, deep bass and subtle acoustic textures. Mix naturally with engine sounds, desert wind, footsteps, fire crackling and environmental ambience. No dialogue.
-
-Negative: No CGI look, plastic skin, identity drift, face changes, distorted anatomy, extra limbs, warped vehicles, impossible landscapes, artificial-looking fire, random text, subtitles, logos or watermark.
-```
-
-</details>
-
-<a id="seedance-woman-night-passage-flight"></a>
-### 女子独自走过昏暗灯光的大厅
-
-<a href="https://x.com/Lianaalane/status/2100886741972640200"><img src="../../previews/seedance-woman-night-passage-flight.jpg" width="360"></a>
-
-将30秒片段拆分为多个镜头节拍，每个节拍写明镜头运动（远景建立、特写、背后跟拍、低机位），让模型按顺序执行。红色应急灯被写成逐渐出现的变化，使紧张感层层递进，而不是突然亮起。
-
-Seedance 2.5 · 文生视频 · 出处: [@Lianaalane on X](https://x.com/Lianaalane/status/2100886741972640200) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`thriller`](tags.md#tag-thriller) [`night`](tags.md#tag-night) [`tracking-shot`](tags.md#tag-tracking-shot) [`camera-moves`](tags.md#tag-camera-moves) [`lighting`](tags.md#tag-lighting)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Created a video, 30 seconds, in a dark cinematic thriller style, featuring a young woman walking alone toward a large modern building at night. She slowly looks around with a worried and alert expression as the camera moves from a wide establishing shot into a close-up angle of her face. Suddenly, she turns and starts running toward a narrow underground concrete passage, carrying a shoulder bag while her footsteps echo through the empty corridor. Use smooth tracking shots, handheld movement, realistic body motion, overhead industrial lights, deep shadows, and subtle blue-green cinematic tones. As she runs deeper inside, red emergency lighting gradually appears and creates a tense atmosphere. The camera follows closely from behind and shifts between wide, side, and low-angle shots to increase suspense. Near the end, she reaches a heavy door, pushes it open, and rushes outside into the dark night. Keep the visuals photorealistic, cinematic, atmospheric, and emotionally intense, with natural lighting, realistic textures, smooth motion, and no on-screen text or watermark.
-```
-
-</details>
-
-<a id="seedance-young-woman-countryside-bike-ride-summer"></a>
-### 少女骑车穿过雏菊田野
-
-<a href="https://x.com/Zyrellix/status/2104061053898228130"><img src="../../previews/seedance-young-woman-countryside-bike-ride-summer.jpg" width="360"></a>
-
-开头固定人物、服装和场景，之后按镜头逐段描述各自的运镜与光线，使同一人物贯穿整段序列。结尾的情绪段统一了所有镜头的光线与调色。
-
-Seedance 2.5 · 文生视频 · 出处: [@Zyrellix on X](https://x.com/Zyrellix/status/2104061053898228130) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`multi-shot`](tags.md#tag-multi-shot) [`golden-hour`](tags.md#tag-golden-hour) [`slow-living`](tags.md#tag-slow-living) [`japanese-countryside`](tags.md#tag-japanese-countryside)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Cinematic 30-second video, photorealistic, 4K, shallow depth of field. A beautiful young East Asian woman with long flowing black hair, wearing a cream off-shoulder knitted sweater, denim shorts, and white sneakers. She rides a silver city bicycle with a wicker basket full of yellow, purple and white wildflowers along a dirt path through a vast field of white daisies and rolling green hills under a bright blue sky with fluffy clouds. Hair blowing in the wind, gentle smile.
-Cut to her lying on her back in the grass under a tree with dappled sunlight, holding an open book, peaceful expression, eyes half-closed.
-Then close-up of her hands gently dipping into a clear pebble-bottomed stream.
-She walks away from camera pushing the bicycle along the path beside the stream.
-Golden hour: she sits on the grass by the river with the bicycle parked behind her, looking toward the sunset reflecting on the water.
-Drone shot pulls back revealing her small figure sitting beside a winding river through lush green fields and rice paddies, village houses in the distance, warm sunset light.
-Final shot: silhouette of the woman sitting by a calm lake watching a vivid orange sunset, sky glowing with warm colors.
-Mood: peaceful, nostalgic, slow-living Japanese countryside summer, dreamy and serene. Soft natural lighting, gentle camera movements, filmic color grading.
-```
-
-</details>
-
-<a id="seedance-yukata-village-lantern-journey"></a>
-### 蓝色浴衣女子走过绣球花村街
-
-<a href="https://x.com/laviniavelle/status/2108047815578644501"><img src="../../previews/seedance-yukata-village-lantern-journey.jpg" width="360"></a>
-
-一段包含七个场景的分镜列表，在每个镜头中重复同一角色描述（黑色短发、浅蓝浴衣），使人物在整段视频中保持一致。结尾的风格句定下暖色柔光与浅景深，并用慢动作控制节奏。
-
-Seedance 2.5 · 文生视频 · 出处: [@laviniavelle on X](https://x.com/laviniavelle/status/2108047815578644501) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`yukata`](tags.md#tag-yukata) [`japan`](tags.md#tag-japan) [`hydrangea`](tags.md#tag-hydrangea) [`lantern`](tags.md#tag-lantern)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Cinematic 8k photorealistic video of a young East Asian woman with short black hair wearing a light blue traditional Japanese yukata. The video captures her walking along a wooden Japanese village street lined with blooming hydrangeas, sitting by an open wooden window holding a hand fan and drinking iced matcha tea with mountain views, strolling through a dense bamboo forest looking up at the canopy, passing through a red Torii gate at a Shinto shrine, hanging a glowing paper lantern outside traditional wooden houses at dusk, gently floating a paper lantern onto a calm river, and standing in a meadow filled with glowing fireflies overlooking an illuminated mountain village at night. Peaceful and nostalgic aesthetic with warm soft lighting, slow motion movements, and shallow depth of field.
-
-#FlovaAI #Flovacpp
-```
-
-</details>
-
-<a id="seedance-zombie-express-sleeper-train"></a>
-### 丧尸列车卧铺车厢感染扩散
-
-<a href="https://x.com/doctorwasif/status/2095373753983369666"><img src="../../previews/seedance-zombie-express-sleeper-train.jpg" width="360"></a>
-
-编号分镜并标注每个镜头的精确时间段，为 30 秒内容提供节拍表，每个镜头都写明景别和速度，如特写或慢动作。image_1 参考图锁定面部与服装，手持镜头与全景镜头把画面从一次咬伤扩展到整节车厢。
-
-Seedance 2.5 · 参考生视频 · 出处: [@doctorwasif on X](https://x.com/doctorwasif/status/2095373753983369666) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`horror`](tags.md#tag-horror) [`multi-shot`](tags.md#tag-multi-shot) [`handheld-camera`](tags.md#tag-handheld-camera) [`slow-motion`](tags.md#tag-slow-motion)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Shot 1 (0.0–1.2s): <<<image_1>>>, face and outfit matching reference, lying in upper bunk of a dim sleeper cabin, feverish and sweating, eyes fluttering open, curtain half-drawn.
-Shot 2 (1.2–2.2s): Close-up of her hand gripping the bunk edge, dark veins emerging beneath the skin, shallow breathing, blue nightlight.
-Shot 3 (2.2–3.3s): Her eyes cloud milky white as her head stiffly tilts toward the bunk edge, eerie stillness.
-Shot 4 (3.3–4.3s): Dark blood drips from her lips onto the curtain below, extreme close-up, slow motion.
-Shot 5 (4.3–5.3s): A sleeping passenger stirs as another blood drop lands on his forehead.
-Shot 6 (5.3–6.3s): Wide view of the stacked bunks, her silhouette slowly leaning over the edge above the sleeping passenger.
-Shot 7 (6.3–7.5s): She drops silently onto the lower bunk, straddling him; curtain sways as her feral bloodshot eyes fill the frame.
-Shot 8 (7.5–8.7s): She bites deeply into his neck; his eyes snap open in shock and pain, slow-motion impact.
-Shot 9 (8.7–9.8s): Close-up of the wound as dark veins rapidly branch across his skin.
-Shot 10 (9.8–10.8s): His body convulses violently, curtain thrashing as the cabin light flickers.
-Shot 11 (10.8–11.8s): His eyes turn milky white, jaw twitching as dark veins spread across his face.
-Shot 12 (11.8–12.8s): He throws his head back with an inhuman scream, ripping the curtain open.
-Shot 13 (12.8–13.8s): A nearby passenger wakes and cautiously peers from his bunk into the corridor.
-Shot 14 (13.8–14.8s): The infected passenger suddenly lunges into the corridor and attacks him.
-Shot 15 (14.8–15.8s): Chaos erupts; curtains rip open as passengers wake to screams, handheld frantic camera.
-Shot 16 (15.8–16.8s): A newly bitten passenger convulses against the wall as dark veins spread, others retreat in panic.
-Shot 17 (16.8–17.8s): The infected turns and lunges at nearby passengers, spreading chaos through the narrow corridor.
-Shot 18 (17.8–18.8s): Passengers scramble over each other to escape, luggage and curtains tumbling around them.
-Shot 19 (18.8–19.8s): A conductor grabs a fire extinguisher, bracing himself as infected rush toward him.
-Shot 20 (19.8–21.0s): He blasts an infected passenger with white extinguisher foam, filling the corridor as it recoils.
-Shot 21 (21.0–22.5s): Survivors rush to the connecting door and slam it shut as infected hands claw through.
-Shot 22 (22.5–24.0s): They wedge luggage and a fold-down seat against the door, breathing hard as pounding continues.
-Shot 23 (24.0–25.5s): Close-up of infected faces pressing against the door window, cracks spreading across the glass.
-Shot 24 (25.5–27.0s): A survivor pulls two children close, shielding them as the pounding grows louder.
-Shot 25 (27.0–28.5s): Wide shot of survivors huddled in the next car, sealed door shuddering behind them under red emergency lights.
-Shot 26 (28.5–30.0s): Exterior wide shot of the train speeding through the night, sleeper windows flickering with chaos inside, ominous ending.
-```
-
-</details>
-
-<a id="seedance-zombie-train-pomeranian-window"></a>
-### 女子抱着博美犬坐在列车上，窗外丧尸混乱
-
-<a href="https://x.com/john_my07/status/2110365712560902198"><img src="../../previews/seedance-zombie-train-pomeranian-window.jpg" width="360"></a>
-
-固定一个侧面取景和连续的列车视角，人物与小狗的位置不变，再用按时间排列的情绪节拍逐步推进危险，让恐惧来自表演而不是镜头切换。明确手持晃动、阴天日光和真人电影调色，画面更接近实拍，而不是光滑的 CGI。
-
-Seedance 2.5 · 文生视频 · 出处: [@john_my07 on X](https://x.com/john_my07/status/2110365712560902198) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`zombie`](tags.md#tag-zombie) [`horror`](tags.md#tag-horror) [`train`](tags.md#tag-train) [`pet-dog`](tags.md#tag-pet-dog)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 30-second, 1080p ultra-realistic live-action zombie apocalypse video, filmed like a scene from a real horror movie.
-
-Camera and composition: Use the same side-angle framing throughout: a wide panoramic train window fills the left two-thirds of the frame, while a young adult East Asian woman sits on a luxurious cream-colored bed on the right, holding a tiny, fluffy cream-colored Pomeranian puppy. Her face must remain clearly visible in a natural three-quarter profile. Warm cabin lights contrast with the cold, grey city outside.
-
-Action: The train moves through a city descending into zombie chaos. The girl initially relaxes with her puppy, then notices terrified crowds running outside. She gradually sits up, turns toward the window, widens her eyes in genuine fear, and instinctively hugs her puppy closer. Her expression and posture change naturally as the danger approaches. The puppy moves naturally in her arms, looks toward the window, shifts its paws, turns its head, and briefly nestles against her.
-
-Outside, show realistic infected people chasing commuters through a railway station, crowds fleeing between cars, a bloodied zombie stumbling past the window, and an infected person briefly running alongside the moving train. In the final moments, the train crosses an urban bridge as a huge crowd of zombies floods the streets below. The girl watches in alarm while protecting her puppy.
-
-Realism: Photorealistic human skin, natural facial expressions, believable dog anatomy and behavior, realistic zombie makeup, authentic city details, accurate window reflections, natural train movement, overcast daylight, subtle handheld camera motion, and cinematic live-action color grading.
-
-Keep both the girl and puppy visible while giving the outside chaos equal visual importance. One continuous moving-train perspective, with no random camera changes. No static posing, frozen expressions, cartoonish zombies, glossy CGI, exaggerated acting, or artificial-looking AI visuals.
-```
-
-</details>
-
-[1](video-cinematic.md) · **2**
+[1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)

@@ -1,6 +1,6 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 188 entries · **1** · [2](video-cinematic-2.md)
+[Back to the list](../../README.md) · All 196 entries · **1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)
 
 <a id="h3-character-detail-montage"></a>
 ### Twenty shot character detail montage, face revealed last
@@ -4243,4 +4243,4 @@ Negative prompt: no subtitles, no text, no logos, no watermark, no distorted fac
 
 </details>
 
-**1** · [2](video-cinematic-2.md)
+**1** · [2](video-cinematic-2.md) · [3](video-cinematic-3.md)

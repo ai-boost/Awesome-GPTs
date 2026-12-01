@@ -1,6 +1,6 @@
 # Ads and product videos
 
-[Back to the list](../../README.md) · All 141 entries · [1](video-commercial.md) · **2**
+[Back to the list](../../README.md) · All 142 entries · [1](video-commercial.md) · **2**
 
 <a id="seedance-aqua-lagoon-daydream-lift"></a>
 ### Woman opens Aqua Lagoon can in sunlit kitchen
@@ -2565,6 +2565,39 @@ She gently adjusts her stylish sunglasses while looking toward the horizon, crea
 Use smooth cinematic camera movements, shallow depth of field, realistic fabric and leather textures, natural skin tones, and soft golden-hour lighting.
 End with a wider silhouette shot of the woman walking along the waterfront as the sunlight fades into a warm evening atmosphere.
 Photorealistic luxury fashion commercial, cinematic composition, premium visual quality, realistic lighting, subtle film grain, and elegant storytelling.
+```
+
+</details>
+
+<a id="seedance-winter-jacket-cabin-porch-commercial"></a>
+### Winter jacket commercial on a snowy cabin porch
+
+<a href="https://x.com/ClaraOnAI/status/2125225700336517601"><img src="../../previews/seedance-winter-jacket-cabin-porch-commercial.jpg" width="360"></a>
+
+It keeps the source video's shot list and camera moves while swapping the woman, so the timestamped scene plan sets the pacing. The closing consistency line for character and outfit keeps the jacket identical across every cut.
+
+Seedance 2.5 · Video edit · Source: [@ClaraOnAI on X](https://x.com/ClaraOnAI/status/2125225700336517601) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`winter`](tags.md#tag-winter) [`fashion`](tags.md#tag-fashion) [`cabin`](tags.md#tag-cabin) [`character-replacement`](tags.md#tag-character-replacement)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 30-second cinematic winter jacket commercial, closely following the original video's scene composition, pacing, camera movements, and shot sequence. Replace the original woman with a different young adult woman, around 24 years old, with long dark brown hair and a natural appearance.
+
+Scene 1 (0–5 seconds): Establish the exact cozy rustic wooden cabin porch, wooden walls, red cabin door, outdoor chair, small table, lantern, and snow-covered pine forest. Cinematic slow camera movement.
+
+Scene 2 (5–10 seconds): The young woman wearing a premium cream-white padded winter jacket, brown knit sweater, black winter pants, and black boots slowly steps out through the cabin door onto the snowy porch. Keep the framing and movement similar to the original.
+
+Scene 3 (10–15 seconds): A medium cinematic shot as she walks naturally along the wooden porch, with the snowy pine trees in the background. The camera gently tracks her movement.
+
+Scene 4 (15–20 seconds): She pauses near the porch railing, gently adjusts the collar of her cream-white jacket, and looks toward the snowy forest. Soft natural expressions and realistic movement.
+
+Scene 5 (20–25 seconds): Cinematic close-up of the jacket, showing its padded texture, stitching, zipper, collar, and premium fabric details. Her hand gently touches and adjusts the collar.
+
+Scene 6 (25–30 seconds): A beautiful final cinematic shot of the woman standing on the snowy cabin porch, with snow-covered trees behind her. Slow camera push-in, soft winter lighting, premium fashion advertisement look.
+
+Photorealistic cinematic commercial, consistent character and outfit in every shot, realistic body movement, natural lighting, high-end winter fashion advertising, smooth transitions, 4K visual quality. Preserve the original video's overall atmosphere and shot style.
 ```
 
 </details>

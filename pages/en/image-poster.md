@@ -1,6 +1,6 @@
 # Posters and editorial layouts
 
-[Back to the list](../../README.md) · All 222 entries · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
+[Back to the list](../../README.md) · All 225 entries · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
 
 <a id="gpt-image-flat-vector-city-travel-poster-template"></a>
 ### Flat vector travel poster template for any city
@@ -3254,6 +3254,62 @@ Mood:
 fresh, minimal, elegant, calm, refined, high-end travel postcard and lifestyle branding.
 
 No realism, no watercolor, no painterly effects, no photorealism, no shading, no gradients, no texture, no dense background.
+```
+
+</details>
+
+<a id="gpt-image-2-6-rome-colosseum-nested-arches"></a>
+### Colosseum framed by nested terracotta arches
+
+<a href="https://x.com/Naiknelofar788/status/2122546769049624715"><img src="../../previews/gpt-image-2-6-rome-colosseum-nested-arches.jpg" width="360"></a>
+
+A fixed template sets the nested-arch frame, lone traveller, crescent moon and tagline, while the destination slot supplies the landmark and palette. The warm terracotta foreground against the blue dusk sky makes the inner view stand out.
+
+GPT Image 2.6 · Text-to-image · Source: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2122546769049624715) · 233 likes on 2026-12-01
+
+[`travel-poster`](tags.md#tag-travel-poster) [`architecture`](tags.md#tag-architecture) [`italy`](tags.md#tag-italy) [`surrealist`](tags.md#tag-surrealist)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create an exceptionally beautiful surrealist architectural travel artwork featuring LANDMARK NAME, CITY, COUNTRY.
+
+1. THE SIGNATURE COMPOSITION
+
+Create a monumental architectural arch or doorway as the dominant foreground frame.
+Inside the arch, reveal a breathtaking surreal landscape featuring the iconic landmark.
+Add a second, smaller nested arch in the centre, creating an illusion of infinite depth.
+Position the landmark naturally within this inner portal, preserving its recognisable architectural details.
+
+2. DREAMLIKE LANDSCAPE
+
+Surround the landmark with abstract rolling landscapes inspired by the destination.
+Add a tiny solitary traveller walking towards the inner arch.
+Create a delicate trail of footprints leading towards the landmark.
+Introduce a crescent moon or oversized sun in the distant sky.
+Use beautiful gradients, dramatic shadows and atmospheric lighting.
+
+3. COLOUR IDENTITY
+
+Every destination must have its own distinctive palette. Never repeat colours.
+
+4. ART DIRECTION
+
+Surrealist architectural photography.
+Minimalist geometric composition.
+Cinematic colour grading.
+Monumental arches and nested frames.
+Dreamlike scale and perspective.
+Rich textures and soft atmospheric gradients.
+Deep, sophisticated shadows.
+
+5. TYPOGRAPHY
+
+Add the country and landmark name in elegant minimal typography, with a tiny poetic tagline.
+
+No clutter, no unnecessary decorations, no random buildings. Premium collectible travel-art aesthetic. Vertical 4:5
+
+Keep the nested arches as the signature element in every poster, but change the landscape, lighting, colour palette and architectural details for every destination. That will make the collection instantly recognisable while keeping every artwork unique.
 ```
 
 </details>
@@ -6586,30 +6642,6 @@ Keep this illustrated element intentionally tiny—approximately 10–20% of the
 The finished piece should resemble a quiet independent art-book cover or gallery print: poetic, restrained, tactile, elegant, and premium. Favor simplicity, subtle imperfections, and visual breathing room over decoration.
 
 Avoid: cartoon aesthetics, watercolor effects, colored-pencil rendering, 3D elements, glossy finishes, excessive detail, busy compositions, commercial advertising aesthetics, or overly polished digital illustration.
-```
-
-</details>
-
-<a id="nano-banana-messi-argentina-double-exposure-poster"></a>
-### Messi double exposure over Argentina skyline poster
-
-<a href="https://x.com/sipteaandcoffee/status/2063691460529258660"><img src="../../previews/nano-banana-messi-argentina-double-exposure-poster.jpg" width="360"></a>
-
-Structured fields name the subject and ratio, then the body places the city inside the portrait silhouette as a double exposure. Dawn light, haze and volumetric beams keep the blend cinematic instead of collage-like.
-
-Nano Banana 2 · Text-to-image · Source: [@sipteaandcoffee on X](https://x.com/sipteaandcoffee/status/2063691460529258660) · 107 likes on 2026-10-29
-
-[`double-exposure`](tags.md#tag-double-exposure) [`portrait`](tags.md#tag-portrait) [`sports`](tags.md#tag-sports) [`travel`](tags.md#tag-travel) [`poster`](tags.md#tag-poster)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-{
-"PLAYER": "Lionel Messi",
-"COUNTRY": "Argentina",
-"aspect_ratio": "4:5",
-"prompt": "Ultra-premium cinematic double-exposure poster featuring an elite football icon Lionel Messi, captured in a powerful three-quarter pose with a calm yet determined gaze. The portrait dominates the composition, showcasing striking facial features, expressive eyes, and ultra-realistic skin detail. Inside his silhouette unfolds an immersive world of travel, culture, and football excellence. Seamlessly integrate a breathtaking Argentina panorama within the portrait, featuring elegant boulevards, illuminated bridges, modern architectural masterpieces, historic districts, vibrant waterfronts, cultural landmarks, and a world-class football arena. The cityscape should feel organically woven into the athlete's identity, symbolizing ambition, movement, and global influence. Atmospheric dawn lighting with warm amber sunlight breaking through soft clouds, cinematic haze, volumetric beams, subtle lens reflections, and realistic environmental depth. Dynamic layers of architecture, urban textures, and distant skylines create a sense of scale and discovery. Flowing motion elements, wind-swept hair, and subtle energy trails add elegance and momentum. Luxury fashion campaign aesthetic combined with elite sports storytelling, premium tourism advertisement quality, sophisticated editorial art direction, minimal high-fashion typography placement, refined composition, rich contrast, cinematic color grading, photorealistic rendering, hyper-detailed textures, realistic reflections, magazine-cover sophistication, global superstar energy, inspiring travel narrative, contemporary luxury branding, blockbuster promotional artwork, award-winning visual design, masterpiece quality, ultra-high resolution, 8K."
-}
 ```
 
 </details>

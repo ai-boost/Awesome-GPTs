@@ -1,0 +1,61 @@
+id: gpt-image-2-6-rome-colosseum-nested-arches
+title:
+  en: Colosseum framed by nested terracotta arches
+  zh: 透过双层拱门看罗马斗兽场
+model: GPT Image 2.6
+mode: text-to-image
+category: poster
+tags:
+- travel-poster
+- architecture
+- italy
+- surrealist
+source:
+  name: '@Naiknelofar788 on X'
+  url: https://x.com/Naiknelofar788/status/2122546769049624715
+  credit: simeon-sanai
+  likes: 233
+  captured: '2026-12-01'
+  posted: '2026-11-17'
+notes:
+  en: A fixed template sets the nested-arch frame, lone traveller, crescent moon and tagline, while the destination slot supplies the landmark and palette. The warm terracotta foreground against the blue dusk sky makes the inner view stand out.
+  zh: 固定模板规定了双层拱门框架、独行旅人、月牙和标语，只替换地标与配色。暖色陶土前景与蓝色黄昏天空形成对比，让内层的斗兽场更突出。
+prompt: |
+  Create an exceptionally beautiful surrealist architectural travel artwork featuring LANDMARK NAME, CITY, COUNTRY.
+
+  1. THE SIGNATURE COMPOSITION
+
+  Create a monumental architectural arch or doorway as the dominant foreground frame.
+  Inside the arch, reveal a breathtaking surreal landscape featuring the iconic landmark.
+  Add a second, smaller nested arch in the centre, creating an illusion of infinite depth.
+  Position the landmark naturally within this inner portal, preserving its recognisable architectural details.
+
+  2. DREAMLIKE LANDSCAPE
+
+  Surround the landmark with abstract rolling landscapes inspired by the destination.
+  Add a tiny solitary traveller walking towards the inner arch.
+  Create a delicate trail of footprints leading towards the landmark.
+  Introduce a crescent moon or oversized sun in the distant sky.
+  Use beautiful gradients, dramatic shadows and atmospheric lighting.
+
+  3. COLOUR IDENTITY
+
+  Every destination must have its own distinctive palette. Never repeat colours.
+
+  4. ART DIRECTION
+
+  Surrealist architectural photography.
+  Minimalist geometric composition.
+  Cinematic colour grading.
+  Monumental arches and nested frames.
+  Dreamlike scale and perspective.
+  Rich textures and soft atmospheric gradients.
+  Deep, sophisticated shadows.
+
+  5. TYPOGRAPHY
+
+  Add the country and landmark name in elegant minimal typography, with a tiny poetic tagline.
+
+  No clutter, no unnecessary decorations, no random buildings. Premium collectible travel-art aesthetic. Vertical 4:5
+
+  Keep the nested arches as the signature element in every poster, but change the landscape, lighting, colour palette and architectural details for every destination. That will make the collection instantly recognisable while keeping every artwork unique.

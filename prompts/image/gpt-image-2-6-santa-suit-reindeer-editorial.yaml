@@ -1,0 +1,55 @@
+id: gpt-image-2-6-santa-suit-reindeer-editorial
+title:
+  en: Woman in velvet Santa suit beside reindeer
+  zh: 身穿天鹅绒圣诞装的女子与驯鹿
+model: GPT Image 2.6
+mode: image-edit
+category: portrait
+tags:
+- christmas
+- fashion-editorial
+- reindeer
+source:
+  name: '@Goodmanprotocol on X'
+  url: https://x.com/Goodmanprotocol/status/2127658354726346846
+  credit: Saul Goodman
+  likes: 23
+  captured: '2026-12-01'
+  posted: '2026-12-01'
+notes:
+  en: A reference photo locks the person's identity, then the prompt fixes outfit, pose, props and studio in numbered sections so the same face can be placed in any holiday look. A low camera angle, full body framing and a red seamless backdrop with silver confetti keep the palette to one colour family.
+  zh: 先用参考照锁定人物身份，再分条指定服装、姿势、道具和棚拍环境，同一张脸可以套用到任何节日造型。仰拍全身构图配红色无缝背景和银色纸屑，让整体色调保持统一。
+prompt: |
+  CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION
+
+  Create an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person.
+
+  1. SUBJECT & IDENTITY PRESERVATION
+
+  Use the uploaded photograph as the exact identity reference for the main subject. Preserve their original facial features, face shape, skin tone, hairstyle, facial hair (if present), and natural proportions. Maintain strong facial resemblance and identity consistency. Do not redesign or replace the person's appearance.
+
+  2. CHRISTMAS OUTFIT & STYLING
+
+  Dress the subject in a luxurious deep-red velvet Santa Claus outfit featuring thick white faux-fur trimming, a matching Santa hat, a stylish black leather belt, and clean white sneakers. Add sleek black rectangular sunglasses for a cool, contemporary streetwear aesthetic.
+
+  3. POSE & EXPRESSION
+
+  Position the subject standing confidently with arms crossed, chin slightly raised, and a relaxed, charismatic expression. Create a powerful fashion-editorial attitude with natural body language.
+
+  4. REINDEER COMPANION
+
+  Place a majestic, photorealistic brown reindeer beside the subject, featuring detailed natural fur, impressive antlers, and a festive knitted scarf with traditional red, green, and white Christmas patterns.
+
+  5. ENVIRONMENT & COMPOSITION
+
+  Create a seamless crimson-red photography studio with a matching red floor and background. Add floating metallic silver confetti throughout the scene for a festive atmosphere. Use dramatic low-angle photography, full-body framing, and a slightly exaggerated foreground perspective.
+
+  6. LIGHTING & PHOTOGRAPHY
+
+  Professional cinematic studio lighting, soft frontal illumination, subtle rim lighting, realistic shadows, rich velvet textures, detailed fabric rendering, and natural skin tones. Capture the scene like a luxury international Christmas advertising campaign.
+
+  7. FINAL VISUAL STYLE
+
+  Ultra-photorealistic luxury fashion photography, modern Christmas streetwear editorial, bold cinematic composition, premium commercial photography, realistic anatomy, exceptional detail, sharp focus, and sophisticated festive styling.
+
+  IMPORTANT: Use the uploaded photograph strictly as the identity reference. Preserve the person's recognizable appearance while recreating the entire outfit, pose, environment, and Christmas concept. No text, no logos, no watermark, no cartoon effects, or artificial CGI appearance.

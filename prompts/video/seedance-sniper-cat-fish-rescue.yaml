@@ -1,0 +1,135 @@
+id: seedance-sniper-cat-fish-rescue
+title:
+  en: Sniper cat fires a fish to feed a stray
+  zh: 狙击猫用鱼投喂流浪猫
+model: Seedance 2.5
+mode: text-to-video
+category: animal
+tags:
+- comedy
+- cat
+- slow-motion
+- sound-design
+source:
+  name: '@ElsaSofia__AI on X'
+  url: https://x.com/ElsaSofia__AI/status/2111775808784400852
+  credit: Elsa Ai
+  likes: 2336
+  captured: '2026-12-01'
+  posted: '2026-10-18'
+video: https://x.com/ElsaSofia__AI/status/2111775808784400852
+notes:
+  en: Repeating the full character and location sheet in each of three parts keeps the cat, the woman and the alley identical across cuts. Timed shots with their own SOUND line, plus explicit slow motion speeds for the fish glide and the blast, make the comedy beats land.
+  zh: 每个分段都重复完整的角色与场景设定，让猫、人物和小巷在各镜头间保持一致。按时间码分镜并为每镜写明音效，再为鱼的滑行和爆击指定慢动作速度，喜剧节拍更清楚。
+prompt: |
+  VIDEO PROMPT — 30 seconds, 16:9, live-action cinematic realism, soft overcast daylight, shallow depth of field, gentle desaturated tones. Whimsical, heartwarming comedy played completely straight. Keep the characters and locations identical in every shot.
+
+  CHARACTERS (repeat in every part)
+  NANA: young woman with a short black bob and a warm, easy smile, wearing a strapless black-and-grey patterned top and black-and-white beaded bracelets on her wrist.
+  SHU: a large, fluffy cream-colored long-haired cat with a flat grumpy face and blue-grey eyes, lying like a sniper behind a black tripod-mounted sniper rifle with a scope. The scope's front lens has a glowing ring that is dark, then orange, then blue.
+  STRAY CAT: a small orange-and-white tabby cat living in a concrete wall opening in an alley.
+  DOG: a lean grey short-haired dog that appears from a dark doorway in the alley.
+  LOCATION 1: a city rooftop with a ribbed grey mat on a low ledge, a small burlap pouch, an overcast sky and brick buildings far behind.
+  LOCATION 2: a grimy back alley with a grey concrete wall with a square opening, a blue ceramic bowl on the ground, a tall grey metal trash can, black trash bags, a brick wall and a dark doorway at the far end.
+
+  ===== PART 1 (00:00-00:09.6) =====
+
+  SHOT 1 (00:00-00:02.5) — Distraction
+  Medium shot on the rooftop. Nana leans over the ledge beside Shu and playfully pushes her face toward his. Shu swats her face away with a front paw and returns his eye to the scope; she grins and keeps teasing him. Camera static.
+  SOUND: soft wind, distant city hum, her light giggles and a soft paw tap.
+
+  SHOT 2 (00:02.5-00:03.9) — Scope View
+  Black circular scope vignette with crosshair. Down in the alley, the stray cat eats from the blue bowl next to the wall opening, then looks up.
+  SOUND: the wind drops away, a muffled low hush, faint crunching from the bowl.
+
+  SHOT 3 (00:03.9-00:04.8) — The Charge
+  Front close-up on the rooftop. Nana, blurred, gasps with her mouth open and a surprised "oh". Shu stares through the scope with one eye closed, grumpy. The ring on the scope's front lens begins to glow orange.
+  SOUND: a loud sharp gasp from Nana, a rising electronic charge hum.
+
+  SHOT 4 (00:04.8-00:05.1) — Fire
+  A bright orange muzzle flash from the rifle.
+  SOUND: a crisp flash-whoosh pop.
+
+  SHOT 5 (00:05.1-00:07.0) — The Fish
+  Alley view. A grilled fish-shaped projectile with a bright orange flame trail streaks toward the stray cat's bowl, then glides in slow motion with the trail fading. Speed: fast at first, then SLOW MOTION (about 30-40% speed) for the glide.
+  SOUND: a rushing whoosh with a fiery crackle, then stretched and softened as it slows.
+
+  SHOT 6 (00:07.0-00:09.6) — Dinner
+  The fish drops gently into the blue bowl. The stray cat creeps out of the wall opening, sniffs it, and starts to eat. Close-up, then medium close-up.
+  SOUND: a soft plop in the bowl, quiet cat steps, soft eating sounds.
+
+  ===== PART 2 (00:09.6-00:20.0) =====
+
+  SHOT 7 (00:09.6-00:11.5) — The Intruder
+  Wide alley shot. The stray cat eats at the right beside its wall opening. At the far end a grey dog appears from the dark doorway and starts walking toward it. The stray cat looks up warily.
+  SOUND: a low tense hum builds, a dog's low growl, light claw clicks on concrete.
+
+  SHOT 8 (00:11.5-00:12.4) — Orange Glow
+  Rooftop. Nana smiles and strokes Shu's fluffy back, then notices something and her mouth opens. The rifle's barrel glows orange.
+  SOUND: a soft fur-stroke rustle, her quick inhale, a faint electric hum.
+
+  SHOT 9 (00:12.4-00:13.6) — Blue Mode
+  The rifle's glow changes from orange to blue. Nana looks tense with pursed lips, Shu stays calm.
+  SOUND: a short electronic mode-switch click, a rising cold hum.
+
+  SHOT 10 (00:13.6-00:14.6) — The Dog Runs
+  Scope view. The grey dog sprints down the alley toward the stray cat, who stays by the wall opening.
+  SOUND: fast paw patter on concrete, a low growl, a heartbeat-like pulse.
+
+  SHOT 11 (00:14.6-00:15.6) — Aim
+  Rooftop front close-up. Nana and Shu stare through the scope, the ring glowing blue. A small blue flash appears at the muzzle at about 00:15.0.
+  SOUND: tense silence, a held breath, then a quiet energy pop.
+
+  SHOT 12 (00:15.6-00:16.0) — The Blue Shot
+  Wide alley shot. The dog leaps toward the stray cat. A blue energy ball with a blue trail from the right hits the dog's chest in a bright blue flash.
+  SOUND: a sharp energy zap and a bright impact boom.
+
+  SHOT 13 (00:16.0-00:17.2) — Blasted
+  The dog is thrown upright onto its hind legs, spins in the air, and is flung backward into the trash can. Speed: SLOW MOTION (about 50% speed, estimate).
+  SOUND: stretched whoosh, a yelp, a clang as it hits the metal can.
+
+  SHOT 14 (00:17.2-00:17.9) — Topple
+  The trash can topples over the dog and rolls on the concrete.
+  SOUND: a loud metal crash, a long rolling rattle, then silence.
+
+  SHOT 15 (00:17.9-00:19.5) — Safe
+  The stray cat peeks out of its wall opening, then returns to eating the fish, while the trash can lies behind it and the dog lies under it.
+  SOUND: a soft meow, quiet eating, light alley ambience.
+
+  SHOT 16 (00:19.5-00:20.0) — Smug
+  Rooftop. Nana laughs happily beside Shu, who has half-closed eyes and a smug look.
+  SOUND: her bright laugh, wind.
+
+  ===== PART 3 (00:20.0-00:30.2) =====
+
+  SHOT 17 (00:20.0-00:22.9) — Victory Wave
+  Front shot. Nana laughs and raises her hand with the palm out toward Shu, who stares grumpily straight at the camera behind the rifle.
+  SOUND: her happy laugh and light clapping of hands in the breeze.
+
+  SHOT 18 (00:22.9-00:24.0) — The Pouch
+  Close side shot. Nana picks up the burlap pouch and opens it. A small metal bowl sits on the ledge.
+  SOUND: a paper rustle, a soft metal clink.
+
+  SHOT 19 (00:24.0-00:27.8) — Reward
+  Nana holds the pouch and talks to Shu, leaning over the ledge. Shu taps the metal bowl with a paw. She points a finger at him as if teaching him, then takes out a small tin can.
+  SOUND: her soft voice in a murmur (no clear words), a paw tap on the metal bowl.
+
+  SHOT 20 (00:27.8-00:30.2) — Dinner for Shu
+  She opens the tin and spoons its contents into the bowl with a small spoon, smiling, while Shu watches with a grumpy, unmoved face. Hold, then end.
+  SOUND: a tin pull-tab click, a spoon scrape and a soft plop.
+
+  MASTER EFFECTS INVENTORY
+  1. Round scope-view vignette with crosshair (Shots 2, 10).
+  2. Scope lens ring glowing orange then blue (Shots 3, 8, 9, 11).
+  3. Slow-motion fish glide with a flame trail (Shot 5).
+  4. Blue energy ball hit and slow-motion dog blast (Shots 12-13).
+  5. Trash can topple (Shot 14).
+
+  SPEED SUMMARY
+  Slow motion: Shot 5 (about 30-40%), Shot 13 (about 50%, estimate).
+  Everything else: real time.
+
+  ENERGY ARC
+  Part 1 (0-10s): playful teasing, then the fish shot feeds the stray cat.
+  Part 2 (10-20s): the dog appears, the blue shot saves the stray cat.
+  Part 3 (20-30s): the laughing reward for Shu.

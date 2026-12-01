@@ -1,0 +1,41 @@
+id: seedance-miniature-woman-laundry-room-chase
+title:
+  en: Miniature woman sprints and swings through a laundry room
+  zh: 微缩女子在洗衣房中奔跑、摆荡与跳跃
+model: Seedance 2.5
+mode: text-to-video
+category: action
+tags:
+- miniature
+- macro
+- live-action
+- stunt
+source:
+  name: '@AIwithkhan on X'
+  url: https://x.com/AIwithkhan/status/2108180243244818861
+  credit: AIwithkhan
+  captured: '2026-12-01'
+  posted: '2026-10-08'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/AIwithkhan/status/2108180243244818861
+notes:
+  en: A locked identity line and a scale ratio hold the character steady, while a sequence of timed beats keeps the stunts in order. Macro tracking, low angles and a final pull back to the window sell the size gap, and the SFX line adds the sound layer.
+  zh: 开头用固定的人物外观与 1:5 比例锁定主体，再按顺序列出每个动作节拍，让特技段落连贯。微距跟拍、低角度与结尾拉远到窗边，突出体型差距，音效行补足声音层次。
+prompt: |
+  STYLE: Photorealistic live-action miniature-person FX, cinematic macro photography, ultra-shallow depth of field, realistic household environment, dynamic handheld camera, dramatic practical lighting, realistic physics, highly detailed textures, premium viral commercial aesthetic, 4K.
+
+  Create a 30-second cinematic adventure featuring one athletic miniature woman at approximately 1 : 5 scale. Maintain her exact face, hairstyle, outfit, body proportions, shoes and scale consistently throughout.
+
+  She begins inside a massive laundry room surrounded by enormous household objects. She sprints across a giant washing machine, jumping over spinning buttons and detergent bottles. A huge laundry basket tips over, sending socks and clothes tumbling across the floor like an avalanche. She runs across the moving pile, using a hanging shirt as a rope to swing toward a massive ironing board.
+
+  She lands on the ironing board and races across its surface as a large iron slides toward her. She narrowly jumps over it and grabs a dangling power cord, swinging onto a towering detergent bottle. She climbs over the bottle cap and leaps onto a huge pile of folded towels.
+
+  Suddenly, a washing machine door opens and a powerful burst of warm air sends several lightweight clothes flying around her. She grabs a towel, uses it like a parachute for a short controlled glide, and lands on a giant laundry hamper.
+
+  She then rides a rolling laundry cart through the room, dodging falling clothes and spinning wheels before jumping onto a massive clothesline. She runs along the line toward a giant window and finally climbs onto the curtain rod, looking across the enormous laundry room as the camera pulls far backward to reveal just how tiny she really is.
+
+  Use dynamic macro tracking, dramatic low angles, smooth aerial-style movements, strong foreground parallax, realistic reflections, shadows, depth of field, fabric physics, believable human movement, detailed household textures, seamless transitions and cinematic practical lighting.
+
+  SFX: Footsteps, fabric movement, washing-machine hum, buttons clicking, detergent bottles rattling, clothes falling, metal impacts, cart wheels, air rushing, fabric flapping and cinematic impact sounds.
+
+  NEGATIVE: Cartoon, anime, toy-like appearance, animation, plastic-looking miniature, duplicated character, face changes, outfit changes, distorted anatomy, floating objects, impossible physics, inconsistent scale, scale changes, teleportation, excessive motion blur, narration, subtitles, watermark.

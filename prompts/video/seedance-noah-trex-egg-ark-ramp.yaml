@@ -1,0 +1,52 @@
+id: seedance-noah-trex-egg-ark-ramp
+title:
+  en: Tyrannosaurus carries egg toward ark as giraffes climb ramp
+  zh: 霸王龙衔蛋走向方舟，长颈鹿登上跳板
+model: Seedance 2.5
+mode: text-to-video
+category: cinematic
+tags:
+- biblical
+- dinosaur
+- multi-shot
+source:
+  name: '@Viniai_ on X'
+  url: https://x.com/Viniai_/status/2126281185588555807
+  credit: Viniai_
+  captured: '2026-12-01'
+  posted: '2026-11-27'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Viniai_/status/2126281185588555807
+notes:
+  en: A style block and character lock are repeated in every clip, so the Tyrannosaurus, Noah, egg and ark stay identical across shots. Timed clips with named camera setups (low wide, close up, high drone) and a per-clip sound cue list turn the prompt into a shot by shot script.
+  zh: 每段都重复同一段风格说明和角色锁定，让霸王龙、诺亚、蛋和方舟在所有镜头里保持一致。按时间划分的分段，配合明确的机位（低角度远景、特写、高空航拍）和每段的声音提示，相当于一份逐镜头的剧本。
+prompt: |
+  STYLE + CHARACTER LOCK
+
+  Style: photorealistic epic biblical film, dark moody overcast sky, muted desaturated grey-brown colour grade, soft diffused stormy light, light drizzle and mist, a flat muddy wet plain stretching to the horizon, anamorphic 35mm cinematic look, shallow depth of field, slow deliberate camera moves, 16:9, 24fps, no text, no subtitles.
+  Characters (keep identical in every shot):
+  NOAH – old man around 70, long wavy grey hair, long thick grey-white beard, weathered wrinkled face, pale blue eyes, rough beige-grey woven linen tunic, wooden walking staff.
+  T-REX – huge realistic Tyrannosaurus rex, dark grey-brown scaly skin with bumpy ridges over the eyes, glowing amber-orange eyes with slit pupils, rows of sharp teeth, gentle sad behaviour (not aggressive).
+  EGG – one big smooth cream-white dinosaur egg, about the size of a large beach ball.
+  ARK – enormous dark weathered wooden ark with iron-studded planks, a big wooden ramp to a doorway, a small square shuttered window, a warm lantern glow inside.
+  Sound (always): loud, crisp, full-range cinematic sound design — heavy dinosaur footsteps that shake the ground, deep breathing and soft rumbling purrs, wood creaking, rain and wind, rolling thunder, a huge emotional roar, crashing waves, an emotional orchestral score with low strings, choir and solo cello, deep clean bass, no muffled audio, no dialogue.
+
+  Clip 1 (0:00–0:15)
+
+  Low wide shot at the base of the ARK: the T-REX's huge legs walk past camera toward the wooden ramp, carrying the EGG gently in its mouth, while a pair of giraffes and an elephant walk up the ramp into the ark's doorway. NOAH steps into the doorway. Medium shot: NOAH leans on the door frame with one arm, looking up, staff in hand, awed. Extreme close-up of the T-REX's amber eye blinking slowly, soft and emotional. Close-up: the T-REX lowers its head to the doorway and gently places the EGG into NOAH's arms; NOAH hugs the egg, looking at the dinosaur with tears in his eyes, the teeth just inches from his face.
+  Sound: earth-shaking footsteps, ramp wood creaking, animal hooves, low dinosaur breathing, a soft emotional rumble, rising cello melody.
+
+  Clip 2 (0:15–0:24)
+
+  Over-the-shoulder shot from behind NOAH standing in the dark doorway holding the EGG: the T-REX turns and slowly walks away across the muddy plain, looking back once. Inside the dark ark, NOAH closes the door, holding the EGG next to a warm oil lantern, only the egg and his face lit. Wide shot: under a dark stormy sky, the T-REX climbs alone up a tall pointed mound of dark rocks in the middle of the empty plain.
+  Sound: slow heavy footsteps fading, a soft sad rumble, the heavy wooden door slamming shut and echoing, lantern flicker, wind, distant thunder, strings swelling.
+
+  Clip 3 (0:24–0:37)
+
+  Low-angle shot: the T-REX on the rock looks up at the storm and lets out a huge long roar into the dark clouds. High shot over the plain: dark floodwater spreads fast across the land toward the rock, mist rolling. The T-REX turns its head in fear as spray and mist hit it. Wide shot: the ARK sits on the wet plain with a warm lit window, the T-REX tiny on top of the rock behind it; a big wave crashes against the rock as the water rises.
+  Sound: a massive emotional roar echoing, booming thunder, rushing floodwater rumble, waves crashing, choir rising.
+
+  Clip 4 (0:37–0:48)
+
+  High drone shot circling: the T-REX stands alone on top of a small rock pillar in the middle of an endless grey sea, waves hitting the rock, it roars at the sky. Close-up of the ARK wall: the small wooden window shutter opens and NOAH looks out with sad eyes. His view through the dark window frame: far away on the grey sea, a white splash rises where the rock and the dinosaur go under, then the sea goes calm. Final extreme close-up: NOAH's wet face, beard dripping, blue eyes full of tears, mouth slightly open in grief.
+  Sound: wind and waves, a last fading roar, window latch creak, a distant splash, silence with soft rain, a single cello note and deep low swell ending the film.

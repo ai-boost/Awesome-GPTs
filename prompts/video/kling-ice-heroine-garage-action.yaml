@@ -1,0 +1,57 @@
+id: kling-ice-heroine-garage-action
+title:
+  en: Ice heroine fights hunters in Seoul parking garage
+  zh: 首尔地下停车场中的冰系女主角与猎人对战
+model: Kling 4.0
+mode: reference-to-video
+category: action
+tags:
+- martial-arts
+- supernatural
+- character-consistency
+- multi-shot
+source:
+  name: '@itxabdullaa on X'
+  url: https://x.com/itxabdullaa/status/2118202412058198119
+  credit: ÀBDŪLLÂH
+  likes: 272
+  captured: '2026-12-01'
+  posted: '2026-11-05'
+video: https://x.com/itxabdullaa/status/2118202412058198119
+notes:
+  en: Timed beats from 0:00 to 0:30 structure the action, and an identity lock names the two reference images so the heroine and puppy stay consistent. A separate negative prompt keeps the puppy unharmed, while camera terms like tracking shots, whip pans and 120fps slow motion set the pacing.
+  zh: 按 0:00 到 0:30 的时间段组织动作，身份锁定句引用两张参考图，保证女主角和小狗前后一致。单独的负面提示确保小狗不受伤，跟拍、甩镜和 120fps 慢动作等镜头词则控制节奏。
+prompt: |
+  30-SECOND PHOTOREALISTIC KOREAN SUPERNATURAL ACTION FILM
+
+  IDENTITY LOCK: Same Korean heroine from <<<image_1>>>, identical face, pink hair, physique and outfit. Same tiny white puppy from <<<image_3>>>. Preserve character consistency throughout.
+
+  LOCATION: Dark underground Seoul parking garage at midnight, flickering lights, wet concrete, parked cars and drifting smoke.
+
+  0:00–0:05 — THE AMBUSH
+
+  The heroine carries her puppy through the garage. Lights suddenly go out. An explosion erupts behind her. She instantly creates an enormous ice shield, protecting herself and the puppy. Four masked attackers emerge. Their mysterious leader says, "Give me the creature."
+
+  0:05–0:11 — COUNTERATTACK
+
+  She places the puppy inside a protective ice sphere. Two attackers charge. She freezes one attacker's weapon, delivers a spinning back kick, then slides beneath the second attacker and launches him into a concrete pillar with a powerful ice wave.
+
+  0:11–0:17 — AWAKENING
+
+  Her eyes ignite pink. Crystalline armor forms across her arms. She stomps the ground, releasing a massive freezing shockwave. Ice pillars erupt beneath three attackers, throwing them into the air. She follows with a spectacular spinning aerial kick surrounded by cyan energy.
+
+  0:17–0:24 — FINAL HUNTER
+
+  The elite hunter attacks with a glowing mechanical blade. She blocks his strikes, catches the weapon and freezes it completely. With one powerful twist, she shatters it. A gigantic supernatural ice dragon erupts from the floor, spirals around him and traps him inside a towering crystalline prison.
+
+  0:24–0:30 — THE SECRET
+
+  Silence. She retrieves her unharmed puppy. Suddenly, its eyes glow pink. A mysterious magical symbol appears beneath them. Behind her, the frozen hunter whispers:
+
+  "She's not the source of the power..."
+
+  CUT TO BLACK.
+
+  CINEMATOGRAPHY: Hyper-realistic Korean action cinema, aggressive tracking shots, dynamic whip-pans, realistic martial arts, 120fps impact slow motion, cinematic lighting, realistic ice physics, cyan-pink supernatural effects and powerful orchestral sound design.
+
+  NEGATIVE PROMPT: No cartoon, anime, inconsistent faces, outfit changes, extra limbs, unrealistic physics, duplicate puppy, puppy injuries, gore, subtitles or logos. Puppy must remain unharmed throughout.

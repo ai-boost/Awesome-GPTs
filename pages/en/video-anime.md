@@ -1,6 +1,6 @@
 # Anime and animation
 
-[Back to the list](../../README.md) · All 84 entries · **1** · [2](video-anime-2.md)
+[Back to the list](../../README.md) · All 85 entries · **1** · [2](video-anime-2.md)
 
 <a id="seedance-two-friends-bedsheet-ghost-prank"></a>
 ### Phone camera sketch of friends and a bedsheet ghost
@@ -4054,6 +4054,25 @@ Seedance 2.5 · Text-to-video · Source: [@Elvorya on X](https://x.com/Elvorya/s
 
 ```text
 Create a 15-second cinematic fantasy slice-of-life sequence following a young boy waiting alone at a quiet rural railway station on a rainy evening. Begin with a wide establishing shot across multiple wet railway tracks, slowly revealing a small countryside station surrounded by endless green fields, distant mountains, utility poles, and a dark cloudy sky → reveal the young boy standing beneath the station shelter, wearing a bright yellow raincoat, white shorts, and vivid red rain boots, quietly waiting for his train as heavy rain falls around him → transition to a low-angle cinematic close-up of his red rain boots standing beside a shallow rain puddle, with the warm reflection of a small station lantern shimmering across the wet ground → cut to a side profile shot of the boy sitting alone on a wooden railway bench, looking quietly toward the empty tracks while rain falls in the background → transition to a mysterious close-up beneath the wooden bench as a tiny strange green creature wearing an oversized pointed green hat slowly peeks out from the shadows, watching the boy with large curious eyes → cut to a cinematic close-up of the boy's face as he notices the mysterious creature, his expression changing naturally from surprise to gentle curiosity and a warm smile → transition to a detailed close-up of the boy opening a small cloth lunch bag and taking out a piece of bread while sitting on the bench → cut to the tiny green creature watching the food from beneath the bench, cautiously moving closer with innocent curiosity → transition to a medium shot as the boy gently places a piece of bread on the bench for the little creature, creating a quiet emotional connection between them → cut to a wide cinematic shot of the empty railway tracks stretching into the rainy countryside as a distant train headlight slowly appears on the horizon → transition into a dramatic forward tracking shot along the wet railway tracks, the approaching train becoming brighter as rain continues falling and its warm headlights reflect across the rails → cut back to the station as the train arrives and stops beside the platform, its warm interior lights glowing against the cold blue rainy atmosphere → final shot becomes a cinematic medium-wide shot of the young boy stepping into the warmly illuminated train while briefly looking back toward the tiny green creature near the bench, as rain continues falling outside and the train prepares to leave the quiet countryside station
+```
+
+</details>
+
+<a id="seedance-snowy-cottage-chicks-cat-meal"></a>
+### Hand drawn anime cottage under winter snowfall
+
+<a href="https://x.com/ZarnishNael/status/2124737082237309297"><img src="../../previews/seedance-snowy-cottage-chicks-cat-meal.jpg" width="360"></a>
+
+The prompt opens with the art style and one establishing location, then lists each scene in order so the model keeps a single visual language across cuts. The closing line on lighting, snowfall and consistent characters fixes the palette and keeps the animals recognisable from shot to shot.
+
+Seedance 2.5 · Text-to-video · Source: [@ZarnishNael on X](https://x.com/ZarnishNael/status/2124737082237309297) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`anime`](tags.md#tag-anime) [`winter`](tags.md#tag-winter) [`animals`](tags.md#tag-animals) [`cozy`](tags.md#tag-cozy)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A peaceful snowy countryside cottage in beautiful hand-drawn anime style. A person in a green winter coat feeds adorable yellow chicks, prepares a delicious meal with fresh vegetables and mushrooms in a cozy wooden kitchen, while a cute black cat sleeps near the fireplace and a mother cow stays with her calf in a warm barn. Soft snowfall, warm lighting, beautiful watercolor details, smooth cinematic animation, cozy winter atmosphere, consistent characters.
 ```
 
 </details>

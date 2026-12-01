@@ -1,6 +1,6 @@
 # 动物与萌宠
 
-[返回目录](../../README_zh.md) · 全部 33 条
+[返回目录](../../README_zh.md) · 全部 36 条
 
 <a id="h3-tom-jerry-mac-desktop-icon-chaos"></a>
 ### 汤姆一个个把掉落的桌面图标放回原位
@@ -343,6 +343,135 @@ Kling 3.0 · 文生视频 · 出处: [@higgsfield_ai on X](https://x.com/higgsfi
 
 ```text
 POV flight from a golden eagle soaring over vast mountainous steppe landscapes. Camera locked to the eagle’s head with clean, precise tracking — stable forward motion, no jitter. The eagle actively flaps its wings, powerful wingbeats transitioning into smooth gliding. Wings and feathers visible at the frame edges, moving naturally in rhythm. Strong ground parallax below: winding rivers, open valleys, rocky peaks. Bright late-afternoon light, crisp air, subtle lens flare. Ultra-wide cinematic perspective, natural motion blur from speed only, realistic flight physics, continuous shot, no cuts.
+```
+
+</details>
+
+<a id="seedance-sniper-cat-fish-rescue"></a>
+### 狙击猫用鱼投喂流浪猫
+
+<a href="https://x.com/ElsaSofia__AI/status/2111775808784400852"><img src="../../previews/seedance-sniper-cat-fish-rescue.jpg" width="360"></a>
+
+每个分段都重复完整的角色与场景设定，让猫、人物和小巷在各镜头间保持一致。按时间码分镜并为每镜写明音效，再为鱼的滑行和爆击指定慢动作速度，喜剧节拍更清楚。
+
+Seedance 2.5 · 文生视频 · 出处: [@ElsaSofia__AI on X](https://x.com/ElsaSofia__AI/status/2111775808784400852) · 2,336 赞，统计于 2026-12-01
+
+[`comedy`](tags.md#tag-comedy) [`cat`](tags.md#tag-cat) [`slow-motion`](tags.md#tag-slow-motion) [`sound-design`](tags.md#tag-sound-design)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+VIDEO PROMPT — 30 seconds, 16:9, live-action cinematic realism, soft overcast daylight, shallow depth of field, gentle desaturated tones. Whimsical, heartwarming comedy played completely straight. Keep the characters and locations identical in every shot.
+
+CHARACTERS (repeat in every part)
+NANA: young woman with a short black bob and a warm, easy smile, wearing a strapless black-and-grey patterned top and black-and-white beaded bracelets on her wrist.
+SHU: a large, fluffy cream-colored long-haired cat with a flat grumpy face and blue-grey eyes, lying like a sniper behind a black tripod-mounted sniper rifle with a scope. The scope's front lens has a glowing ring that is dark, then orange, then blue.
+STRAY CAT: a small orange-and-white tabby cat living in a concrete wall opening in an alley.
+DOG: a lean grey short-haired dog that appears from a dark doorway in the alley.
+LOCATION 1: a city rooftop with a ribbed grey mat on a low ledge, a small burlap pouch, an overcast sky and brick buildings far behind.
+LOCATION 2: a grimy back alley with a grey concrete wall with a square opening, a blue ceramic bowl on the ground, a tall grey metal trash can, black trash bags, a brick wall and a dark doorway at the far end.
+
+===== PART 1 (00:00-00:09.6) =====
+
+SHOT 1 (00:00-00:02.5) — Distraction
+Medium shot on the rooftop. Nana leans over the ledge beside Shu and playfully pushes her face toward his. Shu swats her face away with a front paw and returns his eye to the scope; she grins and keeps teasing him. Camera static.
+SOUND: soft wind, distant city hum, her light giggles and a soft paw tap.
+
+SHOT 2 (00:02.5-00:03.9) — Scope View
+Black circular scope vignette with crosshair. Down in the alley, the stray cat eats from the blue bowl next to the wall opening, then looks up.
+SOUND: the wind drops away, a muffled low hush, faint crunching from the bowl.
+
+SHOT 3 (00:03.9-00:04.8) — The Charge
+Front close-up on the rooftop. Nana, blurred, gasps with her mouth open and a surprised "oh". Shu stares through the scope with one eye closed, grumpy. The ring on the scope's front lens begins to glow orange.
+SOUND: a loud sharp gasp from Nana, a rising electronic charge hum.
+
+SHOT 4 (00:04.8-00:05.1) — Fire
+A bright orange muzzle flash from the rifle.
+SOUND: a crisp flash-whoosh pop.
+
+SHOT 5 (00:05.1-00:07.0) — The Fish
+Alley view. A grilled fish-shaped projectile with a bright orange flame trail streaks toward the stray cat's bowl, then glides in slow motion with the trail fading. Speed: fast at first, then SLOW MOTION (about 30-40% speed) for the glide.
+SOUND: a rushing whoosh with a fiery crackle, then stretched and softened as it slows.
+
+SHOT 6 (00:07.0-00:09.6) — Dinner
+The fish drops gently into the blue bowl. The stray cat creeps out of the wall opening, sniffs it, and starts to eat. Close-up, then medium close-up.
+SOUND: a soft plop in the bowl, quiet cat steps, soft eating sounds.
+
+===== PART 2 (00:09.6-00:20.0) =====
+
+SHOT 7 (00:09.6-00:11.5) — The Intruder
+Wide alley shot. The stray cat eats at the right beside its wall opening. At the far end a grey dog appears from the dark doorway and starts walking toward it. The stray cat looks up warily.
+SOUND: a low tense hum builds, a dog's low growl, light claw clicks on concrete.
+
+SHOT 8 (00:11.5-00:12.4) — Orange Glow
+Rooftop. Nana smiles and strokes Shu's fluffy back, then notices something and her mouth opens. The rifle's barrel glows orange.
+SOUND: a soft fur-stroke rustle, her quick inhale, a faint electric hum.
+
+SHOT 9 (00:12.4-00:13.6) — Blue Mode
+The rifle's glow changes from orange to blue. Nana looks tense with pursed lips, Shu stays calm.
+SOUND: a short electronic mode-switch click, a rising cold hum.
+
+SHOT 10 (00:13.6-00:14.6) — The Dog Runs
+Scope view. The grey dog sprints down the alley toward the stray cat, who stays by the wall opening.
+SOUND: fast paw patter on concrete, a low growl, a heartbeat-like pulse.
+
+SHOT 11 (00:14.6-00:15.6) — Aim
+Rooftop front close-up. Nana and Shu stare through the scope, the ring glowing blue. A small blue flash appears at the muzzle at about 00:15.0.
+SOUND: tense silence, a held breath, then a quiet energy pop.
+
+SHOT 12 (00:15.6-00:16.0) — The Blue Shot
+Wide alley shot. The dog leaps toward the stray cat. A blue energy ball with a blue trail from the right hits the dog's chest in a bright blue flash.
+SOUND: a sharp energy zap and a bright impact boom.
+
+SHOT 13 (00:16.0-00:17.2) — Blasted
+The dog is thrown upright onto its hind legs, spins in the air, and is flung backward into the trash can. Speed: SLOW MOTION (about 50% speed, estimate).
+SOUND: stretched whoosh, a yelp, a clang as it hits the metal can.
+
+SHOT 14 (00:17.2-00:17.9) — Topple
+The trash can topples over the dog and rolls on the concrete.
+SOUND: a loud metal crash, a long rolling rattle, then silence.
+
+SHOT 15 (00:17.9-00:19.5) — Safe
+The stray cat peeks out of its wall opening, then returns to eating the fish, while the trash can lies behind it and the dog lies under it.
+SOUND: a soft meow, quiet eating, light alley ambience.
+
+SHOT 16 (00:19.5-00:20.0) — Smug
+Rooftop. Nana laughs happily beside Shu, who has half-closed eyes and a smug look.
+SOUND: her bright laugh, wind.
+
+===== PART 3 (00:20.0-00:30.2) =====
+
+SHOT 17 (00:20.0-00:22.9) — Victory Wave
+Front shot. Nana laughs and raises her hand with the palm out toward Shu, who stares grumpily straight at the camera behind the rifle.
+SOUND: her happy laugh and light clapping of hands in the breeze.
+
+SHOT 18 (00:22.9-00:24.0) — The Pouch
+Close side shot. Nana picks up the burlap pouch and opens it. A small metal bowl sits on the ledge.
+SOUND: a paper rustle, a soft metal clink.
+
+SHOT 19 (00:24.0-00:27.8) — Reward
+Nana holds the pouch and talks to Shu, leaning over the ledge. Shu taps the metal bowl with a paw. She points a finger at him as if teaching him, then takes out a small tin can.
+SOUND: her soft voice in a murmur (no clear words), a paw tap on the metal bowl.
+
+SHOT 20 (00:27.8-00:30.2) — Dinner for Shu
+She opens the tin and spoons its contents into the bowl with a small spoon, smiling, while Shu watches with a grumpy, unmoved face. Hold, then end.
+SOUND: a tin pull-tab click, a spoon scrape and a soft plop.
+
+MASTER EFFECTS INVENTORY
+1. Round scope-view vignette with crosshair (Shots 2, 10).
+2. Scope lens ring glowing orange then blue (Shots 3, 8, 9, 11).
+3. Slow-motion fish glide with a flame trail (Shot 5).
+4. Blue energy ball hit and slow-motion dog blast (Shots 12-13).
+5. Trash can topple (Shot 14).
+
+SPEED SUMMARY
+Slow motion: Shot 5 (about 30-40%), Shot 13 (about 50%, estimate).
+Everything else: real time.
+
+ENERGY ARC
+Part 1 (0-10s): playful teasing, then the fish shot feeds the stray cat.
+Part 2 (10-20s): the dog appears, the blue shot saves the stray cat.
+Part 3 (20-30s): the laughing reward for Shu.
 ```
 
 </details>
@@ -1263,6 +1392,78 @@ STRICT RULES: Keep exactly five animals throughout the video. Do not change thei
 
 </details>
 
+<a id="seedance-frog-pig-hamster-cliff-nest"></a>
+### 青蛙、小猪和仓鼠挤在悬崖边
+
+<a href="https://x.com/Viniai_/status/2125068089830347155"><img src="../../previews/seedance-frog-pig-hamster-cliff-nest.jpg" width="360"></a>
+
+开头的 CHARACTER LOCK 段一次性固定画风和每个角色的外形，之后每个镜头都复用这段设定，所以角色在切镜后保持一致。每个镜头都单独写明时间段的动作和音效，声音和镜头一样细致地规划。
+
+Seedance 2.5 · 文生视频 · 出处: [@Viniai_ on X](https://x.com/Viniai_/status/2125068089830347155) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`comedy`](tags.md#tag-comedy) [`character-lock`](tags.md#tag-character-lock) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+CHARACTER LOCK
+Style: premium 3D animated comedy film, Pixar/Illumination quality, glossy soft-light render, rich saturated colours, sunny wetland valley with tall green reeds and brown cattails, crisp blue sky with fluffy clouds, 16:9, cinematic 24fps, dynamic but readable camera, fast slapstick timing, no text, no subtitles.
+Characters (keep identical in every shot):
+FROG – chubby bright-green frog, huge glossy red lips, bulging yellow eyes, dramatic over-the-top expressions.
+PIG – small round pink piglet, big ears, shiny pink skin, cute curly tail.
+HAMSTER – tiny orange-and-cream hamster, huge black eyes, round cheeks.
+WOLF – grumpy grey wolf with thick shaggy fur, light-grey belly, pale eyes, villain scowl, eyes pop out like ping-pong balls when shocked.
+HYENA – goofy spotted brown hyena with a messy hair bun on top of her head, buck-toothed grin, spiral-eyed when dizzy.
+Sound (always): loud, crisp, full-range cinematic cartoon mix — punchy whooshes, boings, splats, thuds, squeaks, cartoon voices (gasps, yells, giggles, screams, no words), bright orchestral comedy score, deep clean bass, no muffled audio.
+
+Clip 1 – Cliff & eagle (0:00–0:15)
+
+High on a mossy cliff edge above a wide wetland valley, a twig nest with big speckled eggs. FROG clings to the rock, stretching for the eggs with greedy eyes; PIG and HAMSTER peek over the ledge behind him. A huge bald eagle dives out of the clouds straight at camera, wings spread wide, and snatches PIG in its talons; PIG grabs FROG's leg, HAMSTER clings on top — a dangling chain of three swinging through the open sky. The chain slips loose: all three plunge down the vertical cliff face, bouncing off the rock wall in fast tumbling shots, then smash into the wall in a cartoon pile — HAMSTER on PIG on FROG — and peel off, flipping downward.
+Sound: eagle screech, wind rush, wing flaps, squeals and frog scream, fast rock bonks, comic slide-whistle fall.
+
+Clip 2 – Landing on the wolf (0:12–0:30)
+
+Top-down shot: a deep muddy crater at the cliff base; WOLF lies sprawled on his back in the mud like a snow angel. PIG lands belly-first on his stomach, HAMSTER lands on his nose, FROG flops into the grass beside him. WOLF's eyes pop out huge, jaw drops. Close-up: HAMSTER sitting on WOLF's black nose, blinking. The trio leaps off and sprints away down a muddy path through tall cattails, splashing puddles. WOLF sits up dizzy, then his face turns to a furious scowl; he pushes himself up, snarls and charges after them on all fours, low camera, mud flying — he runs straight through an old rubber tyre that gets stuck around his body.
+Sound: big squishy mud splat, boing, eye-pop sound, panting squeaks, puddle splashes, angry wolf growl, rubber tyre thunk.
+
+Clip 3 – Hyena kiss (0:30–0:48)
+
+Tall green reeds part: HYENA peeks out with a goofy toothy grin, hair bun wobbling. She steps onto the path as PIG scurries past. WOLF charges in and slams face-first into HYENA — extreme close-up of WOLF's giant shocked eyes — their mouths smash into an accidental kiss, both frozen, eyes wide. They pull apart, side-by-side profiles, both gagging in disgust, then both puke glittering rainbow streams onto the ground, rainbow puddles spreading.
+Sound: reed rustle, goofy hyena giggle, big cartoon smooch "mwah", record-scratch silence, gagging sounds, sparkly rainbow-vomit gush.
+
+Clip 4 – Chase to the edge (0:48–1:02)
+
+Ultra-low ground camera on a wet path between cattails: WOLF (tyre still around his waist) runs past camera, trio tiny in the distance; huge paws stomp into puddles right in front of lens. Cut to the trio reaching a cliff edge that drops to a deep blue ocean. PIG stands on the brink, FROG puffs up into a round green ball beside her, HAMSTER behind. A gust — FROG is flung into the sky spinning, flies over the reeds.
+Sound: heavy footsteps, splashing puddles, wind gust, frog "boing" inflate pop, whistling flight.
+
+Clip 5 – Wolf & hyena tumble (1:02–1:24)
+
+PIG and HAMSTER stand at the cliff edge looking back. WOLF sneaks out of the reeds behind them, creeps closer, lunges — PIG bounces away and WOLF crashes into the dirt in a big dust cloud. FROG lands back next to PIG; the trio laughs. HYENA and WOLF tangle together in a dizzy pile; WOLF leaps through the air at the trio, misses. HYENA curls into a rolling furry ball and barrels down the path with a fiery explosion burst behind her, golden sunset light.
+Sound: sneaky tiptoe music, whoosh, dust thud, giggles, cartoon crash pile, rolling rumble, big fiery boom.
+
+Clip 6 – Pig speedboat (1:24–1:40)
+
+The trio jumps off the cliff toward the open ocean, mid-air shot over deep blue water. PIG inflates and transforms into a glossy pink pig-shaped speedboat with a spinning rear propeller and tail fin; FROG and HAMSTER drop into the cockpit. The boat slams into the sea with a huge white splash at the base of the cliff, then rockets out and surfs up the face of a giant curling wave, launching into the air and landing in foamy spray.
+Sound: jump whoosh, magical transform pop, engine rev, propeller buzz, massive ocean splash, wave roar, cheering squeaks.
+
+Clip 7 – Leopard hovercraft chase (1:36–1:52)
+
+Top-down shot down the cliff: WOLF and HYENA dive into the ocean. They burst out riding a leopard-print hovercraft with a big rear fan; WOLF steers, snarling, racing right behind the pink pig-boat. Wide shot: a gigantic turquoise barrel wave curls; both vehicles surf through the tube; the pink boat and the hovercraft flip sideways inside the wave, WOLF reaching out to grab FROG, close calls.
+Sound: dive splash, hovercraft fan roar, engine chase music, thundering barrel wave, water spray hiss, frog screams.
+
+Clip 8 – Whale (1:52–2:12)
+
+White spray fills the frame, clears to calm ocean: a huge blue whale's back surfaces. The whale opens its enormous mouth from below; the pink pig-boat speeds out from inside the whale's mouth past baleen and a swirl of colourful fish; the leopard hovercraft is still inside. The pig-boat races away with friendly dolphins leaping alongside. Inside the whale's mouth: WOLF sits stunned on the tongue, hovercraft upside down on his head.
+Sound: whale deep groan, water rush, fish flutter, engine zoom, dolphin clicks and chirps, echoing gulp.
+
+Clip 9 – Spout & sunset ending (2:10–2:24)
+
+The whale blows a giant water spout, launching WOLF and the leopard hovercraft high into the sky, both spinning and flailing among the clouds. Final shot: golden sunset over the ocean, the pink pig-boat cruises toward camera with FROG and HAMSTER cheering on board, a group of happy dolphins jumping on both sides, warm glowing light.
+Sound: powerful whale blowhole whoosh, wolf scream fading away, cartoon "ding" twinkle, triumphant warm orchestral finale, dolphin chirps, soft waves.
+```
+
+</details>
+
 <a id="seedance-hamster-peeks-doorway-rose"></a>
 ### 戴粉色蝴蝶结的仓鼠从门后探头
 
@@ -1445,6 +1646,54 @@ Seedance 2.5 · 文生视频 · 出处: [@SyntheSarah on X](https://x.com/Synthe
 
 ```text
 Create a completely original 15-second photorealistic comedy video set in a peaceful tropical forest. A young adult male hiker stands on a wooden observation platform, safely observing a realistic macaque monkey sitting on a nearby tree branch. 0–4 seconds: The hiker quietly notices the monkey and raises his camera to take a photograph. The monkey looks directly toward the camera with natural curiosity. 4–8 seconds: The hiker slowly lowers the camera. The monkey tilts its head to one side. The hiker tilts his own head slightly in the opposite direction. The monkey pauses, then tilts its head again in the same direction as the hiker. 8–12 seconds: The hiker changes his head position once more. The monkey watches carefully and repeats the movement. The hiker begins smiling, amused by the coincidence. 12–15 seconds: The monkey suddenly loses interest, turns around casually, and starts grooming itself. The hiker looks at the camera with a confused, amused expression, as if thinking, “Okay… never mind.” VISUAL STYLE 100% original visual presentation, photorealistic live-action appearance, natural wildlife photography, realistic macaque anatomy and fur, authentic tropical vegetation, soft natural daylight, realistic shadows, subtle camera movement, realistic depth of field, natural colors, detailed environmental textures. ANIMAL BEHAVIOR The monkey must behave like a genuine wild animal. No talking, no human clothing, no human-like walking, no exaggerated expressions, no physical contact with the person. The humor comes from the natural coincidence of the monkey copying the hiker's head movement. AUDIO Natural forest ambience, birds, insects and gentle leaves moving in the breeze. Very subtle original playful background music. No recognizable music or audio from existing media. RESTRICTIONS Do not reference or recreate any existing movie, television show, advertisement, viral video, fictional character, celebrity, copyrighted character, recognizable filmmaker's style, branded product, or existing media scene. No logos, no text, no subtitles, no watermark. No cartoon, no animation, no CGI appearance, no fantasy elements, no violence, no dangerous interaction. Create an entirely original, harmless, photorealistic wildlife comedy scene.
+```
+
+</details>
+
+<a id="seedance-panicked-baby-hippo-hyena-chase"></a>
+### 惊恐的小河马尖叫，身后鬣狗冲来
+
+<a href="https://x.com/Viniai_/status/2124340476136525832"><img src="../../previews/seedance-panicked-baby-hippo-hyena-chase.jpg" width="360"></a>
+
+按时间戳逐镜头列出分镜，每段附带声音提示，让模型明确事件顺序。每段重复相同的风格与角色设定，使三个动物在变形过程中保持一致，开场的大特写也直接把威胁放进第一帧。
+
+Seedance 2.5 · 文生视频 · 出处: [@Viniai_ on X](https://x.com/Viniai_/status/2124340476136525832) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`transformation`](tags.md#tag-transformation) [`animals`](tags.md#tag-animals) [`chase`](tags.md#tag-chase)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Style + characters
+
+Premium 3D animated comedy adventure, feature-film cartoon quality, soft global illumination, bright saturated colors, bouncy squash-and-stretch animation, 16:9, 24fps, cinematic camera moves. Setting: a sunny African savanna with golden grass, a dusty dirt road, acacia trees and a blue sky with fluffy white clouds. BERRY: a chubby baby purple-grey hippo with big buck teeth and huge expressive eyes. PIPI: a small cute green baby crocodile with a big toothy smile. RUSTY: a round brown baby warthog with a tuft of hair and small tusks. THE HYENAS: three sneaky spotted hyenas with glowing orange eyes. Everything transforms in a smooth, satisfying, mechanical "Transformers-style" way, with animal skin texture and colors carried onto the vehicles (the hero car is purple with green crocodile-skin panels and brown warthog parts; the villain vehicle is covered in spotted hyena fur).
+
+Sound (every clip): loud, crisp, full-range cinematic cartoon sound design, no dialogue (only screams, laughs and grunts), a fast fun action-comedy energy. Deep mechanical transformation clanks and servo whirs, punchy whooshes, roaring engines with sub-bass, rocket-booster blasts, tyre screeches, gravel spray, wind rush.
+
+CLIP 1 (0–9s): The trio turns into a car
+
+Shot 1: extreme close-up of Berry the baby hippo screaming in panic at the camera, three hyenas with glowing orange eyes racing toward him down the dirt road behind him. Shot 2: Rusty the warthog runs, leaps and flattens his body into a long smooth plank on the road. Shot 3: the plank unfolds, four chunky off-road wheels pop out and it becomes a car chassis with Rusty's face on the front. Shot 4: Berry jumps high in the air and lands on top, his body stretching into a sleek purple car shell. Shot 5: Pipi the crocodile dives on top and wraps over the roof, his green scales becoming the panels, a rear spoiler unfolds. Shot 6: the finished purple-green sports car revs, blue rocket flames burst from the exhausts, and it blasts off down the road, leaving tyre marks and dust.
+Sound: a panicked baby-hippo scream, the hyenas' cackling and pounding paws, a springy "boing" as Rusty jumps, metallic unfolding clanks and servo whirs, wheels locking in with heavy thunks, a body-panel "chunk-chunk", a deep engine start roar, then a rocket-booster blast and fading engine whine.
+
+CLIP 2 (9–19s): Hyena buggy and the train
+
+Shot 1: the empty dirt road with fresh tyre tracks and settling dust. Shot 2: two hyenas run side by side, their bodies fuse and wheels sprout under them. Shot 3: close-up of the chassis forming, huge knobby off-road tyres slamming down. Shot 4: the finished spotted-fur monster buggy, red tail-lights flaring, red flames blasting from its exhaust as it launches. Shot 5: aerial shot, a long old steam train races across the savanna, the purple car and the hyena buggy speeding alongside it. Shot 6: inside the train cab, a grumpy donkey engine driver in a blue conductor cap glances at them. Shot 7: low side shot, both cars race beside the steam train's wheels, sparks flying off the rails.
+Sound: rumbling engine, fur-and-metal transformation crunches, heavy tyre thuds, a growling V8 roar and fire bursts, a steam whistle blast, rhythmic chugging train wheels, the donkey's annoyed snort, screeching metal sparks, two engines roaring side by side.
+
+CLIP 3 (19–31s): Cliff jump and the car becomes a jet
+
+Shot 1: the purple car bursts out of a rock tunnel and flies off a canyon edge, blue boosters glowing. Shot 2: the hyena buggy flies after it past the red rock cliff. Shot 3: chase shot behind the purple car speeding across the savanna, sparks scraping off the bottom. Shot 4: the car races up a grassy hill and launches into the air. Shot 5: extreme close-up inside the engine, gears, pipes and a glowing orange core spinning up. Shot 6: mid-air, the car's wheels fold away, wings and jet engines slide out and it transforms into a purple-green jet plane flying into the clouds.
+Sound: a tunnel echo whoosh, a huge engine roar on the jump, wind rush, gravel and spark scraping, a deep mechanical power-up hum rising in pitch, rapid transformation clanks, and a powerful jet-turbine scream as it takes off into the sky.
+
+CLIP 4 (31–44s): Sky chase and the airplane passenger
+
+Shot 1: the hyena buggy launches off a dusty hill and flies through the air. Shot 2: it transforms mid-air into a spotted hyena-fur jet with sharp wings. Shot 3: inside a passenger airplane, a baby rhino sits calmly by the window. Shot 4: the purple jet zooms past the window and the hyena jet follows. Shot 5: the shocked baby rhino covers his eyes with both hands. Shot 6: the hyena jet appears right outside the window with big googly cartoon eyes staring in. Shot 7: point of view from the purple jet's nose, diving down through the clouds toward the ocean. Shot 8: wide shot, the jet dives into the sea with a big white splash, the hyena jet right behind.
+Sound: engine roar and transformation clanks, a jet flyby whoosh, the soft airplane cabin hum with a gentle ding, the fast doppler roar of two jets passing the window, a baby rhino's tiny gasp, a comic "boing" on the googly eyes, a howling wind dive, and a huge water-impact splash.
+
+CLIP 5 (44–63s): Underwater, the orca and the shark
+
+Shot 1: underwater over a colorful coral reef full of tropical fish, the purple jet transforms into a round submarine with a spinning propeller. Shot 2: the hyena jet crashes into the water and becomes a spotted submarine chasing behind. Shot 3: both subs zoom through the coral reef. Shot 4: a big friendly orca swims in out of the deep blue. Shot 5: on the beach, Berry, Pipi and Rusty burst out of the water riding next to the smiling orca, splashing. Shot 6: close-up of the orca happily smiling. Shot 7: the trio waves goodbye on the shore and walks onto the savanna. Shot 8: the three hyenas stand dripping on the beach and a huge great white shark rises out of the water behind them. Shot 9: the hyenas scream and run away. Shot 10: final close-up, Berry, Pipi and Rusty laughing together at the camera.
+Sound: muffled underwater ambience with bubbles, propeller whirring, a submarine sonar "ping", a deep orca call, a big splash breaking the surface, waves crashing on the beach, happy laughs, then a deep ominous shark rumble, the hyenas' screams and scrambling paws, and a final burst of loud group laughter with a comic "ding".
 ```
 
 </details>

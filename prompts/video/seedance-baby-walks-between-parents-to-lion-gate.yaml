@@ -1,0 +1,25 @@
+id: seedance-baby-walks-between-parents-to-lion-gate
+title:
+  en: Baby walks between parents toward giant lion gate
+  zh: 宝宝与父母走向巨狮拱门
+model: Seedance 2.5
+mode: text-to-video
+category: scifi-fantasy
+tags:
+- 3d-animation
+- fantasy
+- pixar-style
+- lion
+source:
+  name: '@Zarnab_with_Ai on X'
+  url: https://x.com/Zarnab_with_Ai/status/2110921224788578390
+  credit: Zarnab_with_Ai
+  captured: '2026-12-01'
+  posted: '2026-10-16'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Zarnab_with_Ai/status/2110921224788578390
+notes:
+  en: The prompt sets a clear beat order, with the baby walking, then the lion appearing, then the baby reacting, before it adds camera and render terms. The tracking shot and soft lighting keywords carry the cinematic feel, and the 3D Pixar-style term locks the look.
+  zh: 提示词按顺序写出动作节拍，先是宝宝走过，再是巨狮出现，最后是宝宝好奇回应，之后才加入镜头和渲染词。跟拍镜头与柔光等关键词带出电影感，3D皮克斯风格则统一画面质感。
+prompt: |
+  A cute little baby walks through a colorful fantasy village surrounded by beautiful houses, green trees, and vibrant flowers. Suddenly, a giant majestic lion appears, creating a surprising and magical moment. The baby looks at the lion with curiosity and wonder while the lion moves gently and naturally. The scene features expressive facial emotions, detailed character movements, cinematic camera angles, smooth tracking shots, soft natural lighting, realistic shadows, rich colors, highly detailed textures, and high-quality 3D Pixar-style animation. Create a charming, immersive, and visually stunning fantasy scene with fluid motion and professional cinematic quality.

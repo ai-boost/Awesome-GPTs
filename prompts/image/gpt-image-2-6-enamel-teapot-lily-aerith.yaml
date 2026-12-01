@@ -1,0 +1,36 @@
+id: gpt-image-2-6-enamel-teapot-lily-aerith
+title:
+  en: Aerith painted on enamel teapot with real lily
+  zh: 爱丽丝印花搪瓷茶壶配真百合
+model: GPT Image 2.6
+mode: text-to-image
+category: product
+tags:
+- enamelware
+- still-life
+- anime
+- game-character
+source:
+  name: '@DeepBlueX0 on X'
+  url: https://x.com/DeepBlueX0/status/2127733435414515983
+  credit: DeepBlue深藍
+  likes: 5
+  captured: '2026-12-01'
+  posted: '2026-11-27'
+notes:
+  en: The painted character's hands appear to hold the real yellow lily, so the print and the physical flower read as one scene. Low side light on worn enamel with chipped rims and glossy glaze makes the vintage object feel real.
+  zh: 印花角色的手像握着真实的黄百合，让画面与实物花朵连成同一个场景。侧射的低角度光落在带旧痕和釉面反光的搪瓷上，让器物显得真实且有年代感。
+prompt: |
+  動漫遊戲女角色 × 搪瓷日用品 × 角色世界的日常 × 實物靜物攝影。
+
+  每張隨機抽取一位不同的熱門成年動漫遊戲女角色，優先跨作品抽取。從她的性格、能力、身份或故事裡找一個粉絲一眼能懂的細節，搭配一件適合這個細節的搪瓷日用品。臉盆、碟子、水杯、飯盒、茶壺、托盤等皆可入選，同組器物各異。
+
+  把角色畫在搪瓷釉面上，保留她最具辨識度的髮型、神態與衣裝。利用器物的形狀、用法或使用痕跡，讓印花在日常使用中多出一層意思。可以讓倒入的水接上盆裡的一筆，也可以讓碟中的食物剛好接住角色的動作。自由發明，每張只做一個一眼看得懂的巧思。
+
+  拍下巧思剛好成立的瞬間，像在生活中偶然發現這件東西。釉面反光和薄金屬捲邊清楚可見。器物新舊、配色、環境與機位依創意變化。有需要才加短字，讓文字也像器物原有的一部分。
+
+  2:3 直式，每張分別生成獨立單圖。
+
+  左下深藍小圓點，後接白色極細體 DeepBlue。
+
+  n=10

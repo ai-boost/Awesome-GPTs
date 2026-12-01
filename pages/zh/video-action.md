@@ -1,6 +1,6 @@
 # 动作、追逐与运动
 
-[返回目录](../../README_zh.md) · 全部 245 条 · **1** · [2](video-action-2.md) · [3](video-action-3.md) · [4](video-action-4.md)
+[返回目录](../../README_zh.md) · 全部 252 条 · **1** · [2](video-action-2.md) · [3](video-action-3.md) · [4](video-action-4.md)
 
 <a id="seedance-seoul-subway-revenge"></a>
 ### 首尔地铁站复仇喜剧
@@ -959,6 +959,57 @@ Create a 15-second ultra-photorealistic cinematic action sequence. A young woman
 12–15 sec: The camera pulls rapidly backward into a huge cinematic wide shot, revealing the woman skating alone along the impossibly dangerous mountain ridge, surrounded by enormous cliffs, distant waterfalls, heavy clouds, mist, and a seemingly endless valley below.
 Style: documentary-level realism, physically accurate human movement, realistic roller-skating physics, natural facial expressions, authentic skin texture, individual hair strands, detailed fabric, real rock formations, atmospheric perspective, natural sunlight breaking through clouds, volumetric mountain mist, realistic wind and dust, subtle handheld camera movement, cinematic lens, realistic depth of field, natural motion blur, high dynamic range, 4K photorealism, premium live-action cinematography.
 Negative: CGI appearance, cartoon look, artificial textures, unrealistic physics, floating objects, distorted anatomy, extra fingers, extra limbs, face changes, identity changes, flickering, warped wheels, duplicated objects, oversaturated colors, excessive slow motion, unnatural camera movement.
+```
+
+</details>
+
+<a id="kling-ice-heroine-garage-action"></a>
+### 首尔地下停车场中的冰系女主角与猎人对战
+
+<a href="https://x.com/itxabdullaa/status/2118202412058198119"><img src="../../previews/kling-ice-heroine-garage-action.jpg" width="360"></a>
+
+按 0:00 到 0:30 的时间段组织动作，身份锁定句引用两张参考图，保证女主角和小狗前后一致。单独的负面提示确保小狗不受伤，跟拍、甩镜和 120fps 慢动作等镜头词则控制节奏。
+
+Kling 4.0 · 参考生视频 · 出处: [@itxabdullaa on X](https://x.com/itxabdullaa/status/2118202412058198119) · 272 赞，统计于 2026-12-01
+
+[`martial-arts`](tags.md#tag-martial-arts) [`supernatural`](tags.md#tag-supernatural) [`character-consistency`](tags.md#tag-character-consistency) [`multi-shot`](tags.md#tag-multi-shot)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+30-SECOND PHOTOREALISTIC KOREAN SUPERNATURAL ACTION FILM
+
+IDENTITY LOCK: Same Korean heroine from <<<image_1>>>, identical face, pink hair, physique and outfit. Same tiny white puppy from <<<image_3>>>. Preserve character consistency throughout.
+
+LOCATION: Dark underground Seoul parking garage at midnight, flickering lights, wet concrete, parked cars and drifting smoke.
+
+0:00–0:05 — THE AMBUSH
+
+The heroine carries her puppy through the garage. Lights suddenly go out. An explosion erupts behind her. She instantly creates an enormous ice shield, protecting herself and the puppy. Four masked attackers emerge. Their mysterious leader says, "Give me the creature."
+
+0:05–0:11 — COUNTERATTACK
+
+She places the puppy inside a protective ice sphere. Two attackers charge. She freezes one attacker's weapon, delivers a spinning back kick, then slides beneath the second attacker and launches him into a concrete pillar with a powerful ice wave.
+
+0:11–0:17 — AWAKENING
+
+Her eyes ignite pink. Crystalline armor forms across her arms. She stomps the ground, releasing a massive freezing shockwave. Ice pillars erupt beneath three attackers, throwing them into the air. She follows with a spectacular spinning aerial kick surrounded by cyan energy.
+
+0:17–0:24 — FINAL HUNTER
+
+The elite hunter attacks with a glowing mechanical blade. She blocks his strikes, catches the weapon and freezes it completely. With one powerful twist, she shatters it. A gigantic supernatural ice dragon erupts from the floor, spirals around him and traps him inside a towering crystalline prison.
+
+0:24–0:30 — THE SECRET
+
+Silence. She retrieves her unharmed puppy. Suddenly, its eyes glow pink. A mysterious magical symbol appears beneath them. Behind her, the frozen hunter whispers:
+
+"She's not the source of the power..."
+
+CUT TO BLACK.
+
+CINEMATOGRAPHY: Hyper-realistic Korean action cinema, aggressive tracking shots, dynamic whip-pans, realistic martial arts, 120fps impact slow motion, cinematic lighting, realistic ice physics, cyan-pink supernatural effects and powerful orchestral sound design.
+
+NEGATIVE PROMPT: No cartoon, anime, inconsistent faces, outfit changes, extra limbs, unrealistic physics, duplicate puppy, puppy injuries, gore, subtitles or logos. Puppy must remain unharmed throughout.
 ```
 
 </details>
@@ -3435,109 +3486,6 @@ Character reference: Use the uploaded knight image as the strict visual referenc
 25–30 seconds: The knight lowers his shield slightly and turns toward the fortress gate as it begins to open behind him. Warm sunlight spills through the opening, illuminating his armor and revealing reinforcements arriving inside the fortress.
 Audio: No music. Metal armor clanking, swords colliding, boots striking stone, wind, distant battle ambience, and natural breathing.
 Negative prompt: Cartoon armor, inconsistent weapons, changing character appearance, extra limbs, floating swords, graphic gore, dismemberment, exaggerated fighting, unrealistic physics, background music, text, watermark.
-```
-
-</details>
-
-<a id="h3-hover-bike-race-mountain-pass-anime"></a>
-### 山路双人悬浮摩托竞速
-
-<a href="https://x.com/yourPlugAI/status/2086528067019698388"><img src="../../previews/h3-hover-bike-race-mountain-pass-anime.jpg" width="360"></a>
-
-用实体锁定限定只有两名车手和两辆车，并分别描述涂装来保持一致。分段的镜头与动作时间表覆盖全部15秒，并从给定首帧开始生成。
-
-MiniMax H3 · 图生视频 · 出处: [@yourPlugAI on X](https://x.com/yourPlugAI/status/2086528067019698388) · 50 赞，统计于 2026-10-28 · 发现于 [SkyNotSilent/awesome-MiniMax-H3-cases](https://github.com/SkyNotSilent/awesome-MiniMax-H3-cases)
-
-[`anime`](tags.md#tag-anime) [`racing`](tags.md#tag-racing) [`sci-fi`](tags.md#tag-sci-fi) [`action`](tags.md#tag-action) [`entity-lock`](tags.md#tag-entity-lock)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Cinematic Anime Video Scene
-
-Generate a 15-second horizontal 16:9 original high-speed hover-bike racing anime video from the provided first frame.
-
-CRITICAL ENTITY LOCK:
-There must be exactly 2 racers and 2 bikes in the entire video: RENJI on VALKYRIE-01 (cyan/black drift bike) and ELENA on AERO-X (crimson/white draft bike).
-Do not add extra racers, drone support vehicles, spectators, or traffic.
-Maintain total visual consistency for both bikes, helmet visors, suit patterns, repulsor spark colors, and bike liveries throughout the sequence.
-
-Entity identity:
-VALKYRIE-01: Matte-black and cyan angular hover-bike, exposed repulsor pads, lateral drift brakes, blue plasma exhaust trails, ridden by Renji (cyan trim suit).
-AERO-X: Pearl-white and neon-crimson aerodynamic hover-bike, enclosed canopy, crimson energy draft aura, white-hot central booster, ridden by Elena (crimson/gold visor suit).
-
-Video style:
-High-budget modern sports anime, sakuga-level velocity animation, crisp line art, vibrant neon lighting contrast, high-speed camera tracking, hyper-realistic friction and energy particle effects. Set on a wet downhill mountain pass at dawn.
-
-Camera and pacing:
-Continuous forward velocity, zero slow-motion interruptions:
-0.0s - 3.0s: High-speed rear-tracking shot diving into the first downhill hairpin curve; instant drift initiation.
-3.0s - 7.5s: Tight side-parallel tracking shot as bikes navigate rock debris and trade positions through S-curves.
-7.5s - 11.5s: Close camera lock on the draft-slingshot maneuver; high-energy particle displacement as booster ignition occurs.
-11.5s - 15.0s: Low-angle front-facing camera lock on the final sprint to the finish line bridge, ending on a hyper-speed photo-finish freeze.
-
-Action timing:
-0.0s - 1.5s:
-Sequence begins at speed. VALKYRIE-01 leads downhill; AERO-X locks onto its rear bumper. Anti-gravity repulsors spray road water and blue sparks into the frame.
-
-1.5s - 4.0s:
-First sharp hairpin. VALKYRIE-01 deploys lateral drift airbrakes with a burst of blue thruster fire, sliding sideways at 300 km/h. AERO-X stays glued inside its slipstream aura.
-
-4.0s - 7.0s:
-Mountain debris hazard. VALKYRIE-01 hops over a boulder using a repulsor burst. AERO-X ducks under it, scraping the neon magenta guardrail in a cloud of friction sparks.
-
-7.0s - 10.0s:
-S-Curve exchange. Bikes lean side-by-side; their repulsor fields collide, creating a bright electrical shockwave. ELENA pulls the overdrive lever; AERO-X's rear fins extend.
-
-10.0s - 13.0s:
-Slingshot maneuver. AERO-X bursts out of VALKYRIE-01's draft, igniting its central white plasma booster. Both bikes roar down the final straightaway side-by-side.
-
-13.0s - 15.0s:
-Final sprint toward the finish light gate. Water sprays violently behind them. Both nose cones cross the finish line simultaneously in a flash of light. Final freeze frame.
-
-Motion quality:
-Fluid 2D animation, extreme speed-line integration, stable bike geometry, flawless vehicle reflection rendering, zero limb or body clipping, high-frame-rate kinetic realism.
-
-Environment:
-Wet mountain pass asphalt, sheer cliff walls, neon cyan and magenta guardrail lights, early dawn sky with pink/purple clouds, water spray, floating spark particles.
-
-Final output:
-15 seconds, horizontal 16:9, original high-budget sports racing anime, exactly 2 racers, relentless kinetic pacing, dynamic cinematography, no subtitles, no watermarks, no logos.
-```
-
-</details>
-
-<a id="h3-matte-black-car-rain-police-chase"></a>
-### 哑光黑性能车雨夜曼哈顿甩开警车追逐
-
-<a href="https://x.com/Goodmanprotocol/status/2103181604793598138"><img src="../../previews/h3-matte-black-car-rain-police-chase.jpg" width="360"></a>
-
-按秒数划分的分镜表（0到4秒、4到8秒等）固定了镜头顺序，每段都写明一个具体的物理细节，如轮胎水花、重心转移和仪表灯光。视觉写实规格与声音规格分开成块，让引擎、雨声和多普勒警笛的音效不会干扰画面描述。
-
-MiniMax H3 · 文生视频 · 出处: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2103181604793598138) · 50 赞，统计于 2026-10-29
-
-[`car-chase`](tags.md#tag-car-chase) [`night`](tags.md#tag-night) [`rain`](tags.md#tag-rain) [`timed-shot-list`](tags.md#tag-timed-shot-list)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-15-SECOND ULTRA-REALISTIC NEW YORK POLICE CHASE
-
-Create a photorealistic Hollywood action sequence set in Manhattan at night. A modified matte-black performance car races through rain-soaked New York streets while three realistic police cruisers pursue at high speed, emergency lights reflecting across wet asphalt and skyscraper windows.
-
-0–4s: Low cinematic tracking shot beside the black car as it accelerates aggressively through traffic. Tires spray water, suspension reacts naturally, headlights cut through rain and city haze.
-
-4–8s: Interior cockpit shot showing the driver making rapid steering corrections. Dashboard lights glow naturally while the engine revs and gear changes create subtle cabin vibration.
-
-8–12s: Dynamic street-level shot as the car takes a sharp wet intersection turn, followed closely by police cruisers. Realistic weight transfer, tire grip, water spray, motion blur, and camera vibration emphasize speed.
-
-12–15s: Aerial-to-low transition reveals the chase racing between illuminated Manhattan buildings before the black car disappears into traffic.
-
-ULTRA-REALISM: physically accurate vehicle physics, realistic tire deformation, suspension movement, wet-road reflections, natural rain, authentic emergency lighting, realistic traffic, detailed vehicles, atmospheric haze, cinematic depth of field, anamorphic lens characteristics, HDR, subtle film grain, natural motion blur, 8K-level photorealism.
-
-AUDIO: roaring engines, tire noise, gear shifts, rain, city ambience, horns, and realistic Doppler-shifting police sirens.
-
-No CGI appearance, warped vehicles, impossible physics, distorted buildings, excessive camera shake, oversaturated neon, text, or watermark.
 ```
 
 </details>

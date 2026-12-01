@@ -104,34 +104,34 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [Seedream 5.5](#spotlight)
 - [Recently added](#recent)
 - [By model](#bymodel)
-- [Video prompts](#video) (1215 entries)
-  - [Cinematic scenes and short films](#vid-cinematic) (188)
-  - [Action, chases and sports](#vid-action) (245)
-  - [Sci-fi and fantasy](#vid-scifi-fantasy) (105)
-  - [Anime and animation](#vid-anime) (84)
-  - [Ads and product videos](#vid-commercial) (141)
+- [Video prompts](#video) (1241 entries)
+  - [Cinematic scenes and short films](#vid-cinematic) (196)
+  - [Action, chases and sports](#vid-action) (252)
+  - [Sci-fi and fantasy](#vid-scifi-fantasy) (108)
+  - [Anime and animation](#vid-anime) (85)
+  - [Ads and product videos](#vid-commercial) (142)
   - [Dialogue and talking heads](#vid-dialogue) (59)
-  - [Music and dance](#vid-music-dance) (51)
-  - [Phone footage and vlogs](#vid-vlog) (198)
+  - [Music and dance](#vid-music-dance) (52)
+  - [Phone footage and vlogs](#vid-vlog) (199)
   - [Nature, travel and aerial](#vid-nature) (12)
-  - [Animals and pets](#vid-animal) (33)
-  - [VFX and transformations](#vid-vfx) (99)
-- [Image prompts](#image) (1481 entries)
-  - [Posters and editorial layouts](#img-poster) (222)
+  - [Animals and pets](#vid-animal) (36)
+  - [VFX and transformations](#vid-vfx) (100)
+- [Image prompts](#image) (1499 entries)
+  - [Posters and editorial layouts](#img-poster) (225)
   - [Infographics and slides](#img-infographic) (95)
   - [Phone and UI mockups](#img-ui-mockup) (30)
-  - [Product shots and e-commerce](#img-product) (79)
+  - [Product shots and e-commerce](#img-product) (80)
   - [Logos, ads and packaging](#img-brand) (28)
   - [Photo realism](#img-realism) (138)
-  - [Portraits](#img-portrait) (291)
+  - [Portraits](#img-portrait) (297)
   - [Characters and figures](#img-character) (115)
   - [Illustration](#img-illustration) (124)
   - [Comics and storyboards](#img-comic) (21)
-  - [Photo to art](#img-photo-to-art) (123)
+  - [Photo to art](#img-photo-to-art) (130)
   - [Architecture and interiors](#img-architecture) (24)
   - [Maps](#img-map) (16)
   - [Collage](#img-collage) (109)
-  - [Photo editing](#img-edit) (66)
+  - [Photo editing](#img-edit) (67)
 - [Agent recipes: editing video](#recipes) (5 entries)
 - [Guides and skills](#guides)
 - [3D with agents](#threed)
@@ -141,28 +141,28 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
-- 2026-11-29 · [Woman steps out into snow with hot cocoa](pages/en/video-vlog.md#magi-2-snowy-morning-camcorder-diary) · MAGI-2
-- 2026-11-29 · [Terrified student runs down Seoul subway stairs](pages/en/video-cinematic.md#magi-2-last-train-home-zombies) · MAGI-2
-- 2026-11-29 · [Woman in black coat holding coffee on rainy Paris street](pages/en/video-cinematic.md#magi-2-gentlewoman-02-paris-vignettes) · MAGI-2
-- 2026-11-29 · [Woman waits alone on a New York subway platform](pages/en/video-cinematic.md#magi-2-nyc-subway-zombie-horror) · MAGI-2
-- 2026-11-29 · [Woman holds cat on a Lisbon tram](pages/en/video-vlog.md#magi-2-cat-lisbon-tram-vlog) · MAGI-2
-- 2026-11-29 · [Woman stares blankly into open refrigerator](pages/en/video-vlog.md#magi-2-korean-home-video-montage) · MAGI-2
-- 2026-11-29 · [Macro knife slices a tomato in food commercial](pages/en/video-commercial.md#magi-2-macro-knife-slices-tomato) · MAGI-2
-- 2026-11-29 · [Tiny girl sprints across giant football](pages/en/video-action.md#magi-2-tiny-athlete-giant-football) · MAGI-2
-- 2026-11-29 · [Tiny courier girl on a giant New York street](pages/en/video-vfx.md#magi-2-tiny-delivery-girl-giant-city) · MAGI-2
-- 2026-11-29 · [Woman with coffee on a rainy London street](pages/en/video-cinematic.md#magi-2-london-rainy-day-slapstick) · MAGI-2
-- 2026-11-29 · [Woman aims bow at wounded man in mansion](pages/en/video-cinematic.md#magi-2-archer-reunion-multi-shot) · MAGI-2
-- 2026-11-29 · [Swordswoman duels bearded bandit in wuxia inn yard](pages/en/video-action.md#magi-2-wuxia-inn-courtyard-fight) · MAGI-2
+- 2026-12-01 · [Sniper cat fires a fish to feed a stray](pages/en/video-animal.md#seedance-sniper-cat-fish-rescue) · Seedance 2.5
+- 2026-12-01 · [City skyline photo above watercolor miniature](#gpt-image-2-6-city-skyline-soft-light-miniature) · GPT Image 2.6
+- 2026-12-01 · [Pink haired girl on broomstick over Korean palace roofs](pages/en/video-scifi-fantasy.md#wan-pink-haired-broomstick-korea-flight) · Wan 3.0
+- 2026-12-01 · [GTA VI character reveal poster with loading screen](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-character-reveal-poster) · GPT Image 2.6
+- 2026-12-01 · [Ice heroine fights hunters in Seoul parking garage](pages/en/video-action.md#kling-ice-heroine-garage-action) · Kling 4.0
+- 2026-12-01 · [Woman with silver hair stands in mountain village](pages/en/video-scifi-fantasy.md#kling-silver-haired-heroine-monster-village) · Kling 4.0
+- 2026-12-01 · [Colosseum framed by nested terracotta arches](pages/en/image-poster.md#gpt-image-2-6-rome-colosseum-nested-arches) · GPT Image 2.6
+- 2026-12-01 · [Hello Kitty sticker rebuilt as cloud sculpture](pages/en/image-photo-to-art.md#gpt-image-2-6-hello-kitty-cloud-sculpture) · GPT Image 2.6
+- 2026-12-01 · [Black and white meadow portrait in denim jacket](pages/en/image-portrait.md#gpt-image-2-6-bw-meadow-denim-portrait) · GPT Image 2.6
+- 2026-12-01 · [Pomegranate botanical plate with geometric emblem](pages/en/image-photo-to-art.md#gpt-image-2-6-pomegranate-visual-dna-poster) · GPT Image 2.6
+- 2026-12-01 · [Campfire camping scene split photo and vintage print](pages/en/image-photo-to-art.md#gpt-image-2-6-camping-split-photo-to-poster) · GPT Image 2.6
+- 2026-12-01 · [Couple photo on cream with street doodles](pages/en/image-photo-to-art.md#gpt-image-2-6-couple-street-doodle-split) · GPT Image 2.6
 
 <a id="bymodel"></a>
 ## By model
 
 - [MAGI-2](https://agentcraft.dev/en/prompts/video/magi-2/): 14 prompts, each with its output and source
-- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 697 prompts, each with its output and source
+- [Seedance 2.5](https://agentcraft.dev/en/prompts/video/seedance-2-5/): 720 prompts, each with its output and source
 - [MiniMax H3](https://agentcraft.dev/en/prompts/video/minimax-h3/): 316 prompts, each with its output and source
-- [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 66 prompts, each with its output and source
-- [Kling 4.0](https://agentcraft.dev/en/prompts/video/kling-4-0/): 40 prompts, each with its output and source
-- [GPT Image 2.6](https://agentcraft.dev/en/prompts/image/gpt-image-2-6/): 125 prompts, 43 of them animated GIFs, each with its output and source
+- [Wan 3.0](https://agentcraft.dev/en/prompts/video/wan-3-0/): 67 prompts, each with its output and source
+- [Kling 4.0](https://agentcraft.dev/en/prompts/video/kling-4-0/): 42 prompts, each with its output and source
+- [GPT Image 2.6](https://agentcraft.dev/en/prompts/image/gpt-image-2-6/): 142 prompts, 43 of them animated GIFs, each with its output and source
 - [Nano Banana 2.1](https://agentcraft.dev/en/prompts/image/nano-banana-2-1/): 99 prompts, each with its output and source
 - [Seedream 5.5](https://agentcraft.dev/en/prompts/image/seedream-5-5/): 20 prompts, each with its output and source
 
@@ -250,7 +250,7 @@ Invisible micro-FPV camera skimming less than an inch above the coarse woven bed
 
 </details>
 
-**[All 188 entries](pages/en/video-cinematic.md)**
+**[All 196 entries](pages/en/video-cinematic.md)**
 
 <a id="vid-action"></a>
 ## Action, chases and sports
@@ -306,7 +306,7 @@ Shot 4: A dramatic, low-angle shot focusing on the basketball hoop as the man, s
 
 </details>
 
-**[All 245 entries](pages/en/video-action.md)**
+**[All 252 entries](pages/en/video-action.md)**
 
 <a id="vid-scifi-fantasy"></a>
 ## Sci-fi and fantasy
@@ -446,7 +446,7 @@ SFX: <alarm rattle, slap, blanket rustle, water splash, braid tug, boot thud, bu
 
 </details>
 
-**[All 105 entries](pages/en/video-scifi-fantasy.md)**
+**[All 108 entries](pages/en/video-scifi-fantasy.md)**
 
 <a id="vid-anime"></a>
 ## Anime and animation
@@ -568,7 +568,7 @@ Render the desktop directly edge to edge. No physical computer, monitor bezel, p
 
 </details>
 
-**[All 84 entries](pages/en/video-anime.md)**
+**[All 85 entries](pages/en/video-anime.md)**
 
 <a id="vid-commercial"></a>
 ## Ads and product videos
@@ -655,7 +655,7 @@ hypnotic, mechanical, intimate.
 
 </details>
 
-**[All 141 entries](pages/en/video-commercial.md)**
+**[All 142 entries](pages/en/video-commercial.md)**
 
 <a id="vid-dialogue"></a>
 ## Dialogue and talking heads
@@ -876,7 +876,7 @@ Only drawings, contour lines and graphic shapes. No text, typography, letters, n
 
 </details>
 
-**[All 51 entries](pages/en/video-music-dance.md)**
+**[All 52 entries](pages/en/video-music-dance.md)**
 
 <a id="vid-vlog"></a>
 ## Phone footage and vlogs
@@ -1033,7 +1033,7 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 </details>
 
-**[All 198 entries](pages/en/video-vlog.md)**
+**[All 199 entries](pages/en/video-vlog.md)**
 
 <a id="vid-nature"></a>
 ## Nature, travel and aerial
@@ -1423,7 +1423,7 @@ Sound: a sly villain brass sting, a grunt of strain, a slow creak and a heavy ro
 
 </details>
 
-**[All 33 entries](pages/en/video-animal.md)**
+**[All 36 entries](pages/en/video-animal.md)**
 
 <a id="vid-vfx"></a>
 ## VFX and transformations
@@ -1488,7 +1488,7 @@ Photorealistic, ultra-detailed fluid physics, perfect motion blur only on moving
 
 </details>
 
-**[All 99 entries](pages/en/video-vfx.md)**
+**[All 100 entries](pages/en/video-vfx.md)**
 
 <a id="image"></a>
 ## Image prompts
@@ -1700,7 +1700,7 @@ PHASE 5: MINIMALIST BRANDING.
 
 </details>
 
-**[All 222 entries](pages/en/image-poster.md)**
+**[All 225 entries](pages/en/image-poster.md)**
 
 <a id="img-infographic"></a>
 ## Infographics and slides
@@ -2047,7 +2047,7 @@ Ultra-realistic liquid detail, sharp reflections, premium commercial photography
 
 </details>
 
-**[All 79 entries](pages/en/image-product.md)**
+**[All 80 entries](pages/en/image-product.md)**
 
 <a id="img-brand"></a>
 ## Logos, ads and packaging
@@ -2314,7 +2314,7 @@ GPT Image 2 · Edit · Source: [@tadasgedgaudas on X](https://x.com/tadasgedgaud
 
 </details>
 
-**[All 291 entries](pages/en/image-portrait.md)**
+**[All 297 entries](pages/en/image-portrait.md)**
 
 <a id="img-character"></a>
 ## Characters and figures
@@ -2587,46 +2587,123 @@ Portrait orientation, clean composition, premium art direction, no clutter, no b
 
 </details>
 
-<a id="gpt-image-pet-papercraft-cube-template"></a>
-### Highland cow papercraft cube toy template
+<a id="gpt-image-2-6-city-skyline-soft-light-miniature"></a>
+### City skyline photo above watercolor miniature
 
-<a href="https://x.com/icreatelife/status/2101353488408006830"><img src="previews/gpt-image-pet-papercraft-cube-template.jpg" width="360"></a>
+<a href="https://x.com/Maercihh/status/2127394792141476137"><img src="previews/gpt-image-2-6-city-skyline-soft-light-miniature.jpg" width="360"></a>
 
-The prompt fixes the source photo as the only reference for the animal and lists each flat piece with folds, tabs and cut edges. A closing list of things not to change keeps the animal's identity and fur texture intact.
+The prompt uses a two-part structure: a photo reference fixes the real landmarks in the top 60 percent, then a much smaller watercolor version of the same skyline sits in the lower section with wide empty paper. Explicit constraints on preserving architecture, keeping the miniature faithful and avoiding borders or extra text keep the two halves matched.
 
-GPT Image 2.5 · Edit · Source: [@icreatelife on X](https://x.com/icreatelife/status/2101353488408006830) · 1,178 likes on 2026-10-27
+GPT Image 2.6 · Edit · Source: [@Maercihh on X](https://x.com/Maercihh/status/2127394792141476137) · 1,317 likes on 2026-12-01
 
-[`papercraft`](pages/en/tags.md#tag-papercraft) [`cube-toy`](pages/en/tags.md#tag-cube-toy) [`pet`](pages/en/tags.md#tag-pet) [`template`](pages/en/tags.md#tag-template) [`fur-texture`](pages/en/tags.md#tag-fur-texture)
+[`architecture`](pages/en/tags.md#tag-architecture) [`watercolor`](pages/en/tags.md#tag-watercolor) [`minimalist`](pages/en/tags.md#tag-minimalist) [`miniature`](pages/en/tags.md#tag-miniature)
 
 <details><summary><b>Prompt</b></summary>
 
 ```text
-Use my uploaded pet photo as the only source of the animal’s appearance. Create a realistic printable papercraft cube toy template of my pet, preserving 100% its identity and unique features: fur color, fur pattern, eyes, face shape, ears, body proportions, markings and expression.
-
-Transform my pet into a handmade paper craft 3D model (low-poly cube style) like a DIY papercraft template. Show the unfolded cut-out template pieces laid flat on a white background: head, body, legs, ears and tail separated, with folding lines, tabs and cutting edges clearly visible.
-
-The printed texture on the paper pieces must use my pet’s real fur texture and colors, so when assembled it becomes a small cube-shaped 3D figure of my exact pet.
-
-Include:
-
-cube-shaped head with my pet’s real face on it
-
-cube-shaped body with realistic fur texture
-
-four legs matching my pet’s appearance
-
-ears with correct shape and inner ear details
-
-tail matching my pet’s size and color pattern
-
-Style: realistic papercraft template, high-quality product photography, clean white background, detailed printable craft design, sharp edges, realistic fur texture printed on paper.
-
-Do not change my pet’s appearance. Do not turn it into a different animal, cartoon, plush toy or generic cat/dog. It must look like my actual pet converted into a cube papercraft model
+{
+  "aspect_ratio": "3:4",
+  "style": "minimalist architectural editorial poster, cinematic photography paired with fine-art print design",
+  "reference_instructions": {
+    "use_uploaded_image": true,
+    "preserve_subject": true,
+    "preserve_architecture": true,
+    "preserve_recognizable_landmarks": true,
+    "preserve_original_composition": false,
+    "instruction": "Use the uploaded photograph as the primary reference. Accurately preserve the recognizable buildings, architecture, skyline, structures, and distinctive visual identity of the location while transforming it into a sophisticated minimalist poster composition."
+  },
+  "composition": {
+    "layout": "vertical editorial poster",
+    "structure": "two-part visual composition",
+    "top_section": {
+      "size": "approximately 60 percent of the canvas",
+      "content": "a realistic photographic view of the uploaded location",
+      "treatment": "warm late-afternoon sunlight, subtle film grain, natural atmospheric perspective, muted cinematic colors",
+      "framing": "wide architectural composition with the main landmark clearly visible",
+      "photographic_style": "35mm film photography, realistic textures, natural imperfections, soft sunlight and gentle shadows"
+    },
+    "middle_section": {
+      "transition": "large uninterrupted area of warm ivory textured paper",
+      "spacing": "generous negative space",
+      "divider": "no visible hard border, clean separation between photograph and artwork"
+    },
+    "bottom_section": {
+      "size": "approximately 35 percent of the canvas",
+      "content": "a miniature artistic reconstruction of the same cityscape or architecture",
+      "placement": "small, centered horizontally and positioned within the lower half",
+      "scale": "tiny architectural diorama-like composition surrounded by expansive empty space",
+      "style": "soft watercolor, gouache, muted architectural illustration, slightly faded vintage print",
+      "details": "retain the recognizable silhouettes and relative positions of the important structures while simplifying minor details"
+    }
+  },
+  "background": {
+    "color": "warm cream, ivory, pale beige",
+    "texture": "subtle fine-grain handmade paper texture, delicate fibers, vintage print imperfections",
+    "appearance": "matte, elegant, tactile, minimal"
+  },
+  "color_palette": {
+    "primary": [
+      "warm ivory",
+      "sand beige",
+      "muted terracotta",
+      "dusty blue",
+      "soft gray",
+      "faded olive"
+    ],
+    "saturation": "low to moderate",
+    "grading": "warm nostalgic film color grading"
+  },
+  "typography": {
+    "text": "CITY IN SOFT LIGHT.",
+    "placement": "centered beneath the miniature illustration",
+    "font_style": "elegant serif typography",
+    "letter_spacing": "wide tracking",
+    "font_size": "small and understated",
+    "color": "muted dark brown",
+    "alignment": "center",
+    "additional_text": "none"
+  },
+  "visual_mood": [
+    "quiet",
+    "nostalgic",
+    "minimalist",
+    "architectural",
+    "poetic",
+    "editorial",
+    "museum-quality"
+  ],
+  "lighting": {
+    "photographic_section": "soft golden-hour sunlight",
+    "illustration_section": "diffused warm light",
+    "shadows": "gentle and natural"
+  },
+  "rendering": {
+    "photorealism": "high in the upper photograph",
+    "illustration": "painterly and subtly imperfect in the lower miniature",
+    "texture": "visible paper grain throughout",
+    "quality": "premium art print, refined visual storytelling, sophisticated design magazine aesthetic"
+  },
+  "constraints": [
+    "Do not invent or replace the main architecture",
+    "Do not distort recognizable buildings",
+    "Keep the upper photograph realistic",
+    "The lower illustration must depict the same location as the photograph",
+    "The lower illustration should be significantly smaller than the upper photograph",
+    "Maintain large amounts of negative space",
+    "Avoid clutter",
+    "Avoid excessive decorative elements",
+    "Avoid modern graphic design clutter",
+    "No borders",
+    "No watermark",
+    "No extra text",
+    "No logos"
+  ]
+}
 ```
 
 </details>
 
-**[All 123 entries](pages/en/image-photo-to-art.md)**
+**[All 130 entries](pages/en/image-photo-to-art.md)**
 
 <a id="img-architecture"></a>
 ## Architecture and interiors
@@ -2904,7 +2981,7 @@ The overall vibe should feel fun, energetic, and feminine.
 
 </details>
 
-**[All 66 entries](pages/en/image-edit.md)**
+**[All 67 entries](pages/en/image-edit.md)**
 
 <a id="recipes"></a>
 ## Agent recipes: editing video
@@ -3075,9 +3152,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 247 · [`fashion`](pages/en/tags.md#tag-fashion) 164 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 138 · [`anime`](pages/en/tags.md#tag-anime) 133 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 117 · [`cinematic`](pages/en/tags.md#tag-cinematic) 113 · [`handheld`](pages/en/tags.md#tag-handheld) 111 · [`editorial`](pages/en/tags.md#tag-editorial) 99 · [`dialogue`](pages/en/tags.md#tag-dialogue) 95 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 95 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 88 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 83 · [`fantasy`](pages/en/tags.md#tag-fantasy) 79 · [`christmas`](pages/en/tags.md#tag-christmas) 78 · [`macro`](pages/en/tags.md#tag-macro) 76 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`vlog`](pages/en/tags.md#tag-vlog) 68 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 64 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 64 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 56 · [`reference-images`](pages/en/tags.md#tag-reference-images) 55 · [`comedy`](pages/en/tags.md#tag-comedy) 55 · [`food`](pages/en/tags.md#tag-food) 51 · [`travel-poster`](pages/en/tags.md#tag-travel-poster) 50
+[`portrait`](pages/en/tags.md#tag-portrait) 251 · [`fashion`](pages/en/tags.md#tag-fashion) 167 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 143 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 117 · [`cinematic`](pages/en/tags.md#tag-cinematic) 113 · [`handheld`](pages/en/tags.md#tag-handheld) 111 · [`editorial`](pages/en/tags.md#tag-editorial) 99 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 95 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 91 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 85 · [`fantasy`](pages/en/tags.md#tag-fantasy) 82 · [`christmas`](pages/en/tags.md#tag-christmas) 81 · [`macro`](pages/en/tags.md#tag-macro) 78 · [`vlog`](pages/en/tags.md#tag-vlog) 69 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 64 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 59 · [`comedy`](pages/en/tags.md#tag-comedy) 57 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 54 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 52
 
-**[All 3166 tags](pages/en/tags.md)**
+**[All 3188 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

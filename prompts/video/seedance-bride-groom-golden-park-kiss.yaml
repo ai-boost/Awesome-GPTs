@@ -1,0 +1,47 @@
+id: seedance-bride-groom-golden-park-kiss
+title:
+  en: Bride and groom kiss under golden park trees
+  zh: 新人在金色公园树下亲吻
+model: Seedance 2.5
+mode: reference-to-video
+category: cinematic
+tags:
+- wedding
+- romance
+- golden-hour
+- multi-shot
+source:
+  name: '@ZaraIrahh on X'
+  url: https://x.com/ZaraIrahh/status/2124736942377972169
+  credit: ZaraIrahh
+  captured: '2026-12-01'
+  posted: '2026-11-23'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/ZaraIrahh/status/2124736942377972169
+notes:
+  en: Two labelled reference images lock each face while a timestamped 30 second shot list moves from a follow shot to a wide and then a close up. Ambient sound only, with no music or dialogue, keeps the scene grounded.
+  zh: 用两张标注的参考图锁定两人面部，再以带时间码的30秒分镜依次推进跟拍、远景和近景。只保留环境音而没有音乐和对白，让画面更真实。
+prompt: |
+  SEEDANCE 2.5 — 30 seconds, 16:9.
+
+  <<image1 = woman; <<image2 = man. Lock and preserve both characters' facial identities, hairstyles, ages, skin tones, and body proportions.
+
+  A lush, tree-filled park near sunset, with green grass, large tree trunks, and golden sunlight filtering through the leaves. Long shadows, warm color tones, and a softly blurred background.
+
+  The woman wears a white satin off-shoulder wedding gown, featuring a lace-up corset back, a voluminous skirt, and a long train. The man wears a black suit, white shirt, black bow tie, and black shoes.
+
+  00–07 seconds:
+  Full shot from behind the woman. The camera slowly follows her as she walks across the grass, then slightly turns her head to the side. The wedding dress train sweeps across the ground with realistic fabric weight and movement. The golden evening light illuminates her hair and the folds of the satin dress.
+
+  07–15 seconds:
+  Cut to a wide shot. The man is on the right, leaning against a tree with one knee bent. The woman approaches from the left, leaning slightly toward him, with her dress flowing behind her. They smile at each other, move closer, and share a brief kiss. The man then straightens up, no longer leaning against the tree.
+
+  15–22 seconds:
+  Cut to a wide shot filmed through softly blurred foreground leaves. They stand together on the grass near the tree. The man stands behind the woman, wrapping both arms around her waist. The woman places her hands over his and turns her head with a smile. The leaves move gently, naturally framing the couple.
+
+  22–30 seconds:
+  Cut to a medium close-up. The woman turns to face the man. The man supports her waist and back as she gently leans backward. The woman places her palm against the side of his head. They share a soft, romantic kiss with their eyes closed. Hold this pose until the end, keeping all movements natural and realistic.
+
+  Audio: No music, dialogue, or narration. Only gentle wind, rustling leaves, distant birds, footsteps on grass, the subtle rustling of satin fabric, and soft breathing. Maintain continuous ambient sound across all shots.
+
+  Maintain consistent character identities, hands, wedding dress details, and lighting throughout the entire video. No subtitles or watermarks.

@@ -1,0 +1,32 @@
+id: gpt-image-2-6-retro-christmas-studio-red-knit-fur
+title:
+  en: Retro Christmas studio portrait in red knit and fur
+  zh: 复古圣诞摄影棚人像，红色针织与白色毛领
+model: GPT Image 2.6
+mode: text-to-image
+category: portrait
+tags:
+- christmas
+- portrait
+- studio
+- retro-film
+source:
+  name: '@johnAGI168 on X'
+  url: https://x.com/johnAGI168/status/2126350587281490132
+  credit: John
+  likes: 40
+  captured: '2026-12-01'
+  posted: '2026-11-27'
+notes:
+  en: Naming a 35mm film camera, a 50mm lens and direct on-camera flash sets the look, and each garment and hand position is spelled out so the layout matches. The painted snow forest, gold bell and red house keep the scene inside a studio set.
+  zh: 先指定 35mm 胶片相机、50mm 镜头和直闪灯光来定下影像风格，再逐项描述服装与双手位置，让画面构图与提示词一致。彩绘雪林幕布、金色铃铛和红色小屋把场景固定在摄影棚里。
+prompt: |
+  A cinematic retro holiday still photograph captured on a 35mm motion picture camera — a 3:4 vertical medium portrait of an exceptionally gorgeous, doll-like young East Asian woman dressed in festive red and plush ivory fur, standing inside a nostalgic winter Christmas photo set, lit with a classic direct on-camera flash aesthetic.
+
+  She possesses exquisite, refined East Asian celebrity beauty: a delicate V-line face, luminous fair porcelain skin with a soft rosy cheek flush, a small refined nose, captivating hazel-brown almond eyes with soft aegyo-sal, and glossy rose-berry pouty lips. Her voluminous, glossy chestnut-brown hair is styled in bouncy, retro glamorous shoulder-length curls, complemented by dainty white pearl stud earrings.
+
+  She wears a matching vibrant crimson-red ribbed knit three-piece outfit consisting of an open cropped cardigan over a cropped scoop-neck tank top showing a hint of her slender waist and belly button, paired with high-waisted red knit mini shorts. Draped casually around her shoulders and arms is a plush, fluffy cream-white faux-fur jacket. Both hands wear sleek, fitted black leather dress gloves—her right hand lightly resting near her collarbone on the fur lapel, and her left hand placed gracefully at her waist.
+
+  The setting is a charming retro winter studio stage: behind her is a painted dark-blue snowy pine and white birch forest mural backdrop with a small red wooden house prop, flanked by an oversized matte-gold Christmas bell prop on the left and a snow-dusted pine tree on the right. Direct frontal flash lighting illuminates her face cleanly with subtle, realistic flash shadow falloff directly behind her, with zero text or watermarks in the frame.
+
+  Captured on a 50mm prime lens at f/2.8. Real human skin with fine natural pores, subtle biological subsurface scattering, lush plush fur texture, authentic ribbed knit and smooth leather grain, and organic 35mm film grain — photographed on real film, never CGI, never plastic, never 3D render.

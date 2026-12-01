@@ -1,6 +1,30 @@
 # Posters and editorial layouts
 
-[Back to the list](../../README.md) · All 222 entries · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+[Back to the list](../../README.md) · All 225 entries · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+
+<a id="nano-banana-messi-argentina-double-exposure-poster"></a>
+### Messi double exposure over Argentina skyline poster
+
+<a href="https://x.com/sipteaandcoffee/status/2063691460529258660"><img src="../../previews/nano-banana-messi-argentina-double-exposure-poster.jpg" width="360"></a>
+
+Structured fields name the subject and ratio, then the body places the city inside the portrait silhouette as a double exposure. Dawn light, haze and volumetric beams keep the blend cinematic instead of collage-like.
+
+Nano Banana 2 · Text-to-image · Source: [@sipteaandcoffee on X](https://x.com/sipteaandcoffee/status/2063691460529258660) · 107 likes on 2026-10-29
+
+[`double-exposure`](tags.md#tag-double-exposure) [`portrait`](tags.md#tag-portrait) [`sports`](tags.md#tag-sports) [`travel`](tags.md#tag-travel) [`poster`](tags.md#tag-poster)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+{
+"PLAYER": "Lionel Messi",
+"COUNTRY": "Argentina",
+"aspect_ratio": "4:5",
+"prompt": "Ultra-premium cinematic double-exposure poster featuring an elite football icon Lionel Messi, captured in a powerful three-quarter pose with a calm yet determined gaze. The portrait dominates the composition, showcasing striking facial features, expressive eyes, and ultra-realistic skin detail. Inside his silhouette unfolds an immersive world of travel, culture, and football excellence. Seamlessly integrate a breathtaking Argentina panorama within the portrait, featuring elegant boulevards, illuminated bridges, modern architectural masterpieces, historic districts, vibrant waterfronts, cultural landmarks, and a world-class football arena. The cityscape should feel organically woven into the athlete's identity, symbolizing ambition, movement, and global influence. Atmospheric dawn lighting with warm amber sunlight breaking through soft clouds, cinematic haze, volumetric beams, subtle lens reflections, and realistic environmental depth. Dynamic layers of architecture, urban textures, and distant skylines create a sense of scale and discovery. Flowing motion elements, wind-swept hair, and subtle energy trails add elegance and momentum. Luxury fashion campaign aesthetic combined with elite sports storytelling, premium tourism advertisement quality, sophisticated editorial art direction, minimal high-fashion typography placement, refined composition, rich contrast, cinematic color grading, photorealistic rendering, hyper-detailed textures, realistic reflections, magazine-cover sophistication, global superstar energy, inspiring travel narrative, contemporary luxury branding, blockbuster promotional artwork, award-winning visual design, masterpiece quality, ultra-high resolution, 8K."
+}
+```
+
+</details>
 
 <a id="gpt-image-split-editorial-poster-photo-to-cutout"></a>
 ### Windmill photo turned into split editorial poster
@@ -2031,6 +2055,43 @@ The overall image needs to evoke a complete sense of an artwork with strong thum
 
 </details>
 
+<a id="gpt-image-2-6-paper-folded-anime-officer-corridor"></a>
+### Blonde anime officer built from folded blue paper
+
+<a href="https://x.com/DeepBlueX0/status/2127697732022464562"><img src="../../previews/gpt-image-2-6-paper-folded-anime-officer-corridor.jpg" width="360"></a>
+
+The prompt makes the folds carry both the costume and the world's spatial structure, so the paper craft becomes the composition itself. Fixing the 9:16 single-image format and an exact small label in the bottom left keeps the poster frame consistent across runs.
+
+GPT Image 2.6 · Text-to-image · Source: [@DeepBlueX0 on X](https://x.com/DeepBlueX0/status/2127697732022464562) · 20 likes on 2026-12-01
+
+[`paper-art`](tags.md#tag-paper-art) [`anime`](tags.md#tag-anime) [`poster`](tags.md#tag-poster)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+魏晉風交領衫裙 × 新中式剪裁 × iPhone 隨手抓拍 × Oriental Editorial × Poetic Fragility。
+
+整組保持同一位二十多歲成年東亞女性，小巧精緻的五官，白皙粉嫩的肌膚，深色長髮，身材高挑修長，突出上圍曲線，腰身纖細。
+
+身穿輕盈雅致的魏晉風交領衫裙，融合新中式非對稱剪裁，單側露肩，低位交領自然交疊，領口舒展，展現鎖骨與上胸的柔美曲線，自然收腰，含蓄而富有鬆弛感。
+
+配色、材質、衣袖、紋樣、髮型與配飾獨立抽取，同組服飾造型各異。
+
+每張從零構思一件旅行途中正在發生的小事，捕捉人物尚未整理好自己的一瞬間。讓破碎感源於偶然性、細微失序、不完美的細節與未完成的動作，呈現自然的情緒張力與故事餘韻。
+
+人物的表情、情緒、視線、頭部朝向與肢體動作隨事件自然變化，同組各異。
+
+根據事件自由決定場景、天氣、光線、景別、機位與構圖。iPhone 原相機成像，自然曝光、真實色彩與細膩肌膚質感，具有私人旅行相冊的抓拍感。
+
+9:16 原生直式，每張分別生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+</details>
+
 <a id="gpt-image-four-decades-mascot-collage-poster"></a>
 ### Four decades of 1950s to 1980s mascot posters
 
@@ -2811,6 +2872,70 @@ GPT Image 2.6 · Text-to-image · Source: [@longhaiqwe123 on X](https://x.com/lo
 标题使用“［标题原文］”，放在［位置］，清晰易读。只出现一次，不要添加其他文字或水印。
 
 技巧：需要准确出现的文字，用引号单独标出；生成后记得检查拼写和小字。
+```
+
+</details>
+
+<a id="gpt-image-2-6-noh-mask-giant-kanji-poster"></a>
+### Noh mask poster with giant kanji and brocade
+
+<a href="https://x.com/MrLarus/status/2127816582684709094"><img src="../../previews/gpt-image-2-6-noh-mask-giant-kanji-poster.jpg" width="360"></a>
+
+Bracketed fill-in slots for theme, titles, palette and details set the brief, then the art direction asks for the mask to overlap giant kanji so artwork and type read as one composition. Naming real materials like carved wood, cobalt porcelain and silk brocade, and ruling out cheap CGI effects, keeps the result crafted rather than generic.
+
+GPT Image 2.6 · Text-to-image · Source: [@MrLarus on X](https://x.com/MrLarus/status/2127816582684709094) · 13 likes on 2026-12-01
+
+[`noh-mask`](tags.md#tag-noh-mask) [`japanese-art`](tags.md#tag-japanese-art) [`kanji-typography`](tags.md#tag-kanji-typography) [`exhibition`](tags.md#tag-exhibition)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+【Exhibition Theme】: [Your theme]
+【Japanese / English Titles】: [Titles]
+【Traditional Art or Craft】: [Noh Mask / Porcelain / Classical Painting / Textile / Other]
+【Main Subject】: [Describe the artwork]
+【Typography Interaction】: [How the subject interacts with Kanji]
+【Color Palette】: [Primary and accent colors]
+【Exhibition Details】: [Subtitle, description, dates, venue]
+【Aspect Ratio】: 9:16
+
+Create a striking Japanese art exhibition poster blending traditional craftsmanship, classical aesthetics, and contemporary Japanese editorial design.
+
+Art Direction & Composition
+
+Use monumental Japanese Kanji, expressive calligraphy, refined Mincho typography, and bold asymmetrical compositions.
+
+Let the subject's unique form and material drive the layout. Integrate artwork and typography through meaningful visual relationships: Noh masks overlapping giant characters, porcelain landscapes extending beyond the vessel, classical paintings merging with architectural space, or woven silk transforming into Kanji strokes.
+
+Emphasize dramatic scale contrasts, organic layering, negative space, and strong visual hierarchy. Avoid rigid grids and generic image-plus-text layouts.
+
+Traditional Art & Materials
+
+Render authentic Japanese craftsmanship with exceptional detail: carved wooden masks, cobalt-blue porcelain, intricate silk brocade, delicate classical paintings, and traditional decorative motifs.
+
+Maintain accurate structures, continuous fine linework, natural material textures, and believable physical interactions.
+
+Color & Print Aesthetics
+
+Use sophisticated Japanese-inspired palettes featuring indigo, vermilion, antique gold, ivory, ink black, and muted purple.
+
+Combine rich, controlled colors with subtle washi paper textures, matte ink finishes, and refined traditional printing details. Avoid excessive distressing or artificial aging.
+
+Typography & Editorial Design
+
+Combine oversized Kanji, vertical Japanese text, elegant English serif fonts, fine dividing lines, and carefully structured exhibition information.
+
+Include meaningful titles, subtitles, curatorial descriptions, dates, and venue details where provided. Maintain rich but organized information density, accurate typography, and professional museum-quality layouts.
+
+Series Consistency
+
+Maintain a cohesive visual language across the series while giving each poster its own composition, color system, and material-driven creative concept.
+
+Final Output
+
+A complete, high-resolution Japanese exhibition poster with bold thumbnail impact, intricate traditional artistry, meaningful typography integration, and sophisticated editorial design.
+
+No repetitive templates, meaningless text, random numbering, watermarks, mockups, or cheap CGI effects.
 ```
 
 </details>
@@ -5077,99 +5202,6 @@ GPT Image 2 · Text-to-image · Source: [@aiehon_aya on X](https://x.com/aiehon_
 
 [English]
 A movie poster featuring a seemingly realistic yet subtly bizarre cross-dressing older man, 4 variations. Reaching the level of a professional designer's production. The project and setting itself is a surreal animation of the "Are they really making a movie out of this?" kind, serious yet irresistibly funny. The title and broadcast information should also be displayed in Japanese.
-```
-
-</details>
-
-<a id="gpt-image-surreal-self-head-seat-campaign-poster"></a>
-### Man Seated on Giant Own Head Poster
-
-<a href="https://x.com/Shorelyn_/status/2060207260685791267"><img src="../../previews/gpt-image-surreal-self-head-seat-campaign-poster.jpg" width="360"></a>
-
-A single surreal twist is stated outright, then fixed by composition, lighting and style blocks. Exact typography lines, including a crossed out word, are quoted so the text renders as hand lettering in the negative space.
-
-GPT Image 2 · Text-to-image · Source: [@Shorelyn_ on X](https://x.com/Shorelyn_/status/2060207260685791267) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`surreal`](tags.md#tag-surreal) [`campaign`](tags.md#tag-campaign) [`streetwear`](tags.md#tag-streetwear) [`typography`](tags.md#tag-typography) [`studio-portrait`](tags.md#tag-studio-portrait)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Ultra-realistic conceptual portrait of a young man with curly hair and light stubble, wearing yellow-tinted rectangular sunglasses, a beige minimal t-shirt, blue jeans, and off-white sneakers. He is sitting casually with a relaxed posture.
-
-The twist: he is seated on a large, hyper-realistic version of his own detached head placed on the ground. The head is scaled up, lying sideways, with the same facial features and sunglasses, creating a surreal self-reflection concept.
-
-Composition: centered, full-body shot, neutral studio background with soft beige tones, minimal aesthetic. Clean negative space.
-
-Typography integrated into the background:
-
-* Handwritten-style text at the top: “HEAVY”
-* Below it, smaller text: “ON MY OWN MIND” with “MIND” crossed out
-* Large, rough, scribbled text in black: “HEAD”
-
-Lighting: soft diffused studio lighting, subtle shadows, high detail, fashion editorial quality.
-
-Style: blend of surrealism and modern streetwear campaign, minimal yet expressive, high-resolution, 8k, sharp focus, natural skin texture.
-
-Mood: introspective, mental weight, identity, self-awareness.
-```
-
-</details>
-
-<a id="gpt-image-teddy-bear-holiday-card"></a>
-### Nostalgic Christmas card with a worn teddy bear
-
-<a href="https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card"><img src="../../previews/gpt-image-teddy-bear-holiday-card.jpg" width="360"></a>
-
-Labeled blocks for scene, mood, style and constraints keep each instruction separate, and giving the card text verbatim as the only text allowed gets clean typography. The line about a grown child adds story details such as old photos and a handwritten note.
-
-GPT Image 2.5 · Text-to-image · Source: [OpenAI image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card)
-
-[`christmas`](tags.md#tag-christmas) [`holiday`](tags.md#tag-holiday) [`card`](tags.md#tag-card) [`text-render`](tags.md#tag-text-render)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a Christmas holiday card illustration.
-
-Scene:
-a cozy Christmas scene with an old teddy bear sitting inside a keepsake box, slightly worn fur, soft stitching repairs, placed near a window with falling snow outside. The scene suggests the child has grown up, but the memories remain.
-
-Mood:
-Warm, nostalgic, gentle, emotional.
-
-Style:
-Premium holiday card photography, soft cinematic lighting,
-realistic textures, shallow depth of field,
-tasteful bokeh lights, high print-quality composition.
-
-Constraints:
-- Original artwork only
-- No trademarks
-- No watermarks
-- No logos
-
-Include ONLY this card text (verbatim):
-"Merry Christmas — some memories never fade."
-```
-
-</details>
-
-<a id="gpt-image-tennis-hydration-bottle-forced-perspective-ad"></a>
-### Tennis Player Thrusting Water Bottle Ad Poster
-
-<a href="https://x.com/rovvmut_/status/2047245211517256054"><img src="../../previews/gpt-image-tennis-hydration-bottle-forced-perspective-ad.jpg" width="360"></a>
-
-An extreme wide angle low courtside viewpoint makes the bottle dominate the foreground, while exact colors for every garment and prop keep the scene controlled. Headline lines are given with explicit size hierarchy and placement on the court surface, plus a repeated logo and URL for a finished campaign layout.
-
-GPT Image 2 · Text-to-image · Source: [@rovvmut_ on X](https://x.com/rovvmut_/status/2047245211517256054) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`ad-poster`](tags.md#tag-ad-poster) [`forced-perspective`](tags.md#tag-forced-perspective) [`sports`](tags.md#tag-sports) [`beverage`](tags.md#tag-beverage) [`wide-angle`](tags.md#tag-wide-angle)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a hyper-realistic sports advertising poster shot from an extreme wide-angle, low courtside perspective on a bright sunny day at an outdoor tennis court. In the extreme foreground, a male tennis player lunges dramatically toward the camera while thrusting a large matte cobalt-blue insulated water bottle toward the viewer, making the bottle the dominant object in the frame. The bottle is covered with visible condensation droplets and has a brushed metallic gold cap, with the white logo text Aqua printed near the bottom. The athlete wears a clean white athletic t-shirt, bright blue tennis shorts, white wristbands, white socks, and white tennis shoes. His other arm stretches back holding a black tennis racket, with 1 bright yellow-green tennis ball visible near the racket on the right side of the image. The pose should feel dynamic and athletic, with one leg bent deeply and the other extended in a wide lunge across the blue hard court. Use strong midday sunlight, crisp shadows, vivid saturated blues, and a clear cloudless sky, with green trees and a dark fence line in the distant background. Compose it like a premium hydration brand campaign, with sharp focus on the bottle and athlete, dramatic foreshortening, commercial polish, and energetic motion. Add clean white ad typography integrated onto the court surface in the lower half: a smaller line reading Play Hard, a very large bold line reading Hydrate Smart, and a smaller subheading reading Hydration that keeps up with every move.. Place the Aqua logo again in white at the top right, and a small website URL in white at the bottom right reading www.aqua.com.
 ```
 
 </details>

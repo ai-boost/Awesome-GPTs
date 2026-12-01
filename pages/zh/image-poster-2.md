@@ -1,6 +1,36 @@
 # 海报与编辑排版
 
-[返回目录](../../README_zh.md) · 全部 222 条 · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+[返回目录](../../README_zh.md) · 全部 225 条 · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+
+<a id="gpt-image-split-editorial-poster-photo-to-cutout"></a>
+### 风车照片变成上下分栏的编辑海报
+
+<a href="https://x.com/AiwithLariab/status/2109302875629478374"><img src="../../previews/gpt-image-split-editorial-poster-photo-to-cutout.jpg" width="360"></a>
+
+提示词固定3:4画幅并在正中分成两半，上半保留原照片。下半在近白底上重建主体，并让它穿过一块取自照片的低饱和色带。
+
+GPT Image 2.5 · 上传图改图 · 出处: [@AiwithLariab on X](https://x.com/AiwithLariab/status/2109302875629478374) · 106 赞，统计于 2026-10-28
+
+[`editorial-poster`](tags.md#tag-editorial-poster) [`split-layout`](tags.md#tag-split-layout) [`color-field`](tags.md#tag-color-field) [`negative-space`](tags.md#tag-negative-space) [`photo-reconstruction`](tags.md#tag-photo-reconstruction)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Premium Editorial Poster Instructions
+Each uploaded photo must be transformed into a separate, independent premium editorial poster. Never combine multiple photos into one design. Use a strict 3:4 vertical canvas divided horizontally at the exact center into two equal halves, each occupying 50% of the total height and full width, without altering proportions.
+
+The upper half must use the original photo directly without regeneration. Preserve the main subject's identity, human anatomy or architectural structure, proportions, perspective, spatial relationships, textures, natural lighting, shadows, colors, and environment exactly as shown. Only slight cropping and restrained premium color grading are permitted. Do not redraw the main subject, introduce artificial lighting, apply excessive HDR or saturation, create plastic textures, or add fictional elements. If necessary, extend only environmental areas such as the sky, water, ground, walls, plants, or background.
+
+The lower half must reconstruct the photo's central narrative, whether it is a single primary subject or a connected group of elements representing the image's identity, scale, action, or story. Preserve realistic appearance, recognizable identity, proportions, internal structure, texture, and relative positioning. Do not remove important related elements or use a rectangular photo cutout. The reconstructed subject should occupy approximately 55%–80% of the lower half's width. Extend the subject naturally according to the scene's direction, maintaining believable ground contact, waterlines, realistic shadows, or softly fading edges. Integrate it seamlessly into the background without a sticker-like or floating appearance.
+
+Place one narrow, low-saturation geometric color field behind or partially through the subject, creating a subtle transition between photographic realism and editorial abstraction. Extract the color from the original photo and choose a horizontal, vertical, or diagonal orientation according to the scene's narrative direction. The subject must visibly cross the color field's boundary, with part overlapping the colored area and another part extending into the open negative space. Create natural occlusion, overlap, and spatial depth. The color field must not act as a frame or card and must never completely enclose the subject. Use only one primary geometric window. Do not add multiple color blocks, thick borders, rounded corners, strong gradients, or drop shadows.
+
+Use a white, cool-white, very light gray, or near-white background in the lower half, coordinated with the original photograph. Maintain a restrained asymmetrical composition with generous negative space and a clear visual hierarchy: the reconstructed subject as the primary focus, the low-saturation geometric window as the secondary element, and the clean background as supporting space.
+
+The final poster must look premium, refined, realistic, and editorial while preserving the original photo's visual identity, exact two-half composition, original proportions, and overall artistic direction.
+```
+
+</details>
 
 <a id="gpt-image-money-heist-particle-cast-poster"></a>
 ### 《纸钞屋》主演化为白色粒子肖像
@@ -2001,6 +2031,43 @@ The overall image needs to evoke a complete sense of an artwork with strong thum
 
 </details>
 
+<a id="gpt-image-2-6-paper-folded-anime-officer-corridor"></a>
+### 金发动漫军官，由蓝色折纸构成
+
+<a href="https://x.com/DeepBlueX0/status/2127697732022464562"><img src="../../previews/gpt-image-2-6-paper-folded-anime-officer-corridor.jpg" width="360"></a>
+
+提示词要求折痕同时构成服装与世界的空间结构，让纸艺工艺本身成为构图。固定 9:16 单图格式和左下角的小标签，使每次生成的海报版式保持一致。
+
+GPT Image 2.6 · 文生图 · 出处: [@DeepBlueX0 on X](https://x.com/DeepBlueX0/status/2127697732022464562) · 20 赞，统计于 2026-12-01
+
+[`paper-art`](tags.md#tag-paper-art) [`anime`](tags.md#tag-anime) [`poster`](tags.md#tag-poster)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+魏晉風交領衫裙 × 新中式剪裁 × iPhone 隨手抓拍 × Oriental Editorial × Poetic Fragility。
+
+整組保持同一位二十多歲成年東亞女性，小巧精緻的五官，白皙粉嫩的肌膚，深色長髮，身材高挑修長，突出上圍曲線，腰身纖細。
+
+身穿輕盈雅致的魏晉風交領衫裙，融合新中式非對稱剪裁，單側露肩，低位交領自然交疊，領口舒展，展現鎖骨與上胸的柔美曲線，自然收腰，含蓄而富有鬆弛感。
+
+配色、材質、衣袖、紋樣、髮型與配飾獨立抽取，同組服飾造型各異。
+
+每張從零構思一件旅行途中正在發生的小事，捕捉人物尚未整理好自己的一瞬間。讓破碎感源於偶然性、細微失序、不完美的細節與未完成的動作，呈現自然的情緒張力與故事餘韻。
+
+人物的表情、情緒、視線、頭部朝向與肢體動作隨事件自然變化，同組各異。
+
+根據事件自由決定場景、天氣、光線、景別、機位與構圖。iPhone 原相機成像，自然曝光、真實色彩與細膩肌膚質感，具有私人旅行相冊的抓拍感。
+
+9:16 原生直式，每張分別生成獨立單圖。
+
+左下深藍小圓點，後接白色極細體 DeepBlue。
+
+n=6
+```
+
+</details>
+
 <a id="gpt-image-four-decades-mascot-collage-poster"></a>
 ### 1950年代至1980年代四格拟人海报
 
@@ -2781,6 +2848,70 @@ GPT Image 2.6 · 文生图 · 出处: [@longhaiqwe123 on X](https://x.com/longha
 标题使用“［标题原文］”，放在［位置］，清晰易读。只出现一次，不要添加其他文字或水印。
 
 技巧：需要准确出现的文字，用引号单独标出；生成后记得检查拼写和小字。
+```
+
+</details>
+
+<a id="gpt-image-2-6-noh-mask-giant-kanji-poster"></a>
+### 能面与巨大汉字的展览海报
+
+<a href="https://x.com/MrLarus/status/2127816582684709094"><img src="../../previews/gpt-image-2-6-noh-mask-giant-kanji-poster.jpg" width="360"></a>
+
+先用【主题】【标题】【配色】等方括号栏位填写展览信息，再用艺术指令要求面具与巨型汉字相互叠压，让画面与字形成一个整体。点名雕刻木、钴蓝瓷、织锦等真实材质，并排除廉价 CGI 效果，画面更有工艺感。
+
+GPT Image 2.6 · 文生图 · 出处: [@MrLarus on X](https://x.com/MrLarus/status/2127816582684709094) · 13 赞，统计于 2026-12-01
+
+[`noh-mask`](tags.md#tag-noh-mask) [`japanese-art`](tags.md#tag-japanese-art) [`kanji-typography`](tags.md#tag-kanji-typography) [`exhibition`](tags.md#tag-exhibition)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+【Exhibition Theme】: [Your theme]
+【Japanese / English Titles】: [Titles]
+【Traditional Art or Craft】: [Noh Mask / Porcelain / Classical Painting / Textile / Other]
+【Main Subject】: [Describe the artwork]
+【Typography Interaction】: [How the subject interacts with Kanji]
+【Color Palette】: [Primary and accent colors]
+【Exhibition Details】: [Subtitle, description, dates, venue]
+【Aspect Ratio】: 9:16
+
+Create a striking Japanese art exhibition poster blending traditional craftsmanship, classical aesthetics, and contemporary Japanese editorial design.
+
+Art Direction & Composition
+
+Use monumental Japanese Kanji, expressive calligraphy, refined Mincho typography, and bold asymmetrical compositions.
+
+Let the subject's unique form and material drive the layout. Integrate artwork and typography through meaningful visual relationships: Noh masks overlapping giant characters, porcelain landscapes extending beyond the vessel, classical paintings merging with architectural space, or woven silk transforming into Kanji strokes.
+
+Emphasize dramatic scale contrasts, organic layering, negative space, and strong visual hierarchy. Avoid rigid grids and generic image-plus-text layouts.
+
+Traditional Art & Materials
+
+Render authentic Japanese craftsmanship with exceptional detail: carved wooden masks, cobalt-blue porcelain, intricate silk brocade, delicate classical paintings, and traditional decorative motifs.
+
+Maintain accurate structures, continuous fine linework, natural material textures, and believable physical interactions.
+
+Color & Print Aesthetics
+
+Use sophisticated Japanese-inspired palettes featuring indigo, vermilion, antique gold, ivory, ink black, and muted purple.
+
+Combine rich, controlled colors with subtle washi paper textures, matte ink finishes, and refined traditional printing details. Avoid excessive distressing or artificial aging.
+
+Typography & Editorial Design
+
+Combine oversized Kanji, vertical Japanese text, elegant English serif fonts, fine dividing lines, and carefully structured exhibition information.
+
+Include meaningful titles, subtitles, curatorial descriptions, dates, and venue details where provided. Maintain rich but organized information density, accurate typography, and professional museum-quality layouts.
+
+Series Consistency
+
+Maintain a cohesive visual language across the series while giving each poster its own composition, color system, and material-driven creative concept.
+
+Final Output
+
+A complete, high-resolution Japanese exhibition poster with bold thumbnail impact, intricate traditional artistry, meaningful typography integration, and sophisticated editorial design.
+
+No repetitive templates, meaningless text, random numbering, watermarks, mockups, or cheap CGI effects.
 ```
 
 </details>
@@ -5140,95 +5271,6 @@ GPT Image 2 · 文生图 · 出处: [@rovvmut_ on X](https://x.com/rovvmut_/stat
 
 ```text
 Create a hyper-realistic sports advertising poster shot from an extreme wide-angle, low courtside perspective on a bright sunny day at an outdoor tennis court. In the extreme foreground, a male tennis player lunges dramatically toward the camera while thrusting a large matte cobalt-blue insulated water bottle toward the viewer, making the bottle the dominant object in the frame. The bottle is covered with visible condensation droplets and has a brushed metallic gold cap, with the white logo text Aqua printed near the bottom. The athlete wears a clean white athletic t-shirt, bright blue tennis shorts, white wristbands, white socks, and white tennis shoes. His other arm stretches back holding a black tennis racket, with 1 bright yellow-green tennis ball visible near the racket on the right side of the image. The pose should feel dynamic and athletic, with one leg bent deeply and the other extended in a wide lunge across the blue hard court. Use strong midday sunlight, crisp shadows, vivid saturated blues, and a clear cloudless sky, with green trees and a dark fence line in the distant background. Compose it like a premium hydration brand campaign, with sharp focus on the bottle and athlete, dramatic foreshortening, commercial polish, and energetic motion. Add clean white ad typography integrated onto the court surface in the lower half: a smaller line reading Play Hard, a very large bold line reading Hydrate Smart, and a smaller subheading reading Hydration that keeps up with every move.. Place the Aqua logo again in white at the top right, and a small website URL in white at the bottom right reading www.aqua.com.
-```
-
-</details>
-
-<a id="gpt-image-transparent-labs-hydrate-campaign-poster"></a>
-### 坐姿运动员与 Hydrate 补剂桶的黑蓝海报
-
-<a href="https://x.com/amynys/status/2051409591137972606"><img src="../../previews/gpt-image-transparent-labs-hydrate-campaign-poster.jpg" width="360"></a>
-
-提示词按位置逐一描述每个元素（顶部标题、中央人物、左前方产品、四周图标卡片），输出的版式与之一一对应。参考图提供人物形象，服装、配色和文字则由提示词指定。
-
-GPT Image 2 · 上传图改图 · 出处: [@amynys on X](https://x.com/amynys/status/2051409591137972606) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`supplement`](tags.md#tag-supplement) [`campaign-poster`](tags.md#tag-campaign-poster) [`typography`](tags.md#tag-typography) [`reference-edit`](tags.md#tag-reference-edit)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a striking campaign poster that stops people mid-scroll for Transparent Labs Hydrate.
-
-Bold high-impact supplement advertisement with dramatic black and deep electric blue color palette, gritty premium fitness aesthetic, sharp cinematic lighting, glossy reflections, light smoke atmosphere, intense contrast.
-
-Giant headline typography at top reading “TRANSPARENT LABS HYDRATE” in oversized distressed white and electric blue text.
-
-Center composition features the exact woman from the attached reference image as a fit athletic female model seated confidently on a studio floor, holding a shaker bottle, with a focused and powerful expression.
-
-Change her clothes into sleek black fitness gym outfit: a black sports bra / tank top and high-waisted black leggings with chunky white sneakers. Large glowing “1%” graphic behind the subject symbolizing daily progress.
-
-Front left foreground shows a matte black Transparent Labs Hydrate tub with modern luxury label reading “HYDRATE”, scoop of electrolyte powder spilled beside the container.
-
-Surround the poster with clean icon-based benefit callouts: replenishes electrolytes, supports hydration, boosts recovery, improves endurance, enhances performance, zero sugar, lab tested, premium quality, no fillers. Strong motivational copy such as “Daily Hydration. Peak Performance.”
-
-Hyper realistic textures, polished commercial retouching, premium sports nutrition branding, modern typography layout, social media ad format, ultra detailed, high resolution.
-```
-
-</details>
-
-<a id="gpt-image-trousers-fashion-ad-poster-product-card"></a>
-### 暖棕阔腿裤时尚广告海报
-
-<a href="https://x.com/auqibhabib/status/2049403600594747482"><img src="../../previews/gpt-image-trousers-fashion-ad-poster-product-card.jpg" width="360"></a>
-
-提示词把版面拆成左侧、右侧和下方三个区域,逐一写明文字内容、字体风格、色板与尺码胶囊按钮的状态。结尾要求删去多余文字,让画面保持简洁留白。
-
-GPT Image 2 · 文生图 · 出处: [@auqibhabib on X](https://x.com/auqibhabib/status/2049403600594747482) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`fashion`](tags.md#tag-fashion) [`advertising`](tags.md#tag-advertising) [`product-card`](tags.md#tag-product-card) [`layout`](tags.md#tag-layout) [`typography`](tags.md#tag-typography)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Luxury fashion advertisement poster, ultra-premium editorial style (Gucci aesthetic), soft warm beige gradient background with subtle shadows and depth. A confident elegant young woman posing naturally beside a minimal stool, wearing flowy high-waist wide-leg trousers (rich warm brown) and a silky cream blouse, soft curls, minimal gold jewelry, cinematic soft lighting, realistic skin texture, high-end fashion photography. Clean modern layout with strong hierarchy and spacing: Left side: Large vertical text “TROUSERS” in premium serif font (Didot / Bodoni style), high letter spacing, slightly faded brown tone. Small vertical subtext: “EFFORTLESS STYLE. PERFECT FIT.” in thin sans-serif, minimal and elegant. Right side product card: Rounded soft card showing zoomed-in waist detail (same outfit as model) Title: “HIGH WAIST” in serif font Subtext: Flattering Fit, All-Day Comfort in light sans-serif Soft shadow and subtle border Below: Color swatches (navy, beige, taupe, black), perfectly aligned, evenly spaced Sizes row (XS S M L) styled as premium pill buttons “S” filled others outlined Remove unnecessary text like heights, keep layout minimal and breathable. Overall look: High fashion magazine aesthetic Clean spacing, grid aligned Soft shadows, subtle gradients Ultra realistic, sharp, 4K, luxury branding feel
-```
-
-</details>
-
-<a id="gpt-image-unstoppable-football-commercial-storyboard"></a>
-### 六格足球广告分镜板，同一女运动员贯穿全片
-
-<a href="https://x.com/Just_sharon7/status/2058062379536269612"><img src="../../previews/gpt-image-unstoppable-football-commercial-storyboard.jpg" width="360"></a>
-
-每格下方配有 ACTION、CAMERA、NOTES 三行说明的固定 3 乘 2 网格，让成品像真实的制作分镜表。在每个画面中重复同一发型、球衣和身材描述，使人物在六个场景中保持一致。
-
-GPT Image 2 · 文生图 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2058062379536269612) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`storyboard`](tags.md#tag-storyboard) [`football`](tags.md#tag-football) [`commercial`](tags.md#tag-commercial) [`character-consistency`](tags.md#tag-character-consistency)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Goal: Create a polished commercial storyboard presentation for a 15-second ultra-realistic cinematic vertical football campaign featuring the same female footballer in every frame, titled UNSTOPPABLE STARTS NOW.
-
-Canvas: Wide 16:9 black presentation board with thin white divider lines, a premium sports-agency layout, high contrast, realistic stadium photography in each panel, and a small top metadata bar. Use a black background, white condensed uppercase typography, and blue accent blocks for panel numbers and the word “STARTS.”
-
-Header: Place a white Adidas-style three-stripe logo at top left, followed by the main headline “UNSTOPPABLE STARTS NOW,” with “UNSTOPPABLE” in white and “STARTS NOW” in electric blue. Under it, add small text: “COMMERCIAL STORYBOARD   CINEMATIC FOOTBALL CAMPAIGN.” On the top right add small production labels: “DIRECTOR / SPORTS COMMERCIAL UNIT,” “BRAND / ADIDAS FOOTBALL,” a small “16:9” badge, and “CINEMATIC STORYBOARD.”
-
-Layout: Use exactly 6 storyboard panels arranged in a 3-column by 2-row grid. Each panel has a blue numbered square, an uppercase scene title, one ultra-realistic cinematic image, and three tiny notes underneath labeled ACTION, CAMERA, and NOTES. Keep the same consistent reference character in all 6 panels: a young athletic blonde female footballer with a high ponytail, wearing a white Real Madrid-style football kit with black shoulder panels, blue trim, white socks, and football boots. Make the face neutral or softly obscured rather than celebrity-specific.
-
-Storyboard panels, exactly 6:
-1. “THE ARRIVAL” — The player emerges from a stadium tunnel into a packed football arena at sunset, dramatic orange sky, Real Madrid-style flags in the crowd, huge stadium lights, low-angle wide entrance shot. Text below: ACTION: She emerges from the tunnel as the stadium erupts. CAMERA: Low-angle wide entrance shot with dramatic scale. NOTES: Sunset + stadium lights create cinematic contrast.
-2. “CROWD REACTION” — Handheld sideline view as excited fans press forward cheering, filming on phones, flashes and stadium lights behind her while she walks past confidently. Text below: ACTION: Fans stand, cheer, and film her entrance. CAMERA: Handheld sideline perspective for energy. NOTES: Flashes, motion blur, and real crowd atmosphere.
-3. “THE FIRST TRICK” — Close sports-action tracking shot as she juggles a black and white football effortlessly with her knee near the sideline, crowd roaring, bright stadium floodlights, blue Champions League-style ribbon signage. Text below: ACTION: She juggles the ball effortlessly with her knee. CAMERA: Close sports-action tracking shot. NOTES: Ball frozen mid-air, crowd reacts louder.
-4. “MATCH-DAY ENERGY” — Wide cinematic stadium view with the player moving along the sideline, crowd packed and waving flags, confetti and smoke cannons, advertising boards, dynamic match-day atmosphere. Text below: ACTION: She moves along the sideline, crowd goes wild. CAMERA: Ultra-wide cinematic stadium view. NOTES: Confetti, smoke, banners, and vibrant atmosphere.
-5. “THE MOMENT” — Dramatic low-angle portrait on the pitch as she controls the ball with one foot raised, stadium lights glowing overhead, shallow depth of field, intense heroic pause. Text below: ACTION: She stops, controls the ball, and owns the moment. CAMERA: Dramatic low-angle portrait shot. NOTES: Shallow depth of field, cinematic lighting on face.
-6. “ICONIC EXIT” — Rear follow shot of the player jogging toward center pitch with a black backpack, jersey number visible, match continuing in the distance, giant stadium screen showing her, crowd and lights slightly motion blurred. Text below: ACTION: She jogs to the center pitch as the match continues. CAMERA: Rear follow shot with stadium scale. NOTES: Epic finale frame, motion blur on crowd and lights.
-
-Visual style: Ultra-realistic sports commercial photography, cinematic grading, crisp detail, stadium floodlights, crowd energy, slight motion blur, premium brand-storyboard aesthetic, clean editorial spacing, thin white borders around images, tiny but legible production-note typography.
-
-Constraints: Use exactly 6 panels and no extra panels. Maintain the same player, kit, hair, and body type across all panels. Keep the board landscape 16:9 even though it describes a vertical video campaign. Avoid random logos except the Adidas-style header mark and football-stadium branding cues. Make it look like a finished professional storyboard sheet, not a comic page.
 ```
 
 </details>

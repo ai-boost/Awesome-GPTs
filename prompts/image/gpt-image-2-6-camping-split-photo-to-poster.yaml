@@ -1,0 +1,107 @@
+id: gpt-image-2-6-camping-split-photo-to-poster
+title:
+  en: Campfire camping scene split photo and vintage print
+  zh: 露营场景上半照片下半复古版画
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- camping
+- vintage-poster
+- halftone
+- split-composition
+source:
+  name: '@Maercihh on X'
+  url: https://x.com/Maercihh/status/2123762035490222216
+  credit: Maercih
+  likes: 157
+  captured: '2026-12-01'
+  posted: '2026-11-20'
+notes:
+  en: Splitting the frame at the midline and locking subject, pose, clothing and camera angle in the rules makes one scene render twice in two styles with matching layout. Naming the palette, halftone dots and screen print grain pins the illustrated half to a specific vintage poster look.
+  zh: 将画面在中线一分为二，并在规则中锁定主体、姿势、服装和机位，使同一场景以两种风格呈现且构图一致。用明确的配色、网点和丝网印刷颗粒限定插画部分，使其接近特定的复古海报风格。
+prompt: |
+  {
+    "task": "Dual-style photographic to illustrated transformation",
+    "reference_image": "Use the uploaded image as the sole source of visual reference.",
+    "composition": {
+      "layout": "Vertical split composition",
+      "top_half": {
+        "style": "Ultra-photorealistic real-world photography",
+        "description": "Recreate the uploaded image as if captured by a professional photographer using a real camera. Preserve realistic lighting, natural colors, authentic textures, realistic depth, subtle imperfections, and photographic details.",
+        "position": "Upper 50 percent of the canvas"
+      },
+      "bottom_half": {
+        "style": "Vintage hand-drawn adventure poster illustration",
+        "description": "Reinterpret the exact same scene as a beautifully detailed retro outdoor adventure illustration. Use expressive ink outlines, hand-painted textures, halftone dot patterns, vintage screen-print aesthetics, subtle paper grain, and carefully layered colors.",
+        "position": "Lower 50 percent of the canvas"
+      }
+    },
+    "transformation_rules": {
+      "preserve_subject": true,
+      "preserve_original_pose": true,
+      "preserve_clothing": true,
+      "preserve_objects": true,
+      "preserve_environment": true,
+      "preserve_camera_angle": true,
+      "preserve_scene_composition": true,
+      "preserve_subject_identity": true,
+      "preserve_relative_positions": true,
+      "instruction": "Both halves must depict precisely the same moment, subjects, environment, and composition. Only the artistic rendering style changes."
+    },
+    "illustration_art_direction": {
+      "inspiration": "Classic 1960s and 1970s vintage travel and wilderness adventure posters",
+      "linework": "Bold hand-inked outlines with intricate sketch details",
+      "colors": [
+        "Warm cream",
+        "Burnt orange",
+        "Deep teal",
+        "Mustard yellow",
+        "Forest green",
+        "Muted charcoal"
+      ],
+      "textures": [
+        "Vintage halftone printing",
+        "Screen-print grain",
+        "Rough ink textures",
+        "Aged paper surface",
+        "Subtle print imperfections"
+      ],
+      "shading": "Illustrative cross-hatching and stippling",
+      "background": "Stylized scenery with graphic depth and layered illustrated elements"
+    },
+    "transition": {
+      "type": "Clean horizontal division",
+      "position": "Exactly at the middle of the image",
+      "blend": false,
+      "instruction": "Create a precise horizontal transition between the realistic photograph above and the illustrated interpretation below. Do not mix the two rendering styles."
+    },
+    "quality": {
+      "photographic_realism": "Extremely high",
+      "illustration_detail": "Highly detailed",
+      "composition": "Professional editorial art direction",
+      "sharpness": "High detail without artificial oversharpening",
+      "visual_consistency": "Both halves must match perfectly in subject placement and scene details"
+    },
+    "output": {
+      "aspect_ratio": "Preserve uploaded image aspect ratio",
+      "resolution": "High resolution",
+      "no_text": true,
+      "no_watermarks": true,
+      "no_borders": true,
+      "no_extra_objects": true
+    },
+    "negative_prompt": [
+      "Do not change the original subject",
+      "Do not alter facial features or identity",
+      "Do not change poses or expressions",
+      "Do not introduce new objects",
+      "Do not crop important subjects",
+      "No cartoon rendering in the upper half",
+      "No photorealistic rendering in the lower half",
+      "No 3D CGI appearance",
+      "No blurry illustration",
+      "No random typography",
+      "No inconsistent scene composition"
+    ]
+  }

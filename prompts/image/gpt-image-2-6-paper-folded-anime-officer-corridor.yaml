@@ -1,0 +1,41 @@
+id: gpt-image-2-6-paper-folded-anime-officer-corridor
+title:
+  en: Blonde anime officer built from folded blue paper
+  zh: 金发动漫军官，由蓝色折纸构成
+model: GPT Image 2.6
+mode: text-to-image
+category: poster
+tags:
+- paper-art
+- anime
+- poster
+source:
+  name: '@DeepBlueX0 on X'
+  url: https://x.com/DeepBlueX0/status/2127697732022464562
+  credit: DeepBlue深藍
+  likes: 20
+  captured: '2026-12-01'
+  posted: '2026-11-29'
+notes:
+  en: The prompt makes the folds carry both the costume and the world's spatial structure, so the paper craft becomes the composition itself. Fixing the 9:16 single-image format and an exact small label in the bottom left keeps the poster frame consistent across runs.
+  zh: 提示词要求折痕同时构成服装与世界的空间结构，让纸艺工艺本身成为构图。固定 9:16 单图格式和左下角的小标签，使每次生成的海报版式保持一致。
+prompt: |
+  魏晉風交領衫裙 × 新中式剪裁 × iPhone 隨手抓拍 × Oriental Editorial × Poetic Fragility。
+
+  整組保持同一位二十多歲成年東亞女性，小巧精緻的五官，白皙粉嫩的肌膚，深色長髮，身材高挑修長，突出上圍曲線，腰身纖細。
+
+  身穿輕盈雅致的魏晉風交領衫裙，融合新中式非對稱剪裁，單側露肩，低位交領自然交疊，領口舒展，展現鎖骨與上胸的柔美曲線，自然收腰，含蓄而富有鬆弛感。
+
+  配色、材質、衣袖、紋樣、髮型與配飾獨立抽取，同組服飾造型各異。
+
+  每張從零構思一件旅行途中正在發生的小事，捕捉人物尚未整理好自己的一瞬間。讓破碎感源於偶然性、細微失序、不完美的細節與未完成的動作，呈現自然的情緒張力與故事餘韻。
+
+  人物的表情、情緒、視線、頭部朝向與肢體動作隨事件自然變化，同組各異。
+
+  根據事件自由決定場景、天氣、光線、景別、機位與構圖。iPhone 原相機成像，自然曝光、真實色彩與細膩肌膚質感，具有私人旅行相冊的抓拍感。
+
+  9:16 原生直式，每張分別生成獨立單圖。
+
+  左下深藍小圓點，後接白色極細體 DeepBlue。
+
+  n=6

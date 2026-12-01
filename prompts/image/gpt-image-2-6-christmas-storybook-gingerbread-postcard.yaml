@@ -1,0 +1,68 @@
+id: gpt-image-2-6-christmas-storybook-gingerbread-postcard
+title:
+  en: Storybook woman waves beside giant gingerbread man
+  zh: 绘本风女孩与巨型姜饼人挥手
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- christmas
+- storybook
+- gingerbread
+- illustration
+source:
+  name: '@Goodmanprotocol on X'
+  url: https://x.com/Goodmanprotocol/status/2127718451368354161
+  credit: Saul Goodman
+  likes: 18
+  captured: '2026-12-01'
+  posted: '2026-12-01'
+notes:
+  en: Attaching a photo as the identity reference, then listing outfit, pose, character and scene in numbered sections, keeps the likeness while the whole picture is rebuilt. Naming a vintage gouache and ink picture book style with a 4:5 vertical frame gives the postcard feel.
+  zh: 上传人像作为身份参考，再用分段列出服装、姿势、姜饼角色和场景，既保留人物相似度，又能完整重绘画面。指定复古水彩加墨线的绘本风格和 4:5 竖版构图，让画面有明信片的质感。
+prompt: |
+  WHIMSICAL CHRISTMAS STORYBOOK ILLUSTRATION | UNIVERSAL EDITION
+
+  Create a charming, festive, hand-painted Christmas storybook illustration using the uploaded reference photograph of the person as the identity reference.
+
+  1. SUBJECT & IDENTITY PRESERVATION
+
+  Transform the person in the uploaded photograph into a beautiful illustrated character while preserving their recognizable facial features, hairstyle, skin tone, face shape, and distinctive appearance. Maintain strong facial resemblance despite the artistic illustration style.
+
+  2. OUTFIT & STYLING
+
+  Dress the subject in a cozy oversized black winter outfit featuring a fluffy textured jacket, warm black trousers, beige winter boots, and a stylish shoulder bag. Add soft winter accessories and natural clothing details.
+
+  3. POSE & EXPRESSION
+
+  Show the subject standing beside a giant adorable gingerbread character, smiling warmly and waving one hand toward the viewer. Give the scene a friendly, joyful Christmas postcard atmosphere.
+
+  4. CHRISTMAS CHARACTER
+
+  Feature an oversized anthropomorphic gingerbread figure with a cheerful expression, round white icing eyes, a playful red icing smile, blue candy buttons, white decorative icing patterns, and a classic red Santa hat. Give it a cute, welcoming personality.
+
+  5. BACKGROUND & ENVIRONMENT
+
+  Set the scene outside a beautifully decorated Christmas shop or festive winter entrance. Include:
+
+  - A large Christmas tree decorated with red ornaments and bows.
+  - Warm glowing fairy lights overhead.
+  - Festive red wooden doors and cozy architectural details.
+  - Snow-covered ground with subtle falling snowflakes.
+  - Warm Christmas decorations throughout the scene.
+
+  6. ART STYLE & TEXTURES
+
+  Use a nostalgic vintage Christmas picture-book aesthetic, combining hand-painted gouache and watercolor textures, expressive ink outlines, soft brushwork, warm earthy colors, subtle paper grain, and slightly distressed retro printing.
+
+  7. COMPOSITION & LIGHTING
+
+  Vertical full-body composition, both characters clearly visible, balanced character placement, charming proportions, warm golden ambient lighting, rich Christmas reds and forest greens, and a cozy nostalgic atmosphere.
+
+  8. FINAL QUALITY
+
+  Highly detailed illustrated Christmas postcard, whimsical holiday storytelling, vintage children's storybook aesthetic, charming character design, beautiful handcrafted textures, warm festive atmosphere, artistic composition, 4:5 vertical aspect ratio.
+
+  IMPORTANT: Use the uploaded photograph only as the identity reference for the person. Recreate the entire scene, outfit, pose, gingerbread character, and Christmas environment. Keep the person's identity recognizable while naturally adapting them to the illustration style.
+
+  No text, no watermark, no logos, no photorealistic rendering, no 3D CGI.

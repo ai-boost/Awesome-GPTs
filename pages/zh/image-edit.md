@@ -1,6 +1,6 @@
 # 照片编辑
 
-[返回目录](../../README_zh.md) · 全部 66 条
+[返回目录](../../README_zh.md) · 全部 67 条
 
 <a id="nano-banana-charmander-ember-route-101"></a>
 ### 小火龙在日落道路上使用火花攻击
@@ -751,6 +751,53 @@ Location: scenic Hakone mountain roads, Mount Fuji visible in the background, wi
 The woman stands beside the bike as the hero subject, long flowing hair, confident travel-adventure pose, looking toward the horizon. Motorcycle parked on the roadside while the glowing navigation route continues into the distance. Hyper-detailed road textures, luxury travel advertisement aesthetic, immersive road-trip atmosphere, high contrast, vibrant colors, shallow depth of field, photorealistic 8K, ultra-sharp focus, cinematic composition, premium tourism campaign, adventure and freedom theme, realistic AR technology seamlessly embedded into the environment, masterpiece quality, award-winning commercial photography.
 
 Negative Prompt: helmet, sitting on bike, low quality, blurry face, cartoon, CGI look, extra limbs, distorted anatomy, duplicate bike, oversaturated colors, unrealistic UI, crowded traffic, rain, fog covering subject, watermark, logo, text artifacts, low resolution, bad proportions.
+```
+
+</details>
+
+<a id="nano-banana-cosplayer-holographic-card-machine"></a>
+### 写实 cosplay 人物从巨型卡牌机取出全息卡
+
+<a href="https://x.com/tokyo_Valentine/status/1970443794610037000"><img src="../../previews/nano-banana-cosplayer-holographic-card-machine.jpg" width="360"></a>
+
+先锁定右手持卡、卡牌机居中和低机位的构图，再描述风格细节。对全息卡面和 90 年代边框布局的说明，让反光和复古界面有明确的目标。
+
+Nano Banana Pro · 上传图改图 · 出处: [@tokyo_Valentine on X](https://x.com/tokyo_Valentine/status/1970443794610037000) · 72 赞，统计于 2026-12-01
+
+[`cosplay`](tags.md#tag-cosplay) [`trading-card`](tags.md#tag-trading-card) [`holographic`](tags.md#tag-holographic) [`arcade`](tags.md#tag-arcade)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Illustration Processing:
+The background was removed and the character was changed to a cosplayer.
+- Changed the character to a highly photorealistic cosplayer (the illustration was reconstructed as a highly photorealistic character. *The character was reconstructed as a photorealistic character without an anime-like style.)
+- Changed the character to a trading card illustration
+- Changed the character to other merchandise designs.
+Quality:
+Photorealistic. Masterpiece.
+Camera/Composition:
+The trading card held in the right hand and the trading card machine are positioned at the center of the camera.
+The cosplayer is positioned in the center of the frame.
+A slightly low-angle composition emphasizes the impact.
+Cosplayer:
+Handsome features, costume faithful to the illustration.
+Expression: Smiling happily.
+Pose: Taking a card from the trading card machine and holding it up in his right hand.
+Photorealistic touch, detailed depiction.
+The huge body of the trading card machine:
+Large trading cards are displayed on top of the machine.
+The front of the giant body is displayed large on the screen.
+Logo Design: A logo mark featuring a deformed character.
+The overall design of the giant body conforms to the character's worldview.
+A metallic texture that reflects brilliant light.
+Trading Card Design:
+90s trading card-style interface (borders, attribute marks, status-style text fields).
+Emphasis on prism and holographic effects (sparkling reflections).
+The characters on the cards are deformed in an anime-style style.
+Emphasis on gloss and holographic effects.
+The card background features a rainbow-colored, glossy pattern.
+Location: A trading card machine at the entrance to a game center in a Japanese shopping mall in the 90s.
 ```
 
 </details>

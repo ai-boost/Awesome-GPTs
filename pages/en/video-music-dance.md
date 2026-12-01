@@ -1,6 +1,6 @@
 # Music and dance
 
-[Back to the list](../../README.md) · All 51 entries
+[Back to the list](../../README.md) · All 52 entries
 
 <a id="h3-pink-panic-punk-mv"></a>
 ### Anime girl in plaid boots slides into punk MV
@@ -2883,6 +2883,237 @@ Seedance 2.5 · Reference-to-video · Source: [@higgsfield_ai on X](https://x.co
 
 ```text
 **[SCENE]** A two-member female pop duo shoots a retro Y2K-style music video: candy-colored studio sets, tightly synchronized hand choreography, beat-locked hard cuts and fast punch zooms — the texture of 1999 music television, rendered at modern production quality. **[ACTIVE REFERENCES]** <<<image_1>>>: Female singer in her twenties, long straight pink hair with gold hair clips, small nose ring, beauty mark on cheek, white printed crop top, silver chain necklace, chain belt, light-blue washed baggy jeans, off-white platform sneakers. Playful and confident. 100% match to reference image. <<<image_2>>>: Female singer in her twenties, long straight black hair with silver hair clips, light blue eyes with silver glitter eyeshadow, red cord necklace with ruby pendant, gray raglan short-sleeve tee with a gray jacket draped over the shoulders, dark gray pleated skirt with bow, gray knee socks, black platform shoes. Cool and commanding. 100% match to reference image. **[SET MAP]** Three practical studio sets, each roughly 4 meters deep, facing camera: Set A — bubblegum-pink seamless cyclorama, glossy reflective floor, two rows of round studio light bulbs on the back wall. Set B — cobalt-blue seamless cyclorama, a single hard white spotlight circle on the floor. Set C — floor-to-ceiling silver rain-strand curtain wall, mirrored floor. **[FIRST FRAME & SPATIAL LAYOUT]** The first visible frame already contains both girls, on Set A: <<<image_1>>> at frame-left x40%, <<<image_2>>> at right x60%, medium-shot depth, 0.5 m apart, bodies squared to camera, eyes locked on lens, frozen in a mirrored opening pose — inner hand on hip, outer arm raised. No empty establishing shot, no delayed entrance. **[FORMAT]** Controlled multi-shot sequence, seven segments across 15 seconds, every hard cut landing precisely on a musical downbeat. Real-time motion. **[LENS NOTES]** Fisheye = true fisheye wide-angle, 1.5 m from subject, visible barrel distortion at frame edges, deliberate 1999 MV lens language; 47° = standard view, natural proportions; 29° = medium-tele portrait, background lightly compressed; 18° = long-lens close-up, melted bokeh. Locked within each segment, no drift. **[ACTION TIMELINE]** 0.0–2.0s Set A, fisheye low angle: both hit the frozen mirrored pose on beat one, then bounce-groove in sync with every beat, camera slowly pushes in 10%. Hard cut at 2.0s. 2.0–4.0s Set B, 29°: <<<image_2>>> solo dance inside the spotlight circle at x50%, pointed-at-camera precision hand choreography, one fast punch zoom landing exactly on the downbeat. Hard cut at 4.0s. 4.0–6.0s Set C, 47°: <<<image_1>>> whips her pink hair through a full arc, then strides toward camera as the camera pulls back at matched speed, rain-strand curtain shimmering, chain belt swinging. Hard cut at 6.0s. 6.0–8.0s Set B, 18° two-shot close-up: both faces cheek-to-cheek filling the frame, <<<image_1>>> left / <<<image_2>>> right, soft wind lifting pink and black strands, glossy makeup, confident smiles, heads tilting toward each other in sync with the beat. Hard cut at 8.0s. 8.0–11.0s Set A, 47° full body: the chorus dance core — three counts of fully synchronized choreography: wave arms, fast spin, full-body groove into a sharp freeze; positions cross and return, <<<image_1>>> left / <<<image_2>>> right re-locked. Hard cut at 11.0s. 11.0–13.0s Set C, 47°: the two walk toward camera side by side with synchronized arm swings, black and pink hair swinging with each step, reflections in the mirrored floor. Hard cut at 13.0s. 13.0–15.0s Set A, 47°: back-to-back frozen final pose, camera zooms out fast to full body, landing exactly on the last downbeat, one bright camera-flash white sweep over the final frame. **[PHYSICS]** Choreography carries real weight: heel strikes, weight shifts, shoulder isolations with follow-through. Hair whips show visible lag and settle naturally. Chain belt and necklaces swing on the beat points. Rain-strand curtain ripples from body movement. Glossy floor returns soft, believable reflections. **[LIGHTING]** High-key, even studio lighting on every set: large soft frontal key, bright clean exposure, high skin sheen; Set A's bulb rows create back rim light and soft bloom into the lens; Set B's spotlight casts a crisp circular pool; Set C sparkles with hundreds of rain-strand specular highlights. Bright, candy-like, camera-ready — a deliberate flat 1999 broadcast-TV look. **[AUDIO]** Original Y2K bubblegum dance-pop instrumental, 120 BPM, four-on-the-floor kick, bright syncopated synths, faint tape hiss underneath. Every hard cut lands exactly on a downbeat. Instrumental only throughout, no vocals; both girls perform with closed lips, delivering energy purely through expression and choreography. **[POSITIVE LOCKS]** Both faces and identities 100% locked to reference images across all segments including close-ups. Wardrobe stays exactly as referenced across all three sets. Only these two girls appear in the entire video. In every two-person segment <<<image_1>>> is fixed frame-left, <<<image_2>>> fixed frame-right. Within each segment, set geography, spacing, and screen direction stay consistent. **[STYLE]** Shot at modern production quality but graded to 1999 broadcast texture: broadcast-grade videotape master grain layered over high-detail imagery — soft highlight bloom, slight chroma bleed on hard color edges, fine analog tape grain, faint interlace flicker on fast motion; a high-saturation candy palette of bubblegum pink, electric cobalt and chrome silver; Y2K music-television punch-zoom editing energy, with contemporary sharpness preserved underneath.
+```
+
+</details>
+
+<a id="seedance-zaza-eye-hook-folding-street"></a>
+### Smirking woman in extreme close up before street folds
+
+<a href="https://x.com/ZaraIrahh/status/2125460637547409547"><img src="../../previews/seedance-zaza-eye-hook-folding-street.jpg" width="360"></a>
+
+A reference image sets only the face while the outfit is written out in full, which keeps the jacket colours locked across shots. Each scene change waits for a sound cue, such as buildings moving only after the vocal trigger, so the picture stays synced to the music.
+
+Seedance 2.5 · Reference-to-video · Source: [@ZaraIrahh on X](https://x.com/ZaraIrahh/status/2125460637547409547) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`music-video`](tags.md#tag-music-video) [`character-consistency`](tags.md#tag-character-consistency) [`elastic-architecture`](tags.md#tag-elastic-architecture) [`lip-sync`](tags.md#tag-lip-sync)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+ZAZA! — THE REALITY PRANK | 30-SECOND CINEMATIC MUSIC VIDEO
+
+CHARACTER REFERENCE & IDENTITY LOCK
+
+REFERENCE: <<<image_1>>> defines ONLY the female character's face and facial identity. Preserve her exact facial proportions, eyes, nose, lips, skin tone, and hairstyle. Her face must remain identical across ALL shots.
+
+Do NOT use <<<image_1>>>  to determine her wardrobe.
+
+FEMALE CHARACTER — EXACT WARDROBE DESCRIPTION:
+
+She wears the following outfit throughout the entire video:
+
+1. JACKET: An oversized retro 80s color-block windbreaker with a distinctive geometric design. High bright hot-pink collar, deep purple shoulders and upper sleeves, vivid hot-pink upper chest panels, large mint/turquoise lower panels, bold sunshine-yellow horizontal stripes across the chest and sleeves, mint-green triangular collar accents, and a contrasting white front zipper. Elasticated cuffs and hem, lightweight sporty fabric, relaxed oversized fit. Reproduce the exact color placement and geometric pattern described here.
+2. INNERWEAR: Plain white T-shirt.
+3. PANTS: Oversized cobalt-blue cargo pants with a relaxed streetwear silhouette.
+4. SHOES: Colorful multicolor sneakers.
+5. BAG: Black crossbody shoulder bag.
+
+CRITICAL WARDROBE LOCK: The pink, purple, turquoise, and yellow windbreaker must remain exactly the same in every scene. Never replace it with a teal/orange jacket. No redesign, no color changes, no missing stripes, no altered geometric panels, no wardrobe drift. Maintain the same clothing, hairstyle, face, and body proportions throughout the entire video.
+
+---
+
+VISUAL STYLE
+
+Premium editorial cinematic film, surreal elastic architecture, giant glossy 3D letters spelling ZAZA!, kinetic graphic panels, bold hot pink, turquoise, electric lime, cobalt, orange, violet, sunshine yellow, and warm ivory.
+
+High-end commercial production quality. Beautiful cinematic lighting, realistic skin texture, natural facial expressions, realistic human movement, authentic fabric physics, and highly detailed CGI environments.
+
+Real human character, surreal CGI objects and architecture. One coherent city/studio world.
+
+MUSIC & VOCALS
+
+Original 132 BPM electro-funk / nu-disco, 4/4.
+
+Music includes slap bass, punchy drums, bright synth brass, rhythmic guitar, hand claps, playful elastic boings, and energetic electronic accents.
+
+Playful, youthful female singing voice with a confident, cheeky, expressive personality.
+
+English lyrics ONLY, except the signature exclamation "ZA-ZA!"
+
+The exact lyrics and their order must follow the timeline below. Do not add, remove, duplicate, or rearrange lyrics.
+
+Lip-sync only when the character visibly speaks. Otherwise, use the female singing voice as background vocals.
+
+The character reacts naturally to every musical accent, vocal trigger, and sound effect.
+
+---
+
+SCENE-BY-SCENE STORYBOARD
+
+00:00–00:04 | EYE HOOK
+
+LYRIC: "Psst, look alive... ZA-ZA!"
+
+Extreme close-up of her eyes with a mischievous half-smile.
+
+Precisely ON the words "ZA-ZA!", the camera CRASH-PULLS BACK to reveal an entire city street folding upward like hinged pop-up architecture.
+
+Buildings transform AFTER the vocal trigger, never before.
+
+Smooth depth parallax, dramatic perspective, and elastic architectural movement.
+
+00:04–00:09 | PIANO STREET
+
+LYRIC: "One step left, watch the street unfold!"
+
+She confidently strides forward.
+
+The crosswalk stripes rise into colorful elastic piano keys ONLY where her sneakers land.
+
+Each step naturally depresses a key and triggers a musical note.
+
+Realistic foot contact, believable walking motion, and synchronized musical reactions.
+
+Foot-level tracking follows her steps, then a fast whip-tilt reveals the transformed street.
+
+00:09–00:14 | CHASE THE Z
+
+LYRIC: "Catch that Z — too fast to hold!"
+
+A huge glossy electric-lime 3D letter Z floats near her face.
+
+She reaches toward it with her right hand.
+
+The Z dodges to HER RIGHT and slips behind her shoulder.
+
+She turns in surprise and playfully chases it.
+
+Over-shoulder push-in → rapid lateral chase → camera passes through the open negative space around the Z for a motivated visual transition.
+
+Keep the object movement, character eyeline, and camera direction perfectly connected.
+
+00:14–00:20 | FASHION GROOVE
+
+LYRIC: "Blue and orange, watch me move! ZA-ZA! Hey, feel the groove!"
+
+She performs an energetic fashion runway walk with a confident shoulder roll, playful head tilt, stylish body movement, and a clean turn toward the camera.
+
+Her exact pink, purple, turquoise, and yellow jacket remains unchanged and clearly visible.
+
+Architectural panels switch colors with every footstep.
+
+Fast side tracking → low-angle push-in → rising overhead reveal → snap back to front on "ZA-ZA!"
+
+Giant glossy ZAZA! letters assemble in the distance behind her.
+
+00:20–00:24 | REVERSE PRANK
+
+LYRIC: "Oops! That bounce is coming through!"
+
+A giant orange 3D exclamation mark springs from screen-left toward her.
+
+She playfully reaches out to grab it but misses.
+
+It rebounds behind her shoulder and surprises her.
+
+She reacts with a funny, natural startled expression.
+
+Maintain realistic spring physics, connected object movement, and accurate eyeline.
+
+Camera follows its arc 120°, then dodges as the object wipes past the lens.
+
+00:24–00:27 | EMPTY WORLD
+
+LYRIC: "Wait... where did the whole world go?"
+
+The beat briefly thins to a soft bass pulse.
+
+Buildings, giant letters, and architectural panels collapse inward and vanish, leaving a completely clean warm-ivory space.
+
+She quickly glances left and right with a confused, funny expression.
+
+Fast pullback → short push-in.
+
+No prolonged silence. Keep the musical rhythm alive.
+
+00:27–00:30 | THE WORLD PRANKS BACK
+
+LYRIC: "ZA-ZA! Ha! You got me too!"
+
+A tiny floating ZAZA! suddenly appears behind her shoulder and chirps "ZA-ZA!"
+
+She spins around, flinches in surprise, then gives an embarrassed laugh.
+
+Camera snaps from close-up to wide, revealing a GIANT glossy 3D ZAZA! logo.
+
+The logo bounces ONCE on the final funk hit.
+
+End exactly at 30 seconds.
+
+---
+
+CAMERA & MOTION DIRECTION
+
+Every camera movement must be motivated by the female character or a transforming object.
+
+Use:
+
+- Dramatic close-ups and extreme close-ups.
+- Fast tracking shots.
+- Dynamic push-ins and pullbacks.
+- Whip-pan transitions.
+- Foreground object occlusion.
+- Cinematic parallax and perspective.
+- Dramatic scale changes.
+- Smooth transitions between wide and close shots.
+- Natural character movement and expressive reactions.
+
+Maintain consistent motion direction and spatial continuity.
+
+No random camera orbits, no disconnected movements, no stationary montage.
+
+Musical edits must synchronize with character actions, object movements, and sound effects.
+
+No dead air.
+
+---
+
+NEGATIVE PROMPT — STRICT RULES
+
+- No face or identity drift.
+- No hairstyle changes.
+- No wardrobe changes.
+- No replacement jacket.
+- No teal/orange/cobalt jacket.
+- No missing pink, purple, turquoise, or yellow jacket panels.
+- No altered jacket geometry.
+- No extra hero characters.
+- No distorted hands or fingers.
+- No incorrect Z dodge direction.
+- No disconnected footwork.
+- No teleporting camera.
+- No random transformations.
+- No misspelled ZAZA!
+- No unwanted text or subtitles.
+- No logo artifacts.
+- No watermarks.
+- No flat CGI human.
+- No unrelated props.
+- No duplicate lyrics.
+- No altered lyric order.
+- No missing final prank.
+- No fade to black.
+
+FINAL BRAND CONSISTENCY RULE
+
+The ONLY signature catchphrase is ZA-ZA!
+
+The giant final logo must spell ZAZA! exactly.
+
+The female character must retain the same face, hairstyle, body proportions, and complete pink/purple/turquoise/yellow windbreaker outfit throughout all seven scenes.
+
+FINAL RESULT: A premium, playful, visually spectacular 30-second female-led electro-funk fashion prank commercial with a memorable ZAZA! identity.
 ```
 
 </details>

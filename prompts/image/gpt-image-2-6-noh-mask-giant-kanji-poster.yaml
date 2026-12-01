@@ -1,0 +1,69 @@
+id: gpt-image-2-6-noh-mask-giant-kanji-poster
+title:
+  en: Noh mask poster with giant kanji and brocade
+  zh: 能面与巨大汉字的展览海报
+model: GPT Image 2.6
+mode: text-to-image
+category: poster
+tags:
+- noh-mask
+- japanese-art
+- kanji-typography
+- exhibition
+source:
+  name: '@MrLarus on X'
+  url: https://x.com/MrLarus/status/2127816582684709094
+  credit: Larus Canus
+  likes: 13
+  captured: '2026-12-01'
+  posted: '2026-11-24'
+notes:
+  en: Bracketed fill-in slots for theme, titles, palette and details set the brief, then the art direction asks for the mask to overlap giant kanji so artwork and type read as one composition. Naming real materials like carved wood, cobalt porcelain and silk brocade, and ruling out cheap CGI effects, keeps the result crafted rather than generic.
+  zh: 先用【主题】【标题】【配色】等方括号栏位填写展览信息，再用艺术指令要求面具与巨型汉字相互叠压，让画面与字形成一个整体。点名雕刻木、钴蓝瓷、织锦等真实材质，并排除廉价 CGI 效果，画面更有工艺感。
+prompt: |
+  【Exhibition Theme】: [Your theme]
+  【Japanese / English Titles】: [Titles]
+  【Traditional Art or Craft】: [Noh Mask / Porcelain / Classical Painting / Textile / Other]
+  【Main Subject】: [Describe the artwork]
+  【Typography Interaction】: [How the subject interacts with Kanji]
+  【Color Palette】: [Primary and accent colors]
+  【Exhibition Details】: [Subtitle, description, dates, venue]
+  【Aspect Ratio】: 9:16
+
+  Create a striking Japanese art exhibition poster blending traditional craftsmanship, classical aesthetics, and contemporary Japanese editorial design.
+
+  Art Direction & Composition
+
+  Use monumental Japanese Kanji, expressive calligraphy, refined Mincho typography, and bold asymmetrical compositions.
+
+  Let the subject's unique form and material drive the layout. Integrate artwork and typography through meaningful visual relationships: Noh masks overlapping giant characters, porcelain landscapes extending beyond the vessel, classical paintings merging with architectural space, or woven silk transforming into Kanji strokes.
+
+  Emphasize dramatic scale contrasts, organic layering, negative space, and strong visual hierarchy. Avoid rigid grids and generic image-plus-text layouts.
+
+  Traditional Art & Materials
+
+  Render authentic Japanese craftsmanship with exceptional detail: carved wooden masks, cobalt-blue porcelain, intricate silk brocade, delicate classical paintings, and traditional decorative motifs.
+
+  Maintain accurate structures, continuous fine linework, natural material textures, and believable physical interactions.
+
+  Color & Print Aesthetics
+
+  Use sophisticated Japanese-inspired palettes featuring indigo, vermilion, antique gold, ivory, ink black, and muted purple.
+
+  Combine rich, controlled colors with subtle washi paper textures, matte ink finishes, and refined traditional printing details. Avoid excessive distressing or artificial aging.
+
+  Typography & Editorial Design
+
+  Combine oversized Kanji, vertical Japanese text, elegant English serif fonts, fine dividing lines, and carefully structured exhibition information.
+
+  Include meaningful titles, subtitles, curatorial descriptions, dates, and venue details where provided. Maintain rich but organized information density, accurate typography, and professional museum-quality layouts.
+
+  Series Consistency
+
+  Maintain a cohesive visual language across the series while giving each poster its own composition, color system, and material-driven creative concept.
+
+  Final Output
+
+  A complete, high-resolution Japanese exhibition poster with bold thumbnail impact, intricate traditional artistry, meaningful typography integration, and sophisticated editorial design.
+
+  No repetitive templates, meaningless text, random numbering, watermarks, mockups, or cheap CGI effects.

@@ -1,6 +1,6 @@
 # Anime and animation
 
-[Back to the list](../../README.md) · All 84 entries · [1](video-anime.md) · **2**
+[Back to the list](../../README.md) · All 85 entries · [1](video-anime.md) · **2**
 
 <a id="seedance-toddler-fruit-names-classroom"></a>
 ### Toddler learns fruit names in 3D classroom

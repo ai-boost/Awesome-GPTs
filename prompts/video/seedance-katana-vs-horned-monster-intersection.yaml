@@ -1,0 +1,25 @@
+id: seedance-katana-vs-horned-monster-intersection
+title:
+  en: Katana fighter faces horned monster at city intersection
+  zh: 女剑客在城市十字路口对战独角巨兽
+model: Seedance 2.5
+mode: text-to-video
+category: action
+tags:
+- urban-fantasy
+- martial-arts
+- monster
+- katana
+source:
+  name: '@laviniavelle on X'
+  url: https://x.com/laviniavelle/status/2125096392628560268
+  credit: laviniavelle
+  captured: '2026-12-01'
+  posted: '2026-11-24'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/laviniavelle/status/2125096392628560268
+notes:
+  en: The prompt opens on a high-angle drone push-in that establishes the intersection, then cuts to a low-angle front shot of the monster breaking through the glass. Naming the costume, weapon and energy colours in each shot keeps the character and VFX consistent across the cuts.
+  zh: 提示词先用高角度无人机推近镜头交代路口环境，再切到低角度正面镜头拍怪兽撞破玻璃幕墙。每个镜头都写明服装、武器和能量特效的颜色，使角色与特效在切换后保持一致。
+prompt: |
+  High budget live-action urban fantasy action sequence set on a wide city intersection in front of a modern curved glass office building on a bright sunny day a young East Asian woman with hair tied up in a high ponytail with a traditional hairpin wearing a black martial arts outfit black fingerless gloves, a patterned sash at her hip, black leggings, and black high-top sneakers, faces off against a massive muscular horned beast with rough dark grey-brown skin and glowing eyes the shot opens with a high-angle drone push-in toward the woman standing calmly on the sidewalk crosswalk as traffic moves along the street, then cuts to a low-angle front shot as the giant monster crashes through the glass facade in an explosion of glass shards and dust, looming behind her with a clawed hand reaching forward before the woman briefly dissolves into dark green black smoke particles and reappears on the cracked asphalt street. She draws a katana infused with swirling dark green and cyan energy, dashing forward with dynamic camera tracking, leaping into a mid-air side kick against the monster's jaw, and executing rapid sword slashes that send bright golden-orange sparks and emerald-green energy arcs flying across the debris-filled road. The monster slams its massive fists into the pavement, cracking the asphalt and kicking up thick dust clouds while glowing green energy bursts from its torso on impact. The sequence ends on a dramatic close-up of the woman holding her smoke-wreathed katana horizontally across her lower face and chest, staring intensely into the camera with shallow depth of field, cinematic VFX, realistic debris, lens flares, and natural daylight shadows.

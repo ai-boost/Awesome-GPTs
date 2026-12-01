@@ -1,6 +1,99 @@
 # Posters and editorial layouts
 
-[Back to the list](../../README.md) · All 222 entries · [1](image-poster.md) · [2](image-poster-2.md) · **3**
+[Back to the list](../../README.md) · All 225 entries · [1](image-poster.md) · [2](image-poster-2.md) · **3**
+
+<a id="gpt-image-surreal-self-head-seat-campaign-poster"></a>
+### Man Seated on Giant Own Head Poster
+
+<a href="https://x.com/Shorelyn_/status/2060207260685791267"><img src="../../previews/gpt-image-surreal-self-head-seat-campaign-poster.jpg" width="360"></a>
+
+A single surreal twist is stated outright, then fixed by composition, lighting and style blocks. Exact typography lines, including a crossed out word, are quoted so the text renders as hand lettering in the negative space.
+
+GPT Image 2 · Text-to-image · Source: [@Shorelyn_ on X](https://x.com/Shorelyn_/status/2060207260685791267) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`surreal`](tags.md#tag-surreal) [`campaign`](tags.md#tag-campaign) [`streetwear`](tags.md#tag-streetwear) [`typography`](tags.md#tag-typography) [`studio-portrait`](tags.md#tag-studio-portrait)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Ultra-realistic conceptual portrait of a young man with curly hair and light stubble, wearing yellow-tinted rectangular sunglasses, a beige minimal t-shirt, blue jeans, and off-white sneakers. He is sitting casually with a relaxed posture.
+
+The twist: he is seated on a large, hyper-realistic version of his own detached head placed on the ground. The head is scaled up, lying sideways, with the same facial features and sunglasses, creating a surreal self-reflection concept.
+
+Composition: centered, full-body shot, neutral studio background with soft beige tones, minimal aesthetic. Clean negative space.
+
+Typography integrated into the background:
+
+* Handwritten-style text at the top: “HEAVY”
+* Below it, smaller text: “ON MY OWN MIND” with “MIND” crossed out
+* Large, rough, scribbled text in black: “HEAD”
+
+Lighting: soft diffused studio lighting, subtle shadows, high detail, fashion editorial quality.
+
+Style: blend of surrealism and modern streetwear campaign, minimal yet expressive, high-resolution, 8k, sharp focus, natural skin texture.
+
+Mood: introspective, mental weight, identity, self-awareness.
+```
+
+</details>
+
+<a id="gpt-image-teddy-bear-holiday-card"></a>
+### Nostalgic Christmas card with a worn teddy bear
+
+<a href="https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card"><img src="../../previews/gpt-image-teddy-bear-holiday-card.jpg" width="360"></a>
+
+Labeled blocks for scene, mood, style and constraints keep each instruction separate, and giving the card text verbatim as the only text allowed gets clean typography. The line about a grown child adds story details such as old photos and a handwritten note.
+
+GPT Image 2.5 · Text-to-image · Source: [OpenAI image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card)
+
+[`christmas`](tags.md#tag-christmas) [`holiday`](tags.md#tag-holiday) [`card`](tags.md#tag-card) [`text-render`](tags.md#tag-text-render)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a Christmas holiday card illustration.
+
+Scene:
+a cozy Christmas scene with an old teddy bear sitting inside a keepsake box, slightly worn fur, soft stitching repairs, placed near a window with falling snow outside. The scene suggests the child has grown up, but the memories remain.
+
+Mood:
+Warm, nostalgic, gentle, emotional.
+
+Style:
+Premium holiday card photography, soft cinematic lighting,
+realistic textures, shallow depth of field,
+tasteful bokeh lights, high print-quality composition.
+
+Constraints:
+- Original artwork only
+- No trademarks
+- No watermarks
+- No logos
+
+Include ONLY this card text (verbatim):
+"Merry Christmas — some memories never fade."
+```
+
+</details>
+
+<a id="gpt-image-tennis-hydration-bottle-forced-perspective-ad"></a>
+### Tennis Player Thrusting Water Bottle Ad Poster
+
+<a href="https://x.com/rovvmut_/status/2047245211517256054"><img src="../../previews/gpt-image-tennis-hydration-bottle-forced-perspective-ad.jpg" width="360"></a>
+
+An extreme wide angle low courtside viewpoint makes the bottle dominate the foreground, while exact colors for every garment and prop keep the scene controlled. Headline lines are given with explicit size hierarchy and placement on the court surface, plus a repeated logo and URL for a finished campaign layout.
+
+GPT Image 2 · Text-to-image · Source: [@rovvmut_ on X](https://x.com/rovvmut_/status/2047245211517256054) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`ad-poster`](tags.md#tag-ad-poster) [`forced-perspective`](tags.md#tag-forced-perspective) [`sports`](tags.md#tag-sports) [`beverage`](tags.md#tag-beverage) [`wide-angle`](tags.md#tag-wide-angle)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a hyper-realistic sports advertising poster shot from an extreme wide-angle, low courtside perspective on a bright sunny day at an outdoor tennis court. In the extreme foreground, a male tennis player lunges dramatically toward the camera while thrusting a large matte cobalt-blue insulated water bottle toward the viewer, making the bottle the dominant object in the frame. The bottle is covered with visible condensation droplets and has a brushed metallic gold cap, with the white logo text Aqua printed near the bottom. The athlete wears a clean white athletic t-shirt, bright blue tennis shorts, white wristbands, white socks, and white tennis shoes. His other arm stretches back holding a black tennis racket, with 1 bright yellow-green tennis ball visible near the racket on the right side of the image. The pose should feel dynamic and athletic, with one leg bent deeply and the other extended in a wide lunge across the blue hard court. Use strong midday sunlight, crisp shadows, vivid saturated blues, and a clear cloudless sky, with green trees and a dark fence line in the distant background. Compose it like a premium hydration brand campaign, with sharp focus on the bottle and athlete, dramatic foreshortening, commercial polish, and energetic motion. Add clean white ad typography integrated onto the court surface in the lower half: a smaller line reading Play Hard, a very large bold line reading Hydrate Smart, and a smaller subheading reading Hydration that keeps up with every move.. Place the Aqua logo again in white at the top right, and a small website URL in white at the bottom right reading www.aqua.com.
+```
+
+</details>
 
 <a id="gpt-image-transparent-labs-hydrate-campaign-poster"></a>
 ### Seated athlete with Hydrate tub on black poster

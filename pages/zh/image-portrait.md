@@ -1,6 +1,6 @@
 # 人像
 
-[返回目录](../../README_zh.md) · 全部 291 条 · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
+[返回目录](../../README_zh.md) · 全部 297 条 · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
 
 <a id="chatgpt-bw-editorial-portrait-hand-on-chin"></a>
 ### 黑白肖像，男子手托下巴
@@ -2858,6 +2858,39 @@ The final composition should clearly communicate: the big girl is proudly pointi
 
 </details>
 
+<a id="gpt-image-2-6-bw-meadow-denim-portrait"></a>
+### 草地中穿牛仔外套的黑白人像
+
+<a href="https://x.com/divahere_ngl/status/2127445499171205200"><img src="../../previews/gpt-image-2-6-bw-meadow-denim-portrait.jpg" width="360"></a>
+
+提示词用胶片质感和相机参数（全画幅、85mm 镜头、模拟颗粒）定下整体风格，并明确阳光方向为右上方的暖色逆光，让光晕和逆光显得自然。末尾的负面提示集中排除塑料皮肤和畸形手指，这是人像生成最常出错的地方。
+
+GPT Image 2.6 · 文生图 · 出处: [@divahere_ngl on X](https://x.com/divahere_ngl/status/2127445499171205200) · 183 赞，统计于 2026-12-01
+
+[`portrait`](tags.md#tag-portrait) [`black-and-white`](tags.md#tag-black-and-white) [`fashion-editorial`](tags.md#tag-fashion-editorial) [`film-look`](tags.md#tag-film-look)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a highly photorealistic black-and-white fashion editorial portrait of a beautiful young adult woman in her early 20s, seated naturally in a sunlit meadow surrounded by tall, wild grass.
+
+She has long, thick, naturally wavy dark hair loosely gathered into a high ponytail, with soft, wispy strands falling around her face. Her facial features are delicate and naturally striking, with defined brows, softly full lips, subtle winged eyeliner, and a calm, dreamy expression. Her eyes are gently closed as she leans her head back against one hand, her elbow resting comfortably on her raised knee.
+
+Outfit & styling: She wears a fitted white ribbed tank top with a subtle scoop neckline, layered with an oversized, vintage-textured denim jacket casually slipping off both shoulders. Loose-fitting denim jeans and small silver hoop earrings complete the effortlessly relaxed look.
+
+Pose & composition: Vertical 3:4 portrait with an intimate, slightly low-angle medium-close framing. She is sitting comfortably in the tall meadow grass, one knee raised closer to the camera, creating natural foreground depth. Her face is angled slightly toward the sunlight, eyes closed, with a relaxed, candid posture that feels spontaneous rather than posed. The framing feels personal, soft, and editorial.
+
+Lighting & atmosphere: Strong, warm afternoon sunlight entering from the upper-right side of the frame, creating luminous highlights on her cheekbones, hair, shoulders, and denim. Natural backlighting, subtle lens flare, delicate light reflections, soft shadows, and a bright open sky with scattered clouds. The light should feel authentic, imperfect, and naturally cinematic.
+
+Photography style: Timeless black-and-white fashion photography with an authentic analog film aesthetic. Rich monochromatic tones, deep blacks, luminous whites, beautifully balanced contrast, subtle film grain, realistic pores and skin texture, naturally detailed strands of hair, soft atmospheric depth, and shallow depth of field. The overall mood is dreamy, nostalgic, intimate, effortless, and elegant, like a candid photograph from a vintage fashion magazine.
+
+Camera & quality: Captured with a professional full-frame camera and an 85mm portrait lens, natural perspective, exceptional detail, realistic photographic imperfections, sophisticated composition, and true-to-life photorealism.
+
+Negative prompt: Color photography, CGI, 3D rendering, artificial skin, plastic facial features, over-smoothed skin, excessive retouching, heavy makeup, unnatural pose, stiff body language, distorted anatomy, malformed hands, extra fingers, missing fingers, blurry facial features, unnatural lighting, oversharpening, text, watermark, logo.
+```
+
+</details>
+
 <a id="gpt-image-rainy-car-window-cream-sweater-portrait"></a>
 ### 雨天车窗旁穿奶油毛衣的女性肖像
 
@@ -4831,28 +4864,6 @@ Luxury Has No Age
 A confident 16-year-old boy sitting on the roof of a futuristic luxury supercar (Bugatti-inspired, no logos), wearing an expensive black tailored suit, premium designer sneakers, a luxury watch, and stylish sunglasses. Surrounded by luxury shopping bags, high-end fashion accessories, and elegant designer clothing. A modern city skyline with golden sunset lighting in the background. Ultra-realistic, cinematic composition, glossy reflections, shallow depth of field, dramatic lighting, luxury lifestyle, rich colors, 8K, hyper-detailed, magazine cover quality, photorealistic, premium fashion editorial style.
 
 If you could create your dream luxury lifestyle with AI, what would be the first thing you'd add?
-```
-
-</details>
-
-<a id="gpt-image-windswept-meadow-editorial-portrait"></a>
-### 身穿象牙白长裙立于风中青草间的女子
-
-<a href="https://x.com/MahnoorAi12/status/2101997367641751808"><img src="../../previews/gpt-image-windswept-meadow-editorial-portrait.jpg" width="360"></a>
-
-前景草叶遮挡人物营造层次，再用鼠尾草绿与森林绿的低饱和配色、柔和阴天光、85mm f/1.8 景深和胶片颗粒定调。1:1 构图让人物偏右、上方留白，形成杂志感。
-
-GPT Image 2.5 · 上传图改图 · 出处: [@MahnoorAi12 on X](https://x.com/MahnoorAi12/status/2101997367641751808) · 113 赞，统计于 2026-10-28
-
-[`editorial`](tags.md#tag-editorial) [`meadow`](tags.md#tag-meadow) [`film-grain`](tags.md#tag-film-grain) [`fashion`](tags.md#tag-fashion) [`cinematic`](tags.md#tag-cinematic)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A cinematic fashion-editorial portrait of a young East Asian woman standing partially concealed within tall, windswept green grass in an expansive meadow. She wears a loose, flowing off-white or ivory linen dress that moves softly with the breeze, contrasting gently against the rich natural surroundings.
-Her dark hair appears naturally tousled by the wind, with soft strands falling across her face, partially veiling her eyes. Her head is gently lowered, gaze directed downward or slightly to the side, conveying a quiet, dreamy, introspective mood. The tall grass surrounds and partially obscures her figure, creating layered foreground elements, immersive depth, and a sense of visual intimacy.
-Wind moves through the grass with subtle motion blur, while the subject remains sharply focused. The environment feels calm, isolated, and poetic, enhanced by a faint atmospheric haze and a muted palette of sage green, deep forest green, and soft neutral tones. Soft overcast daylight provides diffused, shadowless illumination with smooth tonal transitions, low contrast, gentle highlights, and realistic skin rendering.
-Shallow depth of field produces creamy bokeh and natural background separation, while fine film grain adds an organic editorial texture. Minimalist composition emphasizing solitude and emotional storytelling. Square 1:1 composition, subject positioned slightly right of center with generous negative space above and around her, balanced visual weight, refined framing, sophisticated Korean and Japanese fashion magazine aesthetic, cinematic realism, highly detailed photorealistic photography, 85mm portrait lens, f/1.8, natural lens compression, ultra-realistic skin texture, premium color grading, atmospheric depth, elegant visual storytelling, award-winning editorial photography, masterfully composed, authentic and emotionally resonant.
 ```
 
 </details>

@@ -1,0 +1,304 @@
+id: seedance-bone-spider-castle-ambush
+title:
+  en: Warrior with spear faces giant skeletal spider in castle
+  zh: 少女手持长矛面对巨型骨蜘蛛，置身古堡走廊
+model: Seedance 2.5
+mode: reference-to-video
+category: action
+tags:
+- dark-fantasy
+- monster-chase
+- reference-images
+- prop-continuity
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2122037876124987416
+  credit: Just_sharon7
+  captured: '2026-12-01'
+  posted: '2026-11-15'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Just_sharon7/status/2122037876124987416
+notes:
+  en: Timed scene beats, each ending with a camera direction, plus a repeated rule pinning the spear to the right hand. A reference image per subject (character, monster, castle) locks their look, and opening the first second on the ceiling breach gives the clip a strong hook.
+  zh: 带时间码的分镜节拍，每段结尾附镜头指令，并反复强调长矛始终在右手。角色、怪物和城堡各配一张参考图来锁定外观，开场第一秒即破顶袭击，形成强钩子。
+prompt: |
+  VISUAL STYLE
+  Ultra-realistic Hollywood cinematic dark fantasy horror, terrifying giant skeletal spider creature, extreme survival action, nonstop monster attacks, brutal environmental destruction, intense chase sequences, realistic physics, dynamic handheld camera movements, horrifying creature sound effects, dramatic lighting, detailed particle simulations, cinematic motion blur, 4K resolution, 16:9 widescreen, 60 FPS.
+  CHARACTER — FEMALE WARRIOR
+
+  A beautiful young female warrior @Image 1, age 25, with long pastel-pink hair, a slim athletic body, and icy-blue eyes.
+
+  She wears the exact baby-blue and white princess-inspired coquette two-piece outfit shown in the reference image, featuring:
+
+  A pearl-embellished cropped corset with delicate white lace trimming.
+
+  Soft baby-blue satin panels and decorative blue satin ribbons.
+
+  Romantic off-shoulder white puff sleeves.
+
+  A matching baby-blue and white mini skirt.
+
+  An oversized glossy baby-blue satin bow.
+  A delicate blue heart pendant.
+  Beautiful baby-blue hair bows.
+  Preserve every outfit detail, fabric texture, color, accessory, hairstyle, and facial feature exactly as shown in @Image 1.
+  WEAPON CONTINUITY: She holds a sharp steel spear firmly in her RIGHT HAND at all times. The spear must remain in her right hand during every action sequence, including combat, sliding, jumping, falling, running, and entering the next chamber.
+  MONSTER — THE BONE SPIDER
+  An enormous 25-foot-tall skeletal spider @Image 2.
+
+  Its terrifying body is constructed from ancient human and animal bones, featuring eight enormous skeletal legs with razor-sharp tips, a cracked skull-like head, multiple glowing blood-red eyes, horrifying mandibles, and long protruding bone spikes.
+
+  Thick black smoke continuously escapes from the joints of its skeletal body.
+
+  Maintain the exact creature design from @Image 2, including its skull structure, skeletal proportions, red eyes, eight legs, and overall appearance.
+
+  ENVIRONMENT — THE ABANDONED CASTLE
+
+  Reference: @Image 3
+
+  A terrifying abandoned underground medieval castle filled with broken stone pillars, enormous hanging spider webs, cracked ceilings, ancient skeletons, narrow dark corridors, and flickering wall-mounted torches.
+
+  Dust floats through the cold air. Deep shadows cover the ancient stone walls, creating a claustrophobic and horrifying atmosphere.
+
+  Preserve the exact architectural appearance, lighting style, textures, and environmental details from @Image 3.
+
+  SCENE 1 (0–3 SEC): EXPLOSIVE OPENING HOOK
+
+  THE VIDEO MUST BEGIN DIRECTLY WITH A TERRIFYING MONSTER ATTACK.
+
+  The young female warrior @Image 1 stands inside the dark medieval castle corridor @Image 3, gripping her steel spear tightly in her RIGHT HAND.
+
+  SUDDENLY, THE CEILING VIOLENTLY EXPLODES!
+
+  An enormous 25-foot skeletal spider @Image 2 crashes through the ceiling and lands directly IN FRONT OF the girl, completely blocking her path.
+
+  BOOOOOOM!
+
+  Massive stone blocks crash onto the floor. Broken debris and thick clouds of dust explode in every direction.
+
+  The giant spider lowers its enormous skull-like face until it is terrifyingly close to the girl's face.
+
+  It opens its horrifying mandibles and unleashes a deafening scream.
+
+  Female Dialogue (English, shocked): "WHATTTT?!"
+
+  The camera captures an extreme close-up of the monster's glowing red eyes and razor-sharp mandibles.
+
+  CAMERA: Violent handheld impact shake, low-angle monster reveal, rapid push-in toward the creature's terrifying skull.
+
+  SCENE 2 (3–7 SEC): THE DEADLY FIRST ATTACK
+
+  The giant skeletal spider @Image 2 swings one of its enormous bone legs toward the female warrior @Image 1 at terrifying speed.
+
+  At the very last second, she slides across the stone floor, narrowly avoiding the attack.
+
+  CRAAAAASH!
+
+  The spider's enormous leg smashes into the ground, violently destroying the stone floor.
+
+  The girl immediately recovers and charges toward the monster, keeping her steel spear firmly gripped in her RIGHT HAND.
+
+  Suddenly, the monster opens its horrifying mouth and shoots thick, black, sticky spider webs directly toward her.
+
+  She performs a powerful sideways jump, narrowly avoiding the incoming webs while maintaining her right-hand grip on the spear.
+
+  CAMERA: Fast ground-level tracking shot, dynamic side-angle dodge, realistic debris and web physics.
+
+  SCENE 3 (7–12 SEC): THE WALL OF BONES
+
+  The giant skeletal spider suddenly climbs onto the castle walls and ceiling at terrifying speed.
+
+  Its eight enormous skeletal legs violently strike the ancient stone surfaces as it moves.
+
+  Without warning, the monster drops from above and lands directly BEHIND the girl.
+
+  The female warrior instantly turns around, her steel spear still firmly held in her RIGHT HAND.
+
+  The spider spreads its enormous skeletal legs, completely blocking every escape route.
+
+  Its horrifying skull-like head moves closer.
+
+  The monster opens its enormous mouth, revealing razor-sharp mandibles and a glowing red interior.
+
+  The girl immediately thrusts her steel spear forward with her RIGHT HAND, driving the sharp tip directly into the monster's open mouth.
+
+  CRAAAAACK!
+
+  The creature unleashes a violent, deafening scream.
+
+  Massive cracks begin spreading across its skeletal skull.
+
+  CAMERA: Rapid over-the-shoulder shot, extreme close-up of the spear impact, violent monster reaction.
+
+  SCENE 4 (12–17 SEC): THE MONSTER EXPLODES
+
+  The female warrior pushes her steel spear deeper into the monster's glowing red core, maintaining a powerful RIGHT-HAND grip.
+
+  Suddenly, the entire skeletal body begins shaking uncontrollably.
+
+  The monster's eight enormous bone legs start cracking.
+
+  Glowing red energy spreads through its skeletal structure.
+
+  BOOOOOOOOOOM!
+
+  The giant spider violently explodes into hundreds of shattered bone fragments.
+
+  Broken skeletal pieces fly across the castle corridor.
+
+  The powerful shockwave throws the female warrior backward.
+
+  She crashes onto the stone floor and slides across the ground, protecting herself with her free left arm while keeping the steel spear securely in her RIGHT HAND.
+
+  Thick dust and black smoke rapidly fill the corridor.
+
+  CAMERA: Wide cinematic explosion shot, dramatic shockwave impact, ground-level tracking of the warrior sliding backward.
+
+  SCENE 5 (17–22 SEC): THE HORRIFYING TWIST
+
+  The female warrior slowly rises from the stone floor, breathing heavily.
+
+  Her steel spear remains tightly gripped in her RIGHT HAND.
+
+  She stares at the shattered remains of the giant skeletal spider.
+
+  For a brief moment, she believes the monster is finally dead.
+
+  Suddenly, strange clicking sounds begin coming from inside the creature's broken skull.
+
+  CLICK... CLICK... CLICK...
+
+  The camera rapidly pushes toward the shattered skull.
+
+  Inside its hollow eye sockets, HUNDREDS OF TINY GLOWING RED EYES SUDDENLY OPEN!
+
+  Without warning, approximately 100 small skeletal spiders burst out of the giant spider's shattered body.
+
+  They crawl out through the broken ribs, cracked skull, and shattered skeletal joints.
+
+  The tiny monsters rapidly spread across the stone floor, walls, and surrounding debris.
+
+  They begin charging directly toward the female warrior at horrifying speed.
+
+  Female Dialogue (English, terrified): "OH GOD... THERE'S MORE!"
+
+  CAMERA: Extreme macro close-up of glowing eyes, rapid pullback revealing the entire swarm, frantic handheld movement.
+
+  SCENE 6 (22–27 SEC): THE NIGHTMARE SWARM
+
+  The female warrior turns and runs at full speed through the dark medieval corridor.
+
+  Her steel spear remains firmly in her RIGHT HAND throughout the chase.
+
+  Hundreds of small skeletal spiders pursue her relentlessly.
+
+  They crawl across the walls, ceiling, and floor, moving with terrifying speed.
+
+  Their tiny skeletal legs produce rapid, horrifying clicking sounds.
+
+  While running, the girl swings her steel spear with her RIGHT HAND, knocking several approaching spiders away without releasing her weapon.
+
+  Suddenly, she reaches an enormous ancient wooden door.
+
+  She pushes the door open with her LEFT HAND while continuing to hold the spear in her RIGHT HAND.
+
+  She immediately rushes inside the next chamber.
+
+  ONLY AFTER SHE HAS COMPLETELY ENTERED THE ROOM, THE HEAVY WOODEN DOOR SLAMS SHUT BEHIND HER!
+
+  BOOOOOOM!
+
+  The skeletal spiders remain outside and violently attack the closed wooden door with hundreds of tiny claws.
+
+  The door shakes under their relentless assault.
+
+  CAMERA: Fast tracking shot from behind, side-angle sprint, close-up of her left hand pushing the door, dramatic interior shot as the door slams shut behind her.
+
+  SCENE 7 (27–30 SEC): FINAL SHOCKING ENDING
+
+  Inside the dark chamber, the female warrior stands motionless, breathing heavily.
+
+  She is still holding her steel spear firmly in her RIGHT HAND.
+
+  For one brief moment, she believes she has escaped.
+
+  She slowly looks STRAIGHT AHEAD.
+
+  Suddenly, in the darkness directly IN FRONT OF HER, EIGHT ENORMOUS GLOWING RED EYES OPEN SIMULTANEOUSLY.
+
+  A horrifying 60-FOOT-TALL MOTHER BONE SPIDER emerges from the darkness.
+
+  Its gigantic skeletal body towers above the girl.
+
+  Its enormous skull-like head moves forward until it is terrifyingly close to her face.
+
+  The girl freezes in absolute horror.
+
+  Female Dialogue (English, terrified whisper): "That's... their mother."
+
+  The Mother Bone Spider suddenly opens its enormous mouth, revealing gigantic razor-sharp mandibles.
+
+  WITHOUT WARNING, THE MONSTER LUNGES DIRECTLY TOWARD THE GIRL WITH TERRIFYING SPEED!
+
+  SMASH CUT TO BLACK.
+
+  FINAL SFX: Deafening monster scream followed by complete silence.
+
+  STRICT CINEMATIC REQUIREMENTS
+
+  1. ABSOLUTE RIGHT-HAND SPEAR CONTINUITY
+
+  The steel spear must remain in the female warrior's RIGHT HAND for the entire 30-second video.
+
+  Never place the spear in her left hand.
+
+  Never make the spear disappear.
+
+  Never allow her to drop or throw the spear.
+
+  During the stabbing scenes, she must keep her right hand gripping the spear shaft.
+
+  During the explosion, she must retain her right-hand grip.
+
+  During the chase, she must carry the spear in her right hand.
+
+  When opening the wooden door, she must use her LEFT HAND while holding the spear in her RIGHT HAND.
+  During the final Mother Spider reveal, the spear must still be visible in her RIGHT HAND.
+  2. CHARACTER IDENTITY LOCK
+  Maintain the exact face, pastel-pink hair, icy-blue eyes, baby-blue and white princess outfit, blue bows, pearl details, and accessories from @Image 1 throughout every scene.
+  No facial changes, outfit changes, missing accessories, or random transformations.
+  3. MONSTER CONSISTENCY
+  The original giant skeletal spider must match @Image 2, with exactly eight skeletal legs, a consistent skull design, glowing red eyes, and black smoke emerging from its joints.
+  The smaller skeletal spiders must appear as miniature versions of the original monster.
+
+  The Mother Bone Spider must be significantly larger and more terrifying than the first creature.
+
+  4. ACTION AND PHYSICS
+
+  Realistic gravity, believable combat movements, accurate spear handling, realistic monster weight, physically convincing stone destruction, detailed dust simulations, and natural character reactions.
+
+  No cartoon physics, floating characters, impossible movements, random teleportation, or inconsistent creature anatomy.
+
+  5. CAMERA AND PACING
+
+  The first second must immediately show the terrifying ceiling-breaking monster attack.
+
+  No peaceful opening, no introductions, no unnecessary walking.
+
+  Introduce a new threat, attack, escape, or horrifying reveal every 3–5 seconds.
+
+  Use fast cinematic tracking shots, extreme close-ups, low-angle monster shots, dynamic handheld camera movements, and powerful impact shots.
+
+  6. SOUND DESIGN
+
+  Deafening monster roars, violent stone impacts, cracking bones, rapid skeletal clicking, terrifying spider screams, intense cinematic bass, realistic footsteps, heavy breathing, and dramatic silence before the final attack.
+
+  7. ENDING
+
+  The final scene must reveal the enormous Mother Bone Spider directly in frot of the girl.
+
+  The Mother Spider must lunge toward the girl, not toward an unrelated character or empty space.
+
+  End with an immediate smash cut to black at the exact moment of attack.
+
+  FINAL OUTPUT: A terrifying, ultra-realistic, 30-second Hollywood monster-survival sequence featuring nonstop action, shocking creature reveals, consistent character identity, precise right-hand spear continuity, and an unforgettable cliffhanger.

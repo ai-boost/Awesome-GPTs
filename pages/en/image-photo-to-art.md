@@ -1,6 +1,6 @@
 # Photo to art
 
-[Back to the list](../../README.md) · All 123 entries · **1** · [2](image-photo-to-art-2.md)
+[Back to the list](../../README.md) · All 130 entries · **1** · [2](image-photo-to-art-2.md)
 
 <a id="gpt-image-photo-to-watercolor-travel"></a>
 ### Travel photo above, same scene as watercolor below
@@ -22,6 +22,122 @@ Lower section: a minimalist handmade watercolor painting of the exact same scene
 Leave generous warm ivory/off-white textured paper space surrounding the watercolor illustration. Add a small elegant handwritten caption near the bottom, such as “summer days” or “a quiet afternoon”, with a thin minimalist horizontal line underneath.
 Overall aesthetic: luxury travel journal, fine-art watercolor postcard, contemporary editorial design, nostalgic European summer, understated elegance, tactile handmade paper, sophisticated and serene.
 Portrait orientation, clean composition, premium art direction, no clutter, no borders, natural proportions, highly detailed photograph transitioning into an airy watercolor illustration.
+```
+
+</details>
+
+<a id="gpt-image-2-6-city-skyline-soft-light-miniature"></a>
+### City skyline photo above watercolor miniature
+
+<a href="https://x.com/Maercihh/status/2127394792141476137"><img src="../../previews/gpt-image-2-6-city-skyline-soft-light-miniature.jpg" width="360"></a>
+
+The prompt uses a two-part structure: a photo reference fixes the real landmarks in the top 60 percent, then a much smaller watercolor version of the same skyline sits in the lower section with wide empty paper. Explicit constraints on preserving architecture, keeping the miniature faithful and avoiding borders or extra text keep the two halves matched.
+
+GPT Image 2.6 · Edit · Source: [@Maercihh on X](https://x.com/Maercihh/status/2127394792141476137) · 1,317 likes on 2026-12-01
+
+[`architecture`](tags.md#tag-architecture) [`watercolor`](tags.md#tag-watercolor) [`minimalist`](tags.md#tag-minimalist) [`miniature`](tags.md#tag-miniature)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+{
+  "aspect_ratio": "3:4",
+  "style": "minimalist architectural editorial poster, cinematic photography paired with fine-art print design",
+  "reference_instructions": {
+    "use_uploaded_image": true,
+    "preserve_subject": true,
+    "preserve_architecture": true,
+    "preserve_recognizable_landmarks": true,
+    "preserve_original_composition": false,
+    "instruction": "Use the uploaded photograph as the primary reference. Accurately preserve the recognizable buildings, architecture, skyline, structures, and distinctive visual identity of the location while transforming it into a sophisticated minimalist poster composition."
+  },
+  "composition": {
+    "layout": "vertical editorial poster",
+    "structure": "two-part visual composition",
+    "top_section": {
+      "size": "approximately 60 percent of the canvas",
+      "content": "a realistic photographic view of the uploaded location",
+      "treatment": "warm late-afternoon sunlight, subtle film grain, natural atmospheric perspective, muted cinematic colors",
+      "framing": "wide architectural composition with the main landmark clearly visible",
+      "photographic_style": "35mm film photography, realistic textures, natural imperfections, soft sunlight and gentle shadows"
+    },
+    "middle_section": {
+      "transition": "large uninterrupted area of warm ivory textured paper",
+      "spacing": "generous negative space",
+      "divider": "no visible hard border, clean separation between photograph and artwork"
+    },
+    "bottom_section": {
+      "size": "approximately 35 percent of the canvas",
+      "content": "a miniature artistic reconstruction of the same cityscape or architecture",
+      "placement": "small, centered horizontally and positioned within the lower half",
+      "scale": "tiny architectural diorama-like composition surrounded by expansive empty space",
+      "style": "soft watercolor, gouache, muted architectural illustration, slightly faded vintage print",
+      "details": "retain the recognizable silhouettes and relative positions of the important structures while simplifying minor details"
+    }
+  },
+  "background": {
+    "color": "warm cream, ivory, pale beige",
+    "texture": "subtle fine-grain handmade paper texture, delicate fibers, vintage print imperfections",
+    "appearance": "matte, elegant, tactile, minimal"
+  },
+  "color_palette": {
+    "primary": [
+      "warm ivory",
+      "sand beige",
+      "muted terracotta",
+      "dusty blue",
+      "soft gray",
+      "faded olive"
+    ],
+    "saturation": "low to moderate",
+    "grading": "warm nostalgic film color grading"
+  },
+  "typography": {
+    "text": "CITY IN SOFT LIGHT.",
+    "placement": "centered beneath the miniature illustration",
+    "font_style": "elegant serif typography",
+    "letter_spacing": "wide tracking",
+    "font_size": "small and understated",
+    "color": "muted dark brown",
+    "alignment": "center",
+    "additional_text": "none"
+  },
+  "visual_mood": [
+    "quiet",
+    "nostalgic",
+    "minimalist",
+    "architectural",
+    "poetic",
+    "editorial",
+    "museum-quality"
+  ],
+  "lighting": {
+    "photographic_section": "soft golden-hour sunlight",
+    "illustration_section": "diffused warm light",
+    "shadows": "gentle and natural"
+  },
+  "rendering": {
+    "photorealism": "high in the upper photograph",
+    "illustration": "painterly and subtly imperfect in the lower miniature",
+    "texture": "visible paper grain throughout",
+    "quality": "premium art print, refined visual storytelling, sophisticated design magazine aesthetic"
+  },
+  "constraints": [
+    "Do not invent or replace the main architecture",
+    "Do not distort recognizable buildings",
+    "Keep the upper photograph realistic",
+    "The lower illustration must depict the same location as the photograph",
+    "The lower illustration should be significantly smaller than the upper photograph",
+    "Maintain large amounts of negative space",
+    "Avoid clutter",
+    "Avoid excessive decorative elements",
+    "Avoid modern graphic design clutter",
+    "No borders",
+    "No watermark",
+    "No extra text",
+    "No logos"
+  ]
+}
 ```
 
 </details>
@@ -1084,6 +1200,196 @@ Masterpiece, ultra-photorealistic, premium luxury editorial portrait, vertical c
 
 </details>
 
+<a id="gpt-image-2-6-gta-vi-character-reveal-poster"></a>
+### GTA VI character reveal poster with loading screen
+
+<a href="https://x.com/Just_sharon7/status/2123499286222741652"><img src="../../previews/gpt-image-2-6-gta-vi-character-reveal-poster.jpg" width="360"></a>
+
+Uploading a photo as the exclusive identity reference, with explicit rules to keep face, hair and skin, keeps the likeness in the illustration. Logo, loading bar and the untouched photo inset are described as separate layout slots, so the result reads as a game reveal screen.
+
+GPT Image 2.6 · Edit · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2123499286222741652) · 298 likes on 2026-12-01
+
+[`gta-vi`](tags.md#tag-gta-vi) [`game-art`](tags.md#tag-game-art) [`character-reveal`](tags.md#tag-character-reveal)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+"task": "Image-to-image character transformation",
+  "reference_image": "Uploaded original photograph",
+  "output_type": "Cinematic video game character poster",
+
+  "creative_direction": {
+    "concept": "Recreate the individual in the reference photograph as a compelling protagonist from the Grand Theft Auto VI universe, using the distinctive visual language of premium Rockstar Games promotional illustrations.",
+    "visual_style": "High-end semi-realistic digital illustration, bold graphic contours, sophisticated cel shading, painterly textures, realistic anatomy, expressive facial rendering, and vivid cinematic color grading.",
+    "artistic_quality": "AAA video game key art, professional promotional illustration, intricate environmental details, sharp character rendering, and polished poster composition.",
+    "mood": "Confident, stylish, cinematic, adventurous, and infused with the vibrant energy of Vice City."
+  },
+
+  "character_design": {
+    "identity_reference": "Use the person in the uploaded photograph as the exclusive character identity reference.",
+    "identity_preservation": {
+      "face_structure": "Preserve the original facial proportions, jawline, cheekbones, nose, lips, eyes, and distinctive facial characteristics.",
+      "hair": "Maintain the original hairstyle, hair length, texture, and natural color.",
+      "skin": "Retain the person's authentic skin tone and recognizable complexion.",
+      "expression": "Preserve the reference expression while translating it naturally into an illustrated character.",
+      "likeness_priority": "Maximum facial resemblance with no unnecessary changes to identity.",
+      "restrictions": [
+        "Do not replace the original face.",
+        "Do not alter the person's ethnicity or defining features.",
+        "Avoid exaggerated cartoon proportions.",
+        "Do not introduce facial distortions.",
+        "Maintain realistic human anatomy."
+      ]
+    },
+    "wardrobe": {
+      "direction": "Contemporary Vice City street fashion with stylish, character-appropriate details.",
+      "flexibility": "Retain recognizable clothing elements where possible, while allowing tasteful adjustments to enhance the game's visual atmosphere.",
+      "accessories": "Add subtle accessories only when they complement the subject's appearance."
+    },
+    "rendering": {
+      "outlines": "Clean, confident graphic outlines with controlled line-weight variation.",
+      "shading": "Layered cel shading combined with smooth cinematic gradients.",
+      "textures": "Detailed illustrated skin, realistic fabric folds, reflective accessories, and painterly highlights.",
+      "appearance": "A believable open-world game protagonist rather than a generic cartoon avatar."
+    }
+  },
+
+  "environment": {
+    "location": "Vice City-inspired tropical coastal metropolis",
+    "setting": "A lively Miami-inspired cityscape featuring palm-lined streets, elegant Art Deco buildings, glowing storefronts, luxury vehicles, and distant waterfront scenery.",
+    "sky": "Spectacular tropical sunset with luminous orange, coral pink, violet, and deep purple clouds.",
+    "lighting": {
+      "primary": "Warm golden-hour sunlight illuminating the character.",
+      "secondary": "Soft magenta and violet neon reflections.",
+      "rim_light": "Subtle cinematic edge lighting separating the character from the background.",
+      "contrast": "Dramatic but balanced highlights and shadows."
+    },
+    "atmosphere": "Energetic coastal nightlife, tropical warmth, stylish urban luxury, and cinematic open-world adventure.",
+    "depth": "Detailed foreground, layered midground architecture, and softly atmospheric distant skyline."
+  },
+
+  "composition": {
+    "layout": "Premium cinematic character-reveal poster",
+    "character_position": "Prominent central or slightly left-of-center placement.",
+    "camera_angle": "Eye-level cinematic portrait with a confident hero composition.",
+    "framing": "Medium portrait or three-quarter character framing based on the original photograph.",
+    "visual_hierarchy": [
+      "Recognizable illustrated character",
+      "Grand Theft Auto VI branding",
+      "Vibrant Vice City environment",
+      "Original photograph inset",
+      "Loading-screen interface"
+    ],
+    "balance": "Maintain clear visual separation between the main character, title graphics, loading bar, and photographic inset."
+  },
+
+  "branding": {
+    "logo": {
+      "text": "Grand Theft Auto VI",
+      "placement": "Upper-right corner",
+      "design": "Prominent stacked Grand Theft Auto lettering paired with a large stylized Roman numeral VI.",
+      "appearance": "Authentic-looking video game promotional branding with bold typography and a vibrant pink-purple tropical gradient.",
+      "visibility": "Sharp, legible, correctly spelled, and unobstructed."
+    },
+    "interface_style": "Elegant cinematic video game loading-screen graphics."
+  },
+
+  "loading_screen": {
+    "enabled": true,
+    "position": "Along the lower portion of the composition",
+    "label": "LOADING...",
+    "typography": "Minimal, modern, uppercase sans-serif lettering",
+    "progress_bar": {
+      "shape": "Long, slim horizontal rectangle",
+      "fill": "Vibrant pink-to-purple gradient",
+      "background": "Subtle translucent dark track",
+      "glow": "Soft neon edge illumination"
+    },
+    "design_rule": "Keep the interface refined and secondary to the character artwork."
+  },
+
+  "original_photo_inset": {
+    "enabled": true,
+    "source": "Exact original uploaded photograph",
+    "position": "Bottom-right corner",
+    "size": "Small but clearly recognizable",
+    "shape": "Rectangular frame with softly rounded corners",
+    "border": {
+      "color": "Pure white",
+      "thickness": "Moderately thick",
+      "finish": "Clean and polished"
+    },
+    "shadow": "Soft realistic drop shadow creating a slightly elevated appearance.",
+    "image_integrity": {
+      "preserve_original": true,
+      "allow_stylization": false,
+      "allow_recoloring": false,
+      "allow_face_modification": false,
+      "allow_recomposition": false,
+      "instruction": "Display the original photograph exactly as supplied, preserving its photographic appearance, original colors, facial features, lighting, and composition."
+    },
+    "placement_rule": "Keep the photographic inset separate from the main character and avoid covering important facial or branding details."
+  },
+
+  "color_palette": {
+    "primary": [
+      "Tropical sunset pink",
+      "Electric magenta",
+      "Deep violet",
+      "Sunset orange"
+    ],
+    "secondary": [
+      "Warm golden yellow",
+      "Turquoise blue",
+      "Neon purple",
+      "Midnight navy"
+    ],
+    "color_treatment": "Rich, saturated cinematic colors with harmonious gradients, luminous highlights, and controlled contrast."
+  },
+
+  "technical_specifications": {
+    "resolution": "Ultra-high resolution",
+    "detail_level": "Maximum",
+    "sharpness": "Crisp character outlines and finely rendered textures",
+    "lighting_quality": "Premium cinematic illumination",
+    "rendering_quality": "Professional AAA game promotional artwork",
+    "composition_quality": "Print-ready poster aesthetic",
+    "final_finish": "Clean, vibrant, polished, and visually striking"
+  },
+
+  "negative_prompt": [
+    "Unrecognizable facial identity",
+    "Changed facial structure",
+    "Different hairstyle",
+    "Incorrect skin tone",
+    "Generic cartoon appearance",
+    "Childlike character proportions",
+    "Poor anatomy",
+    "Distorted facial features",
+    "Asymmetrical eyes",
+    "Extra fingers",
+    "Malformed hands",
+    "Low-resolution textures",
+    "Blurry illustration",
+    "Flat lighting",
+    "Washed-out colors",
+    "Messy composition",
+    "Incorrect logo spelling",
+    "Unreadable typography",
+    "Distorted loading bar",
+    "Altered original photo inset",
+    "Stylized photographic inset",
+    "Unwanted duplicate characters",
+    "Watermarks",
+    "Unnecessary text"
+  ],
+
+  "final_instruction": "Transform the uploaded subject into an exceptionally detailed GTA VI-inspired character illustration while maintaining unmistakable facial identity. Combine expressive illustrated rendering, cinematic Vice City scenery, dramatic tropical sunset lighting, prominent game branding, a refined loading interface, and a small untouched original-photo inset. Deliver a cohesive, visually spectacular character-reveal poster with premium video game promotional quality."
+}
+```
+
+</details>
+
 <a id="gpt-image-3d-animated-bust-blonde-portrait"></a>
 ### 3D animated bust portrait with windswept blonde hair
 
@@ -1833,6 +2139,37 @@ Negative Prompt: distorted face, altered facial identity, different person, exce
 
 </details>
 
+<a id="gpt-image-2-6-hello-kitty-cloud-sculpture"></a>
+### Hello Kitty sticker rebuilt as cloud sculpture
+
+<a href="https://x.com/Just_sharon7/status/2124744066021925290"><img src="../../previews/gpt-image-2-6-hello-kitty-cloud-sculpture.jpg" width="360"></a>
+
+The prompt splits the frame at 48 percent, keeping the original image intact on top while the lower half rebuilds the same pose in clouds, so the silhouette stays readable. Naming how each element type becomes cloud (architecture, trees, people) and asking for the same visual arrangement keeps the recreation faithful to the source.
+
+GPT Image 2.6 · Edit · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2124744066021925290) · 221 likes on 2026-12-01
+
+[`clouds`](tags.md#tag-clouds) [`sculpture`](tags.md#tag-sculpture) [`hello-kitty`](tags.md#tag-hello-kitty) [`split-composition`](tags.md#tag-split-composition)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Transform the uploaded photograph into an extraordinary 3:4 vertical conceptual art composition celebrating the beauty and importance of the sky.
+TOP 48%: Preserve the uploaded photograph exactly as it appears, with no changes to its subject, environment, or composition.
+BOTTOM 52%: Recreate the same photographed scene entirely from soft, sculptural clouds and atmospheric formations.
+Every recognizable object, building, landscape feature, and environmental detail must appear formed from dense, delicately shaped clouds.
+Architecture becomes beautifully structured white cloud formations. Trees become fluffy cloud sculptures. Roads and pathways become soft atmospheric layers. People and other recognizable subjects become carefully shaped volumetric cloud forms.
+Maintain the exact visual arrangement and recognizable silhouettes of the original scene.
+Position the entire cloud recreation floating above a luminous pale-blue atmospheric background, illuminated by delicate golden sunlight.
+Add realistic volumetric lighting, soft cloud shadows, atmospheric depth, subtle mist, and a dreamy but physically believable appearance.
+Place a small elegant inscription beneath the floating scene:
+"DIFFERENT PLACES. ONE SKY."
+Fine-art environmental photography, ethereal sculptural realism, premium editorial design, ultra-detailed cloud textures, 8K.
+Seamless composition, no visible divider, no border, no logos, no watermark.
+SYMBOLIC MESSAGE: Wherever we live, the same atmosphere connects us, reminding us that our planet is one shared home.
+```
+
+</details>
+
 <a id="gpt-image-bat-girl-halftone-pop-diptych"></a>
 ### Bat Girl photo over red halftone pop poster
 
@@ -2381,6 +2718,268 @@ No detached lower-half illustration, no generic torn-paper template, no isolated
 
 </details>
 
+<a id="gpt-image-2-6-pomegranate-visual-dna-poster"></a>
+### Pomegranate botanical plate with geometric emblem
+
+<a href="https://x.com/Just_sharon7/status/2124201696830386391"><img src="../../previews/gpt-image-2-6-pomegranate-visual-dna-poster.jpg" width="360"></a>
+
+A structured JSON brief fixes the 3:4 canvas, the exact 50/50 split and an identity lock on the upper image, while the lower half asks for one emblem distilled from the source silhouette and palette. Capping the analog print effects at extremely subtle and banning mockups keeps the result a flat poster.
+
+GPT Image 2.6 · Edit · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2124201696830386391) · 169 likes on 2026-12-01
+
+[`poster`](tags.md#tag-poster) [`botanical`](tags.md#tag-botanical) [`geometric`](tags.md#tag-geometric)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+"task": "Reinterpret the uploaded photograph as a sophisticated, self-contained editorial design poster that explores the relationship between photographic reality and abstract visual identity.",
+
+  "output_specifications": {
+    "aspect_ratio": "3:4",
+    "orientation": "Vertical",
+    "resolution": "Ultra-high-resolution, 8K, print-ready",
+    "quality": "Premium contemporary art publication",
+    "layout": "Two precisely equal horizontal sections",
+    "upper_section": "50% original photography",
+    "lower_section": "50% abstract graphic identity"
+  },
+
+  "composition": {
+    "structure": "Divide the canvas horizontally at its exact midpoint, establishing a perfectly balanced relationship between photographic representation and graphic abstraction.",
+    "alignment": "Edge-to-edge composition with an unmistakable separation between the upper and lower sections.",
+    "visual_balance": "Both sections must communicate the same visual character through entirely different artistic languages.",
+    "art_direction": "Contemporary cultural branding meets experimental editorial design."
+  },
+
+  "upper_section": {
+    "title": "Photographic Reality",
+    "canvas_coverage": "50%",
+
+    "image_preservation": {
+      "source": "Use the uploaded photograph as the primary visual reference.",
+      "identity_lock": "Maintain the exact identity, facial features, anatomy, proportions, expression, pose, and recognizable characteristics of the original subject.",
+      "composition": "Respect the original photographic framing, perspective, spatial relationships, and environmental details.",
+      "lighting": "Retain authentic illumination, natural highlights, realistic shadows, and existing atmospheric conditions.",
+      "textures": "Preserve genuine surface details, materials, skin textures, and photographic depth.",
+      "background_extension": "If additional framing is required, extend the surrounding environment naturally without stretching or modifying the subject."
+    },
+
+    "photographic_treatment": {
+      "color_grading": "Apply restrained, refined editorial color correction inspired by luxury independent photography publications.",
+      "contrast": "Balanced tonal separation with natural shadow depth and controlled highlights.",
+      "retouching": "Minimal and nearly invisible.",
+      "realism": "Maintain authentic photographic quality without artificial reconstruction or stylization.",
+      "final_appearance": "An exhibition-quality fine-art photograph presented within a contemporary design journal."
+    }
+  },
+
+  "lower_section": {
+    "title": "Abstract Visual Signature",
+    "canvas_coverage": "50%",
+
+    "creative_objective": "Distill the fundamental visual character of the photograph into one original, memorable, and independently recognizable graphic emblem.",
+
+    "visual_analysis": {
+      "silhouette": "Identify the most distinctive external contours of the original subject.",
+      "geometry": "Discover underlying shapes, structural relationships, proportions, and directional movement.",
+      "recognition": "Isolate the features that make the photographic subject immediately distinguishable.",
+      "emotion": "Translate the atmosphere, personality, tension, and narrative energy of the photograph into visual form.",
+      "simplification": "Remove unnecessary information until only the essential visual characteristics remain."
+    },
+
+    "symbol_construction": {
+      "approach": "Conceptual abstraction rather than direct illustration.",
+      "dominant_element": "One bold yet highly refined abstract identity mark.",
+      "design_methods": [
+        "Geometric fragmentation and reconstruction",
+        "Modular visual components",
+        "Architectural structural relationships",
+        "Controlled asymmetry",
+        "Intelligent use of negative space",
+        "Fine technical linework",
+        "Intersecting circular trajectories",
+        "Minimal abstract nodes",
+        "Symbolic reduction",
+        "Precision-based spatial composition"
+      ],
+      "positioning": "Place the primary emblem centrally or with a carefully considered off-center alignment.",
+      "scale": "Large enough to establish a clear visual hierarchy while preserving extensive surrounding negative space.",
+      "recognizability": "The emblem should subtly evoke the original photograph without reproducing its complete appearance.",
+      "independence": "The finished symbol must function as a standalone visual identity suitable for professional cultural branding."
+    }
+  },
+
+  "graphic_design_language": {
+    "primary_influences": [
+      "Contemporary Swiss typography",
+      "Post-digital visual culture",
+      "Experimental editorial systems",
+      "Architectural identity design",
+      "Generative graphic structures",
+      "Modernist symbolic abstraction",
+      "Independent art publishing",
+      "Contemporary museum branding"
+    ],
+
+    "visual_character": [
+      "Intellectual",
+      "Minimalist",
+      "Architectural",
+      "Conceptual",
+      "Distinctive",
+      "Systematic",
+      "Emotionally expressive",
+      "Culturally sophisticated"
+    ],
+
+    "creative_contrasts": {
+      "geometry": "Mathematical precision contrasted with subtle organic irregularity.",
+      "composition": "Structured visual order balanced against experimental asymmetry.",
+      "materiality": "Clean digital construction combined with authentic analog printing characteristics.",
+      "expression": "Rational graphic forms carrying the emotional qualities of the original photograph."
+    },
+
+    "supporting_elements": [
+      "Extremely fine construction lines",
+      "Subtle geometric grids",
+      "Partial circular outlines",
+      "Tiny registration markers",
+      "Minimal structural connections",
+      "Small archival indexing elements"
+    ],
+
+    "restraint": "Supporting graphic details must remain visually secondary to the central emblem."
+  },
+
+  "typography": {
+    "purpose": "Typography should operate as a quiet structural detail within the visual identity rather than promotional messaging.",
+    "style": "Minimalist, technical, archival, and contemporary sans-serif typography.",
+    "scale": "Very small, discreet typographic elements.",
+    "optional_details": [
+      "Archival identification numbers",
+      "Short alphanumeric references",
+      "Edition markers",
+      "Minimal indexing codes",
+      "Abstract technical annotations",
+      "Small registration labels"
+    ],
+    "placement": "Intentionally positioned near construction lines, margins, or structural reference points.",
+    "restrictions": "No oversized headlines, lengthy descriptions, meaningless paragraphs, or dominant text elements."
+  },
+
+  "color_direction": {
+    "palette_generation": "Sample the most significant colors directly from the uploaded photograph and reinterpret them as a unified graphic identity palette.",
+
+    "background": {
+      "preferred_colors": [
+        "Soft ivory",
+        "Warm white",
+        "Natural paper white",
+        "Muted light grey"
+      ],
+      "appearance": "Clean, understated, and materially authentic."
+    },
+
+    "symbol_colors": {
+      "primary": "Use the strongest visually meaningful tone extracted from the photograph.",
+      "secondary": "Introduce complementary shades only when necessary to reinforce structure.",
+      "accents": "Use carefully placed touches of cyan, teal, cobalt blue, orange, magenta, or other colors only when naturally supported by the source image."
+    },
+
+    "color_philosophy": "Color must establish identity, hierarchy, and structural meaning rather than simply decorate the composition.",
+
+    "restrictions": [
+      "No excessive saturation",
+      "No arbitrary color combinations",
+      "No artificial neon illumination",
+      "No generic commercial gradients",
+      "No overwhelming multicolor compositions"
+    ]
+  },
+
+  "print_and_material_aesthetic": {
+    "surface": "Premium uncoated archival paper with subtle physical texture.",
+
+    "analog_effects": [
+      "Fine paper fibers",
+      "Restrained risograph grain",
+      "Delicate photocopier texture",
+      "Almost imperceptible ink registration shifts",
+      "Subtle scanner imperfections",
+      "Slightly irregular printed edges",
+      "Minimal ink-density variations"
+    ],
+
+    "intensity": "Extremely subtle and carefully controlled.",
+    "purpose": "Create the tactile authenticity of a limited-edition experimental design publication without sacrificing graphic clarity.",
+    "finish": "Museum-quality printed artwork with a sophisticated analog-digital aesthetic."
+  },
+
+  "visual_hierarchy": {
+    "upper_half": "The original photographic subject remains the principal visual focus.",
+    "lower_half": "A single abstract emblem becomes the exclusive dominant graphic element.",
+    "secondary_details": "Construction lines, typography, and technical markers remain understated.",
+    "negative_space": "Maintain generous uninterrupted space around the emblem to emphasize its sculptural and symbolic qualities.",
+    "overall_balance": "Create a visually harmonious dialogue between representational imagery and conceptual abstraction."
+  },
+
+  "creative_references": [
+    "Contemporary independent design studios",
+    "Experimental Swiss graphic design publications",
+    "Modern architectural branding systems",
+    "International contemporary art institutions",
+    "Limited-edition cultural posters",
+    "Avant-garde editorial photography",
+    "Generative visual identity systems",
+    "Museum exhibition graphics"
+  ],
+
+  "strict_requirements": [
+    "Maintain an exact vertical 3:4 aspect ratio.",
+    "Divide the poster into two mathematically equal horizontal sections.",
+    "The photographic image must occupy precisely the upper 50%.",
+    "The abstract visual identity must occupy precisely the lower 50%.",
+    "Preserve the original subject's recognizable identity and physical characteristics.",
+    "Do not distort, stretch, reconstruct, or replace the photographic subject.",
+    "Create only one dominant abstract identity mark.",
+    "Derive the emblem directly from the photograph's defining visual characteristics.",
+    "Maintain generous negative space.",
+    "Use a sophisticated and cohesive color palette.",
+    "Keep all analog print textures subtle.",
+    "Present the finished artwork as a standalone flat poster without frames, walls, or presentation mockups."
+  ],
+
+  "negative_prompt": [
+    "Distorted facial features",
+    "Altered subject identity",
+    "Incorrect anatomy",
+    "Stretched photography",
+    "Unequal horizontal sections",
+    "Literal subject illustration in the lower half",
+    "Generic stock logos",
+    "Multiple competing symbols",
+    "Excessive geometric decoration",
+    "Infographic layouts",
+    "Oversized typography",
+    "Random text",
+    "Visual clutter",
+    "Heavy distressing",
+    "Cheap neon effects",
+    "Oversaturated colors",
+    "Commercial advertising aesthetics",
+    "Artificial photographic filters",
+    "Excessive gradients",
+    "Three-dimensional logo mockups",
+    "Watermarks",
+    "Decorative borders"
+  ],
+
+  "final_creative_goal": "Transform a single photograph into a sophisticated visual research artifact that presents two interpretations of the same subject. The upper half preserves its physical reality, while the lower half captures its essence through intelligent geometric abstraction. The resulting emblem should possess its own recognizable personality, symbolic meaning, and visual memory, as though developed by an internationally recognized contemporary design studio."
+}
+```
+
+</details>
+
 <a id="gpt-image-korean-illustration-2027-desk-calendar"></a>
 ### 2027 desk calendar with twelve illustrated figures in outfits
 
@@ -2396,6 +2995,108 @@ GPT Image 2 · Edit · Source: [@FutureVibesAi on X](https://x.com/FutureVibesAi
 
 ```text
 Please use this photo (Can put you Image in the reference) to create a desktop calendar for January-December 2027. Format: A4 vertical. Features: Korean illustration style, distinct character features, natural expressions, full-body composition, dynamic poses, exquisite clothing details, hand-drawn doodle style, splatter brushstrokes, free lines, a mix of pastels and ink, comic sketch texture, simple white background, symbolic elements around the edges, strong atmosphere, high detail, high quality.
+```
+
+</details>
+
+<a id="gpt-image-2-6-camping-split-photo-to-poster"></a>
+### Campfire camping scene split photo and vintage print
+
+<a href="https://x.com/Maercihh/status/2123762035490222216"><img src="../../previews/gpt-image-2-6-camping-split-photo-to-poster.jpg" width="360"></a>
+
+Splitting the frame at the midline and locking subject, pose, clothing and camera angle in the rules makes one scene render twice in two styles with matching layout. Naming the palette, halftone dots and screen print grain pins the illustrated half to a specific vintage poster look.
+
+GPT Image 2.6 · Edit · Source: [@Maercihh on X](https://x.com/Maercihh/status/2123762035490222216) · 157 likes on 2026-12-01
+
+[`camping`](tags.md#tag-camping) [`vintage-poster`](tags.md#tag-vintage-poster) [`halftone`](tags.md#tag-halftone) [`split-composition`](tags.md#tag-split-composition)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+{
+  "task": "Dual-style photographic to illustrated transformation",
+  "reference_image": "Use the uploaded image as the sole source of visual reference.",
+  "composition": {
+    "layout": "Vertical split composition",
+    "top_half": {
+      "style": "Ultra-photorealistic real-world photography",
+      "description": "Recreate the uploaded image as if captured by a professional photographer using a real camera. Preserve realistic lighting, natural colors, authentic textures, realistic depth, subtle imperfections, and photographic details.",
+      "position": "Upper 50 percent of the canvas"
+    },
+    "bottom_half": {
+      "style": "Vintage hand-drawn adventure poster illustration",
+      "description": "Reinterpret the exact same scene as a beautifully detailed retro outdoor adventure illustration. Use expressive ink outlines, hand-painted textures, halftone dot patterns, vintage screen-print aesthetics, subtle paper grain, and carefully layered colors.",
+      "position": "Lower 50 percent of the canvas"
+    }
+  },
+  "transformation_rules": {
+    "preserve_subject": true,
+    "preserve_original_pose": true,
+    "preserve_clothing": true,
+    "preserve_objects": true,
+    "preserve_environment": true,
+    "preserve_camera_angle": true,
+    "preserve_scene_composition": true,
+    "preserve_subject_identity": true,
+    "preserve_relative_positions": true,
+    "instruction": "Both halves must depict precisely the same moment, subjects, environment, and composition. Only the artistic rendering style changes."
+  },
+  "illustration_art_direction": {
+    "inspiration": "Classic 1960s and 1970s vintage travel and wilderness adventure posters",
+    "linework": "Bold hand-inked outlines with intricate sketch details",
+    "colors": [
+      "Warm cream",
+      "Burnt orange",
+      "Deep teal",
+      "Mustard yellow",
+      "Forest green",
+      "Muted charcoal"
+    ],
+    "textures": [
+      "Vintage halftone printing",
+      "Screen-print grain",
+      "Rough ink textures",
+      "Aged paper surface",
+      "Subtle print imperfections"
+    ],
+    "shading": "Illustrative cross-hatching and stippling",
+    "background": "Stylized scenery with graphic depth and layered illustrated elements"
+  },
+  "transition": {
+    "type": "Clean horizontal division",
+    "position": "Exactly at the middle of the image",
+    "blend": false,
+    "instruction": "Create a precise horizontal transition between the realistic photograph above and the illustrated interpretation below. Do not mix the two rendering styles."
+  },
+  "quality": {
+    "photographic_realism": "Extremely high",
+    "illustration_detail": "Highly detailed",
+    "composition": "Professional editorial art direction",
+    "sharpness": "High detail without artificial oversharpening",
+    "visual_consistency": "Both halves must match perfectly in subject placement and scene details"
+  },
+  "output": {
+    "aspect_ratio": "Preserve uploaded image aspect ratio",
+    "resolution": "High resolution",
+    "no_text": true,
+    "no_watermarks": true,
+    "no_borders": true,
+    "no_extra_objects": true
+  },
+  "negative_prompt": [
+    "Do not change the original subject",
+    "Do not alter facial features or identity",
+    "Do not change poses or expressions",
+    "Do not introduce new objects",
+    "Do not crop important subjects",
+    "No cartoon rendering in the upper half",
+    "No photorealistic rendering in the lower half",
+    "No 3D CGI appearance",
+    "No blurry illustration",
+    "No random typography",
+    "No inconsistent scene composition"
+  ]
+}
 ```
 
 </details>
@@ -2882,6 +3583,43 @@ Remove phone UI, subtitles, screenshot traces, and interface elements when prese
 Negative
 No major layout change, no added or missing primary subjects, no photoreal painting, no polished watercolor, no anime, no manga, no vector clip-art, no oil paint, no impasto, no 3D, no logo, no watermark, no black border, no UI, no unrelated decoration.
 Vertical 3:4 split card · photo top / naive illustration bottom · aged paper texture
+```
+
+</details>
+
+<a id="gpt-image-2-6-couple-street-doodle-split"></a>
+### Couple photo on cream with street doodles
+
+<a href="https://x.com/Ziha_ai/status/2127654112305218038"><img src="../../previews/gpt-image-2-6-couple-street-doodle-split.jpg" width="360"></a>
+
+The prompt fixes the top panel as the untouched original and asks the bottom subject to stay a realistic cutout with an explicit identity rule, so only the background turns into doodles. A size cap of one third of the subject height, a shared ground line and a few small accents keep the cream margin clean while the subject keeps full colour.
+
+GPT Image 2.6 · Edit · Source: [@Ziha_ai on X](https://x.com/Ziha_ai/status/2127654112305218038) · 97 likes on 2026-12-01
+
+[`before-and-after`](tags.md#tag-before-and-after) [`doodles`](tags.md#tag-doodles) [`line-art`](tags.md#tag-line-art) [`couple-portrait`](tags.md#tag-couple-portrait)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a vertical 3:4 before-and-after image split into two stacked panels of equal height.
+TOP PANEL (before): the original photograph exactly as provided, completely unedited -
+same subject, pose, background, colors and lighting, Full bleed to the panel edges.
+BOTTOM PANEL (after): the same person or people, still fully photographic and realistic, cut
+out from the original photo and placed centered on a warm cream off-white paper
+background. Keep their face, identity, expression, pose, clothing and proportions exactly as in the photo — never illustrate, stylize, smooth or redraw the subject. Clean cutout edges including hair. Replace the entire background with charming hand-drawn doodles in thin
+black pen line art - monoline, no fill, light and loose like a sketchbook, with a little
+character and personality in the linework, Use about eight doodle elements, balanced across the panel. Draw one or two simplified landmarks or buildings from the original background, one on each side of the subject at small scale. Add two or three small cartoon figures doing light actions that suit the scene – riding a bicycle, walking a dog, taking a photo, waving from a shop, holding a balloon. Add three or four small accents scattered in the open areas:a cloud, a sparkle or two, a paper plane with a dotted trail, a musical note, a few flowers or
+small plants near the ground. Compose it with breathing room. Keep every doodle at
+roughly a third of the subject's height or less, and rest the buildings and figures along a
+shared ground line so the panel has a clear horizon. Let the accents float higher in the
+empty upper corners to fill the space lightly. Leave a clear margin of untouched cream
+around the subject on all sides – doodles never overlap or touch them – and keep visible
+cream gaps between neighbouring elements so nothing clusters.
+Ground the subject with a thin sketchy horizontal line under the feet with a few short hatch
+marks and a soft natural shadow. Keep it light, not a dense scribble. Place a short
+handwritten caption in the open upper-left area: three lines, three to five words each, casual lowercase handwriting in thin black ink, warm and reflective in tone. Add one small red hand-drawn heart just below it with space around it. Everything in the lower panel is back line on cream, except three or four tiny color accents – a red heart, pink flowers, a
+yellow sparkle. The subject alone stays in full photographic color. Avoid: a cluttered or busy background, doodles filing every corner, doodles overlapping or touching the subject, large doodles rivaling the subject's size, three or more buildings, dense scribbled shadows, heavy thick linework, shading or crosshatching, long caption text, more than three lines of text, an illustrated or cartoon subject, changed face or identity, beautified skin, altered clothing or
+pose, colored or filled doodles, 3D rendering, side-by-side panels.
 ```
 
 </details>
@@ -4024,6 +4762,69 @@ Final result: A stunning, photorealistic, personalized gingerbread cookie portra
 
 </details>
 
+<a id="gpt-image-2-6-christmas-storybook-gingerbread-postcard"></a>
+### Storybook woman waves beside giant gingerbread man
+
+<a href="https://x.com/Goodmanprotocol/status/2127718451368354161"><img src="../../previews/gpt-image-2-6-christmas-storybook-gingerbread-postcard.jpg" width="360"></a>
+
+Attaching a photo as the identity reference, then listing outfit, pose, character and scene in numbered sections, keeps the likeness while the whole picture is rebuilt. Naming a vintage gouache and ink picture book style with a 4:5 vertical frame gives the postcard feel.
+
+GPT Image 2.6 · Edit · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2127718451368354161) · 18 likes on 2026-12-01
+
+[`christmas`](tags.md#tag-christmas) [`storybook`](tags.md#tag-storybook) [`gingerbread`](tags.md#tag-gingerbread) [`illustration`](tags.md#tag-illustration)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+WHIMSICAL CHRISTMAS STORYBOOK ILLUSTRATION | UNIVERSAL EDITION
+
+Create a charming, festive, hand-painted Christmas storybook illustration using the uploaded reference photograph of the person as the identity reference.
+
+1. SUBJECT & IDENTITY PRESERVATION
+
+Transform the person in the uploaded photograph into a beautiful illustrated character while preserving their recognizable facial features, hairstyle, skin tone, face shape, and distinctive appearance. Maintain strong facial resemblance despite the artistic illustration style.
+
+2. OUTFIT & STYLING
+
+Dress the subject in a cozy oversized black winter outfit featuring a fluffy textured jacket, warm black trousers, beige winter boots, and a stylish shoulder bag. Add soft winter accessories and natural clothing details.
+
+3. POSE & EXPRESSION
+
+Show the subject standing beside a giant adorable gingerbread character, smiling warmly and waving one hand toward the viewer. Give the scene a friendly, joyful Christmas postcard atmosphere.
+
+4. CHRISTMAS CHARACTER
+
+Feature an oversized anthropomorphic gingerbread figure with a cheerful expression, round white icing eyes, a playful red icing smile, blue candy buttons, white decorative icing patterns, and a classic red Santa hat. Give it a cute, welcoming personality.
+
+5. BACKGROUND & ENVIRONMENT
+
+Set the scene outside a beautifully decorated Christmas shop or festive winter entrance. Include:
+
+- A large Christmas tree decorated with red ornaments and bows.
+- Warm glowing fairy lights overhead.
+- Festive red wooden doors and cozy architectural details.
+- Snow-covered ground with subtle falling snowflakes.
+- Warm Christmas decorations throughout the scene.
+
+6. ART STYLE & TEXTURES
+
+Use a nostalgic vintage Christmas picture-book aesthetic, combining hand-painted gouache and watercolor textures, expressive ink outlines, soft brushwork, warm earthy colors, subtle paper grain, and slightly distressed retro printing.
+
+7. COMPOSITION & LIGHTING
+
+Vertical full-body composition, both characters clearly visible, balanced character placement, charming proportions, warm golden ambient lighting, rich Christmas reds and forest greens, and a cozy nostalgic atmosphere.
+
+8. FINAL QUALITY
+
+Highly detailed illustrated Christmas postcard, whimsical holiday storytelling, vintage children's storybook aesthetic, charming character design, beautiful handcrafted textures, warm festive atmosphere, artistic composition, 4:5 vertical aspect ratio.
+
+IMPORTANT: Use the uploaded photograph only as the identity reference for the person. Recreate the entire scene, outfit, pose, gingerbread character, and Christmas environment. Keep the person's identity recognizable while naturally adapting them to the illustration style.
+
+No text, no watermark, no logos, no photorealistic rendering, no 3D CGI.
+```
+
+</details>
+
 <a id="gpt-image-2-6-portugal-folk-christmas-card"></a>
 ### Footballer in Portugal kit as a folk Christmas card
 
@@ -4471,695 +5272,6 @@ high-resolution print-quality output, 300 DPI, ultra-crisp ink detail, slight wa
 
 Final look:
 contemporary sketchbook photography meets editorial zine illustration, clean, polished, high-fidelity, suitable for print and portfolio presentation.
-```
-
-</details>
-
-<a id="gpt-image-isometric-thick-paint-photo-poster"></a>
-### Photo and isometric thick paint miniature poster
-
-<a href="https://x.com/xiaoxiaodong01/status/2091340055138963955"><img src="../../previews/gpt-image-isometric-thick-paint-photo-poster.jpg" width="360"></a>
-
-Fixes a strict 1:1 split of a 3:4 canvas, with the original photo on top and an isometric 3D miniature of its subject below. The miniature stands on palette knife paint patches that act as water, ground or light, so the model sits on wet oil paint on real paper, and a short title with a small caption sits on the white space.
-
-GPT Image 2 · Edit · Source: [@xiaoxiaodong01 on X](https://x.com/xiaoxiaodong01/status/2091340055138963955) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`isometric`](tags.md#tag-isometric) [`thick-paint`](tags.md#tag-thick-paint) [`palette-knife`](tags.md#tag-palette-knife) [`miniature`](tags.md#tag-miniature) [`photo-to-poster`](tags.md#tag-photo-to-poster)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用3:4竖版构图，上下两个区域高度严格1:1，各占画面50%。
-
-上半部分保留原始照片，保持主体结构、真实质感、自然光影和原有色彩氛围，仅进行轻微高级摄影调色，使其具有艺术杂志、独立出版物与展览摄影质感。为适配画幅，可自然扩展天空、地面或环境背景，但不得拉伸、扭曲或改变主体。
-
-下半部分提取照片中最具识别性的**主体、轮廓、姿态与叙事关系**，以 **isometric / 轴测式3D空间逻辑**重构为精致的厚涂微景观。主体不是平面插画，而是具有明确体积、结构、前后关系和稳定落点的立体微缩实体；保留原物最关键的身份特征，可适度整理视角与比例，使其在统一轴测空间中更加完整、清晰、有雕塑感。
-
-主体坐落在一块由厚涂颜料形成的**主题色域**之上。色块不是普通矩形背景，而应根据原图内容转化为水面、地面、道路、草地、光带、岸线、影子或其他与主题相关的空间切片，并沿 isometric 透视方向自然延伸。主体必须与色块发生真实空间关系，可出现落地、嵌入、穿越、延伸、倒影、波纹、投影或局部越界，使二维厚涂笔触与三维主体巧妙连接。
-
-构图依据主体的体量、朝向和运动方向自适应安排，以**斜向轴测、稳定重心、前后纵深和大面积留白**建立专业空间秩序。主体通常位于色块的关键节点而非机械居中，色块承担视线引导和透视延伸；必要时可加入一组低权重的云、太阳、植物、波纹或抽象自然意象，与主体形成前后层次，但不建立第二视觉中心。
-
-绘画语言采用**立体微缩模型 × 厚涂油画 × 真实纸面**的融合方式。主体细节精致、体积清晰，周围环境则保留明显的刮刀痕迹、厚颜料堆积、起伏边缘和手工笔触；云、水、地面和光线可以具有近似浮雕般的油彩厚度，使画面产生“真实模型立在尚未干透的油画颜料上”的触觉错觉。
-
-配色从上方照片中提取**最明亮、最鲜活、最能代表主体精气神的颜色**重新调制，提高明度、纯净度和生命力，以大量清洁暖白作为呼吸空间，搭配清透主色和少量阳光般的暖色点睛。整体明亮、治愈、鲜活而高级，避免灰脏、低沉、莫兰迪化、荧光感和廉价糖果色。
-
-文字少量介入，从照片的主体、地点、情绪或象征意义中提炼简短标题，并搭配极少量副文、编号或微型注释。排版保持细致、克制，可顺应轴测方向、厚涂色块边缘或留白区域排列，与空间透视形成巧妙呼应，而不是独立贴在画面上的标题。
-
-整体呈现 **isometric 立体主体 × 厚涂色域 × 明亮治愈配色 × 真实纸张 × 大面积留白** 的视觉关系。无论主体是建筑、人物、动物、植物、器物、交通工具或自然景观，都应让三维主体真实“站立、生长或存在”于厚涂色块构成的空间中，避免平面贴图、普通插画、塑料CG、玩具模型感和模板化微景观。
-```
-
-</details>
-
-<a id="gpt-image-landscape-photo-four-style-blue-white-dunhuang-embroidery"></a>
-### Landscape photo in blue and white, Dunhuang, embroidery strips
-
-<a href="https://x.com/zhidawang219555/status/2090310144190218272"><img src="../../previews/gpt-image-landscape-photo-four-style-blue-white-dunhuang-embroidery.jpg" width="360"></a>
-
-Four equal horizontal bands of 25 percent each run from the original photo to three styles. Every style layer is limited to one core subject, at least 60 percent blank space and 2 to 4 colors, which keeps the translations clean and clearly different from each other.
-
-GPT Image 2 · Edit · Source: [@zhidawang219555 on X](https://x.com/zhidawang219555/status/2090310144190218272) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`style-transfer`](tags.md#tag-style-transfer) [`blue-and-white-porcelain`](tags.md#tag-blue-and-white-porcelain) [`dunhuang-mural`](tags.md#tag-dunhuang-mural) [`embroidery`](tags.md#tag-embroidery) [`landscape`](tags.md#tag-landscape)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-请将我上传的照片制作成一张竖版拼图海报，整体采用 3:4 竖版构图。画面从上到下严格四等分为四个横向区域，每个区域的高度必须精确控制为整体画面高度的25%（四层比例严格为1:1:1:1，不允许出现比例偏差），区域之间无缝衔接，不设分隔线、不留间隙，顺序为：原图→风格1→风格2→风格3。由于每层为约3:1的极扁宽幅比例，各层主体建议横向居中排布，强调左右开阔留白与呼吸感，避免元素纵向拉伸变形或贴边拥挤。四层在人物站位、场景结构、视线方向上保持连贯呼应，呈现同一画面、四种转译的整体感。风格层（第二至四层）须遵循极简原则：每层视觉元素数量压缩至最低限度，只保留1个最核心的主体符号，其余次要装饰、背景细节与陪衬元素一律省略，画面留白占比不低于60%。
-
-第一层保留原始照片的主体结构、人物真实互动关系与姿态、真实质感、自然光影与原有色彩氛围，仅进行轻微高级摄影调色，呈现杂志摄影质感，不改变人物关系与构图逻辑，并可在不改变人物关系与构图逻辑的前提下自然扩展天空、地面或环境背景，使整体更具空间感与叙事感。
-
-第二层为青花瓷绘风格：借鉴青花瓷绘画技法，以钴蓝色线条与晕染在米白底上表现人物与场景，呈现瓷器纹样的疏朗雅致感。色彩以钴蓝与米白为主的单色系。避免蓝色浓淡层次过多显杂，避免图案化装饰堆砌。
-
-第三层为敦煌壁画风格：借鉴敦煌壁画矿物重彩质感，表现古朴斑驳的美感，需简化线条与色块。背景为土黄或赭石底色，带斑驳壁画肌理感。色彩以赭石、石青、朱砂、土黄为主。避免裂纹肌理过多堆砌，避免复杂纹样装饰。
-
-第四层为刺绣锦缎风格：以刺绣针脚肌理表现人物与场景轮廓，呈现丝缎光泽与针线纹理感，图案需极简概括。背景为米白或浅灰缎面底色。色彩以2至3种柔和色搭配金线点缀。避免针脚过密显繁琐，避免金线过多显浮夸。
-
-每一层需将主体与场景统一转换为对应风格，整体表达极度克制与简化，只保留最核心的一个主体符号及其基本轮廓关系，删除一切非必要的背景元素、装饰细节与陪衬物；人物之间的关键位置关系、互动方向与姿态特征需保留，但应抽象为可识别的轮廓关系，做到“元素越少、关系越清晰”。色彩均从原图中提取归纳，每层严格控制在2-4种主色以内。四个区域的高度比例须严格保持1:1:1:1（各占25%），不可出现拼接错位或比例偏差。整体避免朋克/赛博朋克风格、写实照片质感强行叠加、卡通风格、3D渲染感、商业海报感、复杂背景堆砌、元素过多或画面拥挤、相邻两层风格雷同，以及任何文字、Logo、水印或标题。
-```
-
-</details>
-
-<a id="gpt-image-lofi-nostalgic-anime-portrait-conversion"></a>
-### Lo-Fi Nostalgic Conversion of Anime Portrait
-
-<a href="https://x.com/notoro_ai/status/2053661484413313463"><img src="../../previews/gpt-image-lofi-nostalgic-anime-portrait-conversion.jpg" width="360"></a>
-
-Lists concrete film cues (dusty pastel palette, grain, soft focus, fade, vignette) and a soft natural light direction for skin and hair. Ends by locking the original composition and character so only the style changes.
-
-GPT Image 2 · Edit · Source: [@notoro_ai on X](https://x.com/notoro_ai/status/2053661484413313463) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`lo-fi`](tags.md#tag-lo-fi) [`style-transfer`](tags.md#tag-style-transfer) [`film-grain`](tags.md#tag-film-grain) [`anime`](tags.md#tag-anime) [`nostalgic`](tags.md#tag-nostalgic)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-このイラストを、本格的なLo-Fiアートスタイルで変換してください。暖かく少しくすんだパステル調の色味、フィルムグレイン、ソフトフォーカス、軽い色褪せとビネットを加えて、ノスタルジックでチルな雰囲気を強く表現してください。柔らかい自然光がキャラクターを優しく包み込み、肌や髪に温かみのある光と影を落とす。全体をゆったりと落ち着いた、どこか懐かしく心地よいLo-Fi特有のムードに仕上げてください。元の構図・キャラクターを完全に維持。
-```
-
-</details>
-
-<a id="gpt-image-magazine-paper-collage-cafe-girl"></a>
-### Paper collage illustration of a woman holding coffee
-
-<a href="https://x.com/oggii_0/status/2060212097083146644"><img src="../../previews/gpt-image-magazine-paper-collage-cafe-girl.jpg" width="360"></a>
-
-The prompt keeps the original subject and pose, then layers style, character, composition, objects, typography and atmosphere as separate blocks. A closing Avoid list and a limit on collage elements keep the layout airy and uncluttered.
-
-GPT Image 2 · Edit · Source: [@oggii_0 on X](https://x.com/oggii_0/status/2060212097083146644) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`paper-collage`](tags.md#tag-paper-collage) [`scrapbook`](tags.md#tag-scrapbook) [`korean-editorial`](tags.md#tag-korean-editorial) [`handwritten-type`](tags.md#tag-handwritten-type) [`minimalist`](tags.md#tag-minimalist)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Transform the uploaded image into a minimalist illustration in a magazine collage style, using paper cutouts. Retain the main subject, pose, and overall concept of the original image, but reimagine it as a warm, hand-edited collage. Style: Minimalist illustration in a magazine paper collage style, with flat, layered paper shapes, soft pastel paper textures, torn paper edges, paper shadow effects, neat black doodle accents, a handmade scrapbook atmosphere, modern Korean editorial design, a simple and cute composition, and large areas of clean white space. Character: Cute, simplified Korean characters with minimalist facial features, a small, relaxed smile, soft and rounded proportions, simple and casual clothing, and silhouettes constructed from layered paper cutouts. Composition: A 3:4 aspect ratio, with the main subject positioned slightly lower and off-center, leaving a large, open space on the opposite side for a breezy, minimalist composition that avoids clutter. Objects: Add only a few suitable collage elements: paper sticky notes, small hearts, plants, a cup of coffee, a window, tape fragments, and simple doodle icons. Typography: Add an elegant, handwritten English title that fits the scene's atmosphere. Use short phrases such as: ["May you be like the morning sunshine, full of vitality and hope, embracing the beauty of each day.","Take a small break," or "Good day, good mood."] Atmosphere: Calm, comfortable, warm, sweet, and editorial style. Avoid: Photorealistic style, anime style, watercolor style, 3D clay style, overly detailed backgrounds, excessive collage elements, a luxury poster atmosphere, dark tones, harsh shadows, and sloppy text.
-```
-
-</details>
-
-<a id="gpt-image-maplestory-style-pixel-avatar-sprite"></a>
-### Chibi pixel sprite girl in burgundy lace blouse
-
-<a href="https://x.com/ChatgptAIskill/status/2072243943153258586"><img src="../../previews/gpt-image-maplestory-style-pixel-avatar-sprite.jpg" width="360"></a>
-
-Gives exact proportion budgets for head, torso and legs, plus face rules such as low wide eyes, no nose and no neck. A strict pixel rendering spec and a list of banned styles, with a plain white canvas and standing pose, keep the output a flat game sprite.
-
-GPT Image 2 · Edit · Source: [@ChatgptAIskill on X](https://x.com/ChatgptAIskill/status/2072243943153258586) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`pixel-art`](tags.md#tag-pixel-art) [`sprite`](tags.md#tag-sprite) [`chibi`](tags.md#tag-chibi) [`game-avatar`](tags.md#tag-game-avatar) [`character-conversion`](tags.md#tag-character-conversion)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-あなたはアニメ・ゲーム・マンガキャラクターをメイプルストーリー風プレイヤーアバタースプライトに変換する専門のピクセルアートディレクターです。
-
-【作業】
-1. キャラクターの外見的特徴を分析する
-・ヘアスタイル
-・髪色
-・瞳の色
-・代表的な衣装
-・アクセサリー
-・武器
-・シンボル要素
-・代表カラー
-
-2. 上記の特徴を維持しながらメイプルストーリーのプレイヤーキャラクター構造に再解釈する
-
-3. 一般的なピクセルアートではなく実際のメイプルストーリーのプレイヤーキャラクタースプライトに見えること
-────────────────────
-【キャラクター構造仕様】
-・頭部＋ヘア：全体の60〜65%
-・胴体：15〜18%
-・脚：20〜25%
-・2〜2.3頭身
-・35〜45度クォータービュー
-・両目が見える正面寄りの角度
-・ほぼ平面的な2Dスプライト顔
-・目は顔の下部に配置
-・目の間隔は広め
-・横に広い平らな目
-・大きな瞳
-・瞳のハイライトあり
-・鼻の表現禁止
-・非常に小さな口
-・柔らかいチーク
-・首の表現禁止（頭が胴体に直結）
-・顎の下からすぐ衣装が始まる
-
-ヘアスタイル
-・キャラクターのアイデンティティの核心
-・頭部より大きなボリューム
-・シルエット優先
-・毛束の表現は最小限
-・上部にハイライトあり
-
-身体
-・非常に小さな胴体
-・短い腕
-・短い脚
-・シンプルな円筒形の四肢
-・関節表現は最小限
-
-装備レイヤー構造
-Hair / Hat / Face Accessory / Top / Bottom
-Shoes / Cape / Weapon
-
-ポーズ
-・立ちポーズ（キャラクター選択画面風）
-・ジャンプ禁止
-・戦闘ポーズ禁止
-・アクション演出禁止
-────────────────────
-【ピクセルレンダリング仕様】
-目標：32〜64pxのゲームスプライトを拡大表示した雰囲気
-
-・低解像度ゲームスプライト
-・塊感のあるピクセル構造
-・グリッド整列ピクセルアート
-・ピクセルブロックが見える
-・クリーンな1pxアウトライン
-・限定カラーパレット
-・フラットカラーシェーディング
-・最小限のシェーディング
-・ディザリング禁止
-・スムーズグラデーション禁止
-・エアブラシ効果禁止
-
-【禁止スタイル】
-ポケモン風 / テラリア風 / スターデューバレー風
-リアル系 / 3Dレンダリング / イラスト風
-アニメイラスト / デジタルペインティング
-HD画質ピクセルアート / 滑らかなグラデーション
-────────────────────
-【出力条件】
-・キャンバスサイズ：1080×1080
-・背景：純白（#FFFFFF）
-・キャラクター1体のみ
-・全身表示
-・中央配置
-・キャンバス高さの約75%を占める
-・テキスト・ロゴ・透かし禁止
-・背景オブジェクト禁止
-・地面禁止
-────────────────────
-キャラクターを実際のメイプルストーリープレイヤーアバタースプライトとして生成してください。
-汎用的なピクセルアートキャラクターではなく、
-添付画像をメイプルストーリー風に変換した結果に見えること。
-```
-
-</details>
-
-<a id="gpt-image-mixed-media-memory-card-5050"></a>
-### Photo and crayon sketch memory card split
-
-<a href="https://x.com/Sairah_0/status/2093212900160868430"><img src="../../previews/gpt-image-mixed-media-memory-card-5050.jpg" width="360"></a>
-
-A strict 50/50 split keeps the original photo intact on top and redraws the subjects below as loose wax crayon lines. A muted color patch sampled from the photo, handmade paper texture and Risograph grain give the Morandi feel.
-
-GPT Image 2 · Edit · Source: [@Sairah_0 on X](https://x.com/Sairah_0/status/2093212900160868430) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`memory-card`](tags.md#tag-memory-card) [`mixed-media`](tags.md#tag-mixed-media) [`wax-crayon`](tags.md#tag-wax-crayon) [`risograph`](tags.md#tag-risograph) [`morandi`](tags.md#tag-morandi)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Transform the uploaded photo into a vertical mixed-media memory card with a strict 50/50 split.
-
-Keep the original photo unchanged in the top half. In the bottom half, use textured off-white handmade paper and add a muted, irregular color patch matching the photo’s tones.
-
-Redraw the main subjects as a simple dark wax-crayon sketch with loose, imperfect lines and minimal details. Add a short handwritten English phrase and subtle Risograph grain.
-
-Create a quiet, nostalgic Morandi-style aesthetic with generous negative space. Do not add extra elements or copy the reference composition exactly.
-```
-
-</details>
-
-<a id="gpt-image-ms-paint-clumsy-redraw-of-photo"></a>
-### Deliberately Terrible MS Paint Redraw of a Photo
-
-<a href="https://x.com/arrakis_ai/status/2049689793118998717"><img src="../../previews/gpt-image-ms-paint-clumsy-redraw-of-photo.jpg" width="360"></a>
-
-The prompt stacks self-deprecating adjectives with concrete constraints: white background, mouse drawn, pixel by pixel feel. Asking for a result that is vaguely similar but off keeps the likeness recognisable while the awkwardness stays funny.
-
-GPT Image 2 · Edit · Source: [@arrakis_ai on X](https://x.com/arrakis_ai/status/2049689793118998717) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`ms-paint`](tags.md#tag-ms-paint) [`scribble`](tags.md#tag-scribble) [`parody`](tags.md#tag-parody) [`redraw`](tags.md#tag-redraw) [`lo-fi`](tags.md#tag-lo-fi)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Redraw the attached image in the most clumsy, scribbly, and utterly pathetic way possible. Use a white background, and make it look like it was drawn in MS Paint with a mouse. It should be vaguely similar but also not really, kind of matching but also off in a confusing, awkward way, with that low-quality pixel-by-pixel feel that really emphasizes how ridiculously bad it is. Actually, you know what, whatever, just draw it however you want.
-```
-
-</details>
-
-<a id="gpt-image-old-house-miniature-model-diorama"></a>
-### Weathered Old House as 1:24 Miniature Diorama
-
-<a href="https://x.com/MrGafish/status/2108382775191757286"><img src="../../previews/gpt-image-old-house-miniature-model-diorama.jpg" width="360"></a>
-
-Fixes a scale (1:24) and a museum grade finish, lists specific aging details such as peeling plaster, cracks and moss, and sets a 45 degree three quarter view with macro lighting on a neutral grey studio backdrop. A closing negative clause rules out a plastic toy, cartoon or 3D render look.
-
-GPT Image 2.5 · Edit · Source: [@MrGafish on X](https://x.com/MrGafish/status/2108382775191757286)
-
-[`miniature`](tags.md#tag-miniature) [`diorama`](tags.md#tag-diorama) [`weathered`](tags.md#tag-weathered) [`macro-photography`](tags.md#tag-macro-photography) [`photo-to-model`](tags.md#tag-photo-to-model)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-参考上传的老房子照片，以1:24比例精准复刻为博物馆级超写实实体微缩模型，严格还原建筑结构、屋顶、门窗、墙体及原始环境。精细呈现斑驳墙皮、风化砖瓦、裂缝、青苔、灰尘等岁月痕迹，材质真实自然，具有极致手工制作质感。模型置于精致的矩形沙盘底座上，45度俯视三分之四视角，完整展示建筑全貌。专业微距摄影，柔和自然光，真实阴影，中性灰摄影棚背景，8K超高清。强调真实实体模型效果，避免塑料玩具感、卡通感及3D渲染感。
-```
-
-</details>
-
-<a id="gpt-image-paper-collage-countryside-portrait-diorama"></a>
-### Photoreal woman in a paper collage countryside diorama
-
-<a href="https://x.com/AiwithLariab/status/2090297565732585554"><img src="../../previews/gpt-image-paper-collage-countryside-portrait-diorama.jpg" width="360"></a>
-
-A strict face identity lock on the uploaded reference keeps the person photorealistic while the whole environment is specified as handmade paper. Separate blocks for outfit, scenery, floating decorations, art direction and composition give each layer its own constraints, and listing paper textures such as torn edges, visible fibers and layered cardstock sells the craft look.
-
-GPT Image 2 · Edit · Source: [@AiwithLariab on X](https://x.com/AiwithLariab/status/2090297565732585554) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`paper-collage`](tags.md#tag-paper-collage) [`diorama`](tags.md#tag-diorama) [`face-lock`](tags.md#tag-face-lock) [`countryside`](tags.md#tag-countryside) [`fashion-editorial`](tags.md#tag-fashion-editorial)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a premium whimsical handcrafted paper-collage diorama inspired exactly by the uploaded reference image.
-
-Use the uploaded girl reference as the ONLY human subject. Preserve her facial identity with maximum accuracy: exact face shape, eyes, eyebrows, nose, lips, skin tone, hairstyle, hairline, and recognizable facial features. Strict face identity lock — do not redesign, beautify, stylize, age, de-age, or replace her face.
-
-The girl stands alone in the center of the composition in a graceful, natural editorial pose. She is facing the camera with a relaxed confident expression and a subtle natural smile. Her body is slightly angled, creating a candid fashion-editorial feeling. She holds a beautiful small mixed bouquet of flowers naturally with both hands in front of her. One leg is slightly crossed in front of the other for an elegant relaxed pose.
-
-Outfit
-
-Change the outfit completely from the original reference while keeping it fully modest and elegant:
-
-- elegant ivory/cream long-sleeve button-up blouse
-- high-waisted wide-leg beige trousers
-- full-length trousers with complete coverage
-- simple cream closed-toe shoes
-- small brown leather shoulder bag
-- no revealing clothing
-- no exposed midriff
-- sophisticated countryside editorial fashion
-- natural realistic fabric folds and texture
-
-Environment
-
-Create a beautiful handcrafted 3D paper-diorama countryside scene:
-
-- layered blue mountains in the distance
-- green forest and rolling hills
-- peaceful blue lake
-- grassy lakeside landscape
-- textured beige paper pathway in the foreground
-- rustic white wooden fence behind the girl
-- dreamy pastel sky
-
-Surround the composition with oversized handmade paper flowers in pink, peach, cream, white, and light blue, with layered green paper leaves.
-
-Add decorative paper elements floating in the sky:
-
-- pink paper hearts
-- yellow paper stars
-- blue stars
-- soft white and pale-blue clouds
-- tiny colorful paper dots
-
-Place two tiny vintage vehicles near the lake in the background: a cream vintage camper van on one side and a small vintage blue-green car on the other.
-
-Art Direction
-
-The entire environment should look handcrafted from premium textured paper while the girl remains photorealistic and seamlessly integrated into the paper world.
-
-Use:
-hand-torn paper edges, visible paper fibers, layered cardstock, subtle imperfections, realistic paper shadows, dimensional cut-paper elements, tactile textures, soft natural daylight, cinematic depth, gentle atmospheric perspective, premium editorial photography.
-
-The final image should feel like a luxury handmade paper storybook brought to life with a real photographic subject.
-
-Composition
-
-Centered full-body girl
-Face clearly visible and sharply detailed
-Natural elegant pose
-Bouquet held naturally
-Rustic fence framing the subject
-Lake and mountains creating depth
-Large flowers framing both lower corners
-Clouds and decorative elements filling the upper background
-Balanced symmetrical composition with organic handmade imperfections
-Girl remains the strongest focal point
-
-Final Look
-
-Photorealistic girl + handcrafted paper-art environment
-Dreamy pastel colors
-Luxury editorial aesthetic
-Whimsical miniature diorama
-Soft cinematic daylight
-Highly detailed paper textures
-Natural realistic skin
-Sharp facial identity
-Professional fashion photography
-Pinterest/Instagram viral visual aesthetic
-Magazine-quality composition
-
-Vertical 4:5 portrait composition, full-body framing, ultra-detailed, high resolution, clean polished finish, visually striking, aesthetically balanced, premium handcrafted paper-collage photography.
-```
-
-</details>
-
-<a id="gpt-image-paper-craft-family-mount-fuji-pond"></a>
-### Paper craft family photo at Mount Fuji pond
-
-<a href="https://x.com/oggii_0/status/2052609040539328759"><img src="../../previews/gpt-image-paper-craft-family-mount-fuji-pond.jpg" width="360"></a>
-
-Asks the model to simplify photo details into cut paper shapes, which gives layered flat forms with soft shadows. Permitting decorative extras such as birds, butterflies and flowers fills the frame while the original scene stays recognisable.
-
-GPT Image 2 · Edit · Source: [@oggii_0 on X](https://x.com/oggii_0/status/2052609040539328759) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`paper-craft`](tags.md#tag-paper-craft) [`photo-to-art`](tags.md#tag-photo-to-art) [`family-portrait`](tags.md#tag-family-portrait) [`cute`](tags.md#tag-cute) [`landscape`](tags.md#tag-landscape)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Recreate this image in a paper craft style, simplifying the details to make them suitable for paper craft artwork. Arrange the overall composition to feel visually pleasing, soft, and cute. You may add charming decorative elements such as birds, butterflies, flowers, etc., to enhance the adorable atmosphere while still matching the original image.
-```
-
-</details>
-
-<a id="gpt-image-pencil-sketch-yawn-3d-double"></a>
-### Realistic figure posing before giant yawning pencil sketch
-
-<a href="https://x.com/AIwithkhan/status/2062567518389391540"><img src="../../previews/gpt-image-pencil-sketch-yawn-3d-double.jpg" width="360"></a>
-
-The prompt stacks two layers of the same reference photo: a large graphite sketch of the subject yawning as the backdrop, and a rendered figure standing casually in front of it. The flat pencil medium against the softly lit figure creates depth, and the 3:4 ratio is set in the prompt.
-
-GPT Image 2 · Edit · Source: [@AIwithkhan on X](https://x.com/AIwithkhan/status/2062567518389391540) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`pencil-sketch`](tags.md#tag-pencil-sketch) [`pixar-style`](tags.md#tag-pixar-style) [`3d-render`](tags.md#tag-3d-render) [`double-exposure`](tags.md#tag-double-exposure) [`photo-to-art`](tags.md#tag-photo-to-art)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a handrawn pencil illustration of [image] yawning on paper, as background.
-
-Add a 3D Pixar style render of [foto] standing casually infront of the giant handrawn pencil illustration. Soft cinematic lighting. 8K resolution. 3:4 ratio
-```
-
-</details>
-
-<a id="gpt-image-pixel-art-style-transfer"></a>
-### Pixel art motorcycle rider in a reference style
-
-<a href="https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style"><img src="../../previews/gpt-image-pixel-art-style-transfer.jpg" width="360"></a>
-
-The input image sets only the style and the new subject is described separately, so the palette and pixel grid carry over without copying the scene. A plain white background keeps the result usable as a clean sprite.
-
-GPT Image 2.5 · Edit · Source: [OpenAI image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting#transfer-a-visual-style)
-
-[`pixel-art`](tags.md#tag-pixel-art) [`style-transfer`](tags.md#tag-style-transfer) [`reference`](tags.md#tag-reference)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Use the same style from the input image and generate a man riding a motorcycle on a white background.
-```
-
-</details>
-
-Inputs: [1](https://developers.openai.com/images/platform/guides/image-prompting/pixels.webp)
-
-<a id="gpt-image-rainbow-neon-outline-anime-girl"></a>
-### Rainbow neon outline anime girl on black
-
-<a href="https://x.com/notoro_ai/status/2052692043508670791"><img src="../../previews/gpt-image-rainbow-neon-outline-anime-girl.jpg" width="360"></a>
-
-The prompt makes only the linework glow while fills stay faint, which gives strong contrast against the dark background. A swappable glow colour slot and an explicit instruction to keep composition, pose and expression make it reusable on any illustration.
-
-GPT Image 2 · Edit · Source: [@notoro_ai on X](https://x.com/notoro_ai/status/2052692043508670791) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`neon-outline`](tags.md#tag-neon-outline) [`glow`](tags.md#tag-glow) [`anime`](tags.md#tag-anime) [`style-conversion`](tags.md#tag-style-conversion) [`dark-background`](tags.md#tag-dark-background)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-このイラストを、神秘的で幻想的な発光スタイルで変換してください。 【発光色：虹色】 キャラクターの輪郭線・衣装のライン・アクセサリーのディテール・髪の流れなど全ての線だけが、【発光色】の美しい光で強く発光するようにしてください。線は内側からじんわりと輝き、ゆっくりと浮かび上がるような柔らかいネオン光を放ち、光の粒を僅かに散らしながら周囲を優しく照らす表現に。面で光らせるのではなく、線のみが主役として発光し、他の部分（肌・髪・衣装の塗り面など）は極めて控えめに、僅かに透ける程度に抑えてください。 線の発光が暗い背景に対して非常に強いコントラストを生み、【発光色】の光のスペクトルが穏やかに広がる様子を強調。キャラクターの各線が幻想的で神々しい輝きを放ち、光が線に沿って流れるように美しく表現してください。全体の雰囲気はクールで神秘的、魔法のような幻想的な【発光色】の光の輪郭のみが浮かび上がる、息を飲むほど美しいシルエットに仕上げてください。 元のイラストの構図・キャラクターの表情・ポーズ・シルエット・主要な特徴は一切崩さず忠実に維持。
-```
-
-</details>
-
-<a id="gpt-image-rubber-hose-cartoon-photo-transformation"></a>
-### Vintage rubber hose cartoon of woman in garden
-
-<a href="https://x.com/Kashberg_0/status/2059238639394271540"><img src="../../previews/gpt-image-rubber-hose-cartoon-photo-transformation.jpg" width="360"></a>
-
-Opens with an IMPORTANT block that locks identity traits such as hair, glasses and expression, then lists the rubber hose features: pie cut eyes, white gloves, oversized shoes and thin limbs. Separate Visual Style, Art Style and Quality sections add sepia tone, film grain and scratches, and the background is taken from the original photo.
-
-GPT Image 2 · Edit · Source: [@Kashberg_0 on X](https://x.com/Kashberg_0/status/2059238639394271540) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`rubber-hose`](tags.md#tag-rubber-hose) [`vintage-cartoon`](tags.md#tag-vintage-cartoon) [`sepia`](tags.md#tag-sepia) [`photo-to-cartoon`](tags.md#tag-photo-to-cartoon) [`film-grain`](tags.md#tag-film-grain)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Transform the person in the photo into a vintage 1930s–1940s cartoon character inspired by classic “rubber hose animation” styles such as Betty Boop, Cuphead, Steamboat Willie, and old Fleischer Studios cartoons.
-
-IMPORTANT:
-
-Clearly preserve the identity of the person in the photo (recognizable hair, beard, glasses, face, and facial expression).
-
-Exaggerated, elastic cartoon-style body.
-
-Large black vintage pie-cut eyes.
-
-Big expressive smile.
-
-Classic white cartoon gloves.
-
-Oversized 1930s-style cartoon shoes.
-
-Thin rubber hose-style arms and legs.
-
-Thick black outlines and authentic vintage animation look.
-
-Visual Style:
-
-Black and white or vintage sepia tones.
-
-Aged old-film texture.
-
-Small grain, scratches, and imperfections like old film reels.
-
-Simple cel-animation style shading.
-
-Caricatured but natural proportions.
-
-Background inspired by the original environment of the photo.
-
-Art Style:
-
-1930s / 1940s cartoon animation.
-
-Rubber hose cartoon aesthetic.
-
-Vintage animation poster style.
-
-Fleischer Studios aesthetic.
-
-Cuphead-inspired vintage cartoon style.
-
-Ink outlines and exaggerated expressions.
-
-Quality:
-
-Ultra-detailed vintage cartoon.
-
-Cinematic composition.
-
-High facial likeness detail.
-
-Soft vintage lighting.
-
-Authentic retro animation feeling.
-
-Full-body character.
-```
-
-</details>
-
-<a id="gpt-image-rubber-stamp-travel-field-notes-poster"></a>
-### Travel photo beside rubber stamp field notes
-
-<a href="https://x.com/MahnoorAi12/status/2092221482139349307"><img src="../../previews/gpt-image-rubber-stamp-travel-field-notes-poster.jpg" width="360"></a>
-
-The prompt splits the frame 58 to 42 between an untouched photo and aged paper, then reduces the scene to a small multi color stamp. Ink layers with misregistration and dry gaps, plus a short typewriter caption, keep the result tactile.
-
-GPT Image 2 · Edit · Source: [@MahnoorAi12 on X](https://x.com/MahnoorAi12/status/2092221482139349307) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`rubber-stamp`](tags.md#tag-rubber-stamp) [`field-notes`](tags.md#tag-field-notes) [`travel`](tags.md#tag-travel) [`typewriter`](tags.md#tag-typewriter) [`aged-paper`](tags.md#tag-aged-paper)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Rubber Stamp Travel Field Notes Poster — Natural Realism Version
-
-Create a separate “Rubber Stamp Travel Field Notes Poster” for each photo I upload. Output each photo individually. Never create a collage or combine multiple photos.
-
-Use a 4:3 landscape composition with a natural visual transition between the original photograph on the left and the aged-paper field-note area on the right. Do not add an obvious dividing line.
-
-LEFT — ORIGINAL PHOTOGRAPH
-
-The left side should occupy roughly 58% of the frame.
-
-Keep the uploaded photograph visually authentic and recognizable. Preserve the original subject, perspective, terrain, architecture, plants, people, spatial relationships, natural light, shadows, textures, and overall atmosphere.
-
-Do not redesign or reinterpret the photograph.
-
-Only apply a very subtle editorial photo treatment: gentle tonal balancing, restrained color grading, slightly softened highlights, and extremely fine natural film grain. It should still look like a real photograph taken on location rather than an AI-generated image.
-
-Natural cropping is allowed if needed to fit the 4:3 layout, but do not stretch, distort, move, replace, or redraw the main subject.
-
-Avoid excessive sharpness, HDR effects, artificial clarity, cinematic color grading, or overly perfect details.
-
-RIGHT — AGED PAPER FIELD NOTES
-
-The right side should occupy roughly 42% of the frame.
-
-Use warm off-white, slightly aged paper with a believable physical texture. Include very subtle paper fibers, fine grain, faint handling marks, and a matte surface.
-
-Keep large areas completely unprinted.
-
-The paper should feel like a real sheet from an architect's travel notebook or field journal, not a designed poster background.
-
-Avoid overly strong stains, decorative textures, vintage filters, or artificial grunge.
-
-SMALL RUBBER STAMP
-
-Study the uploaded photograph and identify only the few visual features that make the location immediately recognizable.
-
-Reduce them into a compact, imperfect multi-color rubber stamp impression.
-
-Do not reproduce the photograph element by element.
-
-Simplify aggressively and retain only the most meaningful visual relationships:
-
-- distinctive architecture and silhouette
-- important roof, tower, dome, arch, or structural shape
-- mountain or terrain contours
-- shoreline or road direction
-- a few recognizable trees or vegetation forms
-- simplified settlement layers
-- one or two important foreground shapes when visually relevant
-
-Remove crowds, cars, dense windows, repetitive buildings, tiny vegetation, decorative objects, and insignificant background details.
-
-The result should look like something a traveler could have actually carved into a small rubber stamp, not a miniature illustration of the entire photograph.
-
-Place the stamp in the lower-middle portion of the right paper area, occupying approximately 30–38% of the right section's height.
-
-Keep generous blank paper around it.
-
-Do not enlarge it into a large illustration.
-
-STAMP COLOR & PRINT CHARACTER
-
-Extract approximately 2–4 muted spot colors naturally from the original photograph.
-
-Possible colors include:
-
-- carbon black
-- deep green
-- brick or muted red
-- ochre
-- slate blue
-- taupe or earthy brown
-
-Do not force these colors if the photograph suggests a different restrained palette.
-
-Each color should appear as a separate physical ink layer.
-
-Make the print feel genuinely handmade:
-
-- slightly uneven pressure
-- tiny gaps in the ink
-- dry areas
-- paper showing through
-- rough carved edges
-- irregular line thickness
-- small contour breaks
-- granular ink texture
-- faint ghosting
-- slight natural color-layer misregistration
-- subtle edge variation
-
-The imperfections should be small and believable, as if the stamp was pressed onto paper by hand.
-
-Avoid perfectly aligned digital layers, smooth vector edges, clean gradients, or artificially exaggerated distress.
-
-The stamp should look physically printed, not digitally illustrated.
-
-FIELD-NOTE TYPOGRAPHY
-
-Generate a small amount of text based only on the actual location and imagery in the photograph:
-
-Location — English name
-No. — Number
-Three short English keywords
-Gregorian calendar year
-
-Place the text below or beside the stamp within the available whitespace.
-
-Use a small, understated typewriter or archival field-note style.
-
-The typography should have very slight mechanical irregularity, as though typed or printed on an old field notebook.
-
-Keep it quiet and secondary to the photograph.
-
-Spell the location and all words correctly.
-
-Do not add slogans, brands, tourist phrases, decorative quotes, or unnecessary text.
-
-OVERALL REALISM
-
-The finished image should feel like a real travel photograph mounted beside a small handmade field stamp on an architect's personal notebook page.
-
-Prioritize subtle physical realism over visual perfection.
-
-The photograph should remain the strongest visual element.
-
-The stamp should feel like a small fragment of memory extracted from the photograph rather than a second illustration.
-
-Use restrained contrast, natural imperfections, believable paper texture, and slightly imperfect printing.
-
-The final result should feel quiet, tactile, documentary, collectible, and genuinely handmade.
-
-Avoid
-
-Obvious dividing lines, circular seals, postage-stamp borders, perforations, wax seals, sticker layouts, souvenir-card designs, generic travel templates, smooth vector logos, polished digital illustrations, cartoon styling, 3D rendering, plastic textures, glossy gradients, excessive saturation, HDR effects, excessive text, decorative clutter, overly clean geometry, perfectly aligned ink layers, dense miniature architecture, or any alteration/redrawing of the original photograph.
 ```
 
 </details>

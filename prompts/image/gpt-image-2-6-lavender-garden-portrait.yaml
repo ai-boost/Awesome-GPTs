@@ -1,0 +1,25 @@
+id: gpt-image-2-6-lavender-garden-portrait
+title:
+  en: Lavender-dressed woman smiling in a garden
+  zh: 花园里微笑的紫衣女子
+model: GPT Image 2.6
+mode: image-edit
+category: portrait
+tags:
+- portrait
+- reference-image
+- natural-light
+- bokeh
+source:
+  name: '@PromptUniverse7 on X'
+  url: https://x.com/PromptUniverse7/status/2127773728037900658
+  credit: SR PROMPTS - PROMPT UNIVERSE AI
+  likes: 3
+  captured: '2026-12-01'
+  posted: '2026-12-01'
+notes:
+  en: Anchors the face to an uploaded reference photo, then sets the scene and camera (garden backdrop, 85mm lens, soft daylight, shallow depth of field) so the look changes while the person's features stay the same.
+  zh: 先用上传的参考照锁定人脸特征，再描述花园背景和相机参数（85mm 镜头、柔和日光、浅景深），在换场景的同时保持人物特征不变。
+prompt: |
+  Background: Beautiful outdoor garden with soft green foliage, pink flowers, and creamy blurred background.
+  Photography: Professional DSLR portrait, soft natural daylight, cinematic depth of field, realistic skin texture, dreamy aesthetic, 85mm lens, high detail, 4K quality.
