@@ -1,0 +1,23 @@
+id: nano-banana-3-red-onion-plasmolysis-micrograph
+title:
+  en: Red onion cells in plasmolysis, brightfield micrograph
+  zh: 明场显微镜下质壁分离的红洋葱细胞
+model: Nano Banana 3
+mode: text-to-image
+category: realism
+tags:
+- nano-banana
+- science
+- microscope
+- botany
+source:
+  name: 'Google DeepMind: Nano Banana 3'
+  url: https://deepmind.google/models/nano-banana/nano-banana-3/
+  credit: Google DeepMind
+  captured: '2026-12-08'
+  posted: '2026-12-08'
+notes:
+  en: The same template as the stomata prompt, switched to brightfield and Köhler illumination. The vacuole colors are listed as watercolor shades, which keeps the pinks soft.
+  zh: 和气孔那条用同一个模板，换成明场和柯勒照明。液泡颜色按水彩色调逐一列出，粉紫色就显得柔和。
+prompt: |
+  16:9 widescreen authentic unprocessed raw brightfield wet-mount optical photomicrograph captured through a 40x glass microscope objective in soft warm pearlescent Köhler illumination, showing living red-onion (Allium cepa) epidermal cells undergoing gentle partial plasmolysis on a glass slide. Filling 100% of the canvas edge-to-edge (x=0-100%, y=0-100%) in luminous warm ivory-white water, elongated brick-like translucent double-layered plant cell walls frame softly rounded, pillowy central vacuoles tinted naturally in delicate watercolor shades of dusty orchid-violet, soft rose-plum, pale lilac, and translucent blush anthocyanin pigment, with faint round pale nuclei visible inside several cells while outer margin cells soften gently into shallow microscope optical blur! Optical aesthetics: gentle classroom-to-gallery wet-slide brightfield microscopy with soft diffraction-limited cell walls, smooth watercolor-like biological translucency, low natural contrast, and subtle analog grain. Strictly NO digital sharpening, NO harsh outlines, NO HDR overprocessing, zero scale bars, zero text, full-bleed edge-to-edge micrograph, no borders.

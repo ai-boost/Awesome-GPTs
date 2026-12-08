@@ -1,6 +1,6 @@
 # 写实照片
 
-[返回目录](../../README_zh.md) · 全部 138 条
+[返回目录](../../README_zh.md) · 全部 143 条
 
 <a id="gpt-image-coca-cola-tanker-leak-mentos-truck-dashcam"></a>
 ### 可口可乐罐车漏液，旁边是Mentos货车
@@ -4574,6 +4574,101 @@ GPT Image 2.5 · 文生图 · 出处: [@ImagineArt_X on X](https://x.com/Imagine
 
 ```text
 a cork notice board outside a Welsh village post office, overcast light, seven pinned items. A choral society flyer, a lost cat poster on yellow paper, a handwritten piano card, a bus timetable with four times, a sheepdog photo, tear off tabs, and one blank white card.
+```
+
+</details>
+
+<a id="nano-banana-3-leaf-stomata-fluorescence-micrograph"></a>
+### 荧光显微镜下的叶片气孔
+
+<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-leaf-stomata-fluorescence-micrograph.jpg" width="360"></a>
+
+按实验室图像来写：40 倍物镜、落射荧光、湿片。光学效果那一句要求柔焦、颗粒和低对比，成图就像真实的显微照片。
+
+Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+[`nano-banana`](tags.md#tag-nano-banana) [`science`](tags.md#tag-science) [`microscope`](tags.md#tag-microscope) [`botany`](tags.md#tag-botany)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+16:9 widescreen authentic unprocessed raw epifluorescence wet-mount optical photomicrograph of a living botanical leaf epidermis peel captured through a 40x apochromatic glass objective. Filling 100% of the frame edge-to-edge (x=0-100%, y=0-100%) in soft luminous teal-indigo water, undulating interlocking jigsaw-puzzle-shaped translucent cyan-blue epidermal cell walls frame four paired kidney-bean-shaped stomatal guard cells spaced naturally across x=22-78%, y=22-78%—each guard-cell pair cradling a gentle lens-shaped open breathing pore and glowing softly inside with tiny warm coral-red and ruby-magenta spherical chloroplasts via natural chlorophyll autofluorescence! Optical aesthetics: soft unprocessed wet-slide fluorescence microscopy with shallow depth of field (outer corners gently softening into dreamy turquoise-and-coral optical blur), soft diffraction-limited cell walls, milky biological translucency, low-to-moderate contrast, and fine natural camera grain. Strictly NO digital sharpening, NO harsh vector outlines, NO HDR overprocessing, zero scale bars, zero text, full-bleed edge-to-edge micrograph, no borders.
+```
+
+</details>
+
+<a id="nano-banana-3-pencil-glass-refraction-caustic"></a>
+### 阳光下水杯里的铅笔和焦散光斑
+
+<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-pencil-glass-refraction-caustic.jpg" width="360"></a>
+
+Google 用 x、y 百分比给每个物体定位置：玻璃杯在 x=18-50%，焦散光斑占右半边。写明镜头、10 点钟方向的阳光和要表现的物理现象，模型就有一条真实规律可照着画。
+
+Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+[`nano-banana`](tags.md#tag-nano-banana) [`science`](tags.md#tag-science) [`tabletop`](tags.md#tag-tabletop) [`caustics`](tags.md#tag-caustics) [`sunlight`](tags.md#tag-sunlight)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+16:9 widescreen crisp 0-degree tabletop-level optical-physics photograph captured on an 85mm medium-format lens in blazing bright sunlit morning kitchen light, turning the simplest high-school Snell's Law refraction demo—a yellow pencil resting in a clear glass of water—into dazzling museum-grade crystal optics. Follow this exact spatial layout: anchored crisply off-center left across x=18-50%, y=10-86% stands a tall cylindrical crystal-clear smooth thin-walled borosilicate drinking glass resting flush on a bright sunlit snow-white woven linen tabletop (y=72-100%) against a luminous airy pale sky-white sunlit plaster backdrop (y=0-74%). Filled cleanly to mid-height at y=46% with crystal-clear water topped by a gleaming silver-bright concave surface meniscus and tiny sparkling micro-bubbles clinging along the inner glass wall, the glass holds one bright classic hexagonal canary-yellow wooden pencil with pink rubber eraser and sharpened graphite tip leaning diagonally from upper-left (x=14%, y=6%) down into lower-right inside the glass (x=44%, y=80%)! Right across the gleaming water boundary at y=46%, authentic Snell's Law optical refraction visibly snaps and shifts the submerged lower half of the yellow pencil starkly sideways and magnifies its width cleanly inside the curved cylindrical water lens! Projected dynamically across the entire bright open right half of the white linen cloth (x=48-100%, y=64-98%), sunlight focused through the cylindrical water glass paints a dazzling crisp bright optical caustic—twin blazing pearlescent-white curving light arcs fringed softly with subtle prismatic cyan and warm amber spectral dispersion edges! Direct blazing morning sunlight from upper-left at 10 o'clock illuminates the crystal glass, bright yellow wood grain, and luminous caustic wings with radiant high-key clarity. Overall contrast is crisp, luminous everyday optical elegance.
+```
+
+</details>
+
+<a id="nano-banana-3-pepper-soap-surface-tension-macro"></a>
+### 一滴洗洁精把胡椒推向碗边
+
+<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-pepper-soap-surface-tension-macro.jpg" width="360"></a>
+
+把厨房里的科学小实验写成高速微距照：1/2000 秒、85mm、f/4.5、正俯拍。先点明物理现象，再用百分比写清清水区和胡椒圈的位置。
+
+Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+[`nano-banana`](tags.md#tag-nano-banana) [`science`](tags.md#tag-science) [`macro`](tags.md#tag-macro) [`overhead`](tags.md#tag-overhead) [`kitchen`](tags.md#tag-kitchen)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+16:9 widescreen direct 90-degree overhead high-speed kitchen-physics macro photograph captured at 1/2000 second on an 85mm macro lens at f/4.5 in bright sunlit morning daylight, capturing the classic Marangoni surface-tension recoil the instant a single drop of golden dish soap touches pepper-dusted water in a white porcelain dish. Follow this exact spatial layout: centered slightly left across x=16-84%, y=4-94% on a sunlit pale blonde butcher-block tabletop sits a wide, shallow, minimalist matte-white ceramic dish filled with crystal-clear water. Right at the center of the water surface (x=48%, y=48%), a sleek clear glass pipette tip just above frame has released one tiny luminous golden-amber drop of liquid surfactant touching the water—creating a tiny concentric ripple ring and an instant radial surface-tension gradient! Swept outward in a dramatic, razor-sharp circular recoil front from x=30-66%, y=22-74% is a completely pristine, crystal-clear circular central zone of pure bare water surrounded by a dense, crisp, radially streaking halo ring of thousands of floating dark finely ground black-and-reddish peppercorn flakes crowded toward the outer porcelain rim! Bright morning sunlight casts tiny sharp shadows of the floating pepper ring directly onto the submerged white porcelain floor a centimeter below. Zero hands, zero text, full-bleed photograph, no borders. Overall contrast is joyful, unmistakable everyday fluid-surface physics.
+```
+
+</details>
+
+<a id="nano-banana-3-red-onion-plasmolysis-micrograph"></a>
+### 明场显微镜下质壁分离的红洋葱细胞
+
+<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-red-onion-plasmolysis-micrograph.jpg" width="360"></a>
+
+和气孔那条用同一个模板，换成明场和柯勒照明。液泡颜色按水彩色调逐一列出，粉紫色就显得柔和。
+
+Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+[`nano-banana`](tags.md#tag-nano-banana) [`science`](tags.md#tag-science) [`microscope`](tags.md#tag-microscope) [`botany`](tags.md#tag-botany)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+16:9 widescreen authentic unprocessed raw brightfield wet-mount optical photomicrograph captured through a 40x glass microscope objective in soft warm pearlescent Köhler illumination, showing living red-onion (Allium cepa) epidermal cells undergoing gentle partial plasmolysis on a glass slide. Filling 100% of the canvas edge-to-edge (x=0-100%, y=0-100%) in luminous warm ivory-white water, elongated brick-like translucent double-layered plant cell walls frame softly rounded, pillowy central vacuoles tinted naturally in delicate watercolor shades of dusty orchid-violet, soft rose-plum, pale lilac, and translucent blush anthocyanin pigment, with faint round pale nuclei visible inside several cells while outer margin cells soften gently into shallow microscope optical blur! Optical aesthetics: gentle classroom-to-gallery wet-slide brightfield microscopy with soft diffraction-limited cell walls, smooth watercolor-like biological translucency, low natural contrast, and subtle analog grain. Strictly NO digital sharpening, NO harsh outlines, NO HDR overprocessing, zero scale bars, zero text, full-bleed edge-to-edge micrograph, no borders.
+```
+
+</details>
+
+<a id="nano-banana-3-socotra-dragon-blood-tree"></a>
+### 低机位仰拍索科特拉岛的龙血树
+
+<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-socotra-dragon-blood-tree.jpg" width="360"></a>
+
+16mm 超广角仰拍，物种和地点都写了真名。天空占画面六成以上，光线方向决定了影子朝哪边落。
+
+Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+[`nano-banana`](tags.md#tag-nano-banana) [`landscape`](tags.md#tag-landscape) [`nature`](tags.md#tag-nature) [`wide-angle`](tags.md#tag-wide-angle)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+16:9 widescreen ultra-wide 16mm rectilinear botanical landscape photograph captured from a steep low worm's-eye limestone-ledge elevation on the sun-drenched Diksam Plateau of Socotra Island, Yemen, delivering razor-sharp deep focus across architectural pale forked branches, spiked sword-leaf canopies, and bleached white karst boulders against a dazzling bright turquoise-cerulean sky. Follow this exact spatial layout: luminous vibrant cerulean-blue sky grading downward into bright airy pale-aqua desert horizon light fills over 62% of the canvas across the left half (x=0-52%, y=0-76%) and upper sky margin (y=0-14%). Rising monumentally off-center right across x=34-94%, y=12-90% stands an authentic solitary ancient Socotra Dragon's Blood Tree (Dracaena cinnabari) viewed steeply upward from beneath its sculpted canopy so its unmistakable thick pale-grey bark trunk (x=58-70%, y=52-90%) splits explosively upward into a dense symmetrical upturned umbrella dome of hundreds of tightly packed pale-ochre dichotomous forked limbs capped by a crisp flat-topped cushion of spiky blue-green sword leaves spanning x=34-94%, y=12-48%. Across the lower foreground (y=72-100%) stretch sun-bleached chalky cream-white limestone slabs, terracotta gravel, and two smaller distant umbrella-crowned dragon trees dotting the bright arid ridge far left at x=12-28%, y=64-78% for unmistakable scale. Bright crisp morning Arabian Sea sunlight from upper-left at 10 o'clock blazes directly across the bleached limestone rocks and pale branch underside while casting crisp cool sapphire shadows strictly rightward across the plateau (x=68-100%, y=80-98%). Overall contrast is bright, crisp desert-sun clarity pairing sculptural ivory-grey branches and sage-emerald foliage against electric cerulean sky.
 ```
 
 </details>

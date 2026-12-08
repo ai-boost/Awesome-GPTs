@@ -116,16 +116,16 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
   - [Nature, travel and aerial](#vid-nature) (12)
   - [Animals and pets](#vid-animal) (36)
   - [VFX and transformations](#vid-vfx) (100)
-- [Image prompts](#image) (1499 entries)
+- [Image prompts](#image) (1506 entries)
   - [Posters and editorial layouts](#img-poster) (225)
   - [Infographics and slides](#img-infographic) (95)
   - [Phone and UI mockups](#img-ui-mockup) (30)
   - [Product shots and e-commerce](#img-product) (80)
   - [Logos, ads and packaging](#img-brand) (28)
-  - [Photo realism](#img-realism) (138)
+  - [Photo realism](#img-realism) (143)
   - [Portraits](#img-portrait) (297)
   - [Characters and figures](#img-character) (115)
-  - [Illustration](#img-illustration) (124)
+  - [Illustration](#img-illustration) (126)
   - [Comics and storyboards](#img-comic) (21)
   - [Photo to art](#img-photo-to-art) (130)
   - [Architecture and interiors](#img-architecture) (24)
@@ -141,18 +141,18 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 <a id="recent"></a>
 ## Recently added
 
+- 2026-12-08 · [Casa do Penedo, the boulder house, in watercolor and ink](pages/en/image-illustration.md#nano-banana-3-casa-do-penedo-watercolor) · Nano Banana 3
+- 2026-12-08 · [Leaf stomata under a fluorescence microscope](pages/en/image-realism.md#nano-banana-3-leaf-stomata-fluorescence-micrograph) · Nano Banana 3
+- 2026-12-08 · [Pamukkale terraces as a layered cut-paper relief](pages/en/image-illustration.md#nano-banana-3-pamukkale-cut-paper-terraces) · Nano Banana 3
+- 2026-12-08 · [Pencil in a glass of water with a sunlit caustic](pages/en/image-realism.md#nano-banana-3-pencil-glass-refraction-caustic) · Nano Banana 3
+- 2026-12-08 · [Soap drop pushing pepper to the rim of a dish](pages/en/image-realism.md#nano-banana-3-pepper-soap-surface-tension-macro) · Nano Banana 3
+- 2026-12-08 · [Red onion cells in plasmolysis, brightfield micrograph](pages/en/image-realism.md#nano-banana-3-red-onion-plasmolysis-micrograph) · Nano Banana 3
+- 2026-12-08 · [Dragon's blood tree on Socotra from a low angle](pages/en/image-realism.md#nano-banana-3-socotra-dragon-blood-tree) · Nano Banana 3
 - 2026-12-01 · [Sniper cat fires a fish to feed a stray](pages/en/video-animal.md#seedance-sniper-cat-fish-rescue) · Seedance 2.5
 - 2026-12-01 · [City skyline photo above watercolor miniature](#gpt-image-2-6-city-skyline-soft-light-miniature) · GPT Image 2.6
 - 2026-12-01 · [Pink haired girl on broomstick over Korean palace roofs](pages/en/video-scifi-fantasy.md#wan-pink-haired-broomstick-korea-flight) · Wan 3.0
 - 2026-12-01 · [GTA VI character reveal poster with loading screen](pages/en/image-photo-to-art.md#gpt-image-2-6-gta-vi-character-reveal-poster) · GPT Image 2.6
 - 2026-12-01 · [Ice heroine fights hunters in Seoul parking garage](pages/en/video-action.md#kling-ice-heroine-garage-action) · Kling 4.0
-- 2026-12-01 · [Woman with silver hair stands in mountain village](pages/en/video-scifi-fantasy.md#kling-silver-haired-heroine-monster-village) · Kling 4.0
-- 2026-12-01 · [Colosseum framed by nested terracotta arches](pages/en/image-poster.md#gpt-image-2-6-rome-colosseum-nested-arches) · GPT Image 2.6
-- 2026-12-01 · [Hello Kitty sticker rebuilt as cloud sculpture](pages/en/image-photo-to-art.md#gpt-image-2-6-hello-kitty-cloud-sculpture) · GPT Image 2.6
-- 2026-12-01 · [Black and white meadow portrait in denim jacket](pages/en/image-portrait.md#gpt-image-2-6-bw-meadow-denim-portrait) · GPT Image 2.6
-- 2026-12-01 · [Pomegranate botanical plate with geometric emblem](pages/en/image-photo-to-art.md#gpt-image-2-6-pomegranate-visual-dna-poster) · GPT Image 2.6
-- 2026-12-01 · [Campfire camping scene split photo and vintage print](pages/en/image-photo-to-art.md#gpt-image-2-6-camping-split-photo-to-poster) · GPT Image 2.6
-- 2026-12-01 · [Couple photo on cream with street doodles](pages/en/image-photo-to-art.md#gpt-image-2-6-couple-street-doodle-split) · GPT Image 2.6
 
 <a id="bymodel"></a>
 ## By model
@@ -165,6 +165,7 @@ All 20 are on [agentcraft.dev](https://agentcraft.dev/en/prompts/image/seedream-
 - [GPT Image 2.6](https://agentcraft.dev/en/prompts/image/gpt-image-2-6/): 142 prompts, 43 of them animated GIFs, each with its output and source
 - [Nano Banana 2.1](https://agentcraft.dev/en/prompts/image/nano-banana-2-1/): 99 prompts, each with its output and source
 - [Seedream 5.5](https://agentcraft.dev/en/prompts/image/seedream-5-5/): 20 prompts, each with its output and source
+- [Nano Banana 3](https://agentcraft.dev/en/prompts/image/nano-banana-3/): 7 prompts, each with its output and source
 
 <a id="video"></a>
 ## Video prompts
@@ -2269,7 +2270,7 @@ Use the uploaded reference image as the exact facial identity reference. Create 
 
 </details>
 
-**[All 138 entries](pages/en/image-realism.md)**
+**[All 143 entries](pages/en/image-realism.md)**
 
 <a id="img-portrait"></a>
 ## Portraits
@@ -2488,7 +2489,7 @@ A crisp, printmaking-like aesthetic with bold outlines and natural deformation. 
 
 </details>
 
-**[All 124 entries](pages/en/image-illustration.md)**
+**[All 126 entries](pages/en/image-illustration.md)**
 
 <a id="img-comic"></a>
 ## Comics and storyboards
@@ -3152,9 +3153,9 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 <a id="tags"></a>
 ## Browse by tag
 
-[`portrait`](pages/en/tags.md#tag-portrait) 251 · [`fashion`](pages/en/tags.md#tag-fashion) 167 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 143 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 117 · [`cinematic`](pages/en/tags.md#tag-cinematic) 113 · [`handheld`](pages/en/tags.md#tag-handheld) 111 · [`editorial`](pages/en/tags.md#tag-editorial) 99 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 95 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 91 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 85 · [`fantasy`](pages/en/tags.md#tag-fantasy) 82 · [`christmas`](pages/en/tags.md#tag-christmas) 81 · [`macro`](pages/en/tags.md#tag-macro) 78 · [`vlog`](pages/en/tags.md#tag-vlog) 69 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 64 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 59 · [`comedy`](pages/en/tags.md#tag-comedy) 57 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 54 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 52
+[`portrait`](pages/en/tags.md#tag-portrait) 251 · [`fashion`](pages/en/tags.md#tag-fashion) 167 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 143 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 117 · [`cinematic`](pages/en/tags.md#tag-cinematic) 113 · [`handheld`](pages/en/tags.md#tag-handheld) 111 · [`editorial`](pages/en/tags.md#tag-editorial) 99 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 95 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 91 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 87 · [`reference-image`](pages/en/tags.md#tag-reference-image) 85 · [`fantasy`](pages/en/tags.md#tag-fantasy) 82 · [`christmas`](pages/en/tags.md#tag-christmas) 81 · [`macro`](pages/en/tags.md#tag-macro) 80 · [`vlog`](pages/en/tags.md#tag-vlog) 69 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 64 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 60 · [`miniature`](pages/en/tags.md#tag-miniature) 59 · [`comedy`](pages/en/tags.md#tag-comedy) 57 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 54 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 52
 
-**[All 3188 tags](pages/en/tags.md)**
+**[All 3193 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

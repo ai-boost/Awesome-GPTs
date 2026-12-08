@@ -15,7 +15,7 @@ MODELS = ["MAGI-2", "Wan 3.0", "MiniMax H3", "Seedance 2.5", "Gemini Omni Flash"
 # Models with their own page on agentcraft.dev (path under /prompts/), listed under "By model" with counts from the data.
 MODEL_PAGES = {"MAGI-2": "video/magi-2", "Seedance 2.5": "video/seedance-2-5", "MiniMax H3": "video/minimax-h3", "Wan 3.0": "video/wan-3-0",
                "Kling 4.0": "video/kling-4-0", "GPT Image 2.6": "image/gpt-image-2-6", "Nano Banana 2.1": "image/nano-banana-2-1",
-               "Seedream 5.5": "image/seedream-5-5"}
+               "Seedream 5.5": "image/seedream-5-5", "Nano Banana 3": "image/nano-banana-3"}
 # Newest model, shown above the contents with every one of its entries; set to None once it is no longer new.
 SPOTLIGHT = "Seedream 5.5"
 # Video sections by type, in display order. The model shows on every entry.

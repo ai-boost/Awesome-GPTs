@@ -1,0 +1,23 @@
+id: nano-banana-3-pamukkale-cut-paper-terraces
+title:
+  en: Pamukkale terraces as a layered cut-paper relief
+  zh: 纸雕浮雕版的棉花堡石灰华梯田
+model: Nano Banana 3
+mode: text-to-image
+category: illustration
+tags:
+- nano-banana
+- paper-craft
+- landmark
+- macro
+source:
+  name: 'Google DeepMind: Nano Banana 3'
+  url: https://deepmind.google/models/nano-banana/nano-banana-3/
+  credit: Google DeepMind
+  captured: '2026-12-08'
+  posted: '2026-12-08'
+notes:
+  en: A real landmark rebuilt as a cut-paper relief. The prompt fixes the camera at a 45-degree downward angle with the pools filling the frame, then names the paper colors layer by layer down to 1-2mm visible paper edges.
+  zh: 把真实景点做成纸雕浮雕。先把机位定在 45 度俯拍、让池子铺满画面，再逐层写纸的颜色，细到看得见 1 到 2 毫米的纸边。
+prompt: |
+  16:9 widescreen macro studio photograph of an intricate, physical 3D layered cut-paper architectural and topographic relief sculpture depicting the cascading travertine terraces of Pamukkale, Turkey, from a steep 45-degree downward aerial angle with zero sky so sculpted basins fill 100% of the canvas edge-to-edge. Follow this exact spatial layout: sweeping diagonally across the frame from upper-left to lower-right cascade dozens of organically scalloped oval and crescent-shaped mineral pools connected by curving stepped terrace rims, narrow walkways, and flowing mineral ledges. Build every terrace, ridge, and foreground slope from hundreds of precision-die-cut layers of thick matte warm ivory, alabaster-cream, and chalk-white cardstock stacked like topographic contour strata with crisp visible 1-2mm paper edges, while steep cylindrical basin walls drape downward in finely pleated, fluted vertical paper-curtain ribs resembling carved stalactites. Form the recessed pool interiors from concentric descending stepped paper contour rings in graduated matte oceanic teal, deep slate-turquoise, seafoam-aqua, and pale mint-teal—deepest dark teal at the pool centers stepping outward to lighter aqua rims. Illuminate with crisp directional morning studio lighting from the upper-left, casting sharp realistic miniature physical shadows between every stacked cardstock contour edge, deep into the tiered pool basins, and beneath fluted overhangs, highlighting tactile matte paper fiber and razor-sharp paper-engineering craft.

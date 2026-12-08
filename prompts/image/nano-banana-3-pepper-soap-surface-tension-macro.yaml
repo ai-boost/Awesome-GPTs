@@ -1,0 +1,24 @@
+id: nano-banana-3-pepper-soap-surface-tension-macro
+title:
+  en: Soap drop pushing pepper to the rim of a dish
+  zh: 一滴洗洁精把胡椒推向碗边
+model: Nano Banana 3
+mode: text-to-image
+category: realism
+tags:
+- nano-banana
+- science
+- macro
+- overhead
+- kitchen
+source:
+  name: 'Google DeepMind: Nano Banana 3'
+  url: https://deepmind.google/models/nano-banana/nano-banana-3/
+  credit: Google DeepMind
+  captured: '2026-12-08'
+  posted: '2026-12-08'
+notes:
+  en: 'A kitchen science demo written as a high-speed macro shot: 1/2000 second, 85mm at f/4.5, straight overhead. The prompt names the effect first, then says in percentages where the clear zone and the pepper ring sit.'
+  zh: 把厨房里的科学小实验写成高速微距照：1/2000 秒、85mm、f/4.5、正俯拍。先点明物理现象，再用百分比写清清水区和胡椒圈的位置。
+prompt: |
+  16:9 widescreen direct 90-degree overhead high-speed kitchen-physics macro photograph captured at 1/2000 second on an 85mm macro lens at f/4.5 in bright sunlit morning daylight, capturing the classic Marangoni surface-tension recoil the instant a single drop of golden dish soap touches pepper-dusted water in a white porcelain dish. Follow this exact spatial layout: centered slightly left across x=16-84%, y=4-94% on a sunlit pale blonde butcher-block tabletop sits a wide, shallow, minimalist matte-white ceramic dish filled with crystal-clear water. Right at the center of the water surface (x=48%, y=48%), a sleek clear glass pipette tip just above frame has released one tiny luminous golden-amber drop of liquid surfactant touching the water—creating a tiny concentric ripple ring and an instant radial surface-tension gradient! Swept outward in a dramatic, razor-sharp circular recoil front from x=30-66%, y=22-74% is a completely pristine, crystal-clear circular central zone of pure bare water surrounded by a dense, crisp, radially streaking halo ring of thousands of floating dark finely ground black-and-reddish peppercorn flakes crowded toward the outer porcelain rim! Bright morning sunlight casts tiny sharp shadows of the floating pepper ring directly onto the submerged white porcelain floor a centimeter below. Zero hands, zero text, full-bleed photograph, no borders. Overall contrast is joyful, unmistakable everyday fluid-surface physics.

@@ -1,0 +1,23 @@
+id: nano-banana-3-leaf-stomata-fluorescence-micrograph
+title:
+  en: Leaf stomata under a fluorescence microscope
+  zh: 荧光显微镜下的叶片气孔
+model: Nano Banana 3
+mode: text-to-image
+category: realism
+tags:
+- nano-banana
+- science
+- microscope
+- botany
+source:
+  name: 'Google DeepMind: Nano Banana 3'
+  url: https://deepmind.google/models/nano-banana/nano-banana-3/
+  credit: Google DeepMind
+  captured: '2026-12-08'
+  posted: '2026-12-08'
+notes:
+  en: 'Written as a lab image: 40x objective, epifluorescence, wet mount. The optical aesthetics line asks for soft focus, grain and low contrast, so the result reads as a real micrograph.'
+  zh: 按实验室图像来写：40 倍物镜、落射荧光、湿片。光学效果那一句要求柔焦、颗粒和低对比，成图就像真实的显微照片。
+prompt: |
+  16:9 widescreen authentic unprocessed raw epifluorescence wet-mount optical photomicrograph of a living botanical leaf epidermis peel captured through a 40x apochromatic glass objective. Filling 100% of the frame edge-to-edge (x=0-100%, y=0-100%) in soft luminous teal-indigo water, undulating interlocking jigsaw-puzzle-shaped translucent cyan-blue epidermal cell walls frame four paired kidney-bean-shaped stomatal guard cells spaced naturally across x=22-78%, y=22-78%—each guard-cell pair cradling a gentle lens-shaped open breathing pore and glowing softly inside with tiny warm coral-red and ruby-magenta spherical chloroplasts via natural chlorophyll autofluorescence! Optical aesthetics: soft unprocessed wet-slide fluorescence microscopy with shallow depth of field (outer corners gently softening into dreamy turquoise-and-coral optical blur), soft diffraction-limited cell walls, milky biological translucency, low-to-moderate contrast, and fine natural camera grain. Strictly NO digital sharpening, NO harsh vector outlines, NO HDR overprocessing, zero scale bars, zero text, full-bleed edge-to-edge micrograph, no borders.

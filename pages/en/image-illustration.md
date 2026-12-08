@@ -1,6 +1,6 @@
 # Illustration
 
-[Back to the list](../../README.md) · All 124 entries
+[Back to the list](../../README.md) · All 126 entries
 
 <a id="nano-banana-map-screenshot-anime-panorama-shibuya"></a>
 ### Anime style panorama of Shibuya Crossing from map screenshot
@@ -3478,6 +3478,44 @@ GPT Image 2 · Text-to-image · Source: [@Arina_hoqe on X](https://x.com/Arina_h
 
 ```text
 Create a vertical watercolor fashion portrait of a stylish young woman with warm light skin and tousled dark brown hair shown from the chest up against a clean white paper background. She wears a wide-brim woven straw sun hat with visible circular stitch lines and loose sketchy ink outlines, round mirrored sunglasses reflecting a tropical beach scene with palm trees and blue sky, glossy red lipstick, silver hoop earrings, a crisp white button-up shirt, a faded light-blue denim jacket with detailed seams, buttons, chest pockets, and watercolor bleeds, plus a tan leather crossbody strap crossing diagonally over her shoulder. Pose her in a relaxed three-quarter view, head slightly tilted upward and turned to the side as if looking into bright sunlight, with loose strands of hair blowing around her face. Use an elegant mixed-media style: transparent watercolor washes, fine black ink contour lines, expressive splatters, soft skin shading, realistic facial proportions, detailed fabric texture, and airy negative space. Include scattered blue and warm brown paint splashes around the figure, especially near the hat and jacket, while keeping the background mostly white. Make the illustration refined, fashionable, summery, travel-inspired, and high-detail, with no text or watermark.
+```
+
+</details>
+
+<a id="nano-banana-3-casa-do-penedo-watercolor"></a>
+### Casa do Penedo, the boulder house, in watercolor and ink
+
+<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-casa-do-penedo-watercolor.jpg" width="360"></a>
+
+Each part of the house gets its own box, down to the four windows and the chimney at x=56-58%. Google uses this to keep a real building accurate inside a watercolor style.
+
+Nano Banana 3 · Text-to-image · Source: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+[`nano-banana`](tags.md#tag-nano-banana) [`watercolor`](tags.md#tag-watercolor) [`landmark`](tags.md#tag-landmark) [`landscape`](tags.md#tag-landscape)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+16:9 widescreen traditional hand-painted watercolor and fine-ink landscape illustration of Casa do Penedo in Portugal's Serra de Fafe highlands, painted on textured cold-press off-white cotton watercolor paper. Follow this exact spatial layout: an open afternoon sky spans x=0-100%, y=0-44% above misty blue-green rolling mountain ridges and tiny distant wind turbines along x=74-100%, y=54-72%. Set across x=12-80%, y=22-76% from a pulled-back hillside vantage, Casa do Penedo sits wedged tightly between its two massive granite monoliths: across x=12-50%, y=26-76% rises the wide, bulky rounded left boulder; pinched inside the narrow crevice across x=48-61%, y=42-76% stands the rough stone-aggregate center wall pierced solely by four small dark iron-barred windows (two narrow horizontal eaves windows above, one slim vertical lower-left window, and one tiny lower-right square window); spanning down-right across x=26-67%, y=22-45% slopes the steep pitched clay-tile roof beneath a slender vertical chimney at x=56-58%, y=25-35%; and pressed flush across x=60-80%, y=45-76% leans the sharply sloped right granite boulder. Grassy turf, weathered flat granite outcrops, and smaller far-left boulders stretch across x=0-100%, y=72-100%. Render the sky with airy wet-on-wet washes of pale slate-blue and misty cerulean blooming softly around unpainted cream-white cumulus clouds. Paint the boulders with mottled translucent washes of cool slate-grey, warm putty-beige, dusty taupe, and muted sage-moss lichen patches, showing subtle dry-brush grain and natural watercolor edge blooms along shadowed overhangs. Wash the pitched roof in warm terracotta-rust, burnt sienna, and dusty rose-ochre over delicate sepia-charcoal ink tile lines, and paint the grassy hillside with fresh sunlit olive-green, moss, and warm yellow-ochre brushstrokes fading into pale cerulean-teal distant ridges. Keep contours crisp yet delicate with understated fine-ink linework, preserving authentic pigment granulation, soft bleed edges, and natural paper tooth.
+```
+
+</details>
+
+<a id="nano-banana-3-pamukkale-cut-paper-terraces"></a>
+### Pamukkale terraces as a layered cut-paper relief
+
+<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-pamukkale-cut-paper-terraces.jpg" width="360"></a>
+
+A real landmark rebuilt as a cut-paper relief. The prompt fixes the camera at a 45-degree downward angle with the pools filling the frame, then names the paper colors layer by layer down to 1-2mm visible paper edges.
+
+Nano Banana 3 · Text-to-image · Source: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
+
+[`nano-banana`](tags.md#tag-nano-banana) [`paper-craft`](tags.md#tag-paper-craft) [`landmark`](tags.md#tag-landmark) [`macro`](tags.md#tag-macro)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+16:9 widescreen macro studio photograph of an intricate, physical 3D layered cut-paper architectural and topographic relief sculpture depicting the cascading travertine terraces of Pamukkale, Turkey, from a steep 45-degree downward aerial angle with zero sky so sculpted basins fill 100% of the canvas edge-to-edge. Follow this exact spatial layout: sweeping diagonally across the frame from upper-left to lower-right cascade dozens of organically scalloped oval and crescent-shaped mineral pools connected by curving stepped terrace rims, narrow walkways, and flowing mineral ledges. Build every terrace, ridge, and foreground slope from hundreds of precision-die-cut layers of thick matte warm ivory, alabaster-cream, and chalk-white cardstock stacked like topographic contour strata with crisp visible 1-2mm paper edges, while steep cylindrical basin walls drape downward in finely pleated, fluted vertical paper-curtain ribs resembling carved stalactites. Form the recessed pool interiors from concentric descending stepped paper contour rings in graduated matte oceanic teal, deep slate-turquoise, seafoam-aqua, and pale mint-teal—deepest dark teal at the pool centers stepping outward to lighter aqua rims. Illuminate with crisp directional morning studio lighting from the upper-left, casting sharp realistic miniature physical shadows between every stacked cardstock contour edge, deep into the tiered pool basins, and beneath fluted overhangs, highlighting tactile matte paper fiber and razor-sharp paper-engineering craft.
 ```
 
 </details>
