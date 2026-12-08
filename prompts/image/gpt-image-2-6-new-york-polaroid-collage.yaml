@@ -1,0 +1,58 @@
+id: gpt-image-2-6-new-york-polaroid-collage
+title:
+  en: Four New York Polaroid photos with handwritten captions
+  zh: 四张纽约宝丽来照片配手写标注
+model: GPT Image 2.6
+mode: text-to-image
+category: collage
+tags:
+- polaroid
+- scrapbook
+- travel
+- new-york
+source:
+  name: '@Naiknelofar788 on X'
+  url: https://x.com/Naiknelofar788/status/2128720834676359525
+  credit: simeon-sanai
+  likes: 59
+  captured: '2026-12-08'
+  posted: '2026-12-04'
+notes:
+  en: Each frame gets a numbered role (city view, landmark, architecture, hidden charm), and the rule against repeating a landmark keeps the four views distinct. Spelling out the caption style and small doodles builds the handmade scrapbook layer without extra scene description.
+  zh: 为每张照片指定编号角色（城市全景、地标、建筑细节、隐秘角落），并禁止重复同一地标，使四个画面各不相同。明确手写标注风格和小涂鸦，无需额外描写场景，就能做出手工拼贴的效果。
+prompt: |
+  Create a beautiful vintage-inspired travel scrapbook collage celebrating [CITY / COUNTRY / LANDMARK NAME], presented as four authentic instant Polaroid photographs arranged in a clean 2×2 grid.
+
+  Each Polaroid should have a distinct photograph capturing a different perspective of the destination.
+
+  POLAROID 1 – The City View
+  A scenic panoramic view of [DESTINATION], capturing its recognizable skyline, rooftops, surrounding landscape or city atmosphere.
+
+  POLAROID 2 – The Iconic Landmark
+  A beautiful photograph of the destination’s most famous monument, architectural masterpiece or historical attraction, photographed from an interesting angle.
+
+  POLAROID 3 – Architectural Beauty
+  A closer, detailed photograph highlighting the unique architectural character, textures, colours and craftsmanship of the destination.
+
+  POLAROID 4 – The Hidden Charm
+  An artistic photograph of another recognizable attraction, charming street, cultural detail or beautiful corner that represents the destination.
+
+  POLAROID DESIGN
+
+  Four separate white instant-film frames.
+  Authentic vintage Polaroid proportions.
+  Slightly imperfect handmade scrapbook arrangement.
+  Each photograph has its own white bottom margin.
+  Add tiny handwritten captions such as “happy :)”, “wish you were here”, little hearts, flowers, suns and playful stick-figure doodles.
+  Subtle faded film texture and soft vintage colours.
+  Natural daylight and realistic photography.
+
+  OVERALL AESTHETIC
+
+  A nostalgic travel-journal mood, like someone collecting beautiful memories from a dream vacation. Minimalist, charming, personal and artistic.
+
+  Use a clean white or very pale cream background. Keep the four photographs as the main focus.
+
+  IMPORTANT: All four photographs must show real, recognizable places belonging to [DESTINATION]. Do not repeat the same landmark in every frame. Preserve authentic architecture and geographical identity.
+
+  Vertical 4:5 composition, high-resolution, realistic travel photography.

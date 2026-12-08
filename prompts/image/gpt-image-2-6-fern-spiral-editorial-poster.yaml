@@ -1,0 +1,123 @@
+id: gpt-image-2-6-fern-spiral-editorial-poster
+title:
+  en: Fern curl editorial poster with annotations and palette
+  zh: 蕨类卷叶编辑风海报，带注释和色板
+model: GPT Image 2.6
+mode: image-edit
+category: poster
+tags:
+- editorial-poster
+- typography
+- annotation
+- nature
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2129456256448692273
+  credit: Sharon Riley
+  likes: 153
+  captured: '2026-12-08'
+  posted: '2026-12-06'
+notes:
+  en: The prompt splits the poster into named sections, headline, numbered annotations, paragraph, handwritten line and palette, so the model has a clear layout to fill. Requiring every label to connect to a real detail in the photo keeps the text meaningful instead of decorative.
+  zh: 提示词把海报拆成标题、编号注释、段落、手写句和色板等明确区块，让模型有清晰的版式可填。要求每条文字都必须与照片中的真实细节相关，使文字有意义而非装饰。
+prompt: |
+  Using the uploaded photograph, create an exceptionally sophisticated, intellectually engaging, and aesthetically refined editorial art poster in a vertical 3:4 aspect ratio.
+  The photograph itself must become a visual canvas for meaningful storytelling through intelligent typography, conceptual annotations, subtle illustrations, and artistic graphic design.
+  01 — Intelligent Image Analysis
+  Before designing the poster, deeply analyze the uploaded photograph and identify:
+  The primary subject and its distinctive characteristics.
+  The emotional atmosphere and visual symbolism.
+  The relationship between the subject and its surroundings.
+  Interesting scientific, cultural, philosophical, or artistic associations.
+  Subtle details that an ordinary viewer might overlook.
+  The dominant colors, textures, lighting, and compositional direction.
+  Determine what makes this particular photograph meaningful, beautiful, or intellectually interesting.
+  Never apply generic motivational quotes or unrelated text. Every written element must have a meaningful connection to the photograph.
+  02 — Photograph as the Canvas
+  Use the original photograph as a full-bleed background covering the entire poster.
+  Preserve the original subject, facial identity where applicable, natural proportions, environmental relationships, authentic textures, and photographic realism.
+  Apply subtle cinematic color grading inspired by premium independent art magazines and contemporary museum publications.
+  Do not place the photograph inside a rectangular frame or separate it from the typography.
+  The text and graphic elements must exist directly within the photographic environment.
+  03 — Intelligent Headline Generation
+  Automatically generate a powerful, original English headline containing approximately three to seven words, inspired by the deeper meaning of the photograph.
+  The headline should encourage the viewer to see the subject from an entirely different perspective.
+  For example:
+  Butterfly: BECOMING IS A BEAUTIFUL PROCESS
+  Ocean: THE ARCHITECTURE OF ENDLESS MOTION
+  Old tree: TIME WRITES WITHOUT WORDS
+  Flower: THE GEOMETRY OF GROWTH
+  Mountain: THE SILENCE THAT OUTLIVES US
+  Architecture: SPACE IS A FORM OF LANGUAGE
+  Human portrait: A THOUSAND UNWRITTEN STORIES
+  These are conceptual examples only. Generate completely original wording for each uploaded photograph.
+  Use a sophisticated combination of oversized high-contrast serif typography and delicate italic lettering.
+  Allow selected letters to pass naturally behind the photographic subject while other letters remain in front, creating an immersive sense of visual depth.
+  04 — The Language of Details
+  Identify three to five visually interesting details within the photograph.
+  Connect these details to small, beautifully arranged editorial annotations using exceptionally thin lines, miniature circles, delicate arrows, and understated reference numbers.
+  Each annotation should reveal something meaningful about the selected detail.
+  Depending on the photograph, these may include:
+  Scientific observations.
+  Natural patterns and geometry.
+  Material characteristics.
+  Artistic interpretations.
+  Environmental relationships.
+  Philosophical symbolism.
+  Keep factual information accurate. Do not invent scientific measurements, species identifications, historical dates, or technical claims.
+  Use poetic interpretations when factual identification is uncertain.
+  05 — Typography That Follows Nature
+  Do not arrange all text in conventional horizontal blocks.
+  Instead, allow selected words and short sentences to follow the natural contours, movement, and structural direction of the photographic subject.
+  For example, typography may curve around flower petals, follow the movement of ocean waves, trace the silhouette of a mountain, travel along architectural curves, or follow the graceful movement of fabric.
+  The typography should feel as though it belongs to the photograph rather than being placed on top of it afterward.
+  Maintain exceptional readability and elegant spacing.
+  06 — The Invisible Geometry
+  Extract the hidden visual patterns from the original photograph and selectively reveal them through delicate graphic overlays.
+  Depending on the subject, incorporate organic growth lines, circular rhythms, botanical structures, architectural axes, flowing movement paths, or naturally occurring geometric relationships.
+  Use extremely fine lines, translucent ink, subtle dotted patterns, and delicate hand-drawn contours.
+  These overlays should help the viewer understand the photograph from a new perspective.
+  Never add arbitrary mathematical diagrams or decorative geometry without a meaningful visual connection.
+  07 — The Editorial Story
+  Generate a short, original English paragraph of approximately 25–40 words that captures the photograph's deeper significance.
+  Combine intelligent observation with poetic storytelling.
+  Place this paragraph directly over a visually quiet portion of the photograph using a refined, small serif or monospaced typeface.
+  The paragraph should feel like an excerpt from an exceptionally beautiful art book, philosophical essay, or natural history publication.
+  Avoid clichés, repetitive language, and generic inspirational statements.
+  08 — A Handwritten Human Touch
+  Introduce one short handwritten sentence containing approximately four to eight words.
+  The sentence should express the most intimate or unexpected interpretation of the photograph.
+  Use elegant, naturally imperfect handwritten lettering, as though an artist has personally annotated the photograph inside a private visual journal.
+  Position it organically near a meaningful photographic detail.
+  Keep this handwritten element subtle and emotionally expressive.
+  09 — Adaptive Color and Typography
+  Extract three to five dominant colors directly from the uploaded photograph.
+  Automatically select typography colors that create beautiful contrast while remaining harmonious with the original scene.
+  Use combinations of warm ivory, muted gold, deep charcoal, faded cream, or photograph-inspired accent colors where appropriate.
+  For dark photographs, use luminous ivory typography and delicate pale annotations.
+  For bright photographs, use rich dark typography and restrained colored accents.
+  Adapt the entire graphic composition to the photograph rather than forcing every image into the same design template.
+  10 — Editorial Color Palette Archive
+  Near one corner of the poster, introduce a miniature horizontal arrangement of four small color swatches extracted directly from the photograph.
+  Give each color an original, poetic name inspired by its appearance and emotional atmosphere.
+  For example:
+  Morning Mist · Silent Moss · Faded Sun · Earth Memory
+  Use exceptionally small, refined typography beneath the swatches.
+  The palette should resemble a sophisticated visual research note rather than a conventional color chart.
+  11 — Authentic Print Aesthetics
+  Introduce subtle tactile printing qualities throughout the composition:
+  Fine photographic film grain.
+  Delicate paper texture.
+  Vintage ink absorption.
+  Extremely subtle halftone patterns.
+  Softly faded editorial markings.
+  Fine engraved illustration details.
+  Preserve the photographic clarity and realism of the original subject.
+  Avoid excessive vintage filters, artificial distressing, heavy textures, or effects that obscure important details.
+  12 — Final Art Direction
+  Combine the aesthetics of Swiss editorial design, Japanese art magazines, contemporary museum exhibition posters, antique scientific journals, luxury fashion publications, and conceptual photographic storytelling.
+  The finished poster must feel like an intelligent visual essay in which photography, typography, knowledge, emotion, and artistic interpretation coexist seamlessly.
+  Establish a clear visual hierarchy between the main headline, photographic subject, educational annotations, poetic paragraph, and handwritten details.
+  Every written word must be accurately spelled, meaningful, and specifically generated for the uploaded photograph.
+  No generic quotes, fixed templates, meaningless text, random illustrations, excessive decoration, watermarks, borders, or presentation mockups.
+  Output only one exceptionally refined, high-resolution editorial art poster in a vertical 3:4 aspect ratio.

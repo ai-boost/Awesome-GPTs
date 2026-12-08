@@ -1,6 +1,6 @@
 # 动作、追逐与运动
 
-[返回目录](../../README_zh.md) · 全部 252 条 · [1](video-action.md) · **2** · [3](video-action-3.md) · [4](video-action-4.md)
+[返回目录](../../README_zh.md) · 全部 256 条 · [1](video-action.md) · **2** · [3](video-action-3.md) · [4](video-action-4.md)
 
 <a id="h3-hover-bike-race-mountain-pass-anime"></a>
 ### 山路双人悬浮摩托竞速
@@ -3906,6 +3906,56 @@ End precisely at 00:30 with a cinematic cut to black.
 
 </details>
 
+<a id="seedance-jiangshi-warrior-grassland-demon-charge"></a>
+### 僵尸女战士冲向妖兽大军
+
+<a href="https://x.com/itsshara_ai/status/2128814137581125744"><img src="../../previews/seedance-jiangshi-warrior-grassland-demon-charge.jpg" width="360"></a>
+
+在两段 15 秒的提示词开头重复同一段角色与风格锁定，保证女僵尸的造型在各镜头间保持一致。每段都按时间码列出分镜，并单独写明 AUDIO 声音设计，让 30 秒的动作节奏清楚可控。
+
+Seedance 2.5 · 文生视频 · 出处: [@itsshara_ai on X](https://x.com/itsshara_ai/status/2128814137581125744) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`jiangshi`](tags.md#tag-jiangshi) [`chinese-fantasy`](tags.md#tag-chinese-fantasy) [`lightning`](tags.md#tag-lightning) [`slow-motion`](tags.md#tag-slow-motion)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+CHARACTER + STYLE LOCK (paste at the top of both parts)
+Photorealistic Chinese fantasy action film, AAA game-cinematic quality (Black Myth: Wukong look), ARRI Alexa anamorphic lens, stormy overcast sky with dark blue-grey clouds, cold teal colour grade with bright electric-blue lightning and warm golden talisman light as accent colours, heavy wind, flying grass, dust and paper, film grain, fast dynamic handheld and drone camera, slow-motion impact moments, hyper-detailed.
+
+CHARACTER: a young female jiangshi (Chinese hopping vampire) warrior: very pale white skin, long straight black hair blowing in the wind, a yellow paper talisman with red ink calligraphy stuck on her forehead covering part of her face, dark lips; wears a Qing-dynasty official's robe in deep navy blue with a square embroidered mandarin badge on the chest, crimson-red inner robe and wide sleeves, a black round Qing official hat with a red tassel top; her hands crackle with electric-blue lightning.
+ENEMIES: a massive horde of dark demon beasts — hulking black wolf-ox monsters, horned demons with glowing eyes — charging across a grassland.
+LOCATION: wide windswept green grassland in a valley ringed by dark mountains, and a ruined ancient stone plaza with broken carved stone pillars, a Chinese pavilion in the distance.
+No text, no subtitles, no watermark, no logo, no cartoon, no anime look.
+
+Negative prompt: cartoon, anime, 2D, plastic skin, modern clothes, missing talisman, blurry face, extra fingers, text, watermark, logo, oversaturated, flat lighting, morphing face
+
+PART 1 (0:00–0:15)
+[CHARACTER + STYLE LOCK]
+Shot 1 (0-1.5s): Low ground-level tracking shot from behind: the jiangshi girl sprints through tall green grass toward the demon horde, robe and hair whipping; a black demon beast slams into frame and knocks her rolling across the grass.
+Shot 2 (1.5-3.5s): She rises on one knee and fires a blast of electric-blue lightning from her palm; it hits the beasts and an explosion of hundreds of burning yellow paper talismans and orange sparks bursts toward the camera.
+Shot 3 (3.5-5s): A giant black beast tackles her; the screen goes dark with dust; cut to the ruined stone plaza where she lies face-down on cracked stone slabs glowing with teal-cyan energy cracks.
+Shot 4 (5-7.5s): She stands up slowly, blue lightning around her fists; behind her a wall of thousands of yellow paper talismans lines up in the sky in a perfect grid, glowing gold.
+Shot 5 (7.5-10s): A huge white spiral tornado of water and wind erupts behind her and spins toward the beasts; she walks forward through it, face lit blue, talisman fluttering on her forehead.
+Shot 6 (10-11.5s): A massive dark-teal shockwave of earth and rock explodes from the ground around her, debris flying.
+Shot 7 (11.5-13s): Back on the grassland, she kneels and slams one hand into the ground; blue lightning cracks spread out across the grass.
+Shot 8 (13-15s): Extreme wide: a gigantic golden glowing Bagua array (octagonal Taoist diagram with trigrams and runes) appears in the sky over the entire battlefield like a dome; a white tornado and bolts of lightning strike down into the demon army while she stands tiny in the middle.
+AUDIO: running footsteps, wind, monster roars, electric crackle, paper fluttering, explosion booms, deep epic Chinese drums with erhu and choir. Loud, crisp, full-range.
+PART 2 (0:15–0:30)
+[CHARACTER + STYLE LOCK]
+Shot 1 (0-2s): Low FPV drone rushing over the grass through the stampeding black demon horde at high speed.
+Shot 2 (2-3s): Top-down: a glowing golden Bagua circle forms on the ground around the girl, the beasts closing in.
+Shot 3 (3-5s): Wide: a golden glowing Taoist barrier with pillars of light rises around the plaza, trapping hundreds of demons inside; lightning strikes down inside it.
+Shot 4 (5-7s): Ultra-wide: dozens of white lightning bolts rain down across the whole battlefield, the screen almost white, the tiny girl in the centre.
+Shot 5 (7-9s): Close tracking: she runs through black smoke and fire, blue lightning on both hands, demons exploding around her.
+Shot 6 (9-10s): Whip-pan blur as a beast swings at her.
+Shot 7 (10-13s): On the ruined stone plaza she kneels on cracked glowing-teal stone, then rises holding a single yellow talisman between two fingers in front of her face; branching blue lightning shoots across the ground around her; broken stone pillars and mountains behind.
+Shot 8 (13-15s): She raises one arm to the sky; the clouds spin into a giant storm vortex with lightning; the camera flies up into the eye of the vortex, which turns into a glowing green-teal Bagua tunnel of Chinese rune characters, ending in a pure white flash.
+AUDIO: stampede thunder, lightning cracks, choir rising, talisman whoosh, giant thunderclap, final bright boom fading into wind.
+```
+
+</details>
+
 <a id="seedance-joseon-witch-night-bazaar-fight"></a>
 ### 女巫穿过朝鲜王朝夜市的灯笼街道
 
@@ -4321,83 +4371,6 @@ One passenger starts laughing, then everyone bursts into laughter while the man 
 She looks at him through the window, gives a tiny satisfied smile, then casually turns away.
 Ultra-realistic Korean subway lighting, gritty DV-inspired look, natural motion blur, realistic physics, handheld imperfections, authentic reactions and ambient subway audio; no music.
 No gore, blood, serious injuries, identity drift, outfit changes, duplicated people, teleportation, regenerating glass, distorted hands, CGI look, subtitles, captions, text, logos or watermark.
-```
-
-</details>
-
-<a id="seedance-korean-subway-glass-punch-revenge-comedy"></a>
-### 韩国地铁门玻璃一拳复仇喜剧
-
-<a href="https://x.com/AIwithSynthia/status/2098988104418050349"><img src="../../previews/seedance-korean-subway-glass-punch-revenge-comedy.jpg" width="360"></a>
-
-上传参考图锁定人物脸部和服装，动作按关门到最后一笑的顺序逐拍写清。DV 手持质感加无音乐的环境声，再配一长串负面清单，防止人物漂移和血腥画面。
-
-Seedance 2.5 · 参考生视频 · 出处: [@AIwithSynthia on X](https://x.com/AIwithSynthia/status/2098988104418050349) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`subway`](tags.md#tag-subway) [`action-comedy`](tags.md#tag-action-comedy) [`dv-handheld`](tags.md#tag-dv-handheld) [`korean`](tags.md#tag-korean) [`reference-images`](tags.md#tag-reference-images)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 30-second, 1080p ultra-realistic Korean subway action-comedy scene using the uploaded images as exact visual references; keep characters, faces, hair, outfits and environment consistent.
-Young Korean woman, early 20s, long straight black hair, fitted pastel-blue cropped top, loose pajama-style pants, simple silver jewelry; confident, expressive and slightly mischievous.
-Young Korean man, short black hair, gray button-up shirt, dark trousers and white sneakers; playful at first, then shocked and embarrassed.
-She rushes down the subway stairs toward a waiting train, but the doors close just as she reaches them.
-The man inside sees her through the glass and laughs at her; she stares at him angrily and says, “Are you seriously laughing?”
-He laughs again, so she suddenly punches the glass beside the door, cracking and breaking the safety glass realistically with no injury or gore.
-She reaches through the broken opening, grabs his shirt and pulls him safely out onto the platform; he lands awkwardly on the floor in shock.
-She calmly climbs through the same broken opening into the train, straightens her pastel top and pajama pants, and walks inside as stunned passengers watch.
-The man remains sitting outside, looking confused and humiliated while passengers stare at him through the windows.
-One passenger starts laughing, then everyone bursts into laughter while the man looks around helplessly.
-She looks at him through the window, gives a tiny satisfied smile, then casually turns away.
-Ultra-realistic Korean subway lighting, gritty DV-inspired look, natural motion blur, realistic physics, handheld imperfections, authentic reactions and ambient subway audio; no music.
-No gore, blood, serious injuries, identity drift, outfit changes, duplicated people, teleportation, regenerating glass, distorted hands, CGI look, subtitles, captions, text, logos or watermark.
-```
-
-</details>
-
-<a id="seedance-korean-zombie-elevator-escape"></a>
-### 韩国女子在公寓电梯中躲避丧尸
-
-<a href="https://x.com/QAiStudio/status/2117256134616818159"><img src="../../previews/seedance-korean-zombie-elevator-escape.jpg" width="360"></a>
-
-用带秒数的十段编号时间轴和固定场景清单保证空间连续，参考图锁定主角的脸和服装。音效单独列出，让恐怖氛围成为生成内容的一部分。
-
-Seedance 2.5 · 参考生视频 · 出处: [@QAiStudio on X](https://x.com/QAiStudio/status/2117256134616818159) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`zombie`](tags.md#tag-zombie) [`horror`](tags.md#tag-horror) [`korean`](tags.md#tag-korean) [`chase`](tags.md#tag-chase)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a 30-second ultra-photorealistic Korean zombie survival thriller, cinematic live-action style.
-
-CHARACTER CONSISTENCY: Young adult Korean woman, identical face, hairstyle, outfit, and body proportions to the reference image throughout. Expression evolves from terrified to desperate, determined, then shaken relief.
-
-ZOMBIES: Aggressive, realistic human-like zombies with pale dirty skin, sunken eyes, damaged faces, messy hair, and torn everyday clothing. Practical horror makeup, no excessive gore.
-
-LOCATION: One consistent dim Korean apartment tower: concrete stairwell, narrow numbered-door corridor, flickering greenish fluorescent lights, metal elevator with glowing floor indicator, CLOSE DOOR button, and pulsing red emergency light.
-
-30-SECOND SEQUENCE (10 SHOTS):
-
-1. 0–3s: Close-up, woman sprints down stairs as zombie hands reach from above.
-2. 3–6s: She bursts into corridor, shoves an attacking zombie into the wall.
-3. 6–9s: Rear tracking shot as she races toward the elevator, zombies emerging behind her.
-4. 9–12s: She repeatedly presses elevator call button; horde approaches.
-5. 12–15s: Doors open; she dives inside as zombies charge.
-6. 15–18s: Extreme close-up, repeatedly jams CLOSE DOOR button as doors begin shutting.
-7. 18–21s: Zombie arms force through the gap; she kicks them away.
-8. 21–24s: Doors slam shut; she trembles as zombies pound outside.
-9. 24–27s: Elevator descends; she collapses against the wall, gasping.
-10. 27–30s: Lobby doors open, revealing motionless shadowy figures. One slowly turns its head. Extreme close-up of her terrified eyes. CUT TO BLACK.
-
-CINEMATOGRAPHY: Handheld chase tracking, dynamic wide shots, extreme close-ups, low-angle elevator struggle, realistic movement, natural motion blur, cinematic green-gray lighting, practical VFX, consistent spatial continuity.
-
-AUDIO: Heavy breathing, rapid footsteps, zombie snarls, fluorescent buzz, elevator chime, metallic scraping, pounding doors, elevator hum, rising horror drone. No narration.
-
-NEGATIVE: No location changes, rooftop, outdoor scenes, phones, weapons, superhero powers, fantasy effects, extra limbs, duplicated heroine, identity or outfit changes, cartoon/anime, excessive gore, subtitles, random text, or watermark.
-
-OUTPUT: One coherent, suspenseful, photorealistic 30-second Korean zombie-thriller sequence with seamless character and environment consistency.
 ```
 
 </details>

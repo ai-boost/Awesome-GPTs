@@ -1,0 +1,54 @@
+id: gpt-image-2-6-japan-travel-journal-spread
+title:
+  en: Japan travel journal spread with Polaroid photos
+  zh: 日本旅行手账跨页，贴有宝丽来照片
+model: GPT Image 2.6
+mode: text-to-image
+category: collage
+tags:
+- travel-journal
+- scrapbook
+- polaroid
+- japan
+source:
+  name: '@Naiknelofar788 on X'
+  url: https://x.com/Naiknelofar788/status/2129064618261967303
+  credit: simeon-sanai
+  likes: 53
+  captured: '2026-12-08'
+  posted: '2026-12-05'
+notes:
+  en: A fill-in template where the destination slot is replaced by a real place, followed by a detailed visual list that sets paper ruling, ink lettering, tilted Polaroids with white borders and washi tape to get a realistic keepsake look. The rule that every photo and doodle must come from the actual destination pulls in landmarks like the golden pavilion and the floating torii instead of generic travel imagery.
+  zh: 用一个可替换地名的模板，加上详细的视觉细节清单，规定纸面横线、手写墨迹、带白边并倾斜贴上的宝丽来照片、和纸胶带，让画面像真实的手账。要求每张照片和每个插画都取自目的地，因此金阁寺的金色殿阁和严岛神社的鸟居这类地标能被认出，而不是泛泛的旅游图。
+prompt: |
+  GPT image 2.6
+
+  PROMPT: A DAY IN [CITY / COUNTRY / LANDMARK]
+  Create a beautifully detailed, handmade travel journal spread documenting a memorable day in [DESTINATION NAME], designed like a personal scrapbook diary in an open spiral-bound notebook.
+  Show a two-page spread on cream-white lined notebook paper, filled with authentic handwritten journal entries, instant photographs, little sketches, decorative stickers and collected memories.
+  LEFT PAGE – THE DAY
+  •A handwritten heading: “A Day in [DESTINATION]”
+  •A small date written underneath.
+  •A personal diary entry describing the atmosphere, beauty and little experiences of the destination.
+  •Two or three Polaroid-style photographs showing recognizable scenery, streets, landscapes or iconic architecture.
+  •Small hand-drawn arrows pointing towards photographs with handwritten captions.
+  •Cute illustrations inspired by the destination, such as its famous architecture, local food, flowers, cultural symbols or landmarks.
+  •A tiny collected souvenir, postcard or keepsake placed on the page.
+  RIGHT PAGE – LITTLE MEMORIES
+  •More instant photographs capturing different perspectives of the destination.
+  •A longer handwritten reflection about the experience.
+  •A small heading such as “Little Things I Loved” or “Wish I Could Stay Longer”.
+  •Tiny doodles, decorative washi tape, hearts, stars, arrows and playful handwritten annotations.
+  •A few illustrated elements inspired by the local culture and identity of the destination.
+  VISUAL DETAILS
+  •Realistic spiral-bound notebook with visible paper texture and blue horizontal ruling.
+  •Natural, imperfect handwritten black-ink lettering.
+  •Polaroid photographs with white borders, slightly tilted and taped onto the pages.
+  •Small colourful illustrations and hand-drawn details.
+  •Soft vintage scrapbook aesthetic.
+  •Warm natural daylight and subtle shadows.
+  •A few pressed flowers or travel keepsakes around the notebook.
+  •Authentic, personal, nostalgic and artistic composition.
+  IMPORTANT: Every photograph, handwritten caption, illustration and decorative element must be inspired by the actual [DESTINATION]. Include its recognizable landmarks, architecture, landscapes and cultural identity. Avoid generic travel imagery and preserve the real appearance of famous places.
+  The final image should look like a real traveller’s personal memory journal, lovingly created by hand, rather than a digitally designed travel poster.
+  Top-down flat-lay photography, highly detailed, realistic mixed-media scrapbook aesthetic, vertical 4:5 composition.

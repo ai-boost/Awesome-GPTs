@@ -1,6 +1,6 @@
 # 人像
 
-[返回目录](../../README_zh.md) · 全部 297 条 · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
+[返回目录](../../README_zh.md) · 全部 300 条 · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
 
 <a id="chatgpt-bw-editorial-portrait-hand-on-chin"></a>
 ### 黑白肖像，男子手托下巴
@@ -3485,6 +3485,128 @@ Nano Banana Pro · 文生图 · 出处: [@Strength04_X on X](https://x.com/Stren
 
 </details>
 
+<a id="nano-banana-woman-gym-mirror-selfie-red-top"></a>
+### 健身房跪姿镜面自拍的女子
+
+<a href="https://x.com/Ankit_patel211/status/2002748754676596985"><img src="../../previews/nano-banana-woman-gym-mirror-selfie-red-top.jpg" width="360"></a>
+
+使用结构化 JSON 提示词，通过 reference_adherence 约束将人脸锁定为输入照片，同时逐项指定服装、姿势、场地和光线。镜面自拍的机位与手机位置写在 composition 部分，使镜中反射和画面构图保持一致。
+
+Nano Banana 3 · 上传图改图 · 出处: [@Ankit_patel211 on X](https://x.com/Ankit_patel211/status/2002748754676596985) · 148 赞，统计于 2026-12-08
+
+[`fitness`](tags.md#tag-fitness) [`mirror-selfie`](tags.md#tag-mirror-selfie) [`gym`](tags.md#tag-gym) [`photorealistic`](tags.md#tag-photorealistic)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+{
+  "generation_request": {
+    "constraints": {
+      "reference_adherence": {
+        "facial_fidelity": "100% match",
+        "instruction": "Keep the exact same original face & facial details. "
+      }
+    },
+    "subject": {
+      "demographics": "Woman",
+      "body": {
+        "hair": {
+          "style": "Low ponytail",
+          "details": "Loose strands framing her face"
+        },
+        "expression": "Confident",
+        "head_pose": "Slight tilt",
+        "gaze": "Looking toward the camera"
+      },
+      "apparel": {
+        "upper_body": {
+          "item": "Ribbed long-sleeve crop top",
+          "color": "Dark Crimson red",
+          "details": [
+            "Thumbholes",
+            "Wide scoop neckline"
+          ],
+          "layering": "Matching thin-strap halter top visible underneath"
+        },
+        "lower_body": {
+          "item": "High-waisted athletic shorts",
+          "fit": "Tight-fitting",
+          "color": "Black"
+        },
+        "footwear": {
+          "shoes": "Athletic sneakers",
+          "color": "Black and white",
+          "socks": "White"
+        }
+      },
+      "accessories": {
+        "jewelry": [
+          "Delicate thin gold necklace with small pendant",
+          "Small gold hoop earrings"
+        ],
+        "tech": {
+          "device_model": "iPhone 16 Pro Max",
+          "device_color": "Silver",
+          "case_details": "Black with geometric pattern"
+        }
+      },
+      "pose_action": {
+        "posture": "Kneeling",
+        "type": "Mirror selfie",
+        "hands": {
+          "right_hand": "Holding phone up to capture reflection",
+          "left_hand": "Resting near knee"
+        }
+      }
+    },
+    "scene": {
+      "location": {
+        "type": "Modern commercial gym",
+        "architecture": [
+          "Grey walls",
+          "Exposed ceiling trusses",
+          "Polished dark floor"
+        ]
+      },
+      "background_elements": [
+        "Stationary bike with yellow accents",
+        "Treadmill",
+        "Weight machines"
+      ],
+      "lighting": {
+        "type": "Overhead industrial gym lighting",
+        "quality": "Bright, even",
+        "effects": "Clean highlights on skin and clothing"
+      }
+    },
+    "composition": {
+      "camera_setup": {
+        "type": "High-resolution mirror selfie",
+        "angle": "Slightly high angle",
+        "focus": "Sharp subject focus",
+        "depth_of_field": "Natural, slightly softened background"
+      },
+      "aesthetic_style": {
+        "genre": "Photorealistic digital photography",
+        "theme": "Fitness and lifestyle social media content",
+        "visual_characteristics": [
+          "Clean",
+          "Sharp",
+          "Modern",
+          "Vibrant skin tones",
+          "Detailed fabric textures"
+        ]
+      }
+    },
+    "parameters": {
+      "aspect_ratio": "3:4"
+    }
+  }
+}
+```
+
+</details>
+
 <a id="nano-banana-cgk-airport-travel-editorial"></a>
 ### 女子手持护照站在雅加达机场窗前
 
@@ -4014,6 +4136,32 @@ Purely candid, true-to-life influencer photography.
 No cinematic grading, no stylization, no artificial effects — clean, realistic, and authentic.
 Optional Negative Prompt
 altered face, different identity, plastic skin, over-smoothed skin, cinematic effects, artificial blur, CGI, digital art, illustration, harsh flash, distorted anatomy, extra limbs, cartoon look, text, watermark
+```
+
+</details>
+
+<a id="nano-banana-man-desk-pastel-portrait"></a>
+### 男子坐在豪华办公室里 身后是粉彩肖像画
+
+<a href="https://x.com/rowanali09/status/1993698796279345493"><img src="../../previews/nano-banana-man-desk-pastel-portrait.jpg" width="360"></a>
+
+上传的人脸照片作为参考，使同一人同时出现在实景和墙上的油画肖像中。提示词写明配色、全身居中的构图和左侧窗光，让画面布局可控。
+
+Nano Banana 3 · 上传图改图 · 出处: [@rowanali09 on X](https://x.com/rowanali09/status/1993698796279345493) · 137 赞，统计于 2026-12-08
+
+[`portrait`](tags.md#tag-portrait) [`face-reference`](tags.md#tag-face-reference) [`painterly`](tags.md#tag-painterly) [`office`](tags.md#tag-office)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+{
+  "prompt": "A stylish cinematic scene featuring a full-body man sitting confidently on a large wooden desk in his personal luxury office room. He has one leg casually crossed over the other, exuding quiet power and charisma. He is wearing a sophisticated **black suit** (oversized soft-colored blazer and tailored trousers). The background wall features a huge artistic portrait of the **same man**, painted with highly expressive, dynamic pastel brushstrokes, including muted pinks, warm peaches, soft beiges, and pale blues, creating energy and movement. Soft daylight filters through large windows on the left. The mood is high-fashion editorial, with sharp yet dreamy lighting and a clean, sophisticated composition. **Use the uploaded face as a reference for both the man and the painted portrait.**",
+  "style": "cinematic, high-fashion editorial, painterly brushstrokes for background art",
+  "colors": "black suit, pastel portrait (muted pinks, warm peaches, soft beiges, pale blues), warm wood tones, soft daylight",
+  "composition": "full-body shot, man centered, large artistic portrait dominating the background wall, clean lines, sharp yet soft focus",
+  "face_reference_image": "uploaded:31653.jpg",
+  "signature": "Shreya Yadav"
+}
 ```
 
 </details>
@@ -4794,76 +4942,6 @@ Nano Banana 2 · 上传图改图 · 出处: [@Just_sharon7 on X](https://x.com/J
 ```text
 Use the same face from the reference image without changing facial features.
 Cinematic fashion portrait of a young western woman with light freckles across her nose and cheeks, striking bright blue eyes, and fair skin. She is emerging gracefully from a turquoise swimming pool, water dripping from her wet, dark curly hair that clings to her shoulders. Her skin is glistening and damp under soft natural daylight. She wears a delicate light blue pearl necklace featuring a small glass heart pendant and matching diamond stud earrings. One hand is softly touching her cheek, displaying elegant white manicured nails. The image has a luxurious high-end skincare commercial aesthetic, shallow depth of field with a beautifully blurred water background, hyper-realistic details, 8k resolution, shot on a 35mm lens, cinematic lighting.
-```
-
-</details>
-
-<a id="gpt-image-emerald-golden-light-beauty-portrait"></a>
-### 翡翠绿渐变背景下的金色侧光女性肖像
-
-<a href="https://x.com/mehvishs25/status/2072321898973892923"><img src="../../previews/gpt-image-emerald-golden-light-beauty-portrait.jpg" width="360"></a>
-
-先用参考图锁定面部特征，再指定对角金色主光、一明一暗的光影和85mm f/1.8镜头参数，能稳定得到时尚大片的质感。皮肤纹理、高光和发丝细节的描述则让成片更接近杂志级写实。
-
-GPT Image 2 · 上传图改图 · 出处: [@mehvishs25 on X](https://x.com/mehvishs25/status/2072321898973892923) · 115 赞，统计于 2026-10-29
-
-[`beauty`](tags.md#tag-beauty) [`portrait`](tags.md#tag-portrait) [`cinematic lighting`](tags.md#tag-cinematiclighting) [`fashion editorial`](tags.md#tag-fashioneditorial)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create an ultra-realistic luxury beauty portrait using the exact same facial identity as the reference image. Preserve the face, facial structure, eye shape, nose, lips, skin characteristics, and overall appearance with maximum accuracy and consistency. The woman has long, silky jet-black hair, naturally luminous fair skin with subtle freckles across the nose and cheeks, striking emerald-green eyes, detailed eyelashes, naturally full eyebrows, and soft matte rose-pink lips. A delicate gold hoop earring adds a refined editorial touch.
-The composition is a sophisticated medium close-up, capturing the head, neck, and upper torso. The subject faces the camera with a confident yet enigmatic expression, maintaining strong eye contact. A few loose strands of hair drift across her face, adding movement and visual interest while keeping her features clearly recognizable.
-Lighting is cinematic and dramatic, featuring a diagonal beam of golden sunlight crossing the face from the upper corner, creating a beautiful interplay of highlights and shadows. One side of the face is softly illuminated while the opposite side falls into rich, atmospheric shadow. The background is a deep emerald-to-black gradient with subtle depth and smooth bokeh, creating a premium fashion-editorial mood.
-Emphasize ultra-realistic skin texture, visible pores, natural complexion details, glossy eyes with crisp catchlights, and highly detailed hair strands. Use elegant cinematic color grading with rich contrast, realistic dynamic range, and luxury magazine aesthetics. Shot on an 85mm portrait lens, f/1.8, shallow depth of field, HDR photography, professional studio quality, Vogue-inspired beauty editorial, luxurious minimalism, photorealistic rendering, premium fashion campaign quality, hyper-detailed 8K resolution.
-
-Portrait style
-
-Style: Hyper-realistic, cinematic luxury beauty photography, high-end fashion editorial, premium magazine cover, sophisticated and emotionally captivating.
-```
-
-</details>
-
-<a id="nano-banana-christmas-1970s-shoebox-family-photo"></a>
-### 身穿北欧提花毛衣的女子坐在1970年代圣诞树旁
-
-<a href="https://x.com/icreatelife/status/2004107926412407147"><img src="../../previews/nano-banana-christmas-1970s-shoebox-family-photo.jpg" width="360"></a>
-
-指定年代并要求像在阁楼鞋盒里找到的老家庭照，从而带出胶片颗粒、暖色偏色和闪光灯快照质感。加上肖像分辨率，画面采用竖向构图，更接近老照片的冲印比例。
-
-Nano Banana Pro · 上传图改图 · 出处: [@icreatelife on X](https://x.com/icreatelife/status/2004107926412407147) · 115 赞，统计于 2026-10-29
-
-[`christmas`](tags.md#tag-christmas) [`vintage`](tags.md#tag-vintage) [`retro`](tags.md#tag-retro) [`portrait`](tags.md#tag-portrait)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Make a vintage Christmas photo of you and your family with Nano Banana Pro + Adobe Firefly
-
-prompt: Turn me into Al-generated Christmas mornings imagined in the late 1970s and early 1980s. Created to resemble old family photo found in a shoebox in the attic. Portrait resolution
-```
-
-</details>
-
-<a id="nano-banana-teen-suit-supercar-sunset-skyline"></a>
-### 黄昏城市天际线下坐在超跑车顶的黑西装少年
-
-<a href="https://x.com/Zarlish_Shahid/status/2078634279895248920"><img src="../../previews/nano-banana-teen-suit-supercar-sunset-skyline.jpg" width="360"></a>
-
-单一主体、明确场景和一组道具搭起画面，金色夕阳天际线增加纵深。浅景深、光泽反射和杂志封面质感等摄影词让画面保持写实。要求无标志让车型保持通用。
-
-Nano Banana 2 · 文生图 · 出处: [@Zarlish_Shahid on X](https://x.com/Zarlish_Shahid/status/2078634279895248920) · 114 赞，统计于 2026-10-28
-
-[`fashion-editorial`](tags.md#tag-fashion-editorial) [`supercar`](tags.md#tag-supercar) [`golden-hour`](tags.md#tag-golden-hour) [`cityscape`](tags.md#tag-cityscape) [`luxury`](tags.md#tag-luxury)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Luxury Has No Age
-
-A confident 16-year-old boy sitting on the roof of a futuristic luxury supercar (Bugatti-inspired, no logos), wearing an expensive black tailored suit, premium designer sneakers, a luxury watch, and stylish sunglasses. Surrounded by luxury shopping bags, high-end fashion accessories, and elegant designer clothing. A modern city skyline with golden sunset lighting in the background. Ultra-realistic, cinematic composition, glossy reflections, shallow depth of field, dramatic lighting, luxury lifestyle, rich colors, 8K, hyper-detailed, magazine cover quality, photorealistic, premium fashion editorial style.
-
-If you could create your dream luxury lifestyle with AI, what would be the first thing you'd add?
 ```
 
 </details>

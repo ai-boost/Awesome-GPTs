@@ -1,0 +1,46 @@
+id: gpt-image-2-6-winking-woman-alpine-blue-hour
+title:
+  en: Winking woman in snowy Alpine twilight
+  zh: 雪山黄昏中眨眼的女子
+model: GPT Image 2.6
+mode: text-to-image
+category: realism
+tags:
+- portrait
+- smartphone photo
+- blue hour
+- winter
+source:
+  name: '@simonecanciello on X'
+  url: https://x.com/simonecanciello/status/2130379137022075200
+  credit: Simone Canc
+  likes: 3
+  captured: '2026-12-08'
+  posted: '2026-12-08'
+notes:
+  en: The prompt fixes the framing with percentages for the head and horizon and names a 26mm smartphone lens, so the shot reads as a casual phone photo. The negative list calls out common AI tells such as plastic skin, beauty filters and an oversized moon, which keeps the skin and light natural.
+  zh: 提示词用百分比固定人物头部和地平线的位置，并指定26mm手机镜头，画面因此像随手拍的照片。负面列表点名了塑料皮肤、美颜滤镜和过大的月亮等常见AI痕迹，使皮肤和光线保持自然。
+prompt: |
+  Generate an ultra-photorealistic candid smartphone photograph of a young woman in a snowy Alpine mountain landscape at dusk.
+
+  COMPOSITION: Vertical 4:5 image, waist-up framing. The woman occupies the lower central-right portion, extending beyond the bottom and right edges. Her head starts approximately 42% down the image, with the mountain horizon at 55%. Vast twilight sky, generous negative space, slightly asymmetrical and spontaneous framing.
+
+  SUBJECT: Naturally attractive woman in her mid-20s, long slightly messy dark chestnut-brown hair, oval face, soft cheekbones, light olive skin, brown eyes, naturally thick eyebrows and subtle pink lips. Visible pores, fine skin texture, minor imperfections, cold-flushed cheeks and nose, minimal makeup.
+
+  Her head is slightly lowered and turned toward the camera, playfully winking with one eye while maintaining direct eye contact with the other. Subtle asymmetric closed-mouth smile, naturally compressed cheek and realistic expression lines.
+
+  OUTFIT: Dark burgundy knitted beanie with a thick ribbed cuff, black reflective wraparound sports sunglasses resting across the beanie above her forehead. Oversized matte-black technical winter jacket zipped up to her chin, hood behind her neck, natural fabric folds and thick black gloves. Loose hair falling naturally over both shoulders. No branding.
+
+  POSE: Torso angled three-quarters toward the right, face turned back toward the camera. Slightly hunched shoulders from the cold. One arm raised toward the right edge, partially cropped, with subtle motion blur around the glove and sleeve. Relaxed, playful, mid-gesture body language.
+
+  ENVIRONMENT: Remote high-altitude Alpine landscape. Uneven compacted snow, subtle footprints, icy textures and blue-gray shadows. Sloping ridge on the left with exposed brown earth, rocks and sparse evergreen trees. Deep valley surrounded by multiple layers of rugged snow-covered mountains and dark forested slopes. No buildings, vehicles or other people.
+
+  SKY: Vast clear twilight sky transitioning from desaturated slate blue to dusty lavender, pale peach and muted salmon pink near the horizon. Tiny pale-yellow waxing gibbous moon near the horizontal center, 4% below the top edge, slightly soft and naturally overexposed. No dramatic clouds or intense sunset colors.
+
+  LIGHTING: Authentic blue-hour lighting shortly after sunset. Soft diffuse skylight, subtle residual warmth on her face, cool blue snow reflections and naturally dark clothing. Slight underexposure, imperfect shadow detail, natural shadows beneath the beanie and chin. No flash or artificial lighting.
+
+  CAMERA: Handheld smartphone rear camera, 26mm equivalent lens, chest-to-eye-level perspective from approximately 1.5 meters away. Moderately deep depth of field, recognizable mountains softened by atmospheric perspective. Subtle handheld imperfections, localized motion blur, low-light softness, realistic sensor noise, fine luminance grain and mild digital compression.
+
+  AESTHETIC: Muted nostalgic Pinterest travel photography. Low saturation, slightly faded colors, deep charcoal blacks, compressed shadows, soft tonal transitions and subtle analog-inspired grain. Intimate, spontaneous and emotionally warm despite the cold. An authentic personal winter memory casually captured by a friend, indistinguishable from a real smartphone photograph.
+
+  NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exaggerated expressions, distorted anatomy, extra fingers, duplicated accessories, artificial hair, CGI, cinematic lighting, professional fashion photography, excessive HDR, oversaturation, oversized moon, artificial bokeh, excessive sharpening, fake snow, text, watermarks or logos.

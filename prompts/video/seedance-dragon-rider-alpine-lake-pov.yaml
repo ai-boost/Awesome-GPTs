@@ -1,0 +1,32 @@
+id: seedance-dragon-rider-alpine-lake-pov
+title:
+  en: Rider flying a bronze dragon over alpine lake
+  zh: 骑手乘坐青铜巨龙飞越阿尔卑斯湖泊
+model: Seedance 2.5
+mode: text-to-video
+category: scifi-fantasy
+tags:
+- dragon
+- fantasy
+- first person
+- alpine
+- aerial
+source:
+  name: '@xnouraya on X'
+  url: https://x.com/xnouraya/status/2126173280969331071
+  credit: xnouraya
+  captured: '2026-12-08'
+  posted: '2026-11-27'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/xnouraya/status/2126173280969331071
+notes:
+  en: Keeping the camera on the rider's gripping hands and the saddle puts the viewer on the dragon's back, so the flight reads as first person. Concrete landscape nouns such as turquoise lake, snow capped peaks and tiny villages, plus a closing no text, no logos clause, keep the frame clean and the grade photoreal.
+  zh: 将镜头锚定在骑手紧握鞍具的双手和龙背上，让观众以第一人称视角体验飞行。具体的景观词如绿松石色湖泊、积雪山峰和小村庄，加上结尾的无文字、无标志约束，使画面干净且具有写实电影质感。
+prompt: |
+  Ultra-realistic cinematic fantasy adventure, first-person POV of a fearless rider flying on the back of a massive, ancient dragon over a breathtaking alpine mountain landscape. The rider's hands firmly grip the worn leather saddle, with long brown hair and rugged medieval leather sleeves visible in the foreground. The dragon has enormous textured wings, dark bronze and golden scales, sharp spines running along its neck and back, and powerful muscular shoulders.
+
+  Below lies a spectacular turquoise alpine lake surrounded by towering snow-capped mountains, steep green valleys, dense pine forests, winding mountain roads, and tiny lakeside villages. The dragon glides smoothly through the mountain valley, occasionally tilting its head and adjusting its wings as cool clouds and mist pass by.
+
+  The camera captures an immersive over-the-shoulder first-person perspective, with subtle natural camera movement, realistic dragon wing motion, atmospheric depth, detailed environmental textures, and breathtaking aerial cinematography.
+
+  Bright natural daylight, volumetric clouds, realistic shadows, photorealistic water reflections, epic fantasy film aesthetics, Hollywood-level CGI, Unreal Engine 5 quality, 4K detail, cinematic color grading, seamless movement, vertical 9:16 format. No text, no logos, no watermark.

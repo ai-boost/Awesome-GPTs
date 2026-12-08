@@ -1,0 +1,72 @@
+id: gpt-image-2-6-united-kingdom-travel-scrapbook
+title:
+  en: United Kingdom polaroid scrapbook with London landmarks
+  zh: 英国拍立得拼贴手账，展示伦敦地标
+model: GPT Image 2.6
+mode: text-to-image
+category: collage
+tags:
+- travel
+- scrapbook
+- polaroid
+- united-kingdom
+source:
+  name: '@Naiknelofar788 on X'
+  url: https://x.com/Naiknelofar788/status/2129458766630490500
+  credit: simeon-sanai
+  likes: 51
+  captured: '2026-12-08'
+  posted: '2026-12-06'
+notes:
+  en: 'Fill the template''s destination slot with one country, then keep its fixed rules: 10 to 14 mixed polaroid and print frames, a central title card, handwritten phrases and an overhead 4:5 layout. The rule that every photo must show a real landmark keeps the picks specific instead of generic tourist shots.'
+  zh: 把模板中的目的地位置替换为一个国家，并保留其固定规则：10 到 14 张拍立得与相片混排、中央标题卡、手写短语以及俯拍的 4:5 版式。要求每张照片都是真实地标，使画面内容具体，而不是泛泛的游客照。
+prompt: |
+  GPT image 2.6
+
+  PROMPT: LITTLE MEMORIES FROM [CITY / COUNTRY / LANDMARK NAME]
+
+  Create a beautiful, richly detailed travel memory scrapbook collage celebrating [DESTINATION NAME], designed like a personal collection of photographs, souvenirs and handwritten memories pinned onto a vintage scrapbook page.
+
+  The composition should feel spontaneous, nostalgic, youthful and deeply personal, as if someone has collected their favourite moments from an unforgettable journey.
+
+  PHOTOGRAPH COLLECTION
+
+  Arrange 10–14 different photographs of varying sizes across a warm, pale beige or soft cream background.
+
+  Include a beautiful mixture of:
+
+  Iconic landmarks and famous architectural attractions.
+  Beautiful city streets, colourful buildings and local neighbourhoods.
+  Scenic landscapes, mountains, beaches or countryside.
+  Local food, cafés, traditional markets and cultural experiences.
+  Famous monuments photographed from different perspectives.
+  Local transportation, street scenes and everyday life.
+  Seasonal beauty, gardens, flowers and atmospheric views.
+  Small travel moments that capture the personality of the destination.
+
+  SCRAPBOOK DETAILS
+
+  Mix Polaroid photographs, instant-film frames and small rectangular photo prints.
+  Arrange photographs organically, with different sizes and slightly overlapping edges.
+  Add handwritten captions, dates, little travel notes and personal observations around the pictures.
+  Include tiny doodles of hearts, stars, flowers, smiley faces and arrows.
+  Add destination-inspired stickers, miniature souvenirs, postcards, stamps and decorative illustrations.
+  Include one central handwritten note or small paper card featuring the destination’s name.
+  Add little phrases such as “Best day ever!”, “Wish I could stay”, “Little adventures”, “Memories forever” and “Until next time”.
+  Use delicate washi tape, tiny paper clips and subtle scrapbook textures.
+
+  VISUAL AESTHETIC
+
+  A genuine handmade travel journal meets a nostalgic Pinterest scrapbook moodboard.
+
+  Use natural-looking photographs, imperfect handwritten annotations, subtle paper shadows, vintage textures and a harmonious colour palette inspired by the destination.
+
+  Keep the arrangement full of personality but visually balanced. Every photograph should feel like a different captured memory rather than a repetitive collection of tourist pictures.
+
+  IMPORTANT
+
+  Every photograph and decorative illustration must represent the actual [DESTINATION NAME]. Preserve the real appearance of its famous landmarks, architecture, cultural symbols and geographical features. Avoid imaginary attractions, generic buildings and repeated photographs.
+
+  The final result should resemble a traveller’s personal memory collection, lovingly assembled over time.
+
+  Top-down flat-lay composition, highly detailed, realistic photographic scrapbook, vertical 4:5 format, high resolution.

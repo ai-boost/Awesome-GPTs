@@ -1,0 +1,50 @@
+id: gpt-image-2-6-straw-hat-solace-poster
+title:
+  en: Woman in giant straw hat on SOLACE poster
+  zh: 戴巨型草帽的女子与 SOLACE 复古海报
+model: GPT Image 2.6
+mode: image-edit
+category: poster
+tags:
+- vintage-poster
+- typography
+- fashion
+- summer
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2129176345209123215
+  credit: Sharon Riley
+  likes: 342
+  captured: '2026-12-08'
+  posted: '2026-12-05'
+notes:
+  en: 'The prompt fixes the layout in plain steps: a clean off-white top third for a two-line typewriter poem, one large centered serif word, and a subject that passes in front of the letters. Asking for the untouched original as a bordered ORIGINAL thumbnail, plus halftone density rules, keeps the photo recognizable.'
+  zh: 提示词用分步指令固定版式：顶部三分之一留白放两行打字机诗句，居中一个大号衬线单词，人物从字母前方穿过。要求保留未修改的原图缩略图并标注 ORIGINAL，再加上网点密度规则，让照片保持可辨认。
+prompt: |
+  Using the uploaded photo, create a poetic, vintage print-style poster in a vertical 3:4 aspect ratio.
+
+  First, study the photo carefully and choose the subject that is most distinctive and lends itself naturally to extending upward. Preserve the key scene, viewpoint, pose, and relationships between subjects in the original photo, and do not add unnecessary objects.
+
+  Make the top third of the image a clean area of negative space in a warm off-white paper color. Place a short English poem in two lines that echoes the mood of the photo, using a small, understated typewriter font.
+
+  In the center of the image, choose one short English word that fits the photo’s theme and set it in large uppercase serif letters with strong thick-and-thin contrast, large enough to span the image.
+
+  Have the realistic photographic subject extend naturally upward from the original scene at the bottom, crossing the large letters and partially obscuring some of their strokes, then clearly extend beyond the tops of the letters into the off-white negative space.
+
+  The subject must remain connected to the original scene and retain natural proportions. Prioritize adjusting the letter placement and framing. Do not unnaturally stretch the head or neck, distort the body, or create floating objects. Keep the letters only partially obscured so the word remains legible.
+
+  Finish the entire poster as one continuous visual. Use the subject’s outlines, lighting, background colors, and halftone dot density to create a natural transition between the photo and the negative space between the letters and around the subject. Avoid compositing that looks like a rectangle split into upper and lower sections, straight boundaries, white edges from cutouts, and unnatural gradients.
+
+  Choose the color of the large letters from colors present in the original photo, such as flower petals, fruit, branches and leaves, walls, feathers, or water. Harmonize it with the dominant colors across the image while ensuring sufficient legibility and contrast. It does not have to be blue. Use a darker shade of the same color family for the short poem and labels for details.
+
+  While emphasizing the mood created by the lighting and colors in keeping with the original photo, preserve its distinctive characteristics and recognizability.
+
+  Add fine, densely packed, clearly visible circular color printing halftone dots within the large letters and the stylized photo. You may introduce slight misregistration in the cyan, magenta, yellow, and other ink dots. Make the dots dense in dark areas and sparse in light areas.
+
+  Finish the whole image to resemble vintage magazine color halftone printing, rather than merely looking like noise or scratches. Preserve the realistic photographic texture of the subject, and keep the off-white negative space at the top relatively clean.
+
+  In the upper right, place a thumbnail of the original photo measuring approximately 15–18% of the image width. Display the entire original photo without cropping or color correction, maintaining its aspect ratio. Add a thin border and an accurate “ORIGINAL” label, positioning it so it does not overlap the poem or subject.
+
+  Finish the overall design as understated, refined, and poetic. Ensure the English text is accurate, and do not add unnecessary titles, new watermarks, or unrelated decorations.
+
+  Output only one finished poster. Do not present it as a collage or mockup.

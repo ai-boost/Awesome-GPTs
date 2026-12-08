@@ -1,0 +1,36 @@
+id: gpt-image-2-6-sea-boat-split-poster
+title:
+  en: Sunset sea photo above, boat emblem below
+  zh: 上方海上日落照片，下方船只符号
+model: GPT Image 2.6
+mode: image-edit
+category: poster
+tags:
+- split-layout
+- risograph
+- editorial
+- poster
+source:
+  name: '@Ziha_ai on X'
+  url: https://x.com/Ziha_ai/status/2129816542179443076
+  credit: Ziha
+  likes: 449
+  captured: '2026-12-08'
+  posted: '2026-12-07'
+notes:
+  en: 'Splitting the canvas at the exact midpoint gives the model two separate jobs: keep the photo''s real texture above, and distill one recognisable element, the boat on the horizon, into a flat emblem below. Naming print effects such as stippling and registration shifts makes the bottom read as a printed archive page.'
+  zh: 将画面在正中精确一分为二，上半部分保留照片的真实质感，下半部分把最具辨识度的元素，即地平线上的船，提炼为平面图形。明确指定网点和套印偏移等印刷效果，让下半部分呈现为印刷存档页面。
+prompt: |
+  Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 50% to the top and 50% to the bottom; the two sections should abut directly, with no borders or gaps.
+
+  Top Section | Photography
+  Based on the original photo, preserve the structure, proportions, pose, authentic textures, natural lighting, and original color palette of the subject(s). If multiple subjects are present, maintain their relative positioning, gaze, and interactions. To accommodate the vertical format, the background may be extended naturally, ensuring the subjects themselves are not distorted or stretched. The color grading should be subtle and restrained, evoking the aesthetic of an independent photography publication.
+
+  Bottom Section | Symbol
+  Identify the defining characteristics that make the photo instantly recognizable—whether it be a distinctive silhouette, a recurring structural pattern, or the specific spatial relationship or pose between subjects. Select one or two key elements and distill them into an abstract symbol composed of geometric color blocks, structural lines, and negative space. Omit the full scene and secondary details, while ensuring the connection between the symbol and the original photograph remains clear.
+
+  Composition and Color
+  Place the symbol in the center—or slightly off-center—of a warm-white or off-white paper background, surrounded by ample negative space. Extract two to three representative colors from the original photo, with the option to include a small, localized accent color. Drawing inspiration from deconstructivist Swiss graphic design and experimental brand identity, incorporate fine arcs, nodes, or tiny file reference numbers—positioned specifically to echo the structure of the subject. Maintain a single visual focal point; avoid large headlines, dense iconography, or commercial-style gradients.
+
+  Print Texture
+  Apply subtle paper grain, Risograph ink stippling, and slight registration shifts to the bottom section. While the geometric structures remain precise, the edges of the ink should bear the subtle imperfections characteristic of manual printing. The final piece should resemble a page from a design archive: the top section preserving a fleeting moment from the photograph, and the bottom section serving as a unique signature or "imprint" for that specific image.

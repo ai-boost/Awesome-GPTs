@@ -1,0 +1,92 @@
+id: gpt-image-2-6-footballer-polaroid-scrapbook
+title:
+  en: Footballer photo above illustrated Polaroid scrapbook
+  zh: 上方实拍照片，下方插画拍立得手账风格的足球运动员
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- scrapbook
+- polaroid
+- football
+- photo-to-art
+source:
+  name: '@Goodmanprotocol on X'
+  url: https://x.com/Goodmanprotocol/status/2128733725215392128
+  credit: Saul Goodman
+  likes: 46
+  captured: '2026-12-08'
+  posted: '2026-12-04'
+notes:
+  en: The prompt fixes the layout as numbered sections, keeping the photo untouched on top and placing a tilted illustrated Polaroid below. Asking the model to pick stickers from the photo's own subject and activity keeps the decorations relevant instead of generic.
+  zh: 提示词用编号分段固定版式：上半部分保留原照片不作修改，下半部分把同一人物画成插画并放进微倾的拍立得相框。要求模型根据照片本身的主题和活动挑选贴纸，让装饰与人物相关，而不是通用图案。
+prompt: |
+  UNIVERSAL PROMPT — PHOTO TO ILLUSTRATED SCRAPBOOK TRANSFORMATION
+
+  Transform the uploaded reference photograph into a creative, premium-quality split-layout scrapbook artwork while preserving the original subject and visual identity.
+
+  1. TOP SECTION — ORIGINAL PHOTOGRAPH
+
+  Display the original photograph in the upper half of a vertical composition.
+
+  - Preserve the original subject, facial identity, clothing, hairstyle, pose, expression, and surroundings.
+  - Maintain the photograph's natural colors, lighting, textures, and realistic details.
+  - Use professional editorial photography quality.
+  - Do not alter or stylize this section.
+
+  2. BOTTOM SECTION — ILLUSTRATED TRANSFORMATION
+
+  Reimagine the exact same subject and scene from the original photograph as a beautifully illustrated 2D cartoon / anime-inspired artwork.
+
+  - Preserve the subject's recognizable facial features, hairstyle, outfit, accessories, body proportions, and original pose.
+  - Translate the original environment into a colorful illustrated setting.
+  - Use expressive yet recognizable facial features, clean bold outlines, rich colors, smooth cel-shading, and refined illustration details.
+  - Place the illustration inside a slightly tilted white Polaroid-style photo frame.
+  - Recreate the important background elements from the original photograph in illustrated form.
+
+  3. CREATIVE SCRAPBOOK DECORATIONS
+
+  Surround the Polaroid frame with themed decorative stickers inspired by the original photograph.
+
+  Include:
+
+  - Small illustrated objects related to the subject's activity or environment.
+  - Cute themed stickers and miniature decorative illustrations.
+  - Stars, sparkles, hearts, doodles, and playful graphic accents.
+  - Small pieces of colorful washi tape.
+  - Hand-drawn outlines and subtle sticker borders.
+  - Natural-looking paper textures and soft drop shadows.
+
+  All decorative elements should complement the original subject rather than distract from it.
+
+  4. TYPOGRAPHY
+
+  Add a creative, bold handwritten headline inside the bottom area of the Polaroid frame.
+
+  - Choose a short, catchy phrase relevant to the original photograph.
+  - Add a smaller handwritten tagline underneath.
+  - Incorporate playful underlines, tiny doodles, and decorative lettering accents.
+  - Ensure all text is correctly spelled, visually balanced, and readable.
+
+  5. BACKGROUND & COMPOSITION
+
+  - Vertical 3:4 composition.
+  - Upper half: original photorealistic photograph.
+  - Lower half: illustrated scrapbook transformation.
+  - Warm ivory or creamy off-white background for the lower section.
+  - Generous negative space around the central illustration.
+  - Balanced, polished editorial composition.
+  - Pinterest-inspired creative journal aesthetic.
+  - Playful, nostalgic, artistic, and visually engaging.
+
+  6. FINAL QUALITY
+
+  Ultra-detailed illustration, professional graphic design, beautiful color harmony, crisp outlines, realistic paper textures, premium sticker effects, sophisticated shadows, and high-resolution output.
+
+  IMPORTANT INSTRUCTIONS:
+
+  The upper section must retain the original photograph without artistic alteration. The lower section must depict the exact same subject transformed into an illustrated version of the original scene.
+
+  Automatically identify the photograph's subject, activity, environment, and relevant objects. Generate appropriate themed stickers and typography based on the uploaded image rather than using fixed decorations.
+
+  Maintain strong visual consistency between both sections. Avoid generic decorations, identity changes, distorted anatomy, extra fingers, clutter, incorrect text, watermarks, or unnecessary elements.

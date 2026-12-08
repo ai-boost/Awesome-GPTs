@@ -1,0 +1,38 @@
+id: gpt-image-2-6-taipei-street-painting-market
+title:
+  en: Painted Taipei street with market vendors and shoppers
+  zh: 台北彩绘风街市，摊贩与购物者
+model: GPT Image 2.6
+mode: text-to-image
+category: illustration
+tags:
+- street-scene
+- watercolor
+- taipei
+- urban-life
+source:
+  name: '@kingofdairyque on X'
+  url: https://x.com/kingofdairyque/status/2128003126351527955
+  credit: Simply Ray
+  likes: 81
+  captured: '2026-12-08'
+  posted: '2026-12-02'
+notes:
+  en: Asking for a shallow tilted painted stage instead of a centered vanishing point keeps the street open and lets foreground groups anchor the frame. Varied local activities with white breathing space between clusters give the scene a narrative rhythm without crowding the shopfronts.
+  zh: 提示词要求浅层倾斜的绘画舞台，而不是居中的消失点，因此街道布局开阔，前景人物群组稳住画面。多样的本地活动加上群组之间的留白，让场景有叙事节奏，同时不挤压店面。
+prompt: |
+  Made with GPT IMAGE 2.6
+
+  Create a collectible narrative street painting of [Place] in [City]. Vertical 4:5.
+
+  Make ordinary local people the main subject. Show varied believable activities that reveal the neighborhood’s character, using distinctive gestures and natural groupings.
+
+  Preserve authentic shopfronts and street construction, but compress perspective into a shallow, gently tilted painted stage. Avoid a conventional centered vanishing-point corridor.
+
+  Use economical human silhouettes, uneven painted edges and destination-inspired matte colors. Let small clothing accents connect the composition. Balance lively clusters with quiet pauses and white breathing spaces.
+
+  Keep the observation affectionate and unsentimental, without caricature.
+
+  Place “[City]” in very small uppercase SUIT-style sans-serif at the upper left, with clear space.
+
+  Keep exposed paper pure white and signs blank. No other lettering, logos, borders, signatures, watermarks, models or dioramas.

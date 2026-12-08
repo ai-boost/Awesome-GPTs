@@ -1,0 +1,25 @@
+id: seedance-mecha-armor-rain-street-fight
+title:
+  en: Woman in mecha armor fights robots on wet street
+  zh: 女子披甲作战，在积水街道对战机器人
+model: Seedance 2.5
+mode: text-to-video
+category: action
+tags:
+- mecha
+- post-apocalyptic
+- robot-fight
+- transformation
+source:
+  name: '@laviniavelle on X'
+  url: https://x.com/laviniavelle/status/2127273617645789496
+  credit: laviniavelle
+  captured: '2026-12-08'
+  posted: '2026-11-30'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/laviniavelle/status/2127273617645789496
+notes:
+  en: 'The prompt is written as timed action beats: fight, armor-up transformation, a pull back to a victory shot, then a zoom to a face reveal. Naming the camera moves and the 24fps film grade with wet pavement reflections keeps the frame grounded across the cuts.'
+  zh: 提示词按时间节点写出动作：格斗、装甲变形、拉远到胜利镜头，最后推近到面部揭示。明确写出镜头运动、24帧电影质感和湿路面反光，可以让多次切换的画面保持统一。
+prompt: |
+  Cinematic sci-fi action sequence set in a post apocalyptic rain-slicked city street surrounded by ruined buildings rubble abandoned buses, and distant mountains under an overcast sky a young East Asian woman with long dark hair wearing a white and blue cropped sporty jacket black crop top dark shorts blue straps, and chunky sneakers fights a heavy grey armored robot in close combat, delivering a high kick and dodging punches before dropping into a low crouch on the wet asphalt as three heavy grey armored robots advance toward her. A rapid armor up sequence builds white black and bright orange mecha plating over her body and limbs, her hair transforms into long flowing silver white hair and a sleek white mecha helmet with glowing pink visor and sharp red fins locks onto her head now fully armored as a agile white and orange mech warrior she clashes fists with the heavy grey robots with glowing energy impacts and sparks fires a shoulder-mounted rotary gatling gun with flying brass casings, fires a multi-tube pod weapon launching a robot backward across the wet street, and draws a glowing red energy katana to slice through a robot. The camera pulls back to show her standing victorious on the wet road surrounded by defeated grey robots lying on the ground, then zooms in on her upper armor as her helmet retracts to reveal her smiling face and she flashes a peace sign with her armored hand. Photorealistic CGI high speed dynamic camera movement dramatic action lighting, crisp reflections on wet pavement, 24fps cinematic film look.

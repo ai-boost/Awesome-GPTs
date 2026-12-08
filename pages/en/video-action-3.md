@@ -1,6 +1,68 @@
 # Action, chases and sports
 
-[Back to the list](../../README.md) · All 252 entries · [1](video-action.md) · [2](video-action-2.md) · **3** · [4](video-action-4.md)
+[Back to the list](../../README.md) · All 256 entries · [1](video-action.md) · [2](video-action-2.md) · **3** · [4](video-action-4.md)
+
+<a id="seedance-korean-subway-door-glass-punch-comedy"></a>
+### Korean subway woman smashes train door glass
+
+<a href="https://x.com/AIwithkhan/status/2097168171367338428"><img src="../../previews/seedance-korean-subway-door-glass-punch-comedy.jpg" width="360"></a>
+
+Uploaded images are named as exact references to lock faces, hair and outfits, then a short sequence of story beats runs from the missed train to the crowd laughing. A DV look, ambient subway audio with no music, and a long negative list covering identity drift, regenerating glass and gore keep the physics and the characters stable.
+
+Seedance 2.5 · Reference-to-video · Source: [@AIwithkhan on X](https://x.com/AIwithkhan/status/2097168171367338428) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`subway`](tags.md#tag-subway) [`action-comedy`](tags.md#tag-action-comedy) [`korean`](tags.md#tag-korean) [`dv-look`](tags.md#tag-dv-look) [`character-consistency`](tags.md#tag-character-consistency)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 30-second, 1080p ultra-realistic Korean subway action-comedy scene using the uploaded images as exact visual references; keep characters, faces, hair, outfits and environment consistent.
+Young Korean woman, early 20s, long straight black hair, green cropped long-sleeve top, loose blue jeans, silver jewelry; confident and expressive.
+Young Korean man, short black hair, gray button-up shirt, dark trousers and white sneakers; playful, then shocked and embarrassed.
+She rushes down the subway stairs toward a waiting train, but the doors close just as she reaches them.
+The man inside sees her through the glass and laughs at her; she stares at him angrily and says, “Are you seriously laughing?”
+He laughs again, so she suddenly punches the glass beside the door, cracking and breaking the safety glass realistically with no injury or gore.
+She reaches through the broken opening, grabs his shirt and pulls him safely out onto the platform; he lands awkwardly on the floor in shock.
+She calmly climbs through the same broken opening into the train, straightens her clothes and walks inside as stunned passengers watch.
+The man remains sitting outside, looking confused and humiliated while passengers stare at him through the windows.
+One passenger starts laughing, then everyone bursts into laughter while the man looks around helplessly.
+She looks at him through the window, gives a tiny satisfied smile, then casually turns away.
+Ultra-realistic Korean subway lighting, gritty DV-inspired look, natural motion blur, realistic physics, handheld imperfections, authentic reactions and ambient subway audio; no music.
+No gore, blood, serious injuries, identity drift, outfit changes, duplicated people, teleportation, regenerating glass, distorted hands, CGI look, subtitles, captions, text, logos or watermark.
+```
+
+</details>
+
+<a id="seedance-korean-subway-glass-punch-revenge-comedy"></a>
+### Korean Subway Door Glass Punch Revenge
+
+<a href="https://x.com/AIwithSynthia/status/2098988104418050349"><img src="../../previews/seedance-korean-subway-glass-punch-revenge-comedy.jpg" width="360"></a>
+
+Uploaded images lock the faces and outfits, and the action is written as a clean sequence of beats from the closing doors to the final smile. A DV handheld look, ambient audio with no music, and a long negative list guard against identity drift and gore.
+
+Seedance 2.5 · Reference-to-video · Source: [@AIwithSynthia on X](https://x.com/AIwithSynthia/status/2098988104418050349) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`subway`](tags.md#tag-subway) [`action-comedy`](tags.md#tag-action-comedy) [`dv-handheld`](tags.md#tag-dv-handheld) [`korean`](tags.md#tag-korean) [`reference-images`](tags.md#tag-reference-images)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a 30-second, 1080p ultra-realistic Korean subway action-comedy scene using the uploaded images as exact visual references; keep characters, faces, hair, outfits and environment consistent.
+Young Korean woman, early 20s, long straight black hair, fitted pastel-blue cropped top, loose pajama-style pants, simple silver jewelry; confident, expressive and slightly mischievous.
+Young Korean man, short black hair, gray button-up shirt, dark trousers and white sneakers; playful at first, then shocked and embarrassed.
+She rushes down the subway stairs toward a waiting train, but the doors close just as she reaches them.
+The man inside sees her through the glass and laughs at her; she stares at him angrily and says, “Are you seriously laughing?”
+He laughs again, so she suddenly punches the glass beside the door, cracking and breaking the safety glass realistically with no injury or gore.
+She reaches through the broken opening, grabs his shirt and pulls him safely out onto the platform; he lands awkwardly on the floor in shock.
+She calmly climbs through the same broken opening into the train, straightens her pastel top and pajama pants, and walks inside as stunned passengers watch.
+The man remains sitting outside, looking confused and humiliated while passengers stare at him through the windows.
+One passenger starts laughing, then everyone bursts into laughter while the man looks around helplessly.
+She looks at him through the window, gives a tiny satisfied smile, then casually turns away.
+Ultra-realistic Korean subway lighting, gritty DV-inspired look, natural motion blur, realistic physics, handheld imperfections, authentic reactions and ambient subway audio; no music.
+No gore, blood, serious injuries, identity drift, outfit changes, duplicated people, teleportation, regenerating glass, distorted hands, CGI look, subtitles, captions, text, logos or watermark.
+```
+
+</details>
 
 <a id="seedance-korean-zombie-elevator-escape"></a>
 ### Korean woman escapes zombies in apartment elevator
@@ -120,6 +182,156 @@ Black screen with:
 
 CAMERA:
 Low tracking, front pursuit, side tracking, shoulder-mounted chase, whip-pans and ground-level movement. Camera always follows his momentum. No drones, floating cameras or impossible rotations.
+```
+
+</details>
+
+<a id="seedance-laundromat-fight-rain"></a>
+### Woman with headphones waits in rainy laundromat
+
+<a href="https://x.com/Just_sharon7/status/2125641745387970762"><img src="../../previews/seedance-laundromat-fight-rain.jpg" width="360"></a>
+
+Splits the 30 second clip into timed shots, each with its own camera move and sound cue, and calls out 120 FPS slow motion on the key impact. A separate sound design block keeps the rain, bass and lo-fi contrast consistent across the sequence.
+
+Seedance 2.5 · Text-to-video · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2125641745387970762) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`martial-arts`](tags.md#tag-martial-arts) [`slow-motion`](tags.md#tag-slow-motion) [`rain`](tags.md#tag-rain) [`night`](tags.md#tag-night)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+STYLE: Ultra-realistic Korean action cinema, Hollywood-level fight choreography, explosive close-range combat, lightning-fast reflexes, realistic body physics, intense facial expressions, dynamic camera movements, dramatic blue-green fluorescent lighting, and powerful cinematic sound design.
+CHARACTERS
+FEMALE LEAD — YUNA (25 Years Old)
+
+An extremely beautiful 25-year-old Korean woman with long, straight pastel pink hair, sharp facial features, cold expressive eyes, and a slim athletic physique. She wears an oversized black leather jacket, a fitted white crop top, dark grey cargo pants, black combat boots, and wireless headphones.
+
+She appears innocent, relaxed, and unbothered, but is secretly a highly trained martial arts fighter. Her personality is fearless, composed, confident, and extremely dangerous.
+
+THREE GANGSTERS
+Gangster 1: Tall, muscular Korean man with blond hair, a black leather jacket, a silver chain, and an arrogant personality.
+Gangster 2: Korean man with buzz-cut hair, a dark green bomber jacket, and an aggressive personality.
+Gangster 3: Heavily built Korean man wearing a black hoodie, with tattooed arms and a violent temperament.
+EMPLOYEE: A 21-year-old Korean man with an innocent appearance, wearing a blue uniform. He is nervous and physically intimidated by the gangsters.
+LOCATION
+It is 12:47 AM inside a 24-hour laundromat on a deserted street in Seoul. Heavy rain pours outside. Raindrops cover the large glass windows, reflecting colorful neon signs from the street.
+
+The interior features rows of stainless steel washing machines, metallic laundry baskets, folding tables, plastic chairs, detergent bottles, and cold fluorescent ceiling lights.
+
+The constant humming of washing machines blends with the sound of heavy rainfall, creating a quiet but atmospheric environment.
+DETAILED 30-SECOND CINEMATIC VIDEO PROMPT
+SHOT 01 — Midnight Trouble (0–3 Seconds)
+The camera smoothly moves from the rain-soaked street through the laundromat's glass window, revealing its interior.
+
+Yuna sits casually in front of a washing machine, listening to music through her wireless headphones. A laundry basket rests beside her.
+
+Suddenly, three aggressive gangsters violently push open the entrance door. One grabs the young employee by his collar and slams him against the counter.
+
+Gangster: "Empty the register. Now!"
+
+The employee trembles in fear.
+SHOT 02 — The Final Warning (3–6 Seconds)
+The frightened employee attempts to step backward, but the blond gangster aggressively slaps him across the face.
+
+Yuna slowly raises her eyes, removes her headphones, and places them inside her laundry basket.
+
+The background music abruptly stops.
+
+Yuna: "Let him go."
+
+The blond gangster laughs arrogantly, approaches her, and violently kicks her laundry basket across the floor. Clean clothes scatter everywhere.
+
+Gangster: "Or what?"
+
+An extreme close-up captures Yuna's expression transforming from calm indifference into cold, dangerous determination.
+SHOT 03 — First Impact (6–9 Seconds)
+The blond gangster reaches forward to grab Yuna.
+
+She instantly rises from her chair with lightning-fast reflexes. An explosive martial arts combination sends him stumbling backward into a stainless steel washing machine before collapsing onto the floor.
+
+Capture the impact in dramatic 120 FPS slow motion. His silver chain swings through the air as the washing machine vibrates violently.
+
+The camera immediately returns to normal speed.
+SHOT 04 — Chaos Between Machines (9–13 Seconds)
+The second gangster angrily grabs a metallic laundry basket and swings it toward Yuna.
+
+She narrowly dodges the attack. The basket crashes against a washing machine, producing a deafening metallic sound.
+
+Yuna unleashes a rapid series of powerful counterattacks, causing the gangster to lose his balance and crash onto a folding table.
+
+Clothes, detergent bottles, and laundry accessories scatter through the air.
+
+The camera performs a fast 180-degree orbit around the characters, capturing the explosive choreography and environmental destruction.
+SHOT 05 — The Heavyweight (13–17 Seconds)
+The third, heavily muscular gangster charges toward Yuna while screaming furiously.
+
+Gangster: "You're dead!"
+
+He attempts to overpower her and push her against the washing machines. Yuna maintains her balance as an intense close-range fight erupts.
+
+Rapid punches, defensive blocks, narrow evasions, and explosive counterattacks create a brutal, fast-paced exchange.
+
+Yuna narrowly avoids a powerful attack before sending the gangster crashing into a row of metallic chairs.
+
+Use aggressive handheld tracking, rapid whip-pans, dramatic low-angle shots, and realistic impact vibrations.
+SHOT 06 — Three Against One (17–22 Seconds)
+The first two gangsters struggle back onto their feet. All three attackers surround Yuna in the narrow aisle between the washing machines.
+
+Yuna calmly adjusts her leather jacket and looks at them with an unimpressed expression.
+
+Yuna: "Seriously?"
+
+All three gangsters attack simultaneously.
+
+In one uninterrupted, high-speed cinematic tracking shot, Yuna dodges incoming attacks and performs explosive martial arts combinations with incredible speed and precision.
+
+Metallic laundry baskets slide across the floor, chairs overturn, clothes scatter, and detergent powder bursts into the air beneath the fluorescent lights.
+
+Every movement must demonstrate realistic physical weight, momentum, balance, and natural reactions. The attackers must not stand idle or wait for their turns.
+SHOT 07 — The Final Spin (22–26 Seconds)
+The blond gangster makes one final desperate attempt, charging toward Yuna with an enraged expression.
+
+Yuna executes a powerful cinematic spinning kick.
+
+Capture the decisive impact in dramatic 120 FPS slow motion, with her pastel pink hair and leather jacket moving naturally through the air.
+
+The gangster crashes backward into a metallic laundry trolley, which rolls across the floor before stopping near the glass entrance.
+
+All three gangsters lie defeated on the floor, groaning in pain.
+
+Suddenly, the entire laundromat becomes silent.
+
+Washing machine: "Beep. Beep. Beep."
+
+An extreme close-up reveals the illuminated digital display:
+
+CYCLE COMPLETE
+SHOT 08 — Perfect Timing (26–30 Seconds)
+Yuna's dangerous expression immediately returns to calm indifference.
+
+She opens the washing machine, removes her freshly washed clothes, and begins folding them neatly on the table as though nothing happened.
+
+The employee stares at her in complete disbelief.
+
+Employee: "Who... are you?"
+
+Yuna glances toward the washing machine with a subtle, confident smirk.
+
+Yuna: "Perfect timing."
+
+She puts her headphones back on, and her relaxing music resumes.
+
+The camera slowly dollies backward, revealing the entire laundromat. Yuna peacefully folds her clothes in the foreground while all three defeated gangsters lie scattered across the floor in the background.
+
+End naturally on this cinematic wide shot. No fade-out or black screen.
+SOUND DESIGN
+Deep cinematic bass and aggressive industrial percussion during combat.
+Heavy, realistic punch and kick impact sounds.
+Loud metallic collisions, sliding laundry baskets, overturned chairs, and vibrating washing machines.
+Natural breathing, footsteps, shoe friction, and clothing movements.
+Continuous rainfall and occasional thunder outside.
+Sudden silence immediately before the washing machine's completion beep.
+Relaxing lo-fi headphone music during the final scene, creating a humorous contrast with the destruction.
 ```
 
 </details>
@@ -274,6 +486,25 @@ Cartoon, 3d render, animation, anime, painting, illustration, low quality, low r
 ​#VisualStorytelling #AIVideo #VFX
 #AIart️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️️ #AI @Flovaai @Flovaai_Japan 
 @PixVerse @itsPolloAI
+```
+
+</details>
+
+<a id="seedance-mecha-armor-rain-street-fight"></a>
+### Woman in mecha armor fights robots on wet street
+
+<a href="https://x.com/laviniavelle/status/2127273617645789496"><img src="../../previews/seedance-mecha-armor-rain-street-fight.jpg" width="360"></a>
+
+The prompt is written as timed action beats: fight, armor-up transformation, a pull back to a victory shot, then a zoom to a face reveal. Naming the camera moves and the 24fps film grade with wet pavement reflections keeps the frame grounded across the cuts.
+
+Seedance 2.5 · Text-to-video · Source: [@laviniavelle on X](https://x.com/laviniavelle/status/2127273617645789496) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`mecha`](tags.md#tag-mecha) [`post-apocalyptic`](tags.md#tag-post-apocalyptic) [`robot-fight`](tags.md#tag-robot-fight) [`transformation`](tags.md#tag-transformation)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Cinematic sci-fi action sequence set in a post apocalyptic rain-slicked city street surrounded by ruined buildings rubble abandoned buses, and distant mountains under an overcast sky a young East Asian woman with long dark hair wearing a white and blue cropped sporty jacket black crop top dark shorts blue straps, and chunky sneakers fights a heavy grey armored robot in close combat, delivering a high kick and dodging punches before dropping into a low crouch on the wet asphalt as three heavy grey armored robots advance toward her. A rapid armor up sequence builds white black and bright orange mecha plating over her body and limbs, her hair transforms into long flowing silver white hair and a sleek white mecha helmet with glowing pink visor and sharp red fins locks onto her head now fully armored as a agile white and orange mech warrior she clashes fists with the heavy grey robots with glowing energy impacts and sparks fires a shoulder-mounted rotary gatling gun with flying brass casings, fires a multi-tube pod weapon launching a robot backward across the wet street, and draws a glowing red energy katana to slice through a robot. The camera pulls back to show her standing victorious on the wet road surrounded by defeated grey robots lying on the ground, then zooms in on her upper armor as her helmet retracts to reveal her smiling face and she flashes a peace sign with her armored hand. Photorealistic CGI high speed dynamic camera movement dramatic action lighting, crisp reflections on wet pavement, 24fps cinematic film look.
 ```
 
 </details>
@@ -2799,6 +3030,77 @@ A 15-second ultra-realistic cinematic martial arts battle inspired by classic Ho
 
 </details>
 
+<a id="seedance-salt-mine-bull-fight-heist"></a>
+### Woman pinned flat under a miner's boot in salt
+
+<a href="https://x.com/Mavern_0x/status/2126034759981699475"><img src="../../previews/seedance-salt-mine-bull-fight-heist.jpg" width="360"></a>
+
+Each shot lists its actions in order and forbids cuts inside a shot, which keeps the fight readable beat by beat. A fixed staging map and one reference photo for Rin hold her face and the positions steady from shot to shot.
+
+Seedance 2.5 · Reference-to-video · Source: [@Mavern_0x on X](https://x.com/Mavern_0x/status/2126034759981699475) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`fight`](tags.md#tag-fight) [`thriller`](tags.md#tag-thriller) [`live-action`](tags.md#tag-live-action)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+FORMAT: 30 seconds, 9:16 vertical 1080x1920, photorealistic live-action underground fight heist thriller, one generation with sound.
+Exactly 8 shots with hard cuts only between them. Each shot is one continuous take: every action starts and finishes inside its own shot, never cut in the middle of an action, no extra shots. No title card, no black screen; the video ends on a picture.
+
+CINEMATIC QUALITY (mandatory, applies to every shot of this video):
+Generate this video as real live-action footage from a top-budget feature film. It must be indistinguishable from a real camera shoot and never look AI-generated, CGI-plastic or animated. Shot on ARRI Alexa 65 with sharp high-end prime lenses, cinematography in the style of Greig Fraser: motivated natural light, soft realistic shadows, true-to-life exposure, deep but detailed blacks, no blown highlights. 24 fps with natural 180-degree shutter motion blur on all movement. Native high resolution with sharp focus on the subject and high-frequency detail on every edge, skin pore and surface texture. Subtle organic film grain over the whole image, stable across frames. Natural, slightly muted real-world color grade with accurate skin tones. Keep this quality consistent from the first frame to the last, with no flicker, morphing, warping or texture shimmer.
+
+REFERENCE:
+Image 1 - Rin: use only for her face, hair, body and outfit, identical in every shot. Do not copy the photo's pose, framing or background. No other references: every other person and object is described in text and stays consistent.
+
+REALISM & MOTION:
+Real weight. The Bull is about 140 kg, slow to start and stop, each step sinks into the salt; belly and beard shake on impacts. Rin is light and quick but cannot move him with a normal punch. Weight transfer through hips and feet: knees bend before a lift, torso leans before a push, feet re-plant for balance. Micro-movements: breathing in chest and shoulders, blinking, working jaw muscles. Rin's ponytail and Sora's bob and dress hem swing and settle. Coarse white salt crunches, sticks as dry matte dust to skin, rises in a low cloud on body impacts and falls back within a second, never hanging or glowing. Thick hemp ropes bend under load, creak and spring back with a short damped wobble. The rusty chain is heavy: swings slowly, drops straight, clinks. Hands always have five fingers and clear grips. One action at a time: each action finishes before the next begins.
+
+CHARACTERS:
+RIN (Image 1): 18-year-old adult Japanese woman, clearly adult. Black straight hair in a high messy ponytail, expressive dark eyes, full lips, natural skin with pores, dry matte white salt dust on skin. Athletic curvy build. Deep cobalt-blue short sports top with thick straps and matching biker shorts, the only saturated color in the video. Barefoot, grey cloth wraps on both hands. Calm, cocky, smiles when hurt. No blood before SHOT 4, then one thin line on her lower lip only.
+SORA: 18-year-old adult Japanese woman, clearly different from Rin: short chestnut bob (never a ponytail, never black hair), light freckles, slimmer and shorter, plain grey knee-length linen dress with side slit, tight brown leather belt, rough brown boots.
+THE BULL: huge bald miner, about 2 m tall, twice Rin's width, thick dark beard, bare torso in salt dust, dark worn work trousers, suspenders, heavy work boots.
+THE BOOKMAKER: thin man about 50, grey vest over white shirt, pencil behind his ear, at the front-right corner of the ring, back to the betting table.
+THE CROWD: about 30 miners in dark dusty work clothes, half-circle behind the ropes, crumpled money in fists, all bet on the Bull, roaring and stamping.
+
+ENVIRONMENT:
+One underground salt mine chamber: rough white salt walls, wooden support beams, coarse salt floor. Square ring of thick hemp ropes on four wooden posts in the lower-center of the frame; ropes never break or vanish. Fixed scene map, camera always on the crowd's side, 180-degree rule: Rin always on the LEFT of the ring, the Bull on the RIGHT. Betting table against the far left back wall behind the crowd, 8 m from the ring, under its own dim lamp, paper slips on it, with the CASH BOX: small low iron box the size of a shoebox, chipped dark green paint, brass handle on top, not a chest or safe, chained to the table leg by a heavy rusty chain until SHOT 5. A short miner's PICKAXE with wooden handle leans against the table in SHOTS 1-4. Tunnel opening further left and deeper, 4 m from the table, black arch with one small lamp above. All escape movement goes right to left toward the tunnel. The bookmaker must turn his head over his left shoulder to see the table. Light: warm kerosene lamps over the ring from above, dim warm lamps over the table and the tunnel, muted contrast, deep shadows, nothing glows.
+She never stands with her back to an active threat unless explicitly running away from it; the threat's position stays consistent between shots. Exception: in SHOT 3 she only glances over her shoulder and looks straight back at the Bull.
+
+SHOTS (inside each shot actions are listed in order; there are no cuts inside a shot):
+SHOT 1, 0-4s, THE HOOK: Rin lies flat on her stomach in the salt, center-left foreground about 1.5 m from the lens, right cheek in the salt, face toward camera, eyes open, ponytail spread over the salt, no blood. The Bull, seen from the waist down on the right, has his boot planted between her shoulder blades. Crowd blurred, money raised. Deep far left under the table lamp, Sora crouches by the table, a small grey figure. First, Rin breathes heavily, salt grains tremble at her lips on each exhale. Then the Bull shifts weight onto the boot, her shoulders sink into the salt, she exhales sharply. Then, never looking up at him, her eyes stay on the far table and her lips slowly rise into a calm, amused, cocky closed-mouth smile. The boot stays on her.
+SHOT 2, 4-8s, THE PRESSURE: wide shot, whole ring, crowd half-circle, bookmaker at the front-right corner smirking. Deep left, Sora tugs the green box with both hands; it does not move. First, the Bull lifts his boot off her back. Then he bends, grabs her by both shoulders and yanks her up onto her feet in one heavy pull, her feet scraping salt. Then he shoves her left with both palms; she stumbles back, her back hits the left ropes, they bend outward and spring back. She drops onto both knees by the left ropes, chest heaving. Finally the Bull steps back right, 3 m away, and raises both arms to the crowd.
+SHOT 3, 8-12s, SHE SWITCHES ON: medium shot, Rin kneeling on the left in three-quarter view, the Bull at the right edge of frame. Behind her, closer and larger than before, the betting table: Sora clearly visible from the waist up. First, Rin glances over her left shoulder at the table; focus racks with a lag to Sora, who worriedly lifts the rusty chain with both hands and shows it, the box chained to the table leg. Focus racks back to Rin; she exhales through her nose and wipes salt from her lips with the back of her wrapped right hand. Then she stands, plants her feet, raises her fists to her face, eyes back on the Bull, and with a cocky half-smile says her line. The Bull raises his eyebrows, lowers his arms and turns to her.
+SHOT 4, 12-16s, ESCALATION: medium side shot, both full body, crowd behind, Sora small and blurred at the far-left table. First, the Bull takes two heavy steps right to left toward her. Rin drives a right fist into his stomach; it lands, he only sways slightly. Then he wraps both arms around her in a clinch, bends his knees and lifts her to his chest height, her feet off the ground. Then he throws her down on her back onto the salt in front of him; a low salt cloud rises, her head jerks back. She lies on her back, head to the left, breathing through her mouth; a thin line of blood appears on her lower lip where she bit it. The crowd roars, the bookmaker shouts at the ring.
+SHOT 5, 16-20s, THE TURN AND THE DANGER: medium shot at the table, Sora large in the foreground on the left holding the pickaxe with both hands, the green box in front of her, the chain around the table leg. Soft background right: the ring, the backs of the crowd, the bookmaker's silhouette at the ropes. Nobody turns. First, Sora strikes the chain only as the crowd roars, two strikes on the beat. On the second strike one rusty link snaps and the chain drops to the floor. Then she drops the pickaxe, grabs the box by its brass handle with both hands and presses it to her chest. Then focus shifts: the bookmaker starts turning his head over his left shoulder toward the table. Sora freezes and looks toward the ring.
+SHOT 6, 20-25s, THE MAIN MOMENT: wide side shot, Rin on her back in the left half of the ring 1.5 m from the left ropes, the Bull standing on the right, the bookmaker at the front-right corner with head half-turned, the table blurred deep left. First, Rin rises onto one knee facing the Bull and shouts at him; furious, the Bull charges right to left, three heavy steps, arms forward, full weight; the sound drops to near silence, only her breathing. SLOW MOTION STARTS: at the last moment Rin drops low and moves left out of his line; both hands grab his right leg just below the knee and pull it forward in the direction of his own run. He loses footing, his own momentum carries him on; his chest hits the top left rope, it bends almost to the floor, he tips over it and falls out of the ring face first, landing on chest and shoulder; a salt cloud rises, the ropes spring back. SLOW MOTION ENDS on the landing. At real speed, Rin sits back by the left ropes, ponytail swinging. The crowd explodes; the bookmaker snaps his head back to the ring, mouth open.
+SHOT 7, 25-28s, THE SURRENDER: medium shot, Rin sitting in the ring on the left, focus on her. Just outside the left ropes, 1 m away, the Bull slowly gets up facing her. Behind Rin, larger and clear in the upper-left depth, the tunnel opening under its lamp: Sora, the green box in her arms, stops in the arch, looks back at Rin and nods. First, Rin sees the nod; Sora steps into the darkness and is gone. Then Rin smiles, slowly lies on her back and slaps the salt three times with her open palm: she surrenders. Finally the Bull, confused, raises his arms and two miners lift him onto their shoulders.
+SHOT 8, 28-30s, THE ENDING: medium shot at the betting table, empty except the snapped rusty chain and paper slips, pickaxe on the floor; the dark tunnel arch behind it is empty. First, the bookmaker walks in, lifts the broken chain and freezes. Then focus shifts to the right background: the Bull on the miners' shoulders slowly stops smiling and turns his head to stare straight into the camera. Final frame: the bookmaker with the chain, the empty tunnel, the Bull's stare.
+
+SLOW MOTION:
+Only once, in SHOT 6, only on the leg pull and the fall, about 25 percent speed, smooth short ramps in and out. True high-frame-rate look: crisp salt grains, trouser fabric stretching, rope fibers compressing, Rin's fingers tightening, his face distorting. Sound muffled and pitched down; real speed and sound return together on the landing.
+
+CAMERA:
+Handheld at eye level, slight sway, slight focus lag, wide and medium shots, everyone in the action inside the vertical frame; fighters in the lower and middle frame, table and tunnel visible in the upper-left depth. SHOT 1 almost at floor level at her face height, medium close-up. SHOT 4 small jolt on impact. SHOT 6 whole trajectory visible from start to finish. No orbiting, no 360, no FPV, no drone, no chaotic shake.
+
+AUDIO, VOICE & MUSIC:
+Layered sound with stone-chamber reverb, exact sync: salt crunch, breathing, cloth, rope creak, chain clink, steel on iron, crowd murmur and roar, distant drips in the tunnel.
+Rin, SHOT 3: "Not yet, big guy." low, cocky, slightly breathless, natural human voice, precise lip sync. SHOT 6: one short wordless shout. SHOT 8: two girls' breathy laughter echoing from inside the dark tunnel, off-screen.
+Music: industrial blues, 84 BPM; crowd stamping and pickaxe strikes as the drum, slide guitar, low bass drum, sub-bass impacts; Rin's motif is a 4-note cocky harmonica phrase, down then up. SHOT 1: no music, one low drone. SHOT 2: stamping at 84 BPM, first pulse. SHOT 3: harmonica enters quietly; on "guy" a heavy bass-drum hit and slide guitar enter. SHOT 4: build, the body hitting salt on the strongest hit so far. SHOT 5: pickaxe strikes hidden in the roar on the beat, chain snaps on an accent, riser begins. SHOT 6: near silence about one second, then the Bull hitting salt and a deep sub-bass impact as one hit, the loudest moment. SHOT 7: impact tail and echo, roar returns, music fades, three dry palm slaps. SHOT 8: no music, laughter from the tunnel, chain clink, then the harmonica once (one light note) and a low uneasy tone on the Bull's stare, ending on the last frame.
+Music cuts land on the shot changes and hits land exactly on the key events. Music ducks under every line of dialogue. No generic stock trailer music, no constant wall of sound, no music under the hook, no lyrics, no vocals.
+
+CONTINUITY:
+Salt dust on Rin's skin throughout; blood only on her lip from SHOT 4. Ponytail messier after SHOT 6. Sora: at the table in SHOTS 1-6, in the tunnel arch in SHOT 7, gone in SHOT 8. Box on the table until SHOT 5, then with Sora. Chain intact until SHOT 5, snapped on the table in SHOT 8. Pickaxe on the floor after SHOT 5. Bookmaker at the front-right corner until SHOT 8. Ropes always intact.
+
+ANTI-AI:
+No motion smoothing, no frame interpolation, no beauty filter, no retouching, no waxy, glossy or plastic skin, no airbrushed surfaces, no sharpening halos, no smeared or melting detail in fast motion, no floaty movement, no morphing faces or objects, no oversaturation, no fake glow or bloom, no game or CGI render look, no low resolution or compression blur. Slow motion must look like true high-frame-rate camera capture, never interpolated frames.
+
+NEGATIVE CONSTRAINTS:
+No cartoon look, no extra limbs or fingers, no stiff or robotic motion, no sliding feet, no frozen faces, no jitter, no flicker, no objects appearing or vanishing, no repeated hits, no synthetic TTS voices, no audio desync, no on-screen text or subtitles. Rin never flips, jumps, kicks high or throws the Bull over her head; she only pulls his leg. The Bull never flies through the air from a punch. Sora never crosses the ring, never fights, never becomes a copy of Rin. Rin keeps her black ponytail, cobalt outfit, bare feet. The box stays small and green. No duplicate people, sparks, lens flares or neon, no watermark, no black screen at the end.
+```
+
+</details>
+
 <a id="seedance-school-restroom-purple-fist-fight"></a>
 ### Girl with glowing purple fists fights bullies in restroom
 
@@ -4054,698 +4356,6 @@ oversaturated colors, detached VFX, random flips, decorative acrobatics,
 idle pose, static camera, perfectly smooth tracking, slow combat, floating,
 broken anatomy, CGI or plastic skin, anime rendering, blood, gore, subtitles,
 logos, watermark.
-```
-
-</details>
-
-<a id="seedance-telekinetic-heroine-halts-zombie-horde"></a>
-### Heroine halts zombie horde on rainy avenue
-
-<a href="https://x.com/ZentrixHQ/status/2116844865279451613"><img src="../../previews/seedance-telekinetic-heroine-halts-zombie-horde.jpg" width="360"></a>
-
-Every gesture is tied to a named target that responds at once, and a fixed beat sheet with timed shots keeps the 30 second action readable. A reference photo locks the actress while rules against strain, glowing hands and HUD effects keep the telekinesis physical.
-
-Seedance 2.5 · Reference-to-video · Source: [@ZentrixHQ on X](https://x.com/ZentrixHQ/status/2116844865279451613) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`superhero`](tags.md#tag-superhero) [`zombies`](tags.md#tag-zombies) [`telekinesis`](tags.md#tag-telekinesis) [`apocalypse`](tags.md#tag-apocalypse) [`live-action`](tags.md#tag-live-action)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a 30-second photorealistic LIVE-ACTION superhero apocalypse movie scene. Landscape 16:9. Real actress, real stunt performers, physical city location, full-size vehicles, natural lighting, and seamless feature-film visual effects.
-
-REFERENCE
-Use only Image Reference 1, the supplied photograph of the adult heroine. Preserve her exact face, hairstyle, hair colors, proportions, outfit, footwear, and accessories throughout. Render any stylized details as real skin, hair, fabric, and physical materials. Natural pores, expressive eyes, individual hair strands, clothing seams and folds.
-
-No video reference is supplied. Construct everything from this description.
-
-STORY
-A woman calmly faces a charging zombie horde. She inserts white wireless earbuds, starts her music, and clears the avenue with effortless telekinesis. She knocks back the front ranks, blocks a flanking alley with a taxi, sends a bus through the main horde, and collapses a damaged pedestrian skybridge onto the bus and remaining zombies. She walks away through a clear side street.
-
-One continuous event, one coherent location, exactly thirty seconds. No survivors, rescue subplot, dialogue, or flashbacks.
-
-LIVE-ACTION STYLE
-Everything resembles a finished theatrical film. The heroine looks like a real actress on location. Zombies resemble stunt performers in practical prosthetic makeup. Vehicles and buildings have real scale, weight, texture, and photographic lighting.
-
-Natural acting, realistic anatomy, cinematic editing, believable collisions, and physically convincing destruction. No gameplay framing, game-engine appearance, animated characters, plastic skin, repetitive combat animations, HUD, health bars, damage numbers, or targeting effects.
-
-HER POWER
-Her telekinesis is overwhelmingly powerful and completely effortless. Moving a bus is as easy as moving a feather.
-
-Relaxed shoulders, steady breathing, small finger and wrist gestures. Never show strain, trembling, clenched teeth, exhaustion, bracing, or loss of balance.
-
-She is quietly confident, with a faint smile and subtle head movements to the music. No exaggerated dancing.
-
-Telekinesis is invisible. Show it through object movement, displaced air, disturbed puddles, and sliding papers. No beams, glowing hands, magical symbols, or luminous shields.
-
-Objects retain realistic material behavior. Suspension extends when lifted; metal deforms; glass breaks; impacts have weight and inertia. Her power supplies the force without making objects look weightless.
-
-Each action has clear cause and effect: she looks toward a specific target, gestures, and that target immediately responds.
-
-LOCATION
-A wide downtown intersection after rain, under overcast daylight. Wet asphalt, puddles, isolated fires, thin smoke, damaged brick buildings, broken shop windows, abandoned vehicles, scattered glass and papers. Visibility remains clear.
-
-Keep this geography consistent:
-- The heroine stands at the intersection, facing north along the avenue.
-- The main horde starts thirty meters ahead, sprinting toward her.
-- An alley opens eight meters ahead on her right. A yellow taxi stands beside its entrance, with a white delivery van farther inside.
-- An empty city bus stands ten meters to her left, level with her, facing north.
-- The intersection has at least twenty-four meters of clear space for moving and rotating the bus.
-- The avenue provides eighteen meters of clear width along the bus's path.
-- A damaged enclosed pedestrian skybridge spans the avenue forty meters ahead. Missing glass, sagging central section, cracked connections.
-- Abandoned cars stand immediately beyond the bridge and will stop the bus directly beneath it.
-- The side street on her left is clear beyond the parked bus. Once the bus is lifted away, this exit is open.
-
-Establish these objects before using them. All vehicles and the bridge are empty.
-
-The heroine advances only two short steps and stays near the intersection, far from the final collapse.
-
-ZOMBIES
-Dozens of distinct adult infected people in dirty, torn everyday clothing, with pallid skin, clouded eyes, and convincing practical makeup.
-
-Aggressive, varied running: stumbling, splashing, reaching, and navigating obstacles. No duplicated faces or synchronized movement.
-
-They never wait motionless during her attacks. Their delays come from knockback, falling, recovering, and negotiating wreckage.
-
-The first wave creates time for the taxi action. During that action, the main horde visibly recovers in the background. They resume advancing during the bus lift.
-
-Threats come only from the established avenue and right alley. No unexplained attackers appear behind her. Emphasize impacts without graphic injury close-ups.
-
-EARBUDS
-Small white wireless earbuds resembling Apple AirPods: rounded earpieces with short white stems pointing downward. Correct size and natural fit. No wires, headband, or glowing details.
-
-She already holds one in each hand at the start of the close-up. She inserts both and taps the right one. No case or phone. They remain in her ears afterward.
-
-TIMELINE
-
-00:00–00:03 — ESTABLISH THE THREAT
-Eye-level wide shot from a three-quarter angle behind and beside the heroine.
-
-The first frame clearly shows her full figure in the foreground, the charging horde in the middle distance, and the open street separating them. Keep her off-center so she does not hide the attackers.
-
-Immediately establish the taxi, bus, skybridge, and open intersection.
-
-The zombies start thirty meters away and rapidly gain ground. She remains calm and motionless. Use a restrained forward camera move.
-
-Sound: running footsteps, splashing water, growls, distant fire, rattling metal. No music.
-
-No low-angle opening, ground-level view, feet close-up, or delayed reveal.
-
-00:03–00:05 — EARBUDS
-Cut to a stable frontal chest-up close-up.
-
-Holding one white earbud in each hand, she smoothly inserts both, releases them, and taps the right one. Natural fingers and correct earbud placement.
-
-She raises her eyes toward the attackers with a slight smile.
-
-At the tap, environmental sound becomes muffled from her listening perspective. An original dark electronic instrumental track begins, its first strong bass beat landing at 00:05.
-
-00:05–00:09 — FIRST STRIKE
-Eye-level medium-wide three-quarter shot showing her, the leading attacker, and the front ranks.
-
-The first zombie lunges with arms extended.
-
-She raises one palm. He stops in midair sixty centimeters from her hand, feet off the road. His torso stops first; limbs and clothing retain brief residual movement.
-
-After less than half a second, she flicks her palm forward.
-
-He shoots backward into the horde. The same gesture sends a broad directional pressure wave up the avenue, knocking the front ranks ten to fifteen meters backward.
-
-Bodies tumble and collide, obstructing the following ranks. Water fans forward and papers rush away from her.
-
-Clearly show the newly opened gap. This buys time for the next action.
-
-She lowers her hand and takes two measured steps. The fallen zombies begin recovering immediately.
-
-00:09–00:14 — TAXI
-A lateral tracking shot reveals zombies emerging from the right alley.
-
-She glances right and turns her wrist upward.
-
-The yellow taxi rises one meter. All wheels leave the road, suspension extends, and water drips from the chassis. The lift is effortless.
-
-Briefly show her, the floating taxi, and the flanking group together.
-
-She sweeps two fingers toward the alley. The taxi travels sideways, broadside first, driving the attackers back inside. It crashes into the white van and stops diagonally across the entrance.
-
-Metal buckles, glass breaks, and the van shifts backward. The wrecked vehicles completely block the alley and remain there.
-
-She stays outside the trajectory. The main horde continues recovering in the background.
-
-Sound: suspension creak, breaking glass, heavy metal impact.
-
-00:14–00:18 — POSITION THE BUS
-Cut wide: heroine near the intersection, bus to her left, horde farther ahead.
-
-She looks left and slightly raises her palm.
-
-The bus lifts one and a half meters. Wheels hang, fittings vibrate, and water falls from the wheel arches.
-
-She guides it diagonally forward into the open intersection, keeping its entire path clear of her.
-
-A turn of her wrist rotates it ninety degrees. It finishes broadside across the avenue, several meters ahead of her.
-
-Maintain at least three meters of clearance from her throughout. No intersection with buildings or street furniture.
-
-Clearly show: heroine behind, bus ahead, zombies farther north. No zombie remains between her and the bus.
-
-Her posture stays loose, with no lifting strain.
-
-00:18–00:23 — BUS STRIKE
-She makes a small forward push.
-
-The bus accelerates away from her, broadside first. It descends to the wet road and continues sliding under telekinetic force.
-
-Tires skid sideways. Lower metal edges scrape the asphalt, producing sparks and water spray.
-
-It knocks down the approaching ranks and sweeps through the main group. Show convincing mass and momentum.
-
-Briefly track from a three-quarter side angle so its direction and impacts remain readable.
-
-It crashes into the abandoned cars beyond the skybridge. The cars crumple and stop it directly beneath the bridge's central span.
-
-Establish the final position: bus under bridge, crushed cars beyond, remaining zombies on the far side.
-
-No zombies have crossed the bus. They are only beginning to gather against it.
-
-No fireball. Use deformation, glass, sparks, and heavy impact sound.
-
-The heroine remains near the original intersection.
-
-00:23–00:25 — FINAL TARGET
-Over her shoulder, show the bus under the damaged bridge.
-
-Zombies reach upward from the far side but have not climbed over.
-
-She looks up and casually raises her hand, gently curling her fingers.
-
-A brief structural insert shows existing cracks widening and damaged connections bending under her force. Small fragments fall.
-
-Her face remains calm. The music builds.
-
-00:25–00:28 — COLLAPSE
-Return wide, connecting her gesture with the distant bridge.
-
-She lowers her hand effortlessly.
-
-The central span breaks free and falls directly onto the bus and the street immediately behind it. It crushes the bus roof and blocks the remaining horde.
-
-Concrete, twisted steel, and the wrecked bus create one continuous barrier across the avenue.
-
-The released span falls with believable gravity. Steel bends, concrete fractures, glass breaks, and dust expands around the impact.
-
-Heavy debris stays in the distant collapse zone. Only the bridge and its damaged connections fail; both surrounding buildings remain standing.
-
-She remains safely near the intersection.
-
-The impact lands on the strongest musical accent: deep rumbling, tearing metal, falling masonry.
-
-00:28–00:30 — EXIT
-Eye-level medium-wide shot from inside the clear side street to her left, looking back toward the intersection.
-
-She turns into it and takes a few confident steps toward the retreating camera. Her route is open because the bus has been removed.
-
-The blocked avenue and rising dust remain visible behind her.
-
-A subtle head movement follows the music. Hands relaxed, normal breathing, no fatigue. No additional earbud adjustment.
-
-A faint breeze moves her hair. No heavy debris reaches her.
-
-End at exactly thirty seconds on her forward movement. No extra scene or title.
-
-CAMERA AND EDITING
-Coherent live-action movie coverage, motivated cuts, and readable trajectories.
-
-Use eye-level wide and medium-wide shots for major actions. Show the heroine, controlled object, and target together when possible.
-
-Close-ups only for earbuds, facial performance, and brief structural details.
-
-Maintain screen direction and recognizable landmarks. Controlled tracking, natural perspective, realistic motion blur, restrained impact vibration.
-
-No constant shaking, random whip pans, spinning camera, extreme distortion, gameplay camera, or cuts that hide impacts. No prolonged slow motion.
-
-LIGHTING AND MATERIALS
-Soft gray daylight, natural skin tones, restrained orange fire reflections.
-
-Realistic skin, hair, fabric, wet asphalt, dirty glass, heavy steel, and concrete dust. Preserve reference colors without making hair or clothing glow.
-
-Telekinesis is supernatural; everything affected behaves like real physical material.
-
-No cartoon rendering, plastic faces, excessive bloom, or game-engine surfaces.
-
-AUDIO
-Exposed apocalypse ambience until the earbud tap, then a shift into her listening perspective and an original dark electronic instrumental with strong bass and percussion.
-
-Music continues through all cuts. Gestures and major impacts align with accents. Keep collisions and destruction audible above it.
-
-No lyrics, dialogue, narration, or subtitles.
-
-CONTINUITY
-One consistent heroine matching the photo. Earbuds stay in place.
-Objects exist before moving; wreckage persists afterward.
-Zombies recover and advance instead of waiting.
-The bus starts beside her, moves ahead, then attacks.
-No zombies remain between her and the deployed bus.
-The bus stops beneath the bridge.
-The bridge falls before zombies cross the bus.
-No teleportation, duplication, disappearing objects, resetting damage, extra fingers, or intersecting bodies.
-Every major movement follows her gesture. She never strains or becomes tired.
-
-No low-angle opening, civilians, rescue subplot, game aesthetic, interface, glowing outlines, text, logos, watermarks, captions, or end title.
-
-The result must feel like a real actress in a cinematic superhero apocalypse film, with physically convincing destruction and seamless feature-film visual effects.
-```
-
-</details>
-
-<a id="seedance-temple-sword-duel-storyboard"></a>
-### Two swordfighters clash in a golden temple hall
-
-<a href="https://x.com/liluocheng13/status/2098447487266914317"><img src="../../previews/seedance-temple-sword-duel-storyboard.jpg" width="360"></a>
-
-A timed shot list pins each beat to a second range, and a rule requires every camera move to follow a fighter's body so scene changes come from character action rather than cuts. A catalogue of named close combat moves, each used only once, keeps the choreography varied.
-
-Seedance 2.5 · Text-to-video · Source: [@liluocheng13 on X](https://x.com/liluocheng13/status/2098447487266914317) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`sword-fight`](tags.md#tag-sword-fight) [`wuxia`](tags.md#tag-wuxia) [`temple`](tags.md#tag-temple) [`storyboard`](tags.md#tag-storyboard)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-【核心规则】
-
-1.零延迟衔接：招式与招式之间零缓冲，一击未落、下一击已出，剑刃始终保持高频接触。
-2.动作驱动场景转换（关键）：任何场景变化（柱身→地面→横梁→大殿）必须由人物的具体动作完成——例如"男主被震退撞向殿柱""女主借力从柱顶翻身跃下砸向地面""两人缠斗中撞穿一排烛台滚落台阶"——绝不允许镜头单独切换场景而人物动作不连续。
-3.真实力量感：每一次剑刃相击都要有清晰的身体位移反馈——被格挡的一方手臂震退半步、脚下打滑、身体因冲击力扭转——不是"两人站定互砍"，而是每一下都带着真实的体重和冲力。
-4.禁止空转镜头：任何时候镜头运动（推近、环绕、甩镜）必须跟随人物正在进行的具体肢体动作，禁止画面出现人物静止而镜头单独旋转/环绕的情况。
-5.贴身险招库：全片穿插以下具体招式，且不重复：
-•贴地躲闪：一方横扫斩来，另一方猛然后仰几乎贴地，剑锋堪堪掠过鼻尖，发丝被削断
-•直刺反击：躲闪的同时反手直刺，剑尖笔直突刺而出
-•旋身格挡：被直刺方原地急速旋身躲开，同时手腕翻转格挡下一击
-•翻滚起身反击：被打退跌地的一方就地翻滚，借旋转之力直接刺出反击
-•剑锋绞缠近身：两剑绞在一起后，双方近距离肩靠肩角力，忽然同时脱手推开重新拉开架势
-
-【分镜控制 0:00–0:30，全程动作连续无跳切】
-
-[0:00–0:02] 35mm广角，低角度地面轨道镜头，紧跟人物冲刺
-女主与男主同时从大殿两端全速冲刺而来，在殿中央剑刃相击的瞬间发力对撞，冲击力震得两人各自后退半步、脚下地砖迸裂溅起碎屑——开场即是全力对撞，无任何铺垫。
-
-[0:02–0:07] 50mm中景转特写，镜头紧贴人物身体运动，快速手持跟拍
-近战组1：男主大幅横扫斩来，女主猛然后仰几乎贴地躲避，剑锋堪堪从她鼻尖上方划过，发丝被削断飘散；女主借后仰反弹之力顺势翻身站起同时反手直刺男主胸前；男主急速旋身躲开的同时手腕翻转格挡，两剑绞在一起，双方肩靠肩角力两秒后同时发力震开，各自后退两步喘息。
-
-[0:07–0:09] 85mm长焦跟拍，人物动作驱动的场景转换
-男主被震开的力道带得撞向身后龙柱，借柱身反弹之力翻身跃起，脚踏盘龙浮雕垂直跑上柱身；女主紧接着一个爆发式起跳追上柱身，两人在柱身上剑刃相击两三招，剑刃擦过柱身留下灼痕。
-
-[0:09–0:12] 长焦跟拍转俯冲镜头，人物从高处坠落带动场景切换
-男主被逼到柱顶横梁边缘，女主一记重击将他震退坠落，男主借坠落之势在半空中翻身调整姿态，剑尖朝下如同俯冲攻击，重重落回大殿地面的同时挥剑横扫；女主几乎同时从柱身跃下正面接下这一击，两剑相撞火花四溅，双方手臂因冲击力明显震颤——此处完成从柱身到大殿地面的自然场景过渡，全程动作不中断。
-
-[0:12–0:17] 50mm特写，镜头持续跟随人物肢体动作，无空镜转场
-近战组2（决战前最密集回合）：女主连续三次变向斩击，速度一次比一次快——男主第一次侧身避开、第二次贴地躲过、第三次干脆矮身钻入她剑锋下方近身，反手横斩女主腰侧；女主凌空后翻堪堪躲开，落地瞬间衣摆被剑气削开一角；男主趁她落地瞬间欺身直刺，女主侧身堪堪避开剑尖擦过肩侧，衣料应声裂开，同时反手一记重击震得男主剑身发出金属哀鸣、虎口震裂似地后退两步。
-
-[0:17–0:21] 超广角跟拍，两人剧烈缠斗中撞向环境
-两人剑刃绞缠近身角力，忽然同时脱手震开各自后退，紧接着几乎同时再度暴起冲向对方——这一冲带倒了身旁一排烛台，烛火被撞灭又被剑气余波重新点燃，两人在倒地的烛台与四溅的烛油中继续近身缠斗，剑刃碰撞产生密集火花，地面积水被踏起层层水雾。
-
-[0:21–0:26] 特写转全景交替，剪辑跟随攻防节奏（非空转镜头）
-双方招式速度达到全片顶点：斩、刺、格挡、反击在两三秒内连续发生，每一次碰撞都有清晰的身体反馈——女主被震得踉跄半步随即反手补上一剑，男主格挡后手臂剧烈震颤仍强行反击；蓝绿剑气缠绕成螺旋光流，两人的呼吸声与兵刃声交织成密集的节奏感，全程无一帧人物静止。
-
-[0:26–0:29] 超广角全景，剧烈镜头震动，跟随最终对撞
-双方在剑锋交汇的瞬间同时使出全力一击，两股能量对撞爆发出席卷全殿的蓝绿交织光潮，冲击波将两人同时震飞后退数米，地砖与柱身被震裂，烛火大片熄灭，烟尘弥漫整个神殿，镜头剧烈震颤后画面渐趋失焦泛白。
-
-[0:29–0:30] 固定机位，画面渐缓
-烟雾缓缓弥散，两人分别单膝或站立稳住身形，胸口剧烈起伏、握剑的手因手臂力竭仍在颤抖，残存的烛火星星点点重新亮起，画面定格于两人对峙的宏大空镜。
-
-【通用限制】
-
-Never redesign faces. Never change costumes. Never replace the temple. Never introduce additional characters. No face drift. No costume drift. No environment drift. No duplicated people. No dialogue. No narration. No subtitles. No text. No watermark. 全程镜头必须跟随人物具体动作运动，禁止人物静止时镜头单独旋转或空转。
-```
-
-</details>
-
-<a id="seedance-tokyo-alley-black-rose-fight"></a>
-### Black Rose defeats three attackers in Tokyo alley
-
-<a href="https://x.com/ChillaiKalan__/status/2119662957512798561"><img src="../../previews/seedance-tokyo-alley-black-rose-fight.jpg" width="360"></a>
-
-The prompt locks the reference face and a fixed screen layout, stall on the left and attackers on the right, across every cut, so the geography holds through the fight. A single 0.25 second slow motion beat at contact makes the spinning kick readable without turning the action into slow motion throughout.
-
-Seedance 2.5 · Reference-to-video · Source: [@ChillaiKalan__ on X](https://x.com/ChillaiKalan__/status/2119662957512798561) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`martial-arts`](tags.md#tag-martial-arts) [`tokyo`](tags.md#tag-tokyo) [`slow-motion`](tags.md#tag-slow-motion) [`fight-choreography`](tags.md#tag-fight-choreography)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-30 SECONDS | 9:16 | 4K | 60 FPS
-ULTRA-PHOTOREALISTIC JAPANESE ACTION CINEMA
-COMBAT SAMBO × DIRTY BOXING × SAVATE
-6 SHOTS / EXACTLY 5 CUTS
-ONE 0.25S MICRO SLOW-MOTION MOMENT
-
-01 — ABSOLUTE CHARACTER & ENEMY LOCK
-
-@Image 1 — BLACK ROSE:
-Preserve exact reference face, pale natural skin, messy black updo, black fitted clothing, black floral embroidered outerwear, necklaces and heeled lace-up boots. Cold, confident, rebellious attitude. No visual changes.
-
-VICTIM:
-Adult Japanese female street-food vendor, approximately 30, shoulder-length dark hair, cream blouse, dark-green apron.
-
-EXACTLY THREE ATTACKERS:
-
-A — Tall man in a black leather jacket.
-B — Broad-shouldered man in a dark-red bomber jacket.
-C — Lean man in a beige utility jacket.
-
-No additional attackers, duplicate people or replacement characters.
-
-02 — FIXED GEOGRAPHY & LOCATION
-
-Location: Narrow Tokyo night-market alley after rainfall.
-
-- SCREEN-LEFT: Small ramen stall with a wooden counter and hanging red lantern.
-- CENTER: Female vendor standing behind the counter.
-- SCREEN-RIGHT: Three attackers standing in the pedestrian alley.
-- BACKGROUND: Neon signs, closed storefronts, wet pavement and distant market lights.
-
-Keep the same camera axis and screen positions in every shot.
-
-03 — SIX-SHOT ACTION SEQUENCE
-
-SHOT 1 | 0–5S — THE STALL IS DESTROYED
-
-CAMERA: 35mm wide establishing tracking shot.
-
-A grabs the wooden counter and knocks several empty bowls onto the ground.
-
-The vendor steps backward, frightened.
-
-VICTIM:
-「やめてください！」
-Please stop!
-
-B kicks a small empty stool aside. C stands beside A, blocking the vendor's exit.
-
-At the far end of the alley, @Image 1 walks into view carrying a small black handbag.
-
-CUT 1 — ON THE SOUND OF A BOWL HITTING THE GROUND.
-
-SHOT 2 | 5–10S — BLACK ROSE ARRIVES
-
-CAMERA: 40mm low-angle forward tracking shot.
-
-@Image 1 stops beside the overturned stool.
-
-She looks at the vendor, then slowly turns toward A.
-
-BLACK ROSE:
-「店から離れな。」
-Get away from her stall.
-
-A laughs and steps toward her.
-
-A:
-「どけよ。」
-Move.
-
-He throws a committed right punch.
-
-@Image 1 slips outside his attack and redirects his arm with a sharp defensive movement, making him stumble toward SCREEN-RIGHT.
-
-CUT 2 — ON B STEPPING FORWARD.
-
-SHOT 3 | 10–15S — THE HEAVY ATTACK
-
-CAMERA: 35mm lateral tracking shot.
-
-B rushes forward with a powerful shoulder-led charge.
-
-@Image 1 sidesteps his momentum, delivers a compact body strike and follows with a controlled Savate push kick.
-
-B loses balance and falls onto the wet pavement away from the stall.
-
-B IS DOWN — remains down.
-
-C moves forward immediately.
-
-CUT 3 — ON C REACHING FOR HER WRIST.
-
-SHOT 4 | 15–20S — THE GRIP BREAK
-
-CAMERA: 50mm medium three-quarter shot.
-
-C grabs toward her wrist.
-
-@Image 1 rotates her arm free, steps to the outside and delivers a short elbow strike to his upper torso.
-
-C staggers backward and falls beside a closed storefront.
-
-C IS DOWN — remains down.
-
-A regains his footing and rushes forward.
-
-CUT 4 — ON A'S APPROACH.
-
-SHOT 5 | 20–25S — THE FINAL COUNTER
-
-CAMERA: 35mm low frontal action angle.
-
-A launches a desperate swinging punch.
-
-@Image 1 ducks, pivots on her supporting foot and delivers one explosive spinning back kick to his torso.
-
-ONE 0.25-SECOND MICRO SLOW-MOTION AT CONTACT.
-
-His jacket compresses and his upper body moves backward in the direction of the kick.
-
-INSTANT RETURN TO REAL-TIME.
-
-A falls onto the open wet pavement.
-
-A IS DOWN — remains down.
-
-CUT 5 — ON BLACK ROSE TURNING BACK TOWARD THE STALL.
-
-SHOT 6 | 25–30S — THE PROTECTOR
-
-CAMERA: 35mm slow reverse dolly.
-
-@Image 1 walks toward the vendor and gently picks up a fallen bowl from the ground.
-
-The vendor looks at her with relief.
-
-VICTIM:
-「本当にありがとうございます。」
-Thank you so much.
-
-BLACK ROSE places the bowl on the counter.
-
-BLACK ROSE:
-「もう大丈夫。」
-It's okay now.
-
-She turns and walks down the neon-lit alley.
-
-Exactly three attackers remain down in the background.
-
-04 — ABSOLUTE CONTINUITY RULES
-
-ENEMY LEDGER:
-A: Stumbles in Shot 2, falls in Shot 5.
-B: Falls in Shot 3.
-C: Falls in Shot 4.
-
-FINAL COUNT: EXACTLY THREE FALLEN ATTACKERS.
-
-POSITION LOCK:
-B lies in the center-right wet alley.
-C lies near the right-side closed storefront.
-A lies farther down the right-side pedestrian lane.
-
-The overturned stool and fallen bowls remain in their original positions unless physically picked up.
-
-CAMERA AXIS:
-Never cross the 180-degree axis. Maintain the stall on SCREEN-LEFT and attackers on SCREEN-RIGHT.
-
-CONTACT PHYSICS:
-Every strike shows contact, force transfer, recoil and correct fall direction. No teleportation, floating bodies or premature knockdowns.
-
-WORLD REACTIONS:
-Lanterns remain hanging, neon lighting stays consistent, and no additional people enter the foreground.
-
-AUDIO:
-Natural Japanese dialogue, rainwater dripping, ceramic bowls hitting pavement, footsteps, fabric movement and realistic non-graphic combat impacts. No background music.
-
-NEGATIVE:
-Extra attackers, cloned people, reversed geography, changing stall design, disappearing bowls, random weapons, blood, gore, excessive slow motion, distorted limbs, subtitles, text overlays, cartoon physics or abrupt cuts.
-```
-
-</details>
-
-<a id="seedance-toon-noir-rabbit-brawl"></a>
-### Rabbit bouncer brawls bulldog boss in toon alley
-
-<a href="https://x.com/yourPlugAI/status/2113995327183138938"><img src="../../previews/seedance-toon-noir-rabbit-brawl.jpg" width="360"></a>
-
-Each beat lists its visual, action and sound separately, with fixed costumes and props for every character (red bandana, iron crowbar, pinstripes, trench coat, spring glove gun), so identity holds across cuts. Rapid 2 to 3 second beats and named sound effects keep a 15 second cartoon brawl readable.
-
-Seedance 2.5 · Text-to-video · Source: [@yourPlugAI on X](https://x.com/yourPlugAI/status/2113995327183138938) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`2d-animation`](tags.md#tag-2d-animation) [`cartoon`](tags.md#tag-cartoon) [`timeline-prompt`](tags.md#tag-timeline-prompt) [`action-comedy`](tags.md#tag-action-comedy)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Brawn & Brawl: Toon-Noir.🐰🔧
-@PixVerse 
-
-1 street-smart Rabbit Bouncer vs. a Bulldog Mob Boss & Weasel Gunner in a 1990s Toon-Noir metropolis! 
-
-✨Generated with Seedance 2.5 on PixVerse with 60fps hand-drawn 2D retro action animation and non-stop 2-to-3 second beats.
-
-✨Grab the FULL prompt framework and character sheets from the PixVerse Canvas link attached below👇🏾
-
-#PixVerseCPP #PixVerseAI 
-
-Phase 1: 00:00 to 00:15 (Seedance 2.5) 
-
-[ENGINE DIRECTIVE]
-Generate a continuous 15-second hand-drawn 2D retro action-cartoon sequence at 60fps in 16:9 widescreen format using Seedance 2.5. Style: 1990s Toon-Noir animation (Who Framed Roger Rabbit meets Samurai Jack), thick bold ink line art, dynamic squash-and-stretch cartoon physics, elastic brawling, rapid 2-to-3 second beats. Maintain 100% strict visual consistency with provided asset sheets: "Buster Brawn" (Grey rabbit with red bandana and iron crowbar), "Tony the Toof" (Bulldog mob boss in pinstripes), and "Chippy" (Weasel in oversized trench coat). Setting strictly follows "Neo-Toon Metropolis Alleyway". Zero idle downtime.
-
-[AUDIO DIRECTIVE]
-• MUSIC: High-tempo jazzy big-band brass score mixed with fast slapstick percussion and explosive orchestral risers.
-• SOUND DESIGN: Spring BOING sounds, cartoon boxing glove BOOM, metallic crowbar CLANGS, comic starburst CHIMES, and soot explosion POOFS.
-
-[TIMELINE BREAKDOWN]
-
-00:00 - 00:03 | ALLEY DUMPSTER PERCH & SYNDICATE STEP-OUT
-• VISUAL: Dynamic low-angle tracking shot panning up from rain-slicked asphalt to Buster adjusting his bandana atop a metal dumpster.
-• ACTION: Buster sits adjusting his red bandana as Tony the bulldog and Chippy the weasel step out from a neon "DINER" shadow, brass knuckles and spring-gun glinting.
-• SOUND: Neon sign buzz, dumpster lid CREAK, ominous brass knuckles CLICK, fast jazz trumpet intro.
-
-00:03 - 00:06 | SPRING-GUN LAUNCH & ELASTIC DUMPSTER PUNCH
-• VISUAL: Speed-ramped lateral tracking camera following the stretched trajectory.
-• ACTION: Chippy fires his spring-loaded boxing glove gun. Buster stretches and leaps high into the air as the massive glove punches straight through the dumpster, leaving a comically fist-shaped hole.
-• SOUND: High-pitch spring BOING, metal dumpster punch IMPACT, cartoon stretch WHOOSH.
-
-00:06 - 00:09 | GROUND-SLAM SPLAT & CLOTHESLINE CROWBAR BAT
-• VISUAL: Low-angle tracking shot capturing the elastic rebound.
-• ACTION: Tony throws a brass-knuckle ground slam. Buster "splats" flat on the ground, rebounds off an elastic clothesline, and swings his heavy iron crowbar like a baseball bat in mid-air.
-• SOUND: Heavy ground slam THUD, elastic clothesline TWANG, crowbar swing WHOOSH.
-
-00:09 - 00:12 | JAW CLANG IMPACT & STARBURST VIBRATION
-• VISUAL: Extreme close-up impact frame with cartoon starburst effects and vibration lines.
-• ACTION: The crowbar strikes Tony’s steel jaws, creating a vibrant burst of cartoon starbursts and a "DANG!" impact effect that visibly vibrates the bulldog’s entire frame.
-• SOUND: Metallic jaw strike CLANG, comic bell DONG, ringing vibration chimes.
-
-00:12 - 00:15 | MARBLE SPIN & TRENCH COAT SOOT SHIELD
-• VISUAL: Medium wide shot tracking the explosion and smoke cloud.
-• ACTION: Chippy throws explosive bouncing marbles. Buster spins, grabs Chippy's oversized trench coat, and uses him as a shield to intercept the explosion, sending a cloud of dark soot and stars across the alley, setting up Phase 2.
-• SOUND: Bouncing marble BOINGS, soot explosion POOF, coughing weasel squeaks, swelling action riser.
-```
-
-</details>
-
-<a id="seedance-train-station-diamond-heist-game-hud"></a>
-### Third person game heist at a Japanese train station
-
-<a href="https://x.com/saniaspeaks_/status/2099700182388801793"><img src="../../previews/seedance-train-station-diamond-heist-game-hud.jpg" width="360"></a>
-
-A timecoded script splits the clip into stealth, theft, fight, chase and finale beats, with HUD text for each beat and a hard cut at 27s into a locked frontal shot. An image reference locks the face, and a closing block of absolute locks plus an audio line keeps the continuity and the game feel.
-
-Seedance 2.5 · Reference-to-video · Source: [@saniaspeaks_ on X](https://x.com/saniaspeaks_/status/2099700182388801793) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`game-footage`](tags.md#tag-game-footage) [`hud`](tags.md#tag-hud) [`timecoded-shots`](tags.md#tag-timecoded-shots) [`hard-cut`](tags.md#tag-hard-cut) [`chase`](tags.md#tag-chase)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-16:9 landscape, ultra-realistic AAA third-person gameplay, bright afternoon at a luxurious Japanese train station. Realistic game-engine visuals, natural human animation, believable physics, detailed skin and hair, realistic clothing movement, marble reflections and cinematic daylight. Clearly a GAME, not anime or cartoon.
-
-NAGI: Use @ Image1 as exact face and identity reference. Japanese high-school girl, 17, long straight black hair with blunt bangs, white sailor blouse with pink collar stripes and pink ribbon, grey pleated skirt, black knee-high socks, white sneakers and school bag. Same face, hair and outfit throughout.
-
-MISSION: Steal a priceless diamond necklace from a VIP passenger's luxury suitcase and escape onto the departing train.
-
-CAMERA: One physical third-person camera, 1.5m behind NAGI, slightly camera-right. Natural gameplay spring movement, smooth FOV breathing 30°–60°. Camera follows her continuously.
-
-0–6s — INFILTRATION
-
-NAGI moves through the crowded luxury station toward a VIP waiting area. A wealthy passenger sits beside a black suitcase guarded by two security guards. She hides briefly behind a luggage cart as a guard passes.
-
-HUD:
-MISSION: STEAL VIP NECKLACE
-STEALTH MODE
-
-6–12s — THEFT
-
-NAGI reaches the suitcase while the VIP looks away. She opens it and finds a velvet jewelry case containing a stunning diamond necklace. She grabs it and hides it inside her bag.
-
-HUD:
-TARGET ACQUIRED
-
-Suddenly a guard notices her.
-
-ALERT
-
-12–19s — FIGHT
-
-The guard grabs NAGI's arm. She struggles hard to escape. He pulls her backward and she nearly falls. She pushes free and runs.
-
-A second guard intercepts her. They struggle physically in a realistic, difficult fight. NAGI finally breaks away, visibly exhausted.
-
-HUD:
-NECKLACE ACQUIRED
-ALERT LEVEL: CRITICAL
-
-19–25s — CHASE
-
-NAGI sprints toward the platform while two guards chase her. She jumps over luggage, turns sharply through a narrow passage and runs toward the departing luxury train.
-
-Her hair, skirt and bag move naturally with her speed.
-
-Station announcement:
-
-“Train departing shortly.”
-
-HUD:
-ESCAPE ROUTE: PLATFORM 4
-
-25–27s — LAST SECOND
-
-The train doors begin closing.
-
-A guard grabs NAGI's shoulder.
-
-She struggles free and runs the final few meters.
-
-She jumps into the train.
-
-The doors close immediately behind her.
-
-HUD:
-ESCAPE SUCCESSFUL
-
-27.0s HARD CUT
-
-27–30s — FINAL SHOT
-
-Locked frontal camera inside the moving luxury train, eye-level, 29° FOV, completely static.
-
-NAGI stands in the aisle facing camera, breathing heavily, hair slightly messy.
-
-She opens her bag and reveals the stolen diamond necklace.
-
-Bright afternoon sunlight enters through the train windows.
-
-HUD:
-
-MISSION COMPLETE
-DIAMOND SECURED
-ESCAPE RANK: S
-
-NAGI looks directly at camera and gives a tiny victorious smile.
-
-AUDIO: tense stealth music, station ambience, footsteps, luggage wheels, security radio, realistic struggle sounds, fast breathing, train warning chime and a short victory sting.
-
-ABSOLUTE LOCKS: Exactly one hard cut at 27s. First 27 seconds completely continuous. Same NAGI, same outfit, same necklace and same environment continuity. Realistic physics and difficult physical struggles. No superhuman movements, no cartoon animation, no face changes, no teleportation. Daytime only. HUD fixed in the same screen positions. All HUD text English; dialogue/announcements natural Japanese.
 ```
 
 </details>

@@ -1,0 +1,24 @@
+id: nano-banana-watchmaker-workshop-loupe
+title:
+  en: Watchmaker repairing a pocket watch under green lamp
+  zh: 绿灯下修理怀表的老钟表匠
+model: Nano Banana 3
+mode: text-to-image
+category: realism
+tags:
+- documentary
+- film-photo
+- mirror-reflection
+- interior
+source:
+  name: '@Inmerson on X'
+  url: https://x.com/Inmerson/status/2130334358170968540
+  credit: Inmersion
+  likes: 78
+  captured: '2026-12-08'
+  posted: '2026-12-08'
+notes:
+  en: A named shot position (over the left shoulder), a 50mm lens and a specific film stock (Kodak Vision3 500T) set the documentary look. Listing small props with exact text, such as the 3:15 clock and the No. 42 tag, and spelling out what the mirror reflects gives the model concrete details to place.
+  zh: 用具体的镜头位置（左肩后方）、50mm 镜头和胶片型号（Kodak Vision3 500T）定下纪实质感。把小道具及其确切文字（3:15 的钟、写着 No. 42 的标签）和镜中倒影逐一写明，让模型有具体内容可以安放。
+prompt: |
+  A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique watchmaker's workshop on a snowy winter evening. Shot over the left shoulder of a young woman in the foreground wearing a chunky mustard-yellow knit scarf and round tortoiseshell glasses, resting her chin on her hand as she leans forward over a heavily scarred oak workbench. Facing her across the bench sits an elderly master watchmaker in his late 70s with weathered skin, visible hand veins, unkempt silver hair, and a worn brown tweed vest over a rolled-up linen shirt; a brass jeweler's loupe is fitted tightly over his right eye. Using fine steel tweezers in his right hand, he is delicately lowering a tiny golden cogwheel into an open, intricate mechanical pocket watch resting on a faded green cutting mat. On the workbench to the right stands a small vintage brass desk clock clearly showing 3:15 with crisp Roman numerals, next to a small cream paper repair tag with handwritten fountain-pen text reading "No. 42", and a half-full clear glass of water with a yellow wooden pencil leaning diagonally inside it, visibly refracted and shifted at the waterline. Directly behind the watchmaker on the dark wood-paneled wall hangs a foxed, tarnished antique mirror accurately reflecting the back of the watchmaker's head and the young woman's attentive face in her mustard scarf and glasses, with her hand resting on her chin as she looks down at the watch. Warm golden light from a low-hanging green-glass banker's lamp illuminates floating dust motes, tiny scattered watch screws, and rich natural textures, contrasting with the cold twilight blue of falling snow seen through a condensation-fogged shop window on the left with a blurred red neon sign outside. Natural Kodak Vision3 500T film grain, 50mm lens, shallow depth of field, raw authentic documentary realism, no artificial gloss or CGI smoothness.

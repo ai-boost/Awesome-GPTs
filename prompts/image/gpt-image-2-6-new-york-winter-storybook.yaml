@@ -1,0 +1,93 @@
+id: gpt-image-2-6-new-york-winter-storybook
+title:
+  en: Snowy New York Christmas storybook cityscape
+  zh: 雪中的纽约圣诞绘本城景
+model: GPT Image 2.6
+mode: text-to-image
+category: illustration
+tags:
+- christmas
+- winter
+- storybook
+- new-york
+source:
+  name: '@Goodmanprotocol on X'
+  url: https://x.com/Goodmanprotocol/status/2128802440434852109
+  credit: Saul Goodman
+  likes: 32
+  captured: '2026-12-08'
+  posted: '2026-12-04'
+notes:
+  en: 'This is a reusable template with the location slot filled in with New York, and it lays out the scene in layers: play in the foreground, streets and shops in the middle, and landmarks on the skyline behind. A fixed palette and a gouache and ink style keep the many small figures consistent across the tall frame.'
+  zh: 这是一个可复用的模板，把地点槽位填成纽约，并按前景活动、中景街道商铺、背景天际线地标分层描述。固定的色板加上水彩与墨线的画风，让整张竖版画面中大量小人物和细节保持统一。
+prompt: |
+  UNIVERSAL PROMPT — A MAGICAL WINTER WONDERLAND | WHIMSICAL ILLUSTRATED STORYBOOK CITYSCAPE
+
+  Create a breathtaking, highly detailed, whimsical winter storybook illustration depicting [CITY / LOCATION] transformed into a magical snowy wonderland. The artwork should resemble a premium hand-painted Christmas picture book, combining vintage European illustration, folk art, and charming miniature architectural details.
+
+  1. CITYSCAPE & LANDMARKS
+
+  Showcase an enchanting panoramic view of [CITY / LOCATION], featuring:
+
+  - Its most iconic landmarks, monuments and recognizable architecture.
+  - Famous bridges, towers, domes, historic buildings and distinctive skyline elements.
+  - Beautiful traditional houses, charming shops, bookstores, sweet shops and cozy cafés.
+  - Local architectural styles and recognizable streets.
+  - Signature public transport or vehicles associated with the location.
+
+  2. WINTER ATMOSPHERE
+
+  Transform the entire location into a magical snowy landscape:
+
+  - Thick, soft snow covering rooftops, trees, roads and sidewalks.
+  - Thousands of delicate snowflakes falling throughout the composition.
+  - Glowing golden lights shining through shop and house windows.
+  - Snow-covered trees decorated with tiny sparkling details.
+  - A dreamy icy-blue sky filled with tiny stars and intricate snowflakes.
+  - Warm street lamps creating a cozy contrast against the cool blue surroundings.
+
+  3. STORYTELLING & HUMAN DETAILS
+
+  Fill the streets with charming miniature illustrated characters:
+
+  - Children building snowmen and having snowball fights.
+  - Families walking together in colorful winter clothing.
+  - Children skating on a frozen outdoor ice rink.
+  - People riding bicycles through snowy streets.
+  - Dogs playing in the snow.
+  - People sledging down small snowy hills.
+  - Pedestrians carrying shopping bags and enjoying the winter atmosphere.
+
+  Include subtle cultural details, local clothing, traditions and everyday activities that make the location instantly recognizable.
+
+  4. ARTISTIC STYLE
+
+  Use a sophisticated combination of:
+
+  - Scandinavian folk-art illustration.
+  - Vintage Christmas storybook aesthetics.
+  - Hand-painted gouache and watercolor textures.
+  - Delicate ink outlines and intricate decorative patterns.
+  - Slightly imperfect hand-drawn architectural details.
+  - Richly layered miniature storytelling.
+  - Beautifully textured snow and atmospheric depth.
+
+  5. COLOR PALETTE
+
+  Use a harmonious winter palette dominated by icy blue, powder blue, turquoise, navy, snowy white and muted teal. Introduce warm golden-yellow window lights and carefully selected colorful accents for contrast.
+
+  6. COMPOSITION & QUALITY
+
+  Create a vertically oriented, densely detailed illustration with a strong sense of depth.
+
+  - Foreground: playful winter activities and miniature characters.
+  - Middle ground: charming streets, buildings, shops and local details.
+  - Background: recognizable landmarks and the iconic skyline of [CITY / LOCATION].
+
+  Make every section visually interesting, with countless tiny details that reward closer inspection. Maintain consistent illustration techniques, charming proportions and a cohesive artistic atmosphere.
+
+  FINAL RESULT: An enchanting, nostalgic winter wonderland of [CITY / LOCATION], looking like a beautifully illustrated page from an expensive vintage Christmas storybook.
+
+  Aspect ratio: 9:16 vertical.
+
+  Important: No photography, no 3D rendering, no photorealism, no logos, no watermarks, no social media interface, no borders or screenshot elements.

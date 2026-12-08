@@ -1,6 +1,6 @@
 # Photo to art
 
-[Back to the list](../../README.md) · All 130 entries · **1** · [2](image-photo-to-art-2.md)
+[Back to the list](../../README.md) · All 133 entries · **1** · [2](image-photo-to-art-2.md)
 
 <a id="gpt-image-photo-to-watercolor-travel"></a>
 ### Travel photo above, same scene as watercolor below
@@ -3128,6 +3128,35 @@ Soft natural color palette, cozy travel-journal aesthetic, realistic photo + del
 
 </details>
 
+<a id="gpt-image-2-6-sunny-afternoon-photo-diptych"></a>
+### Sunny afternoon photo over nine vintage illustrated miniatures
+
+<a href="https://x.com/Just_sharon7/status/2126295921642397833"><img src="../../previews/gpt-image-2-6-sunny-afternoon-photo-diptych.jpg" width="360"></a>
+
+The prompt splits the canvas into a photo half that must keep the original look and a paper half with a 3x3 grid of miniatures drawn from that same photo, so both halves share one palette. Limited flat colours, free ink outlines and paper grain give the grid a handmade feel, while the slender type and symbols on the side margins supply the editorial frame.
+
+GPT Image 2.6 · Edit · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2126295921642397833) · 155 likes on 2026-12-08
+
+[`diptych`](tags.md#tag-diptych) [`vintage-illustration`](tags.md#tag-vintage-illustration) [`editorial-layout`](tags.md#tag-editorial-layout) [`paper-grain`](tags.md#tag-paper-grain)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Transform the uploaded photograph into a 3:4 vertical diptych art poster with two stacked sections.
+
+Upper Half: Preserve the original photograph's authentic photographic appearance, composition, colors, lighting, and natural atmosphere.
+
+Lower Half: Use a warm off-white paper background featuring a 3×3 grid of Japanese-inspired vintage hand-drawn illustrations. Extract the main subjects, objects, natural textures, and distinctive visual elements from the photograph, transforming them into nine unique, playful miniature illustrations.
+
+Use free-flowing black ink outlines, a limited flat color palette, organic color shapes, and subtle paper grain to create an authentic handcrafted aesthetic.
+
+Maintain generous artistic negative space around the central nine-panel grid. Incorporate slender English typography, microtext, delicate lines, and geometric symbols along the left and right sides.
+
+The overall composition should reflect a clean, sophisticated Swiss editorial design combined with nostalgic Japanese retro illustration, balancing playful visual storytelling with minimalist graphic aesthetics.
+```
+
+</details>
+
 <a id="gpt-image-photo-to-watercolor-split-travel-poster"></a>
 ### Travel photo and watercolor redraw split poster
 
@@ -4346,6 +4375,170 @@ Mounted on a **dark, textured brick or concrete wall** to maximize contrast. The
 
 </details>
 
+<a id="gpt-image-2-6-footballer-polaroid-scrapbook"></a>
+### Footballer photo above illustrated Polaroid scrapbook
+
+<a href="https://x.com/Goodmanprotocol/status/2128733725215392128"><img src="../../previews/gpt-image-2-6-footballer-polaroid-scrapbook.jpg" width="360"></a>
+
+The prompt fixes the layout as numbered sections, keeping the photo untouched on top and placing a tilted illustrated Polaroid below. Asking the model to pick stickers from the photo's own subject and activity keeps the decorations relevant instead of generic.
+
+GPT Image 2.6 · Edit · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2128733725215392128) · 46 likes on 2026-12-08
+
+[`scrapbook`](tags.md#tag-scrapbook) [`polaroid`](tags.md#tag-polaroid) [`football`](tags.md#tag-football) [`photo-to-art`](tags.md#tag-photo-to-art)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+UNIVERSAL PROMPT — PHOTO TO ILLUSTRATED SCRAPBOOK TRANSFORMATION
+
+Transform the uploaded reference photograph into a creative, premium-quality split-layout scrapbook artwork while preserving the original subject and visual identity.
+
+1. TOP SECTION — ORIGINAL PHOTOGRAPH
+
+Display the original photograph in the upper half of a vertical composition.
+
+- Preserve the original subject, facial identity, clothing, hairstyle, pose, expression, and surroundings.
+- Maintain the photograph's natural colors, lighting, textures, and realistic details.
+- Use professional editorial photography quality.
+- Do not alter or stylize this section.
+
+2. BOTTOM SECTION — ILLUSTRATED TRANSFORMATION
+
+Reimagine the exact same subject and scene from the original photograph as a beautifully illustrated 2D cartoon / anime-inspired artwork.
+
+- Preserve the subject's recognizable facial features, hairstyle, outfit, accessories, body proportions, and original pose.
+- Translate the original environment into a colorful illustrated setting.
+- Use expressive yet recognizable facial features, clean bold outlines, rich colors, smooth cel-shading, and refined illustration details.
+- Place the illustration inside a slightly tilted white Polaroid-style photo frame.
+- Recreate the important background elements from the original photograph in illustrated form.
+
+3. CREATIVE SCRAPBOOK DECORATIONS
+
+Surround the Polaroid frame with themed decorative stickers inspired by the original photograph.
+
+Include:
+
+- Small illustrated objects related to the subject's activity or environment.
+- Cute themed stickers and miniature decorative illustrations.
+- Stars, sparkles, hearts, doodles, and playful graphic accents.
+- Small pieces of colorful washi tape.
+- Hand-drawn outlines and subtle sticker borders.
+- Natural-looking paper textures and soft drop shadows.
+
+All decorative elements should complement the original subject rather than distract from it.
+
+4. TYPOGRAPHY
+
+Add a creative, bold handwritten headline inside the bottom area of the Polaroid frame.
+
+- Choose a short, catchy phrase relevant to the original photograph.
+- Add a smaller handwritten tagline underneath.
+- Incorporate playful underlines, tiny doodles, and decorative lettering accents.
+- Ensure all text is correctly spelled, visually balanced, and readable.
+
+5. BACKGROUND & COMPOSITION
+
+- Vertical 3:4 composition.
+- Upper half: original photorealistic photograph.
+- Lower half: illustrated scrapbook transformation.
+- Warm ivory or creamy off-white background for the lower section.
+- Generous negative space around the central illustration.
+- Balanced, polished editorial composition.
+- Pinterest-inspired creative journal aesthetic.
+- Playful, nostalgic, artistic, and visually engaging.
+
+6. FINAL QUALITY
+
+Ultra-detailed illustration, professional graphic design, beautiful color harmony, crisp outlines, realistic paper textures, premium sticker effects, sophisticated shadows, and high-resolution output.
+
+IMPORTANT INSTRUCTIONS:
+
+The upper section must retain the original photograph without artistic alteration. The lower section must depict the exact same subject transformed into an illustrated version of the original scene.
+
+Automatically identify the photograph's subject, activity, environment, and relevant objects. Generate appropriate themed stickers and typography based on the uploaded image rather than using fixed decorations.
+
+Maintain strong visual consistency between both sections. Avoid generic decorations, identity changes, distorted anatomy, extra fingers, clutter, incorrect text, watermarks, or unnecessary elements.
+```
+
+</details>
+
+<a id="gpt-image-2-6-vintage-christmas-stamp-portrait"></a>
+### Seated man in vintage Christmas 2027 stamp
+
+<a href="https://x.com/Goodmanprotocol/status/2127984355532583405"><img src="../../previews/gpt-image-2-6-vintage-christmas-stamp-portrait.jpg" width="360"></a>
+
+The prompt fixes the identity reference first, then assigns each decoration a set zone (tree on the left, holly top left, bow and bell bottom right) so the stamp layout stays predictable. Spelling the exact caption and asking for it to be clearly readable keeps the calligraphy and the year accurate.
+
+GPT Image 2.6 · Edit · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2127984355532583405) · 41 likes on 2026-12-08
+
+[`christmas`](tags.md#tag-christmas) [`vintage`](tags.md#tag-vintage) [`postage-stamp`](tags.md#tag-postage-stamp)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+VINTAGE CHRISTMAS POSTAGE STAMP PORTRAIT | 2027 HOLIDAY EDITION
+
+Create a beautiful, nostalgic Christmas-themed vintage postage stamp illustration using the uploaded reference photograph of the person as the exact identity reference.
+
+1. SUBJECT & IDENTITY PRESERVATION
+
+Use the uploaded photograph as the primary reference. Preserve the person's recognizable facial identity, facial structure, eyes, nose, lips, skin tone, hairstyle, and natural proportions. Maintain realistic facial details while transforming the overall image into a sophisticated vintage painted portrait. Do not change or beautify the person's identity.
+
+2. POSE & COMPOSITION
+
+Create an elegant, waist-up portrait of the subject seated comfortably in a classic vintage red wooden chair. The subject leans slightly toward one side, with one arm resting naturally over the chair's backrest. Maintain a relaxed, graceful expression with gentle eye contact toward the viewer.
+
+Dress the subject in a luxurious black winter coat over a cream knitted sweater, featuring visible ribbed cuffs and realistic wool textures.
+
+3. CHRISTMAS BACKGROUND
+
+Create a rich deep navy-blue Christmas night background featuring:
+
+- A beautifully decorated, snow-covered Christmas tree on the left.
+- Golden eight-point vintage Christmas stars scattered across the background.
+- Holly leaves and bright red berries in the upper-left corner.
+- Festive evergreen branches, red berries, and a large red satin ribbon bow with a golden bell in the lower-right corner.
+- Subtle falling snowflakes throughout the composition.
+
+4. VINTAGE POSTAGE STAMP DESIGN
+
+Frame the entire artwork as an authentic oversized vintage Christmas postage stamp.
+
+Include:
+
+- Classic cream-colored perforated postage stamp edges.
+- A thin double red border surrounding the artwork.
+- Large elegant cream-colored handwritten calligraphy reading "Christmas" across the upper portion.
+- The year "2027" displayed prominently in elegant cream-colored vintage typography in the upper-right corner.
+- A small golden star decoration near the lettering.
+
+5. ARTISTIC STYLE & TEXTURE
+
+Use a sophisticated combination of:
+
+- Vintage mid-century Christmas greeting card aesthetics.
+- Traditional European Christmas illustration.
+- Hand-painted oil and gouache textures.
+- Subtle aged paper grain and authentic print imperfections.
+- Rich navy blue, warm ivory, festive red, evergreen, and antique gold color palette.
+
+The portrait should have a beautiful painterly finish while retaining recognizable facial details. Add delicate printed texture, subtle film grain, and slightly weathered ink to recreate the appearance of a collectible vintage Christmas stamp.
+
+6. LIGHTING & ATMOSPHERE
+
+Soft, warm golden illumination on the subject's face, balanced with cool winter-blue tones in the background. Create a cozy, magical, nostalgic Christmas atmosphere.
+
+7. FINAL OUTPUT
+
+Ultra-detailed, premium vintage Christmas postage stamp artwork, elegant editorial composition, authentic perforated edges, beautiful festive decorations, balanced typography, realistic fabric textures, and sophisticated traditional illustration.
+
+Aspect ratio: 3:4 portrait.
+
+Important: Keep the person's identity recognizable. Do not introduce additional people, unnecessary text, logos, watermarks, or modern graphic elements. Ensure "Christmas 2027" is spelled correctly and clearly readable.
+```
+
+</details>
+
 <a id="nano-banana-christmas-fair-isle-character-sweater"></a>
 ### Fair isle Christmas sweater with a character motif
 
@@ -5117,161 +5310,6 @@ GPT Image 2 · Edit · Source: [@xiaoxiaodong01 on X](https://x.com/xiaoxiaodong
 文字从照片的地点、人物、场景或主题中提炼少量英文关键词、标题、编号或适配金句，并延续下半部分的手绘编辑语言。主标题采用略带稚拙与复古感的手写艺术字，辅助文字使用克制温和的无衬线或衬线字体，可轻微错位、倾斜、拉伸、叠色或产生旧印刷套色偏移，让文字像插画的一部分自然生长在画面中，而不是后期贴上的排版元素。
 
 整体使用米白或浅色背景与大量留白，上下画面通过相同的主体特征、色彩、姿态和视觉符号形成呼应。整体气质轻松、俏皮、复古、温柔、聪明、时髦、幽默、浪漫、松弛，略带笨拙与古怪自信，像一页被精心保存的旧时尚绘本与现代艺术杂志。
-```
-
-</details>
-
-<a id="gpt-image-doodle-fashion-chibi-striped-sweater"></a>
-### Hand drawn doodle chibi in striped sweater
-
-<a href="https://x.com/Sairah_0/status/2092473965927334071"><img src="../../previews/gpt-image-doodle-fashion-chibi-striped-sweater.jpg" width="360"></a>
-
-Starts from a reference image and keeps its identity cues, then specifies the character proportions as a list: oversized head, dot eyes, rosy blush. Separate art style bullets for loose ink lines, light crayon colour and negative space keep the result looking handmade rather than vector.
-
-GPT Image 2 · Edit · Source: [@Sairah_0 on X](https://x.com/Sairah_0/status/2092473965927334071) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`doodle`](tags.md#tag-doodle) [`chibi`](tags.md#tag-chibi) [`fashion-sketch`](tags.md#tag-fashion-sketch) [`hand-drawn`](tags.md#tag-hand-drawn) [`character`](tags.md#tag-character)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Transform the subject from the reference image into a cute, quirky hand-drawn doodle illustration.
-
-Use a minimalist children’s storybook / fashion sketch aesthetic with loose, imperfect black ink lines, visible scribbly pencil strokes, subtle cross-hatching, and a charming handmade feel. Keep the character’s recognizable facial features, hairstyle, face shape, clothing, accessories, and overall identity from the reference while simplifying them into a cute illustrated character.
-
-Character design:
-- Oversized head and small simplified body
-- Simple dot-like eyes and tiny minimal mouth
-- Soft rounded facial features
-- Slight rosy pink blush on the cheeks
-- Messy, expressive hand-drawn hair with many loose sketch lines
-- Slightly exaggerated, playful proportions
-- Natural, relaxed pose with a whimsical fashion-illustration feel
-
-Art style:
-- Black-and-white pencil/ink doodle drawing
-- Rough, imperfect sketch lines rather than clean digital outlines
-- Dense scribbled hair and clothing details
-- Light hand-colored accents
-- Subtle watercolor/crayon-like coloring
-- Minimal shading
-- White or off-white clean background
-- Lots of negative space
-- Cute, innocent, playful, cozy aesthetic
-- Looks like an original handmade notebook/fashion doodle illustration
-
-Preserve the important details of the reference image while converting everything into this consistent doodle-art style. The final image should feel hand-sketched, slightly imperfect, adorable, expressive, and effortlessly stylish, not like polished vector art or 3D cartoon art.
-```
-
-</details>
-
-<a id="gpt-image-exaggerated-anime-subject-redraw"></a>
-### Exaggerated anime girl and fluffy dog redraw
-
-<a href="https://x.com/Zyrellix/status/2052766810500649197"><img src="../../previews/gpt-image-exaggerated-anime-subject-redraw.jpg" width="360"></a>
-
-The prompt names the line work, flat cel shadows and stretched anatomy, then asks for a warped environment with playful perspective. Because it starts from an uploaded subject, the style transfers while the character stays recognisable.
-
-GPT Image 2 · Edit · Source: [@Zyrellix on X](https://x.com/Zyrellix/status/2052766810500649197) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`anime`](tags.md#tag-anime) [`cel-shading`](tags.md#tag-cel-shading) [`exaggerated`](tags.md#tag-exaggerated) [`perspective-distortion`](tags.md#tag-perspective-distortion) [`subject-redraw`](tags.md#tag-subject-redraw)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a trending anime art style image from the uploaded subject. Use confident line-work with slight variation and minimal cel shading using flat shadow shapes. Use bright, saturated colors and clean graphic lighting. The style is defined by exaggerated, cartoonish character proportions featuring highly expressive, simplistic facial features that allow for immense emotional range, with highly varied stretched anatomy.Transform the environment into a slightly warped space with playful perspective distortion and simplified objects. Composition and tone should be energetic, lively, and comedic in a fully stylized, non-realistic world
-```
-
-</details>
-
-<a id="gpt-image-impasto-miniature-split-poster"></a>
-### Family photo paired with impasto painted miniature
-
-<a href="https://x.com/Goodmanprotocol/status/2094347150251655199"><img src="../../previews/gpt-image-impasto-miniature-split-poster.jpg" width="360"></a>
-
-The poster is split into two equal halves, with the original photo locked in place on top and a reimagined thick impasto diorama on white paper below. Exact percentages for the painted area, named palette colors, a list of tactile paint marks and a long avoid list keep the texture physical and the typography in the white space.
-
-GPT Image 2 · Edit · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2094347150251655199) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`split-frame`](tags.md#tag-split-frame) [`impasto`](tags.md#tag-impasto) [`diorama`](tags.md#tag-diorama) [`editorial-poster`](tags.md#tag-editorial-poster) [`oil-painting`](tags.md#tag-oil-painting)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a high-end editorial art poster in strict 3:4 vertical format, divided horizontally into two equal 50% halves, with either a seamless join or a very thin divider.
-
-TOP — ORIGINAL PHOTO
-
-Preserve the photograph exactly: identity, faces, clothing, proportions, poses, expressions, and subject relationships must remain unchanged. Apply only a warm fine-art film grade with soft contrast, lifted shadows, warm highlights, natural vivid color, and subtle grain. Extend the background naturally if needed, without distorting subjects. Generous environmental space is encouraged.
-
-BOTTOM — IMPASTO MINIATURE WORLD
-
-Reimagine the same scene as a poetic miniature diorama made from extremely thick impasto oil paint on pure white textured paper. Keep subjects recognizable but make them tiny, figurine-like, preserving their poses, clothing colors, and key features.
-
-The painted world should occupy 60–75% of the lower half, surrounded by generous white negative space. Use organic, irregular, feathered paint edges, never a rectangular frame.
-
-Include sculptural palette-knife clouds, reflective water or a natural path, small flowers, grass, foliage, rocks, birds, distant scenery, and atmospheric light where appropriate. The environment may become slightly more idyllic and dreamlike.
-
-Make the paint thick, tactile, raised, and three-dimensional, with visible brush and palette-knife marks, paint ridges, drag textures, tiny shadows, and subtle translucent glazes. Keep the paper grain clearly visible.
-
-TYPOGRAPHY
-
-Place elegant typography only in the white space: a large handwritten calligraphy title, a short poetic subtitle, and a small reference number. Use refined olive green, warm gray, or soft blue-gray tones. Keep typography understated.
-
-COLOR & MOOD
-
-Use vivid, natural colors inspired by the photograph: sky blue, lake blue, green, warm yellow, coral, cherry red, peach, cream, and warm white. The overall feeling should be sunny, fresh, warm, joyful, relaxed, and dreamlike.
-
-Avoid: muted or muddy colors, sepia, dark-brown filters, fluorescent tones, flat digital art, smooth airbrush effects, plastic 3D rendering, hard borders, generic fonts, text over subjects, and distorted figures.
-```
-
-</details>
-
-<a id="gpt-image-ink-sketchbook-zine-russian-doodles"></a>
-### Ink Sketchbook Zine Page with Russian Doodles
-
-<a href="https://x.com/ChillaiKalan__/status/2055161056495014250"><img src="../../previews/gpt-image-ink-sketchbook-zine-russian-doodles.jpg" width="360"></a>
-
-Turns any reference photo into a main figure plus smaller side view and detail studies, with hand drawn hearts, stars and Russian captions around it. Pen nib, hatching and ink bleed terms combine with a tilted overhead flatlay camera and window light to make the page look photographed.
-
-GPT Image 2 · Edit · Source: [@ChillaiKalan__ on X](https://x.com/ChillaiKalan__/status/2055161056495014250) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`ink-sketch`](tags.md#tag-ink-sketch) [`sketchbook`](tags.md#tag-sketchbook) [`zine`](tags.md#tag-zine) [`fineliner`](tags.md#tag-fineliner) [`flatlay`](tags.md#tag-flatlay)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Transform any provided reference photo into a vertical 4:5 stylized ink-drawn sketchbook illustration.
-
-Use the person, outfit, pose, accessories, pet, objects, mood, and overall character from the reference photo as the main subject. Do not copy fixed clothing or fixed phrases from previous examples. Adapt all visual details to the new reference image.
-
-Create a high-detail black ink and fineliner illustration on a white sketchbook page. The drawing should fill almost the entire frame, with no fabric element, no colored cloth, and no extra textile foreground.
-
-Composition:
-- one main full-body or main portrait illustration based on the reference photo;
-- 1-3 additional smaller sketch studies inspired by the same subject, such as side view, back view, close-up portrait, accessory detail, pet/object detail, or gesture pose;
-- small hand-drawn decorative elements around the subject: hearts, stars, sparkles, arrows, leaves, dots, mood symbols, tiny doodles;
-- balanced but dense sketchbook layout, editorial zine feeling.
-
-All handwritten text must be in Russian only.
-The text should be random, natural, and relevant to the mood, outfit, season, activity, personality, or atmosphere of the reference photo.
-Do not repeat the same phrases every time.
-Art style:
-expressive handmade sketchbook aesthetic, nostalgic indie zine warmth, high-detail manga-influenced editorial line art, rich black India ink, fineliner, marker and brush-pen hatching, cross-hatching, varied pen nib strokes, subtle ink bleed, visible sketch construction lines.
-
-Render textures from the reference carefully: fabric folds, hair, accessories, shoes, bags, jewelry, pets, objects, skin shadows, material surfaces, and distinctive silhouette.
-
-Camera and format:
-vertical 4:5 format, close-up overhead flatlay photo of a white sketchbook page, slightly tilted top-down angle around 20 degrees, centered composition, drawing filling the screen, visible paper grain and sketchbook edge.
-
-Lighting:
-soft natural diffused morning daylight from a window, even cool-key illumination, subtle diagonal page shadow, gentle softbox fill, neutral whites, deep blacks.
-
-Image quality:
-high-resolution print-quality output, 300 DPI, ultra-crisp ink detail, slight warm tone adjustment, contrast +15, clarity +10, subtle vignette, selective sharpening on ink strokes, minimal noise reduction to preserve paper texture.
-
-Final look:
-contemporary sketchbook photography meets editorial zine illustration, clean, polished, high-fidelity, suitable for print and portfolio presentation.
 ```
 
 </details>

@@ -1,6 +1,6 @@
 # Cinematic scenes and short films
 
-[Back to the list](../../README.md) · All 196 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
+[Back to the list](../../README.md) · All 197 entries · [1](video-cinematic.md) · **2** · [3](video-cinematic-3.md)
 
 <a id="seedance-black-cat-halloween-horror"></a>
 ### Black cat walks a foggy Halloween village street
@@ -1875,6 +1875,45 @@ orbs surround him, ending on a close-up with orbs reflecting in his
 eyes. Teal and warm-amber color grade, hyper-realistic textures,
 shallow depth of field, film grain, atmospheric fog, 15 seconds,
 smooth continuous camera motion, no cuts.
+```
+
+</details>
+
+<a id="seedance-lollipop-chair-editorial"></a>
+### Model with red lollipop and chair in white studio
+
+<a href="https://x.com/MissDelulu9/status/2127976693298352393"><img src="../../previews/seedance-lollipop-chair-editorial.jpg" width="360"></a>
+
+A reference upload locks the face and hair while a timed beat sheet sets each shot: floor closeup, runway tracking walk, backward chair sit, then an orbit into a push in on the eyes. Naming 35mm, 50mm and 85mm lens lengths keeps the look consistent across cuts.
+
+Seedance 2.5 · Reference-to-video · Source: [@MissDelulu9 on X](https://x.com/MissDelulu9/status/2127976693298352393) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`fashion-editorial`](tags.md#tag-fashion-editorial) [`character-reference`](tags.md#tag-character-reference) [`tracking-shot`](tags.md#tag-tracking-shot) [`orbit-camera`](tags.md#tag-orbit-camera)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+FORMAT: 10 seconds, vertical 9:16, 24 FPS. Ultra-photorealistic cinematic fashion editorial, ARRI Alexa 35 look, Kodak Vision3 500T, teal-orange grading, premium lighting.
+
+CHARACTER: Use uploaded reference. Preserve exact facial identity, hairstyle, skin tone and body proportions.
+
+ENVIRONMENT: Endless white infinity studio with glossy reflective floor and soft shadows. One wooden chair with black padded seat and backrest.
+
+CINEMATIC SEQUENCE:
+
+0–1.5s: Extreme close-up. Character lies face-down, head on bent arm, slides a finger across the floor. Red lollipop between lips. Playful eye contact with camera.
+
+1.5–3.3s: Low-angle runway tracking shot. Character walks confidently with elegant model-like steps, dragging the same chair upside down with one hand while holding the lollipop in the other.
+
+3.3–5s: Wide editorial shot. Character sits backward on the chair, one hand holding the lollipop, the other resting over the backrest. Confident direct gaze.
+
+5–6.4s: Medium close-up. Character stands beside the chair, leans against it, grips the backrest, playfully bites the red necktie and winks.
+
+6.4–8s: Low-angle shot. Character leans backward against the chair, arms resting on its backrest, legs crossed, lollipop between lips. Camera performs a cinematic orbit and push-in.
+
+8–10s: Extreme beauty close-up. Character pulls the lollipop away, winks, then gives an intense gaze and mischievous smirk. Finish with a dramatic push-in toward the eyes.
+
+CAMERA & STYLE: Fast whip pans, motion blur, match cuts, Dutch angles, dynamic tracking, cinematic orbits and rapid push-ins. Use 35mm, 50mm and 85mm lens aesthetics.
 ```
 
 </details>
@@ -5016,39 +5055,6 @@ A large custom-built pale mint-green wooden seesaw / dunk-lever structure (thick
 An off-camera operator slowly pumps the opposite end of the lever, tilting the beam so her head and hair repeatedly dunk into the water then lift out, water streaming from her hair and the cloth. Her expression shifts between wide-eyed surprise, a slight smile, and composure as she looks toward camera. Water ripples and drips throughout.
 
 Natural window light, muted filmic color palette, shallow depth of field, slight handheld camera movement that stays locked on the woman and the barrel. Slow, rhythmic, slightly surreal and elegant rather than slapstick. No text, no logos.
-```
-
-</details>
-
-<a id="seedance-vaccination-father-panic-clinic"></a>
-### Father panics during baby's vaccination in 3D clinic
-
-<a href="https://x.com/Zarnab_with_Ai/status/2111280639295275309"><img src="../../previews/seedance-vaccination-father-panic-clinic.jpg" width="360"></a>
-
-The beats escalate in a clear order (nervous baby, terrified father, injection, relief, baby laughs), which keeps the comedy timing readable across 10 seconds. The nurse's calm delivery against the father's exaggerated reaction creates the contrast the joke depends on.
-
-Seedance 2.5 · Text-to-video · Source: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2111280639295275309) · found via [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`3d-animation`](tags.md#tag-3d-animation) [`comedy`](tags.md#tag-comedy) [`pixar-style`](tags.md#tag-pixar-style) [`family-friendly`](tags.md#tag-family-friendly)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create a high-quality, ultra-detailed 3D animated comedy video set inside a bright, modern pediatric clinic. A cute, chubby baby wearing a light green floral romper sits on her father's lap. The father is a heavyset man with messy brown hair, an orange T-shirt, and blue jeans. A blonde female nurse wearing a white uniform, surgical mask, and gloves prepares to give the baby a vaccination.
-
-As the nurse approaches with the syringe, the father becomes increasingly terrified, his eyes widening and his hair standing straight up in exaggerated cartoon fashion. The baby initially looks confused and nervous. When the nurse gives the injection, the father screams dramatically with his mouth wide open, tears streaming down his cheeks, while the baby watches him in surprise.
-
-The nurse calmly continues the procedure, showing a funny contrast between her professional attitude and the father's over-the-top reaction. Finally, the father realizes the injection is over, relaxes, and smiles with relief. The baby bursts into laughter at her father's ridiculous reaction.
-
-Visual Style: Premium 3D animated movie quality, Pixar-inspired character design, expressive facial animations, realistic skin shading, detailed clothing textures, cinematic lighting, soft shadows, vibrant colors, vertical 9:16 composition.
-
-Camera: Medium shot transitioning into close-ups of the father's terrified expressions, the baby's reactions, and the nurse's calm movements. Smooth camera motion and consistent character designs throughout.
-
-Duration: 10 seconds.
-
-Audio: Funny cartoon sound effects, exaggerated scream, subtle clinic ambience, and joyful baby laughter. No dialogue or subtitles.
-
-Important: Maintain consistent character appearances, natural body movements, accurate hand anatomy, and smooth facial expressions. Make the scene humorous, family-friendly, and visually engaging.
 ```
 
 </details>

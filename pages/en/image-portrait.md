@@ -1,6 +1,6 @@
 # Portraits
 
-[Back to the list](../../README.md) · All 297 entries · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
+[Back to the list](../../README.md) · All 300 entries · **1** · [2](image-portrait-2.md) · [3](image-portrait-3.md)
 
 <a id="chatgpt-bw-editorial-portrait-hand-on-chin"></a>
 ### Black and white portrait, man with hand on chin
@@ -3485,6 +3485,128 @@ Nano Banana Pro · Text-to-image · Source: [@Strength04_X on X](https://x.com/S
 
 </details>
 
+<a id="nano-banana-woman-gym-mirror-selfie-red-top"></a>
+### Woman kneeling in gym mirror selfie
+
+<a href="https://x.com/Ankit_patel211/status/2002748754676596985"><img src="../../previews/nano-banana-woman-gym-mirror-selfie-red-top.jpg" width="360"></a>
+
+A structured JSON prompt uses a reference_adherence constraint to lock the face to the input photo while wardrobe, pose, location and lighting are specified field by field. The mirror selfie angle and phone position sit in the composition block so the reflection and framing stay consistent.
+
+Nano Banana 3 · Edit · Source: [@Ankit_patel211 on X](https://x.com/Ankit_patel211/status/2002748754676596985) · 148 likes on 2026-12-08
+
+[`fitness`](tags.md#tag-fitness) [`mirror-selfie`](tags.md#tag-mirror-selfie) [`gym`](tags.md#tag-gym) [`photorealistic`](tags.md#tag-photorealistic)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+{
+  "generation_request": {
+    "constraints": {
+      "reference_adherence": {
+        "facial_fidelity": "100% match",
+        "instruction": "Keep the exact same original face & facial details. "
+      }
+    },
+    "subject": {
+      "demographics": "Woman",
+      "body": {
+        "hair": {
+          "style": "Low ponytail",
+          "details": "Loose strands framing her face"
+        },
+        "expression": "Confident",
+        "head_pose": "Slight tilt",
+        "gaze": "Looking toward the camera"
+      },
+      "apparel": {
+        "upper_body": {
+          "item": "Ribbed long-sleeve crop top",
+          "color": "Dark Crimson red",
+          "details": [
+            "Thumbholes",
+            "Wide scoop neckline"
+          ],
+          "layering": "Matching thin-strap halter top visible underneath"
+        },
+        "lower_body": {
+          "item": "High-waisted athletic shorts",
+          "fit": "Tight-fitting",
+          "color": "Black"
+        },
+        "footwear": {
+          "shoes": "Athletic sneakers",
+          "color": "Black and white",
+          "socks": "White"
+        }
+      },
+      "accessories": {
+        "jewelry": [
+          "Delicate thin gold necklace with small pendant",
+          "Small gold hoop earrings"
+        ],
+        "tech": {
+          "device_model": "iPhone 16 Pro Max",
+          "device_color": "Silver",
+          "case_details": "Black with geometric pattern"
+        }
+      },
+      "pose_action": {
+        "posture": "Kneeling",
+        "type": "Mirror selfie",
+        "hands": {
+          "right_hand": "Holding phone up to capture reflection",
+          "left_hand": "Resting near knee"
+        }
+      }
+    },
+    "scene": {
+      "location": {
+        "type": "Modern commercial gym",
+        "architecture": [
+          "Grey walls",
+          "Exposed ceiling trusses",
+          "Polished dark floor"
+        ]
+      },
+      "background_elements": [
+        "Stationary bike with yellow accents",
+        "Treadmill",
+        "Weight machines"
+      ],
+      "lighting": {
+        "type": "Overhead industrial gym lighting",
+        "quality": "Bright, even",
+        "effects": "Clean highlights on skin and clothing"
+      }
+    },
+    "composition": {
+      "camera_setup": {
+        "type": "High-resolution mirror selfie",
+        "angle": "Slightly high angle",
+        "focus": "Sharp subject focus",
+        "depth_of_field": "Natural, slightly softened background"
+      },
+      "aesthetic_style": {
+        "genre": "Photorealistic digital photography",
+        "theme": "Fitness and lifestyle social media content",
+        "visual_characteristics": [
+          "Clean",
+          "Sharp",
+          "Modern",
+          "Vibrant skin tones",
+          "Detailed fabric textures"
+        ]
+      }
+    },
+    "parameters": {
+      "aspect_ratio": "3:4"
+    }
+  }
+}
+```
+
+</details>
+
 <a id="nano-banana-cgk-airport-travel-editorial"></a>
 ### Woman with passport at Jakarta airport window
 
@@ -4014,6 +4136,32 @@ Purely candid, true-to-life influencer photography.
 No cinematic grading, no stylization, no artificial effects — clean, realistic, and authentic.
 Optional Negative Prompt
 altered face, different identity, plastic skin, over-smoothed skin, cinematic effects, artificial blur, CGI, digital art, illustration, harsh flash, distorted anatomy, extra limbs, cartoon look, text, watermark
+```
+
+</details>
+
+<a id="nano-banana-man-desk-pastel-portrait"></a>
+### Man seated in luxury office beneath pastel portrait
+
+<a href="https://x.com/rowanali09/status/1993698796279345493"><img src="../../previews/nano-banana-man-desk-pastel-portrait.jpg" width="360"></a>
+
+The uploaded face photo is passed as a reference so the same man appears both in the live shot and in the painted wall portrait. Naming the palette, the full body centred framing and the left-side window light keeps the layout controlled.
+
+Nano Banana 3 · Edit · Source: [@rowanali09 on X](https://x.com/rowanali09/status/1993698796279345493) · 137 likes on 2026-12-08
+
+[`portrait`](tags.md#tag-portrait) [`face-reference`](tags.md#tag-face-reference) [`painterly`](tags.md#tag-painterly) [`office`](tags.md#tag-office)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+{
+  "prompt": "A stylish cinematic scene featuring a full-body man sitting confidently on a large wooden desk in his personal luxury office room. He has one leg casually crossed over the other, exuding quiet power and charisma. He is wearing a sophisticated **black suit** (oversized soft-colored blazer and tailored trousers). The background wall features a huge artistic portrait of the **same man**, painted with highly expressive, dynamic pastel brushstrokes, including muted pinks, warm peaches, soft beiges, and pale blues, creating energy and movement. Soft daylight filters through large windows on the left. The mood is high-fashion editorial, with sharp yet dreamy lighting and a clean, sophisticated composition. **Use the uploaded face as a reference for both the man and the painted portrait.**",
+  "style": "cinematic, high-fashion editorial, painterly brushstrokes for background art",
+  "colors": "black suit, pastel portrait (muted pinks, warm peaches, soft beiges, pale blues), warm wood tones, soft daylight",
+  "composition": "full-body shot, man centered, large artistic portrait dominating the background wall, clean lines, sharp yet soft focus",
+  "face_reference_image": "uploaded:31653.jpg",
+  "signature": "Shreya Yadav"
+}
 ```
 
 </details>
@@ -4755,71 +4903,6 @@ Generated with Nano Banana 2 on
 .
 
 Prompt: Create a bold, cinematic portrait 8k ultra HD high details resulation of a confident young man a well groomed beard, looking upward with purpose. He wears vibrant pink sunglasses reflecting neon lights, He wears a black t-shirts. Dramatic lighting in teal and magenta casts bold shadows and highlights across his face. Style: edgy, modern, cyberpunk-inspired studio photography.
-```
-
-</details>
-
-<a id="nano-banana-venice-lagoon-suited-man-balustrade"></a>
-### Man in suit by Venice lagoon balustrade
-
-<a href="https://x.com/pictsbyai/status/2060272145377235381"><img src="../../previews/nano-banana-venice-lagoon-suited-man-balustrade.jpg" width="360"></a>
-
-Each foreground, midground and background layer is named by material and position, which keeps the plants, boats and San Giorgio Maggiore anchored in place. Camera, lens, aperture, shutter and ISO settings plus a named teal and orange grade give the photo a realistic editorial finish.
-
-Nano Banana 2 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2060272145377235381) · 117 likes on 2026-10-29
-
-[`venice`](tags.md#tag-venice) [`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`editorial`](tags.md#tag-editorial)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-A handsome young male adult leans casually with shifted weight against a weathered stone balustrade, facing the camera with a candid, serious expression, his dark, messy, wind-swept hair catching the sunlight. His direct gaze, unsmiling neutral mouth, and relaxed neutral eyebrows convey a confident calm. He is dressed in a well-fitted dark charcoal grey suit jacket and matching trousers over a crisp white t-shirt. His relaxed left hand is tucked inside his left trouser pocket, pushing the jacket back slightly to reveal the shirt, while his right arm rests casually at his side, hanging naturally out of frame against his leg. He interacts with an intricate foreground featuring a flat-topped, off-white matte stone balustrade with classical carved pillars showing slight discoloration, patchy warm cream undertones, and weathered water stains, flanked by the stiff, dark green feather-like fronds of a thriving cycad plant extending into the frame on the bottom left and a palm on the bottom right above medium warm brown striped wooden decking. In the midground, a vibrant turquoise lagoon ripples with boat wakes as a pristine classic wooden motorboat with a white interior glides across the right, balanced by a white vaporetto to the left. The deep background opens up to the stunning historical architecture of San Giorgio Maggiore, showcasing a vintage white marble facade and brick bell tower alongside other classical buildings with warm terracotta roofs. Bright, hard, highly directional natural midday sunlight floods the scene from the front, casting deep black, harshly defined shadows under the subject's chin, beneath the balustrade railing, and from the lush plant leaves. Radiant specular highlights glimmer across the rippling water surface, the tips of the man's hair, his right cheekbone, and his bright white shirt, creating a high-contrast, energetic, and sophisticated upscale Mediterranean travel atmosphere. Shot straight-on as realistic, tack-sharp digital photography using a 35mm to 50mm lens at an aperture between f/8 and f/11 with a fast 1/1000s shutter speed and ISO 100 to freeze the boat motion and maintain a deep depth of field across the layered composition, this clean luxury menswear editorial image features contrast enhancement, highlight recovery, and a subtle teal and orange color grade to elevate the cool tones against the warm architecture, all naturally framed in a 4:5 aspect ratio.
-```
-
-</details>
-
-<a id="nano-banana-wet-pool-portrait-pearl-heart-necklace"></a>
-### Freckled woman in turquoise pool with pearl necklace
-
-<a href="https://x.com/Just_sharon7/status/2044359258008113552"><img src="../../previews/nano-banana-wet-pool-portrait-pearl-heart-necklace.jpg" width="360"></a>
-
-Opens with a face lock line that keeps the reference identity, then stacks skin details such as freckles, droplets and damp glow with named jewelry and a hand pose. Closing camera cues of shallow depth of field, a 35mm lens and soft daylight give a skincare commercial look.
-
-Nano Banana 2 · Edit · Source: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2044359258008113552) · 116 likes on 2026-10-29
-
-[`portrait`](tags.md#tag-portrait) [`reference-face`](tags.md#tag-reference-face) [`wet-skin`](tags.md#tag-wet-skin) [`skincare-commercial`](tags.md#tag-skincare-commercial) [`shallow-depth-of-field`](tags.md#tag-shallow-depth-of-field)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Use the same face from the reference image without changing facial features.
-Cinematic fashion portrait of a young western woman with light freckles across her nose and cheeks, striking bright blue eyes, and fair skin. She is emerging gracefully from a turquoise swimming pool, water dripping from her wet, dark curly hair that clings to her shoulders. Her skin is glistening and damp under soft natural daylight. She wears a delicate light blue pearl necklace featuring a small glass heart pendant and matching diamond stud earrings. One hand is softly touching her cheek, displaying elegant white manicured nails. The image has a luxurious high-end skincare commercial aesthetic, shallow depth of field with a beautifully blurred water background, hyper-realistic details, 8k resolution, shot on a 35mm lens, cinematic lighting.
-```
-
-</details>
-
-<a id="gpt-image-emerald-golden-light-beauty-portrait"></a>
-### Woman in golden side light against emerald gradient
-
-<a href="https://x.com/mehvishs25/status/2072321898973892923"><img src="../../previews/gpt-image-emerald-golden-light-beauty-portrait.jpg" width="360"></a>
-
-Anchoring the face to a reference image, then specifying a diagonal key light, a split-lit shadow side and 85mm f/1.8 optics gives a controlled fashion editorial look. The skin, catchlight and hair detail instructions push the rendering toward magazine-grade realism.
-
-GPT Image 2 · Edit · Source: [@mehvishs25 on X](https://x.com/mehvishs25/status/2072321898973892923) · 115 likes on 2026-10-29
-
-[`beauty`](tags.md#tag-beauty) [`portrait`](tags.md#tag-portrait) [`cinematic lighting`](tags.md#tag-cinematiclighting) [`fashion editorial`](tags.md#tag-fashioneditorial)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-Create an ultra-realistic luxury beauty portrait using the exact same facial identity as the reference image. Preserve the face, facial structure, eye shape, nose, lips, skin characteristics, and overall appearance with maximum accuracy and consistency. The woman has long, silky jet-black hair, naturally luminous fair skin with subtle freckles across the nose and cheeks, striking emerald-green eyes, detailed eyelashes, naturally full eyebrows, and soft matte rose-pink lips. A delicate gold hoop earring adds a refined editorial touch.
-The composition is a sophisticated medium close-up, capturing the head, neck, and upper torso. The subject faces the camera with a confident yet enigmatic expression, maintaining strong eye contact. A few loose strands of hair drift across her face, adding movement and visual interest while keeping her features clearly recognizable.
-Lighting is cinematic and dramatic, featuring a diagonal beam of golden sunlight crossing the face from the upper corner, creating a beautiful interplay of highlights and shadows. One side of the face is softly illuminated while the opposite side falls into rich, atmospheric shadow. The background is a deep emerald-to-black gradient with subtle depth and smooth bokeh, creating a premium fashion-editorial mood.
-Emphasize ultra-realistic skin texture, visible pores, natural complexion details, glossy eyes with crisp catchlights, and highly detailed hair strands. Use elegant cinematic color grading with rich contrast, realistic dynamic range, and luxury magazine aesthetics. Shot on an 85mm portrait lens, f/1.8, shallow depth of field, HDR photography, professional studio quality, Vogue-inspired beauty editorial, luxurious minimalism, photorealistic rendering, premium fashion campaign quality, hyper-detailed 8K resolution.
-
-Portrait style
-
-Style: Hyper-realistic, cinematic luxury beauty photography, high-end fashion editorial, premium magazine cover, sophisticated and emotionally captivating.
 ```
 
 </details>

@@ -1,6 +1,6 @@
 # 信息图与幻灯片
 
-[返回目录](../../README_zh.md) · 全部 95 条
+[返回目录](../../README_zh.md) · 全部 96 条
 
 <a id="gpt-image-encyclopedia-infographic-topic-template"></a>
 ### 詹姆斯韦伯望远镜百科信息图卡片
@@ -345,6 +345,30 @@ GPT Image 2 · 文生图 · 出处: [@TechieBySA on X](https://x.com/TechieBySA/
 
 ```text
 “Ultra-clean modern editorial infographic on the topic of [ROUTINE] routine. Hero visual: a stylized flat-lay or floating arrangement of 3–4 objects closely associated with the routine — slightly angled or in soft perspective, glowing subtly. All elements arranged dynamically around the hero in a non-restrictive editorial layout. Ingredients Section: Label it ‘What You Need’ — include 6–8 items with small icons or emoji illustrations next to each. Each item has a name and a practical quantity or duration written like a recipe (e.g. ‘x minutes of Y’). Arranged in a cluster or list connected visually to the hero. Steps Section: 5–6 numbered panels with arrows or connecting lines forming a logical flow. Each step has a short action label and a small relevant icon. Panels use glassmorphism or frosted card styling. Stats Badges: 4–5 floating pill-shaped badges showing relevant metadata — total time, difficulty, consistency streak, energy cost — displayed as clean minimal bubbles near the hero. Visual Style: Warm, soft editorial background — cream, warm white, or soft morning light tones. Muted earthy accent colors with clean highlights. Bold modern sans-serif typography. Clean vector icons. Subtle grain or paper texture in background. Composition: Hero object cluster centered or slightly offset. Ingredients on one side. Steps flow opposite or below with connecting lines. Stat badges scattered as floating pills. Generous negative space to keep it airy and readable. Lighting: Soft warm natural light feel emanating from the hero cluster. Premium lifestyle editorial aesthetic, social-feed optimized. Ultra-crisp. No watermark.”
+```
+
+</details>
+
+<a id="nano-banana-whiteboard-deep-learning"></a>
+### 白板上的深度学习概念示意图
+
+<a href="https://x.com/flowersslop/status/1988285148715249971"><img src="../../previews/nano-banana-whiteboard-deep-learning.jpg" width="360"></a>
+
+把主题放在真实的白板上，给模型一个具体画面，再加上示意图这一要求，它就会画满方框、箭头和标注，而不是普通场景。标注可以辨认，但连线关系较随意，适合作快速概念草图。
+
+Nano Banana 3 · 文生图 · 出处: [@flowersslop on X](https://x.com/flowersslop/status/1988285148715249971) · 456 赞，统计于 2026-12-08
+
+[`whiteboard`](tags.md#tag-whiteboard) [`diagram`](tags.md#tag-diagram) [`deep-learning`](tags.md#tag-deep-learning) [`education`](tags.md#tag-education)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+a whiteboard on which deep learning is schematically depicted
+
+1) Grok imagine
+2) Nano Banana
+3) Midjourney
+4) GPT-4o
 ```
 
 </details>

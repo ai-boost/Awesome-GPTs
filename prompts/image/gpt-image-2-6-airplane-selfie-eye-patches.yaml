@@ -1,0 +1,267 @@
+id: gpt-image-2-6-airplane-selfie-eye-patches
+title:
+  en: Airplane selfie with tongue out and eye patches
+  zh: 机舱自拍，吐舌头，眼下贴着保湿眼膜
+model: GPT Image 2.6
+mode: image-edit
+category: realism
+tags:
+- selfie
+- airplane
+- lifestyle
+source:
+  name: '@filipugc on X'
+  url: https://x.com/filipugc/status/2129509352398889350
+  credit: filip
+  likes: 160
+  captured: '2026-12-08'
+  posted: '2026-12-05'
+notes:
+  en: 'The prompt names one intentional change, the bra color, and locks everything else to the reference: the white shirt, lighting, white balance and patches. A detailed negative prompt and phone-camera framing keep the result reading as a casual selfie rather than an ad.'
+  zh: 只明确改一处，即把内衣颜色换成浅粉色，并要求灯光、白平衡、白衬衫和眼贴都与参考图保持一致。配合详细的负面提示词和手机自拍构图，让画面更像随手拍，而不是广告。
+prompt: |
+  {
+    "image_type": "Ultra-photorealistic casual smartphone selfie captured inside a premium airplane cabin, authentic social media lifestyle photography with warm ambient lighting, natural imperfections and subtle smartphone processing.",
+    "aspect_ratio": "3:4 vertical",
+    "subject": {
+      "description": "Young adult woman with a deep golden-bronze complexion, long dark hair, defined feminine facial features and naturally curvy proportions, reclining inside a private business-class airplane seat while wearing under-eye skincare patches and making a playful facial expression.",
+      "face": {
+        "shape": "Soft oval face with prominent cheekbones, a gently tapered jawline and rounded chin.",
+        "eyes": "Almond-shaped hazel-brown eyes with subtle olive undertones, looking toward the upper-left side of the image rather than directly into the camera.",
+        "eyebrows": "Thick, dark brown, meticulously groomed eyebrows with a pronounced natural arch and individually visible hairs.",
+        "nose": "Slim, softly contoured nose with a rounded tip and strong reflective highlights along the bridge.",
+        "lips": "Full, defined lips with glossy dusty-pink nude lip gloss and realistic wet reflections.",
+        "expression": "Playful, spontaneous expression with the mouth slightly open and tongue sticking out toward the right corner of the lips.",
+        "skin": "Rich golden-bronze complexion with a dewy, slightly glossy finish, realistic pores, subtle natural tonal variations and small beauty marks near the forehead and chin.",
+        "facial_details": "Strong natural highlights on the forehead, nose bridge, cheekbones and lips, with realistic facial asymmetry."
+      },
+      "makeup": {
+        "style": "Polished warm-toned soft-glam makeup with a luminous finish.",
+        "foundation": "Warm bronze foundation with a natural dewy finish and visible skin texture.",
+        "eyeshadow": "Softly blended warm brown and muted terracotta eyeshadow.",
+        "eyelashes": "Long, dramatic, curled dark eyelashes with noticeable volume toward the outer corners.",
+        "eyeliner": "Subtle dark eyeliner concentrated along the upper lash line.",
+        "bronzer": "Warm golden bronzer across the forehead, temples and cheekbones.",
+        "highlighter": "Pronounced luminous highlights along the nose bridge, forehead and upper cheekbones.",
+        "lip_makeup": "Warm brown-pink lip liner blended into intensely glossy nude-rose lip gloss."
+      },
+      "hair": {
+        "color": "Deep espresso brown, almost black.",
+        "length": "Long hair extending below the shoulders.",
+        "texture": "Predominantly straight, smooth and silky with subtle natural bends.",
+        "hairstyle": "Clean center part with hair worn loose and tucked slightly behind the ears.",
+        "placement": "Hair falls along both sides of the face and rests naturally against the shoulders, shirt collar and airplane seat.",
+        "details": "Visible individual hair strands, natural density, subtle flyaways and soft reflections from the cabin lighting."
+      },
+      "skincare": {
+        "product": "Two large pale-pink under-eye hydrogel skincare patches.",
+        "shape": "Curved crescent-shaped patches with broader rounded outer ends and narrower inner ends.",
+        "placement": "Positioned directly beneath both eyes, extending outward across the upper cheekbones toward the temples.",
+        "color": "Very light translucent blush pink.",
+        "texture": "Thin, moist, slightly translucent hydrogel material with subtle wrinkles and realistic contact against the skin.",
+        "details": "The patches follow the natural contours of the cheeks, with slightly irregular edges and delicate surface reflections.",
+        "critical_requirement": "Both skincare patches must remain clearly visible and match the original reference in size, position, color and material."
+      }
+    },
+    "clothing": {
+      "outer_garment": {
+        "type": "Oversized white long-sleeved button-down shirt.",
+        "styling": "Worn casually open at the front with a wide spread collar and relaxed shoulders.",
+        "fabric": "Lightweight matte cotton or linen-blend fabric with fine natural wrinkles, folded seams and realistic draping.",
+        "color": "Soft cool white with subtle blue-gray shadows caused by the cabin lighting.",
+        "details": "Small white buttons visible along the open front placket, naturally folded collar and loosely draped sleeves."
+      },
+      "bra": {
+        "type": "Minimalist fitted scoop-neck bra with smooth, softly structured cups.",
+        "color": "Soft pastel baby pink with a subtle warm blush undertone.",
+        "fabric": "Smooth matte stretch fabric with delicate woven texture, realistic stitching and natural elasticity.",
+        "design": "Simple solid-colored construction with clean curved edges, without lace, patterns, embellishments or visible branding.",
+        "fit": "Natural close-fitting silhouette with realistic fabric tension and anatomically accurate proportions.",
+        "visibility": "Clearly visible beneath the open white button-down shirt, particularly around the lower portion of the photograph.",
+        "critical_requirement": "Replace only the original white bra with a pastel pink bra. Preserve its original shape, construction, neckline, fit and placement. The oversized outer shirt must remain white."
+      }
+    },
+    "accessories": {
+      "earbuds": {
+        "type": "Small white wireless in-ear earbud.",
+        "placement": "Visible in the ear on the right side of the image, partially surrounded by dark hair.",
+        "details": "Smooth white plastic surface with subtle realistic reflections."
+      },
+      "necklace": {
+        "type": "Fine delicate gold chain necklace.",
+        "pendant": "Tiny pale four-leaf clover-shaped pendant.",
+        "placement": "Resting naturally near the base of the neck.",
+        "details": "Subtle realistic metallic reflections and delicate natural draping."
+      },
+      "bracelets": {
+        "type": "Several stacked thin gold bangles around the raised wrist.",
+        "design": "Combination of polished smooth gold bands and a narrow textured or stone-set bracelet.",
+        "material": "Warm yellow-gold metal with realistic reflective highlights.",
+        "placement": "Stacked closely together near the lower portion of the raised forearm."
+      },
+      "nails": {
+        "length": "Long manicured nails.",
+        "shape": "Elegant almond shape with softly pointed tips.",
+        "design": "Classic French manicure with a glossy pale-pink base and crisp white tips.",
+        "details": "Realistic nail thickness, natural cuticles and delicate surface reflections."
+      },
+      "tattoo": {
+        "placement": "Outer edge of the raised hand and wrist.",
+        "design": "Small partially visible dark fine-line ornamental tattoo.",
+        "appearance": "Naturally embedded ink with subtle irregular edges and realistic skin interaction."
+      }
+    },
+    "pose": {
+      "body_position": "Seated and slightly reclined inside a spacious private airplane seat, upper torso facing the smartphone with a subtle diagonal rotation.",
+      "head_position": "Head tilted slightly toward the left side of the image, with the chin held naturally forward.",
+      "raised_arm": "Arm on the left side of the image bent upward, forearm occupying much of the left foreground.",
+      "hand_gesture": "Raised hand making a relaxed peace sign, with the index and middle fingers extended upward and separated into a V shape while the remaining fingers curl naturally toward the palm.",
+      "hand_placement": "Peace-sign gesture positioned beside the face at approximately cheek and eye level.",
+      "finger_details": "Natural finger curvature, realistic knuckle folds, anatomically correct hand proportions and clearly visible French-tip nails.",
+      "opposite_arm": "Extended toward the smartphone outside the right boundary of the image, consistent with a handheld selfie.",
+      "shoulders": "Relaxed, slightly asymmetrical shoulders resting against the airplane seat.",
+      "gaze": "Eyes directed toward the upper-left side of the image, avoiding direct eye contact with the camera.",
+      "overall_feeling": "Spontaneous, playful in-flight skincare selfie with casual body language and an unposed vacation atmosphere."
+    },
+    "environment": {
+      "location": "Private premium business-class or first-class suite inside a modern commercial passenger airplane.",
+      "seat": {
+        "upholstery": "Dark charcoal-gray or deep navy padded airplane seat with a broad supportive backrest.",
+        "position": "Directly behind the woman, partially concealed by her hair and shoulders.",
+        "details": "Subtle fabric texture, realistic seams and softly rounded cushioning."
+      },
+      "privacy_partition": {
+        "design": "Large sculptural airplane suite privacy shell with curved upper edges.",
+        "lower_section": "Dark charcoal-brown matte partition occupying much of the left background.",
+        "upper_section": "Broad curved ivory-white trim sweeping from the upper-left side toward the right.",
+        "decorative_detail": "Small circular beige-gold inset fixture on the dark partition near the left edge.",
+        "right_background": "Dark rectangular recessed wall panel surrounded by pale gray molded airplane interior surfaces.",
+        "texture": "Smooth matte composite material with subtle realistic reflections and natural shadows."
+      },
+      "ceiling": {
+        "structure": "Modern airplane cabin ceiling with large rectangular overhead panels and visible panel seams.",
+        "color": "Warm gray and muted beige.",
+        "lighting": "Long recessed strips of warm amber-orange LED mood lighting running horizontally across the ceiling.",
+        "fixtures": "Small rectangular overhead reading-light fixture near the upper center of the image.",
+        "perspective": "Ceiling panels and lighting strips recede diagonally into the background, creating realistic airplane cabin depth."
+      },
+      "additional_details": {
+        "left_foreground": "Partially visible beige airplane armrest or side console.",
+        "behind_subject": "Dark soft personal belongings or cushions resting near the back of the seat.",
+        "right_edge": "Light-gray vertical cabin partition with narrow recessed rectangular details."
+      },
+      "atmosphere": "Quiet, private, upscale airplane cabin during a long-haul flight, with warm mood lighting and a relaxed travel atmosphere."
+    },
+    "composition": {
+      "framing": "Vertical close-range upper-body selfie extending from the airplane ceiling panels to the lower torso.",
+      "subject_placement": "Woman positioned slightly right of center, occupying most of the lower three-quarters of the image.",
+      "face_placement": "Face centered approximately 47 percent across the image and 43 percent down from the top.",
+      "headroom": "Generous environmental space above the head, showing the sculptural privacy partition, overhead cabin panels and amber lighting.",
+      "foreground": "Raised forearm and peace-sign hand dominate the left side, while the open white shirt and pastel pink bra occupy the lower-right portion.",
+      "camera_angle": "Handheld frontal selfie perspective from approximately face level, with a subtle diagonal tilt.",
+      "camera_distance": "Approximately 50-70 centimeters from the subject.",
+      "perspective": "Natural smartphone wide-angle perspective with mild foreground enlargement of the raised hand and forearm.",
+      "background_visibility": "Airplane cabin architecture remains clearly recognizable and relatively detailed.",
+      "cropping": "Forearm extends beyond the bottom-left boundary, opposite arm extends outside the right edge and lower torso is cropped naturally.",
+      "depth_of_field": "Relatively deep smartphone focus with mild natural background softness.",
+      "orientation": "Slightly imperfect handheld framing with authentic asymmetry rather than professionally centered portrait composition."
+    },
+    "lighting": {
+      "primary_source": "Bright directional natural light entering from an unseen airplane window.",
+      "secondary_source": "Warm amber-orange recessed airplane cabin mood lighting.",
+      "direction": "Main illumination arriving from the front and slightly from the right side of the image, with warm ambient illumination from above.",
+      "quality": "Mixed directional daylight and soft warm interior illumination.",
+      "facial_lighting": "Strong luminous highlights across the forehead, cheekbones, nose bridge and glossy lips, with gentle shadows around the jawline and hair.",
+      "skincare_patch_lighting": "Soft pale reflections across the translucent pink hydrogel patches, maintaining their moist material appearance.",
+      "body_lighting": "Warm bronze highlights across exposed skin, with darker natural shadows toward the lower portion of the image.",
+      "shirt_lighting": "Cool white and faint lavender-gray shadows across the oversized white shirt, contrasting with the warm skin tones.",
+      "bra_lighting": "Soft natural illumination across the pastel pink bra, preserving its delicate blush color, realistic fabric texture and original shadow placement.",
+      "background_lighting": "Distinct glowing amber-orange ceiling strips combined with subdued charcoal and gray cabin surfaces.",
+      "exposure": "Face and upper body naturally brighter than the surrounding seat, with preserved highlights and moderately deep background shadows.",
+      "white_balance": "Mixed warm and neutral white balance, producing golden skin tones, orange cabin accents and slightly cool white fabric.",
+      "shadow_behavior": "Natural uneven illumination characteristic of a real airplane cabin rather than controlled studio lighting.",
+      "critical_requirement": "Match the original lighting, exposure, shadow placement and color grading exactly. Changing the bra color must not alter the complexion, white shirt, skincare patches or surrounding cabin illumination."
+    },
+    "camera_settings": {
+      "device": "Modern iPhone-style smartphone front-facing camera.",
+      "capture_method": "Handheld arm's-length selfie.",
+      "focal_length_equivalent": "Approximately 24-28mm wide-angle lens.",
+      "aperture_equivalent": "Approximately f/2.2.",
+      "focus": "Automatic smartphone focus prioritizing the woman's face and nearby raised hand.",
+      "sharpness": "Moderate natural smartphone sharpness with slight softness in fine details.",
+      "dynamic_range": "Typical smartphone dynamic range, preserving bright facial reflections while allowing darker cabin shadows.",
+      "image_texture": "Subtle digital noise, light JPEG compression, realistic smartphone processing and faint atmospheric haze.",
+      "resolution_character": "Authentic casually uploaded social media photograph rather than pristine commercial photography.",
+      "processing": "Minimal computational photography, no artificial portrait-mode background blur."
+    },
+    "color_grading": {
+      "style": "Warm, authentic in-flight smartphone lifestyle photography.",
+      "palette": [
+        "Deep golden-bronze skin tones",
+        "Glossy dusty-pink lips",
+        "Translucent pale-pink skincare patches",
+        "Soft pastel baby-pink bra",
+        "Deep espresso-brown hair",
+        "Cool ivory-white button-down shirt",
+        "Warm yellow-gold jewelry",
+        "Charcoal-gray airplane upholstery",
+        "Muted beige cabin ceiling",
+        "Glowing amber-orange mood lighting"
+      ],
+      "contrast": "Medium natural contrast with luminous skin highlights and moderately deep background shadows.",
+      "saturation": "Moderately warm saturation, particularly in the bronze complexion and amber cabin lighting.",
+      "highlights": "Bright, glossy and naturally reflective without excessive artificial HDR.",
+      "shadows": "Deep neutral-brown and cool gray shadows with retained environmental detail.",
+      "processing": "Minimal editing, no cinematic LUT, no artificial film grain, no dramatic color correction and no excessive beauty retouching.",
+      "critical_requirement": "Preserve the original photograph's color grading completely, introducing pastel pink only where the original white bra appears."
+    },
+    "realism_requirements": [
+      "Preserve the exact close-range vertical selfie composition.",
+      "Maintain the playful tongue-out expression and off-camera gaze.",
+      "Accurately reproduce the raised peace-sign gesture and French-tip manicure.",
+      "Preserve both pale-pink crescent-shaped under-eye skincare patches.",
+      "Maintain the long center-parted dark hair and visible white wireless earbud.",
+      "Preserve the open oversized white button-down shirt exactly as in the reference.",
+      "Change the original white bra to a soft pastel baby-pink bra without modifying its shape or fit.",
+      "Maintain the delicate clover necklace and stacked gold bracelets.",
+      "Include the small partially visible wrist tattoo.",
+      "Preserve the curved airplane privacy partition and dark premium seat.",
+      "Accurately reproduce the warm amber-orange overhead cabin lighting.",
+      "Maintain realistic glossy skin reflections, natural pores and subtle beauty marks.",
+      "Preserve the authentic smartphone perspective, slight digital softness and imperfect framing.",
+      "Do not introduce any additional pink tint into the white shirt or surrounding environment.",
+      "The bra color must be the only intentional visual change from the reference image.",
+      "The final result must resemble a spontaneous personal photograph taken during a flight, not a staged advertising campaign."
+    ],
+    "negative_prompt": [
+      "Text, lettering, captions, subtitles, watermarks, logos, buttons, interface elements",
+      "White bra, red bra, purple bra, hot-pink bra, neon-pink bra",
+      "Pink outer shirt, pink cabin lighting, pink color cast across the entire image",
+      "Lace bra, patterned bra, decorative lingerie, altered bra construction",
+      "CGI, 3D render, illustration, cartoon, anime",
+      "Plastic skin, waxy skin, excessive airbrushing, poreless skin",
+      "Artificial facial symmetry, exaggerated facial features",
+      "Unrealistic anatomy, distorted body proportions",
+      "Extra fingers, missing fingers, malformed hands",
+      "Incorrect peace-sign gesture, unnatural wrist position",
+      "Duplicated limbs, floating accessories",
+      "Missing under-eye patches, incorrect patch shape or color",
+      "Opaque facial mask, patches covering the eyes",
+      "Missing tongue-out expression, exaggerated open mouth",
+      "Direct eye contact with the camera",
+      "Short hair, curly hair, different hair color",
+      "Patterned shirt, closed shirt, missing white outer shirt",
+      "Missing jewelry, incorrect bracelets, oversized necklace",
+      "Missing wireless earbud",
+      "Economy-class airplane seating, domestic bedroom, hotel room",
+      "Incorrect cabin architecture, missing amber ceiling lights",
+      "Professional studio lighting, artificial rim lighting",
+      "Artificial background blur, excessive bokeh",
+      "Oversharpening, excessive HDR, extreme saturation",
+      "Altered exposure, altered white balance, different color grading",
+      "Cinematic teal-and-orange color grading",
+      "Professional editorial fashion photography",
+      "Perfectly symmetrical composition",
+      "Visible smartphone, selfie stick, camera reflection or tripod"
+    ]
+  }

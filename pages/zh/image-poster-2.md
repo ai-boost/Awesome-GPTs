@@ -1,6 +1,228 @@
 # 海报与编辑排版
 
-[返回目录](../../README_zh.md) · 全部 225 条 · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+[返回目录](../../README_zh.md) · 全部 230 条 · [1](image-poster.md) · **2** · [3](image-poster-3.md)
+
+<a id="nano-banana-beef-chow-fun-layers"></a>
+### 厨师颠锅把干炒河粉拆成六层标注
+
+<a href="https://x.com/lxfater/status/1993185897337024648"><img src="../../previews/nano-banana-beef-chow-fun-layers.jpg" width="360"></a>
+
+按出锅后的顺序列出各层，并先描述锅内完整成品，让模型生成清晰的分层爆炸图。每层配一组中英双语标签且与层数一一对应，使两种文字都清楚可读。
+
+Nano Banana Pro · 文生图 · 出处: [@lxfater on X](https://x.com/lxfater/status/1993185897337024648) · 115 赞，统计于 2026-11-10
+
+[`food`](tags.md#tag-food) [`chinese-food`](tags.md#tag-chinese-food) [`exploded-view`](tags.md#tag-exploded-view) [`infographic`](tags.md#tag-infographic)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+0) Think first / 先思考再输出 菜品核心组成识别（干炒河牛 / Beef Chow Fun）： 主食：河粉（宽扁米粉） 主蛋白：牛肉片（腌制滑炒） 关键调味：生抽/老抽、蚝油、糖、白胡椒、绍兴酒（或料酒） 典型配菜：豆芽、洋葱、葱段 油与香气：花生油/菜籽油、锅气（wok hei） 最终点缀：葱花、少量胡椒或香油提香 拆分实物层数 N（不含空白层）：典型炒粉结构 → N = 6 层 解构叙事顺序（从颠出来的顶端开始）： 香气/调味粉香 → 顶部点缀 → 牛肉主体 → 配菜脆爽层 → 河粉主食层 → 酱油油润与锅气油层 每层包含：食材名 + 颜色/形态 + 质感/状态 + 风味作用 锅具中的“整体成品”先出现 → 颠锅抛起后解构成悬浮层 最后输出“成品层（Final Bowl）” 画面叙事： 黑色背景 + 顶端金色标题 人物正面朝向观者，手中颠锅 锅里是完整成品，锅上方是分层悬浮 1) 顶端标题输入（金色字） 标题文字（中文/或双语）： 铁锤人独立开发终点：卖炒粉 标题视觉（固定要求）： 金色标题 / golden title text, metallic gold foil or brushed gold, subtle glow, high contrast on black 排版建议： 置于画面最顶端，居中或略偏上居中。 不压住人物头部与悬浮层。 可一行主标题 + 小一号副标题（可选）。 约束： 标题已提供，直接使用，不要擅自改写。 2) 画面与人物输入（黑背景 + 颠锅动作版） 背景设定： 黑色背景 / deep black studio background, matte subtle texture, high contrast spotlight 用户头像要求（必须先让用户提供）： 请用户上传清晰正脸头像（光线均匀、无遮挡、无夸张滤镜）。未提供头像时不要生成具体人物。 厨师化处理（基于用户头像｜必须像本人）： 严格保留用户五官比例、脸型、皮肤质感与年龄特征（不改变性别/种族/身份特征）。 禁止“换脸/重塑成陌生人”；相似度优先。 专业厨师造型：厨师帽、厨师服/围裙（干净、利落）。 可加入自然厨师道具，但不喧宾夺主。 表情与气质：自信、友好、专注。 灯光：人物顶侧柔光 + 轮廓光，使其从黑背景中清晰分离。 人物朝向与姿态（关键）： 人物正面朝向观者（面向“我”），双手操纵锅具/餐具做颠锅动作。 锅具/餐具指定（必填）： 【指定锅具/餐具名称：如炒锅 / wok】 材质与颜色：【铸铁/碳钢 + 深色金属哑光】 动作叙事（已修正的逻辑）： 锅内：完整成品（合体状态）清晰可见。 颠出瞬间：成品从锅里被抛起，立刻开始解构。 锅上方：Layer 1…6 依次悬浮展开，保持重力方向一致、间距清晰。 人物与锅在下方“托举/颠出”，分层在上方“展开叙事”。 3) 菜品基本信息 主题菜品（中文）：干炒河牛 主题菜品（English）：Dry-Fried Beef Chow Fun (Beef Chow Fun) 菜系/风味关键词（可选）：粤式 / wok hei / 咸鲜 / 酱香 / 油润 4) 锅内整体（Whole Dish in Pan / Base State｜固定层） 锅内整体名称：干炒河牛 / Beef Chow Fun 锅内整体描述： 宽河粉裹着深浅相间的酱油色泽，牛肉片油亮嫩滑，豆芽与洋葱夹杂其间，葱段点缀；整体呈现干香咸鲜、带明显锅气的合体成品。 受光与质感： 锅内可见油光与酱色反射，河粉边缘微焦，牛肉表面润泽，热气轻薄上升。 与动作关系： 成品正处于被颠起的瞬间，锅内仍完整，锅上方即将展开分层解构。 5) 实物分层（Layer 1…6｜从颠出来的顶端开始） 总实物层数：N = 6 Layer 1（香气/调味层｜Aroma & Seasoning） 食材：白胡椒粉、微量糖粉、少许炒香蒜末碎 颜色/形态：淡米白/浅金色粉末与细碎颗粒 质感/状态：干燥轻盈、颗粒细小、带热香 作用/风味（可选）：提香、增鲜、制造“干炒”的香气顶端冲击 备注（可选）：胡椒与蒜香形成第一波锅气嗅觉 Layer 2（顶部点缀层｜Top Garnish） 食材：葱花、葱段 颜色/形态：鲜绿色小段/细碎 质感/状态：清新脆嫩、轻微油润 作用/风味（可选）：清香提亮、对比深色酱香 备注（可选）：随热气微微卷曲悬浮 Layer 3（牛肉主体层｜Beef Protein Layer） 食材：滑炒牛肉片、少量酱色包裹 颜色/形态：深棕至红褐色薄片，边缘油亮 质感/状态：嫩滑多汁、微焦香 作用/风味（可选）：主蛋白鲜味来源、与酱香结合 备注（可选）：腌制含生抽、料酒、淀粉形成滑嫩口感 Layer 4（配菜脆爽层｜Vegetable Crunch Layer） 食材：豆芽、洋葱丝、韭黄（可选） 颜色/形态：豆芽乳白带黄头、洋葱半透明浅紫白丝 质感/状态：爽脆多汁、轻微热熟 作用/风味（可选）：增加清甜与脆感，对比主食柔软 备注（可选）：保持短炒，避免出水 Layer 5（河粉主食层｜Rice Noodle Base） 食材：宽河粉 颜色/形态：酱油棕色宽扁带状、部分边缘微焦 质感/状态：柔韧滑弹、干身不粘、带锅气焦香 作用/风味（可选）：承载酱香与油香的主结构 备注（可选）：高温快炒形成“wok hei” Layer 6（汤/酱/油层｜Sauce & Oil / Wok Hei Layer） 食材：生抽、老抽、蚝油混合酱汁、热油薄雾 颜色/形态：深琥珀至黑棕色油亮薄膜/雾化油点 质感/状态：油润浓香、薄而均匀附着 作用/风味（可选）：咸鲜酱香核心、带微甜收口与锅气 备注（可选）：液体层负责把所有实体层“合体”成最终味型 6) 成品层（Finished Dish / Final Bowl） 成品名称：干炒河牛 / Beef Chow Fun 组成描述： 河粉、牛肉、豆芽洋葱与酱油油香在高温锅气中合并成干香咸鲜的一体成品。 主体表现： 宽河粉被酱油与热油均匀包裹，表面油亮、局部微焦；牛肉片嵌入其间，嫩滑带酱香。 顶部点缀： 葱花与葱段落回顶部，形成绿色对比与清香尾韵。 热气/新鲜感（可选）： 现出锅的轻薄蒸汽与油香热雾可见。 容器归位： 成品最终落回指定炒锅/餐具中，形成“解构→合体”的定格。 7) 食物标签（Bilingual Labels｜Layer 对应 + 中英对齐） 胡椒蒜香顶味 / Pepper-Garlic Aroma Crown 对应图层：Layer 1 对齐要点：中英都指向“胡椒粉+蒜末碎”的顶端香气层。 青葱清香点缀 / Fresh Scallion Garnish 对应图层：Layer 2 对齐要点：同步概括“葱花/葱段”的绿色清香装饰层。 滑嫩酱香牛肉 / Tender Soy-Glazed Beef 对应图层：Layer 3 对齐要点：中英一致描述“嫩滑牛肉片+酱色包裹”的主蛋白。 豆芽洋葱脆爽 / Crunchy Bean Sprouts & Onion 对应图层：Layer 4 对齐要点：双语对齐“豆芽+洋葱”带来的脆爽配菜层。 宽河粉锅气主食 / Wok-Hei Flat Rice Noodles 对应图层：Layer 5 对齐要点：中英都强调“宽河粉”与“锅气焦香”主食层。 酱油油润核心 / Soy Sauce Oil Gloss 对应图层：Layer 6 对齐要点：一致指向“生抽老抽蚝油+热油”的酱/油融合层。 干炒河牛合体成品 / Final Beef Chow Fun 对应图层：Finished Dish 对齐要点：整体标签中英一致指向所有层合并后的最终成品。 8) 快速自检  N = 6 合理覆盖灵魂元素（河粉、牛肉、酱油油香、豆芽洋葱、葱、胡椒蒜香、锅气）  包含：主体、关键调味、典型配菜、汤/酱/油、终极点缀  已先写“锅内整体”，再写“颠出来的分层”  分层顺序符合“风味→点缀→主体→配菜→主食→液体酱油油层→合体”  成品层包含所有层的合并结果  标题为用户输入且金色字效果已明确  人物相似度教练检查（需用户头像后执行）： 是否严格保留用户脸型/五官/年龄？→ 待用户头像 相似度是否达到“像本人”？→ 待用户头像 若不够像：减少风格化/回退真实头像特征。  标签对齐检查： Layer 1…6 关键词已列，Labels 全覆盖 中英文语义一致、图层编号真实存在 无遗漏，无需补充
+```
+
+</details>
+
+<a id="gpt-image-architectural-passport-travel-poster"></a>
+### 东京雷门彩铅建筑护照旅行海报
+
+<a href="https://x.com/Naiknelofar788/status/2105486629586796891"><img src="../../previews/gpt-image-architectural-passport-travel-poster.jpg" width="360"></a>
+
+靠对比起效：地标满色且细节密集，城市地图、尺寸标注和立面草图则淡如幽灵地留在象牙色纸面上。简短的配色清单、城市与地标的方括号占位符，以及污迹和擦除construction线等瑕疵清单，共同保住手绘质感。
+
+GPT Image 2.5 · 文生图 · 出处: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2105486629586796891) · 113 赞，统计于 2026-10-28
+
+[`travel-poster`](tags.md#tag-travel-poster) [`colored-pencil`](tags.md#tag-colored-pencil) [`architecture`](tags.md#tag-architecture) [`sketchbook`](tags.md#tag-sketchbook) [`template`](tags.md#tag-template)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a highly detailed “Architectural Passport” travel poster for [CITY / LANDMARK], designed to look like a premium collectible art print that blends colored-pencil illustration, fine ink drawing, vintage architectural documentation, and subtle watercolor texture.
+
+Place the landmark as the dramatic hero, drawn with intricate hand-rendered details, realistic perspective, delicate pencil hatching, visible paper grain, and carefully controlled pops of natural color. Surround it with a faint city map, street names, architectural measurements, tiny elevation sketches, construction lines, botanical details, directional arrows, and miniature diagrammatic studies.
+
+Use an elegant warm ivory paper background with mostly muted graphite, charcoal, terracotta, olive green, dusty blue, and warm beige tones. Keep the background extremely clean and editorial, allowing the landmark to visually emerge from the page.
+
+Add sophisticated typography:
+[CITY]
+[LANDMARK NAME]
+small coordinates, founding/construction date, architectural style, neighborhood name, and tiny archival annotations.
+
+Include one or two miniature architectural detail drawings beside the main structure, as if taken from an architect’s sketchbook. Add subtle imperfections: pencil smudges, uneven ink pressure, erased construction marks, paper fibers, faint halftone texture, and hand-drawn annotation marks.
+
+The composition should feel like a cross between a vintage travel poster, an architectural magazine cover, a museum exhibition print, and a designer’s sketchbook.
+
+Visual hook: make the landmark extremely detailed and colorful while the surrounding city information remains almost ghost-like, creating a striking contrast between “the place” and “the blueprint of the place.”
+
+Vertical 4:5 composition, premium editorial design, sophisticated negative space, ultra-detailed hand illustration, realistic architectural perspective, tactile paper texture, collectible poster aesthetic, visually striking at thumbnail size, no photorealistic rendering, no 3D CGI look.
+```
+
+</details>
+
+<a id="gpt-image-golden-thread-travel-poster-template"></a>
+### 金线串联城市实景与水墨速写的旅行海报
+
+<a href="https://x.com/Goodmanprotocol/status/2105230944617775113"><img src="../../previews/gpt-image-golden-thread-travel-poster-template.jpg" width="360"></a>
+
+一根金线从上方电影感实景中的地标延伸到下方象牙纸上的小幅水墨插画，让两种风格连成一幅画面，而不是生硬的分屏。替换占位符或最后一行的目的地即可，示例图生成的是上海。
+
+GPT Image 2.5 · 文生图 · 出处: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2105230944617775113) · 113 赞，统计于 2026-10-28
+
+[`travel-poster`](tags.md#tag-travel-poster) [`golden-thread`](tags.md#tag-golden-thread) [`ink-illustration`](tags.md#tag-ink-illustration) [`template`](tags.md#tag-template) [`cinematic`](tags.md#tag-cinematic)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a premium 4:5 vertical conceptual travel-art poster for [COUNTRY / CITY / LOCATION / SUBJECT].
+
+TEXT-TO-IMAGE ONLY — generate the entire artwork from [COUNTRY / CITY / LOCATION / SUBJECT] alone.
+
+CORE CONCEPT
+Create a poetic travel memory in which a cinematic realistic destination scene gradually transforms into a delicate hand-drawn illustration through one continuous golden thread.
+
+UPPER SCENE
+Create a breathtaking, highly realistic cinematic view of the most iconic location associated with [COUNTRY / CITY / LOCATION / SUBJECT]. Automatically choose the most atmospheric lighting—sunrise, sunset, golden hour, or blue hour.
+
+Show authentic architecture, landscape, proportions, recognizable local details, realistic materials, atmospheric depth, natural light, subtle film grain, and sophisticated editorial travel-photography composition.
+
+GOLDEN THREAD
+Choose one meaningful visual element from the scene—such as the sun, tower, dome, window, streetlight, mountain peak, river, bridge, cable, or architectural detail—and transform it into one thin golden thread that naturally extends downward from the scene.
+
+The thread should remain continuous, delicate, slightly imperfect, and elegant as it travels into the open space below.
+
+LOWER STORY
+On warm ivory textured paper, let the golden thread evolve into a tiny minimalist ink illustration inspired by [COUNTRY / CITY / LOCATION / SUBJECT].
+
+Automatically choose one meaningful local symbol, traveler, traditional object, miniature landmark, street scene, boat, train, flower, map element, or cultural detail. Draw it with fine black ink lines, subtle hatching, tiny golden accents, and very little detail.
+
+Keep the illustration small and surrounded by generous negative space. It should feel like a quiet continuation of the upper scene rather than a separate picture.
+
+TYPOGRAPHY
+Add minimal refined editorial typography based on [COUNTRY / CITY / LOCATION / SUBJECT]. Use a small destination name, landmark name, or short poetic phrase. Keep the typography subtle and secondary.
+
+FINAL AESTHETIC
+Cinematic travel photography × delicate ink illustration × continuous golden thread × warm ivory paper × poetic visual storytelling × premium editorial art print.
+
+The upper scene should feel authentic and visually dominant, while the lower illustration feels like a beautiful hand-drawn memory emerging naturally from the destination.
+
+Avoid split-screen rigidity, collage clutter, disconnected illustration, random objects, cartoon styling, distorted architecture, excessive text, logos, watermarks, heavy vintage effects, or generic travel imagery.
+
+FORMAT: 4:5 vertical, sophisticated museum-quality travel artwork, generous negative space. Generate for new york
+```
+
+</details>
+
+<a id="nano-banana-messi-argentina-travel-poster"></a>
+### 梅西外套内嵌阿根廷地标旅游海报
+
+<a href="https://x.com/sipteaandcoffee/status/2062690114497851717"><img src="../../previews/nano-banana-messi-argentina-travel-poster.jpg" width="360"></a>
+
+把地标拼贴叠加在人物的夹克和背包上，形成双重曝光效果。纯色米色背景、向上的视线，以及右侧醒目的字标和口号，让版面干净、具有广告感。
+
+Nano Banana 2 · 文生图 · 出处: [@sipteaandcoffee on X](https://x.com/sipteaandcoffee/status/2062690114497851717) · 113 赞，统计于 2026-10-29
+
+[`double-exposure`](tags.md#tag-double-exposure) [`travel-poster`](tags.md#tag-travel-poster) [`typography`](tags.md#tag-typography) [`celebrity`](tags.md#tag-celebrity)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Nano Banana 2 on Higgsfield
+
+Prompt: Ultra-premium travel tourism poster featuring Lionel Messi, designed in a sophisticated double-exposure style. A highly detailed cinematic portrait of Lionel Messi standing confidently against a warm beige minimalist background, wearing a sleek black bomber jacket and backpack, holding a smartphone in one hand. His gaze is directed upward with a determined and inspirational expression.
+Inside his silhouette, a breathtaking montage of Argentina's iconic landscapes and landmarks is seamlessly blended, including the colorful houses of La Boca in Buenos Aires, the majestic Perito Moreno Glacier in Patagonia, dramatic Andean mountains, the iconic Obelisco, vibrant tango streets, golden-hour reflections on the Río de la Plata, and the thundering Iguazu Falls. Small birds fly across the sunset sky, enhancing the sense of freedom and discovery.
+Elegant modern typography on the right side reads "ARGENTINA" in large bold letters with subtle Argentine flag accents (light blue and white). Premium tourism campaign branding includes motivational travel slogans such as "Move. Explore. Feel." and "Time to Discover." Clean luxury advertising layout, high-end magazine cover aesthetic, soft golden lighting, realistic skin texture, ultra-sharp details, cinematic color grading, professional commercial photography, destination marketing campaign, award-winning graphic design, photorealistic double exposure, depth, atmosphere, and storytelling.
+Style Keywords:
+Double exposure, luxury tourism poster, cinematic portrait photography, travel advertisement, premium branding, photorealistic, ultra-detailed, warm beige tones, golden hour lighting, editorial design, modern typography, inspirational travel campaign, 8K quality, masterpiece composition.
+```
+
+</details>
+
+<a id="gpt-image-photo-scratchboard-diary-poster"></a>
+### 上半旋转木马照片，下半刮画墨线日记海报
+
+<a href="https://x.com/harboriis/status/2113153634833993796"><img src="../../previews/gpt-image-photo-scratchboard-diary-poster.jpg" width="360"></a>
+
+海报由一条笔直分割线分成等高上下两半：上半为铺满的参考照片，下半把同一主体重绘为黑色墨块，内部白色刻线，墨块外延伸为象牙纸上的黑色钢笔线条。严格限定的配色与手写字体分区（标题、经纬度、日记说明）让版式稳定统一。
+
+GPT Image 2.5 · 上传图改图 · 出处: [@harboriis on X](https://x.com/harboriis/status/2113153634833993796) · 111 赞，统计于 2026-10-29
+
+[`scratchboard`](tags.md#tag-scratchboard) [`editorial-poster`](tags.md#tag-editorial-poster) [`photo-to-illustration`](tags.md#tag-photo-to-illustration) [`monochrome`](tags.md#tag-monochrome) [`handwritten-type`](tags.md#tag-handwritten-type)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a high-resolution, vertical 2:3 editorial art poster using the uploaded reference photo.
+
+TOP HALF: Use the original photograph full bleed, preserving the subject's identity, appearance, natural lighting, and photographic quality. Crop carefully if needed. No borders or margins.
+
+BOTTOM HALF: On textured ivory paper, create a monochrome scratchboard illustration of only the main subject and essential accessories. Place a large, rough-edged black ink block in the center. The figure must be larger than the block, with roughly two-thirds inside it and the lower third breaking out onto the ivory paper. Add loose horizontal ink strokes beneath the feet for grounding.
+
+Inside the black block, use fine white and light-grey etched linework. Outside it, continue the same figure in expressive black pen strokes on ivory. Ensure a seamless transition between both tonal styles. Avoid excessive hatching and unnecessary background details.
+
+COLORS: The bottom half must use only black, white, and ivory, with subtle paper grain.
+
+TYPOGRAPHY: Use rough, upright handwritten lettering.
+
+- Top left: a 2 to 4 word title across two lines, followed by three short lowercase verbs separated by periods.
+- Top right: latitude and longitude on two lines only.
+- Bottom left: the location or theme followed by “DIARY.”, with a short descriptive sentence beneath.
+- Keep all typography black on ivory, natural and imperfect, never cursive.
+
+FINAL COMPOSITION: Exactly one standalone poster with two equal horizontal halves and one perfectly straight dividing line. Preserve the original subject's identity and proportions. Maintain generous negative space and a restrained, collectible editorial aesthetic, combining documentary photography with expressive hand-printed illustration. Print quality, 2:3 vertical aspect ratio.
+```
+
+</details>
+
+<a id="gpt-image-titanic-still-handmade-paper-poster"></a>
+### 上方电影剧照，下方小幅纸面素描与 TITANIC 字样
+
+<a href="https://x.com/weiinberg/status/2102985897625239876"><img src="../../previews/gpt-image-titanic-still-handmade-paper-poster.jpg" width="360"></a>
+
+将画面分为照片区和下方的小幅插画区，照片保持写实，插画只占很小一部分并留出米白空白。限定四种取样色并要求边缘不规则，让插画保持平面手绘质感，而不是精致的数码感。
+
+GPT Image 2.5 · 上传图改图 · 出处: [@weiinberg on X](https://x.com/weiinberg/status/2102985897625239876) · 109 赞，统计于 2026-10-29
+
+[`editorial-poster`](tags.md#tag-editorial-poster) [`handmade-paper`](tags.md#tag-handmade-paper) [`film-still`](tags.md#tag-film-still) [`minimal-typography`](tags.md#tag-minimal-typography)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a sophisticated 3:4 vertical editorial art poster based directly on the uploaded photograph. Divide the composition into two equal horizontal panels.
+
+Upper panel: retain the photograph as the primary visual, preserving the people, facial appearance, pose, wardrobe, props, lighting, atmosphere, colors, and photographic realism. Do not reinterpret or substantially alter the scene. Apply only a restrained, high-end editorial grade with subtle tonal refinement and natural film-like texture.
+
+Lower panel: create a very small, centered handmade-paper interpretation of the key visual relationship from the photograph. Reduce the recognizable figures and essential gesture into an understated graphic illustration made from delicate, slightly irregular hand-drawn contours and a few strong, flat acrylic-style shapes. Use organic imperfections, softly fibrous paper texture, and naturally uneven edges. Limit the artwork to a maximum of four colors sampled or closely derived from the original photograph.
+
+Keep this illustrated element intentionally tiny—approximately 10–20% of the lower panel—and surround it with generous warm ivory/off-white negative space. If typography is included, use only restrained, sophisticated editorial type with minimal visual weight.
+
+The finished piece should resemble a quiet independent art-book cover or gallery print: poetic, restrained, tactile, elegant, and premium. Favor simplicity, subtle imperfections, and visual breathing room over decoration.
+
+Avoid: cartoon aesthetics, watercolor effects, colored-pencil rendering, 3D elements, glossy finishes, excessive detail, busy compositions, commercial advertising aesthetics, or overly polished digital illustration.
+```
+
+</details>
+
+<a id="nano-banana-messi-argentina-double-exposure-poster"></a>
+### 梅西与阿根廷城市全景双重曝光海报
+
+<a href="https://x.com/sipteaandcoffee/status/2063691460529258660"><img src="../../previews/nano-banana-messi-argentina-double-exposure-poster.jpg" width="360"></a>
+
+结构化字段先指定主体和画幅比例，再把城市景观置入人像轮廓内形成双重曝光。晨光、薄雾和体积光束让融合感更像电影画面，而不是拼贴。
+
+Nano Banana 2 · 文生图 · 出处: [@sipteaandcoffee on X](https://x.com/sipteaandcoffee/status/2063691460529258660) · 107 赞，统计于 2026-10-29
+
+[`double-exposure`](tags.md#tag-double-exposure) [`portrait`](tags.md#tag-portrait) [`sports`](tags.md#tag-sports) [`travel`](tags.md#tag-travel) [`poster`](tags.md#tag-poster)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+{
+"PLAYER": "Lionel Messi",
+"COUNTRY": "Argentina",
+"aspect_ratio": "4:5",
+"prompt": "Ultra-premium cinematic double-exposure poster featuring an elite football icon Lionel Messi, captured in a powerful three-quarter pose with a calm yet determined gaze. The portrait dominates the composition, showcasing striking facial features, expressive eyes, and ultra-realistic skin detail. Inside his silhouette unfolds an immersive world of travel, culture, and football excellence. Seamlessly integrate a breathtaking Argentina panorama within the portrait, featuring elegant boulevards, illuminated bridges, modern architectural masterpieces, historic districts, vibrant waterfronts, cultural landmarks, and a world-class football arena. The cityscape should feel organically woven into the athlete's identity, symbolizing ambition, movement, and global influence. Atmospheric dawn lighting with warm amber sunlight breaking through soft clouds, cinematic haze, volumetric beams, subtle lens reflections, and realistic environmental depth. Dynamic layers of architecture, urban textures, and distant skylines create a sense of scale and discovery. Flowing motion elements, wind-swept hair, and subtle energy trails add elegance and momentum. Luxury fashion campaign aesthetic combined with elite sports storytelling, premium tourism advertisement quality, sophisticated editorial art direction, minimal high-fashion typography placement, refined composition, rich contrast, cinematic color grading, photorealistic rendering, hyper-detailed textures, realistic reflections, magazine-cover sophistication, global superstar energy, inspiring travel narrative, contemporary luxury branding, blockbuster promotional artwork, award-winning visual design, masterpiece quality, ultra-high resolution, 8K."
+}
+```
+
+</details>
 
 <a id="gpt-image-split-editorial-poster-photo-to-cutout"></a>
 ### 风车照片变成上下分栏的编辑海报
@@ -1414,6 +1636,64 @@ Create an ultra-detailed 3D stylized creative designer poster featuring a cool y
 Surround the character with floating creative elements including a glowing laptop, professional camera, design books, notebooks, 3D icons, social media symbols, holographic UI panels, graphic design tools, and futuristic blue geometric shapes. Add motivational typography such as "DESIGN MODE", "CREATE • BUILD • INSPIRE", and "CREATIVE NEVER SLEEPS" integrated into the scene.
 
 Include a collectible chibi mini-figure version of the character standing beside the main subject on a display base. Use cinematic blue lighting, glossy reflections, volumetric glow, depth of field, floating particles, luxury toy-photography aesthetics, high-end 3D rendering, Octane Render quality, ultra-sharp details, vibrant neon blue color palette, futuristic creator workspace atmosphere, premium commercial poster design, trending ArtStation style, masterpiece quality, 8K resolution, vertical 9:16 composition.
+```
+
+</details>
+
+<a id="gpt-image-2-6-christmas-in-the-us-vintage-poster"></a>
+### 纽约圣诞复古旅行海报
+
+<a href="https://x.com/Naiknelofar788/status/2129790917641187490"><img src="../../previews/gpt-image-2-6-christmas-in-the-us-vintage-poster.jpg" width="360"></a>
+
+用结构化模板统一版式：标题、手写副标题、邮票、画风和全幅 9:16 格式逐项写明，地名只替换一处。点名帝国大厦、克莱斯勒大厦、黄色出租车等真实地标，让场景可识别，同时禁止变形地标和虚构建筑，避免画面跑偏。
+
+GPT Image 2.6 · 文生图 · 出处: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2129790917641187490) · 57 赞，统计于 2026-12-08
+
+[`christmas`](tags.md#tag-christmas) [`vintage-postcard`](tags.md#tag-vintage-postcard) [`new-york`](tags.md#tag-new-york) [`watercolor`](tags.md#tag-watercolor)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.
+
+PLACE IDENTITY
+
+Incorporate authentic elements that make [PLACE NAME] instantly recognisable:
+
+* Famous landmarks and distinctive architecture.
+* Local culture, traditions and regional details.
+* Authentic buildings, streets and landscapes.
+* Traditional festive customs where applicable.
+* Subtle regional or national flag details.
+* Tiny people enjoying the Christmas atmosphere.
+
+CHRISTMAS ELEMENTS
+
+Include beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.
+
+EDITORIAL DESIGN
+
+At the top, write the destination name in elegant vintage typography:
+
+“CHRISTMAS IN [PLACE NAME]”
+
+Add a delicate handwritten subtitle:
+
+“A Little Winter Magic From [PLACE NAME]”
+
+Include vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.
+
+ART STYLE
+
+Exquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.
+
+Use a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.
+
+FINAL PRESENTATION
+
+Premium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.
+
+FORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture.
 ```
 
 </details>
@@ -4809,468 +5089,6 @@ GPT Image 2 · 文生图 · 出处: [@kingofdairyque on X](https://x.com/kingofd
 
 ```text
 Raw sketchy graphic portrait poster of [HUMAN] wearing [CLOTHING], half-body and large in frame, accompanied closely by [ANIMAL], with a minimal [SCENERY] background. Render in a rough expressive illustrated style with broken black ink contours, loose sketch lines, scratchy hatching, irregular stroke weight, imperfect line edges, fast gestural mark-making, simplified anatomy, flat cel-like shadow blocks, and reduced detail. Use a restrained [COLORS] palette with one dominant warm field, one cool counter-field, dark inked shadows, and a few pale highlight accents. Keep the face oversized and central, crop around mid-torso, and place the animal in the lower foreground or tucked beside the subject, drawn with the same simplified raw linework. Reduce the scenery into only 2 or 3 bold silhouette shapes behind the subject, with no detailed environment rendering. Add a narrow warm off-white poster border and very light print texture. Strong attitude, graphic poster energy, intentionally imperfect strokes, raw and sketchy finish, ar 4:5
-```
-
-</details>
-
-<a id="gpt-image-red-beam-editorial-portrait-poster"></a>
-### 红色光束实验编辑人像海报
-
-<a href="https://x.com/Goodmanprotocol/status/2092471662126211143"><img src="../../previews/gpt-image-red-beam-editorial-portrait-poster.jpg" width="360"></a>
-
-提示词用主体、干扰方式、标题、配色、情绪几个槽位做成模板，只允许一种干扰效果，避免画面互相抢戏。中性色加单一强调色，配合与人物重叠的超大标题，形成编辑杂志感。
-
-GPT Image 2 · 文生图 · 出处: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2092471662126211143) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`editorial`](tags.md#tag-editorial) [`typography`](tags.md#tag-typography) [`portrait-poster`](tags.md#tag-portrait-poster) [`template`](tags.md#tag-template) [`red-accent`](tags.md#tag-red-accent)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a medium-sized 9:16 experimental editorial portrait poster using the following customizable inputs:
-
-Subject: [Adult Male or Female Portrait]
-Interference: [Color Split / Narrow Light Beam / Horizontal Cut / Motion Veil]
-Title: [Title]
-Palette: [Main Neutral Tones + One Accent Color]
-Mood: [Sharp / Cinematic / Restrained / Experimental]
-
-Create a striking close-up or waist-up portrait with the subject occupying a strong portion of the frame. Preserve realistic facial features, natural skin texture, authentic hair, realistic proportions, clear emotion, and a strong silhouette. The portrait must work visually as a fashion photograph before the graphic intervention is applied.
-
-Use only one primary interference method:
-
-Color Split: Uneven translucent bands selectively shift, reveal, separate, or distort portions of the portrait.
-
-Narrow Light Beam: A single controlled beam cuts across the face or body and continues naturally into the surrounding space.
-
-Horizontal Cut: Bold horizontal bands interrupt selected areas of the portrait and interact with oversized typography.
-
-Motion Veil: Keep the main portrait sharp while selected areas create subtle horizontal photographic motion trails.
-
-Make typography an integral part of the composition. Use one dominant headline, allowing letters to crop beyond the frame, overlap the subject, disappear behind the body, or interact with the interference.
-
-Keep supporting text minimal: one small series label and one short phrase.
-
-Use mostly black, white, grey, charcoal, or deep neutral tones, plus one accent color. Keep skin tones natural and avoid excessive warmth or yellow grading.
-
-Add only a few subtle graphic details such as fine lines, circles, or open corner marks when necessary.
-
-The final composition should feel like a premium fashion editorial, contemporary photography poster, or experimental art-direction piece—clean, intentional, sophisticated, and visually balanced.
-
-Avoid multiple competing effects, dense text, UI elements, heavy glitches, random collage, excessive decoration, numbering, “Vol.” or “Issue” labels, sparkle symbols, logos, watermarks, distorted anatomy, plastic skin, oversaturation, and generic template aesthetics.
-
-Keep the overall treatment medium in scale, refined, adaptable, and universally applicable to different people, titles, themes, palettes, and editorial concepts.
-```
-
-</details>
-
-<a id="gpt-image-restaurant-shaped-standee-template"></a>
-### 夏日饮品餐饮异形立牌
-
-<a href="https://x.com/MrLarus/status/2059248197910827364"><img src="../../previews/gpt-image-restaurant-shaped-standee-template.jpg" width="360"></a>
-
-用方括号模板预留品牌、产品、卖点和促销字段，可套用到任何菜单。它要求不规则异形轮廓和完整底座，并规定从主标题到主推产品再到价格的阅读顺序。
-
-GPT Image 2 · 文生图 · 出处: [@MrLarus on X](https://x.com/MrLarus/status/2059248197910827364) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`standee`](tags.md#tag-standee) [`restaurant`](tags.md#tag-restaurant) [`food-photography`](tags.md#tag-food-photography) [`template`](tags.md#tag-template) [`pop-signage`](tags.md#tag-pop-signage)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-请生成一张高完成度的「餐饮异形展架 / 立牌」设计图，用于展示餐饮门店的新品推荐、招牌产品、套餐促销或品牌活动信息。
-
-【基础信息】
-品牌名：【品牌名】
-主标题：【主标题】
-副标题：【副标题】
-辅助短句：【短句1】｜【短句2】｜【短句3】
-主题方向：【主题方向，例如：爆辣夜市风 / 金黄浓郁风 / 清新轻食风 / 山野自然风 / 甜品下午茶风 / 快餐促销风】
-主色调：【主色调】
-辅助色：【辅助色】
-点缀色：【点缀色】
-画幅比例：【建议 3:4 竖版】
-
-【产品内容】
-主推产品：【主推产品】
-辅助产品1：【辅助产品1】
-辅助产品2：【辅助产品2】
-辅助产品3：【辅助产品3】
-辅助产品4：【辅助产品4】
-加料 / 配角产品：【加料或配角产品，例如：饮品 / 小食 / 配菜 / 酱料 / 甜品】
-
-【卖点标签】
-【卖点1】
-【卖点2】
-【卖点3】
-【卖点4】
-【卖点5】
-【卖点6】
-
-【促销信息】
-【促销信息1】
-【促销信息2】
-【促销信息3】
-
-【最重要要求】
-避免生成门店场景效果图或墙上海报展示图。请直接生成“一张完整的异形立牌成品展示图”：
-- 背景必须为纯白色
-- 画面中只保留一个完整的异形餐饮立牌主体
-- 不要餐厅环境
-- 不要商场背景
-- 不要玻璃门、桌椅、墙面、人物、地面透视场景
-- 不要任何真实空间背景
-- 立牌主体必须完整显示
-- 异形轮廓必须完整清晰
-- 底座必须完整露出
-- 整体像一张已经抠好的门店物料成品图 / 设计提案展示图 / 电商展示图
-
-【画面形式】
-这是一张“门店异形展架 / 立牌”的完整设计，避免普通矩形海报处理。
-整体应采用明显的“不规则异形裁切轮廓”，有完整外边缘，边缘可带白色或浅色描边，具有真实门店物料感。
-立牌应有明确底座，整体像可落地摆放的 KT 板 / 泡沫板 / 亚克力 / 写真喷绘展架成品。
-
-【构图结构】
-整体采用竖版、中心聚焦、信息分层清楚的结构：
-
-1. 顶部区域：
-放超大主标题，标题必须醒目、有冲击力、有餐饮 POP 招贴感。
-字体可以厚重、手写感、招贴感、潮流感，但要清晰易读。
-标题是整张图的第一视觉焦点。
-
-2. 中部核心区域：
-中间放最大主推产品，作为主视觉主体。
-主菜必须最大、最饱满、最诱人，突出食欲感。
-围绕主菜搭配 2~5 个辅助产品，形成丰富的产品组合，前后层次明确，主次分明。
-
-3. 周边信息区域：
-在主菜和辅助产品四周加入少量标签元素、推荐标、贴纸框、手写箭头、卖点说明、小标题、小气泡标签等，使其具有“餐饮门店促销物料”的视觉特征。
-但要控制层级，做到“热闹但不乱”。
-
-4. 底部促销区域：
-底部放价格信息、套餐信息、活动信息或新品尝鲜信息。
-价格数字要相对突出，易读清晰。
-如果没有特别要求，默认不要二维码。
-
-【视觉风格要求】
-整体风格应属于“餐饮转化型视觉 + 门店 POP 异形立牌”：
-- 强调食欲感
-- 强调信息可读性
-- 强调商业落地感
-- 强调门店物料感
-- 强调异形轮廓感
-
-避免极简杂志海报、电商详情页、纯平面插画海报方向。
-
-【食物表现要求】
-所有食物必须采用真实商业美食摄影质感：
-- 食物清晰真实
-- 有食材颗粒感
-- 有酱汁、汤汁、油光、热气、层次感
-- 有丰富细节，如葱花、辣椒、芝士、香草、蔬菜、水果、虾仁、肉块等
-- 主食要饱满，不能扁平
-- 看起来必须“能激发食欲”
-禁止过度插画化、卡通化、低质拼贴化。
-
-【版式与信息层级】
-整张立牌的阅读顺序应为：
-主标题 → 主推产品 → 辅助产品 → 卖点标签 → 价格 / 活动信息
-
-信息量可以较丰富，但必须有明确层级：
-- 主标题最大
-- 主菜次大
-- 辅助菜稍小
-- 卖点标签较小
-- 底部促销清晰醒目
-
-【适配范围】
-该模板需要适用于不同主题餐饮内容，例如：
-- 面 / 饭 / 粉 / 小吃
-- 火锅 / 菌汤 / 地方菜
-- 轻食 / 沙拉 / 咖啡简餐
-- 早餐 / 套餐 / 快餐
-- 茶饮 / 甜品 / 下午茶
-- 节日促销 / 新品上市 / 爆品推荐 / 双人套餐
-
-【输出要求】
-请输出一张高清、清晰、商业完成度高的异形立牌设计图，满足以下条件：
-- 白色背景
-- 完整异形轮廓
-- 完整底座
-- 只展示立牌本体
-- 不带真实场景环境
-- 不带人物
-- 不带门店背景
-- 默认不带二维码
-- 适合用于系列案例展示、设计提案、社交媒体发布、模板复用
-```
-
-</details>
-
-<a id="gpt-image-rio-ticket-pop-up-diorama-poster"></a>
-### 从旅行票据中升起的里约微缩立体场景
-
-<a href="https://x.com/john_my07/status/2091408386466214031"><img src="../../previews/gpt-image-rio-ticket-pop-up-diorama-poster.jpg" width="360"></a>
-
-前景手持做旧票据来确立比例，微缩城市从票据后方以纸、木、石膏的分层结构升起并带有投影。逐一指定每幅速写在奶油色纸面上的位置，再要求中心清晰、四周略虚，让版面保持可控。
-
-GPT Image 2 · 文生图 · 出处: [@john_my07 on X](https://x.com/john_my07/status/2091408386466214031) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`travel-poster`](tags.md#tag-travel-poster) [`diorama`](tags.md#tag-diorama) [`paper-craft`](tags.md#tag-paper-craft) [`miniature`](tags.md#tag-miniature) [`vintage`](tags.md#tag-vintage)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a highly detailed, photorealistic miniature travel-poster diorama inspired by Rio de Janeiro, arranged as a handcrafted 3D paper scene on a warm ivory, slightly textured background.
-
-In the foreground, a realistic human hand holds a vintage Brazilian travel ticket or Rio-themed transit card vertically on the left side. Give the card aged paper texture, subtle printing imperfections, elegant typography, and authentic-looking travel details. From behind the card, a miniature Rio de Janeiro landscape physically rises outward like an intricate pop-up diorama.
-
-Make Christ the Redeemer the dominant central landmark, positioned high above a miniature cityscape with lush green mountains surrounding it. Below, build a tiny realistic Rio street featuring a classic yellow taxi, colorful buildings, palm trees, pedestrians, cyclists, street lamps, tiled sidewalks, and small Brazilian urban details. Add Copacabana beach elements in the distance with tiny umbrellas, beachgoers, and a glimpse of the Atlantic Ocean. Layer the architecture and terrain so everything appears physically constructed from paper, wood, plaster, and miniature materials, with convincing depth, cast shadows, overlapping surfaces, and a slight three-quarter perspective.
-
-Around the main 3D scene, incorporate delicate black, charcoal, and muted sepia hand-drawn travel illustrations on the cream paper. Include a small Sugarloaf Mountain sketch in the upper left, an artistic Copacabana promenade illustration in the upper right, a detailed Selarón Steps sketch along the right side, and a small Ipanema beachfront skyline drawing near the bottom. Add subtle handwritten travel notes, tiny map markings, architectural outlines, compass symbols, postage-stamp details, and understated Brazilian travel annotations.
-
-Keep the composition refined rather than crowded. Blend realistic miniature photography with vintage travel-journal design, tactile paper fibers, faint ink bleed, imperfect hand-drawn lines, warm natural studio lighting, gentle shadows, subtle film grain, and a sophisticated cream, charcoal, muted green, ocean blue, and Brazilian yellow palette.
-
-The final image should feel like a premium collectible Rio de Janeiro travel postcard transformed into a physical miniature world, with the central diorama sharply detailed and the surrounding illustrations slightly softer. Highly realistic human hand and fingers, believable miniature materials, cinematic product photography, editorial travel-magazine aesthetic, shallow depth of field, ultra-fine textures, photorealistic 3D details, vertical 4:5 composition, 8K quality.
-```
-
-</details>
-
-<a id="gpt-image-santorini-family-travel-diary-print"></a>
-### 圣托里尼家庭旅行日记 照片叠印孔版版画
-
-<a href="https://x.com/frametheory058/status/2098253373237875074"><img src="../../previews/gpt-image-santorini-family-travel-diary-print.jpg" width="360"></a>
-
-撕纸过渡把同一场景分成两半，上方是自然的日落照片，下方是同一家人的藏青、赤陶与象牙色孔版印刷版本。要求上下两部分人物身份一致，让版画读起来像是照片的重新讲述。
-
-GPT Image 2.5 · 文生图 · 出处: [@frametheory058 on X](https://x.com/frametheory058/status/2098253373237875074) · 发现于 [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
-
-[`travel-poster`](tags.md#tag-travel-poster) [`santorini`](tags.md#tag-santorini) [`risograph`](tags.md#tag-risograph) [`family`](tags.md#tag-family) [`torn-paper`](tags.md#tag-torn-paper)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Design a vertical 4:5 Santorini travel diary. Above, show a fictional couple kissing their smiling daughter’s cheeks at sunset, among white houses, blue domes and sea. Use natural photographic skin and hands. Below a torn-paper transition, reinterpret the same family as a navy, terracotta and ivory screen print with rough ink and risograph texture. Keep identities consistent. Add only “TRAVEL DIARY”, “Sept 11, 2026”, “SANTORINI — GREECE”, “MORE GOOD DAYS” and “A SMALL DIARY — #001.” Use sparse stamps and taped photos. No Chinese text, rigid half split, excessive stickers or distorted anatomy.
-```
-
-</details>
-
-<a id="gpt-image-sci-fi-momotaro-key-visual"></a>
-### 科幻桃太郎动画主视觉海报
-
-<a href="https://x.com/SSSS_CRYPTOMAN/status/2046575354555617761"><img src="../../previews/gpt-image-sci-fi-momotaro-key-visual.jpg" width="360"></a>
-
-提示词点明是虚构动画的主视觉图，并要求角色、背景、标志和宣传语一并出现在同一幅插画里，模型因此会生成带标题字标和标语的完整海报版式。一个主题加一句世界观目标就足以得到连贯的构图。
-
-GPT Image 2 · 文生图 · 出处: [@SSSS_CRYPTOMAN on X](https://x.com/SSSS_CRYPTOMAN/status/2046575354555617761) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`key-visual`](tags.md#tag-key-visual) [`sci-fi`](tags.md#tag-sci-fi) [`anime-poster`](tags.md#tag-anime-poster) [`logo-design`](tags.md#tag-logo-design) [`bilingual-prompt`](tags.md#tag-bilingual-prompt)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-[中文]
-设计虚构动画的钥匙视觉图。主题是「科幻桃太郎」。设计有魅力的角色、背景、标志和宣传语，以一幅美丽插画的形式完成，让世界观在一张图中传达出来。
-
-[English]
-Design a key visual for a fictional animation. The theme is "Sci-Fi Momotaro". Design charming characters, backgrounds, logos, and promotional slogans, completed in the form of a beautiful illustration, allowing the worldview to be conveyed in a single image.
-```
-
-</details>
-
-<a id="gpt-image-six-color-low-angle-fashion-campaign"></a>
-### 六色低机位时装广告大片
-
-<a href="https://x.com/ImagineArt_X/status/2097520463811608862"><img src="../../previews/gpt-image-six-color-low-angle-fashion-campaign.jpg" width="360"></a>
-
-地面机位加24mm镜头并倾斜十五度,形成强烈的仰视透视。六种明确的服装颜色配单一纯钴蓝天空,色彩可控,每个人姿势各不相同。
-
-GPT Image 2.5 · 文生图 · 出处: [@ImagineArt_X on X](https://x.com/ImagineArt_X/status/2097520463811608862) · 发现于 [wangrunlin/awesome-gpt-image-2-5-prompts](https://github.com/wangrunlin/awesome-gpt-image-2-5-prompts)
-
-[`fashion`](tags.md#tag-fashion) [`campaign`](tags.md#tag-campaign) [`low-angle`](tags.md#tag-low-angle) [`color-palette`](tags.md#tag-color-palette) [`group-shot`](tags.md#tag-group-shot)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-a fashion campaign for an invented label, shot from a camera on the ground with a 24mm lens tilted fifteen degrees. Six people in electric blue, tomato red, lime green, hot pink, butter yellow and lilac, all posed differently, against plain cobalt sky.
-```
-
-</details>
-
-<a id="gpt-image-snowman-starbucks-collab-poster"></a>
-### 雪王和星巴克冰饮联名海报
-
-<a href="https://x.com/web3annie/status/2046877548966256724"><img src="../../previews/gpt-image-snowman-starbucks-collab-poster.jpg" width="360"></a>
-
-按版面从上到下逐区定义元素，包括标题、饮品、雪王、标签、价格块和周边区，让每个元素落在正确位置。用光泽饮品摄影、浅景深和固定的周边数量描述，保持零售海报的质感与数量一致。
-
-GPT Image 2 · 文生图 · 出处: [@web3annie on X](https://x.com/web3annie/status/2046877548966256724) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`co-branding`](tags.md#tag-co-branding) [`beverage`](tags.md#tag-beverage) [`retail-promo`](tags.md#tag-retail-promo)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A bright, cheerful summer co-branded beverage poster in a clean Chinese commercial advertising style, showing a collaboration between 蜜雪冰城 and STARBUCKS. Vertical poster layout with a soft blue sky background, sunlit greenery, and an outdoor cafe atmosphere. At the top, place both brand logos side by side with a large bold Chinese headline in playful hand-drawn display lettering: 雪王遇见星朋友. Beneath it, add a green ribbon banner with Chinese subheadline text: 米雪冰城 × 星巴克 联名开启, and a smaller line reading "甜蜜加倍·快乐翻倍". Include 2 circular stamp-style graphics: one on the left reading "联名限定", and one on the upper right like a postmark with Chinese text around a small drink icon. In the center foreground on a wooden outdoor table, display 2 iced drinks: on the left, a tall clear cup of vivid green matcha slush topped with a tall swirl of vanilla soft serve and green matcha drizzle, with visible ice texture and a cute snowman mascot logo on the cup; on the right, a tall clear Starbucks-style iced latte with milk and green matcha swirls at the bottom, topped with whipped cream and dark cookie crumbs, with the green siren logo on the cup. In front of the drinks, place 1 cute white snowman mascot figurine with a tiny crown, round body, rosy cheeks, red cape, and a happy wink, sitting and holding a small takeaway coffee cup. Add 2 vertical product name tags beside the drinks: left tag "雪顶抹茶星冰乐", right tag "抹茶雪王奥利奥". On the right midground, place 1 small black chalkboard sign on a wooden easel reading "ICE CREAM & COFFEE" with chalk drawings of an ice cream cone and a takeaway cup. In the lower left, create a torn-paper price block showing a combo offer with large red numbers "¥19.9", green supporting text, and a small green badge reading "立省 ¥6". In the lower center-right, add a "联名周边" area displaying exactly 4 merchandise items: 1 cup sleeve, 1 character keychain or acrylic charm, 1 round badge, and 1 small sticker or token, all using the snowman mascot and coffee collaboration theme. Use warm sunlight, glossy drink photography, shallow depth of field, soft bokeh trees, high contrast product retouching, crisp packaging details, and an upbeat youthful retail-promo aesthetic. Include scattered doodle hearts and playful decorative accents around the typography. Keep all visible text in Chinese except the Starbucks wordmark and the chalkboard text.
-```
-
-</details>
-
-<a id="gpt-image-streetwear-campaign-tagline"></a>
-### 街头服饰广告大片，标语只出现一次
-
-<a href="https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text"><img src="../../previews/gpt-image-streetwear-campaign-tagline.jpg" width="360"></a>
-
-标语加引号，并要求只出现一次，再禁止多余文字、水印和无关标志。凡是有固定文案的广告都可以照这个写。
-
-GPT Image 2.5 · 文生图 · 出处: [OpenAI image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting#render-exact-text)
-
-[`ad`](tags.md#tag-ad) [`fashion`](tags.md#tag-fashion) [`text-render`](tags.md#tag-text-render)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Give me a cool in culture ad / fashion shot for a brand called Thread.
-It's a hip young street brand. The ad shows a group of friends hanging out together with the tagline "Yours to Create."
-Make it feel like a polished campaign image for a youth streetwear audience: stylish, contemporary, energetic, and tasteful.
-Use clean composition, strong color direction, natural poses, and premium fashion photography cues.
-Render the tagline exactly once, clearly and legibly, integrated into the ad layout.
-No extra text, no watermarks, no unrelated logos.
-```
-
-</details>
-
-<a id="gpt-image-strength-dumbbell-fitness-campaign-poster"></a>
-### 巨型哑铃红色健身品牌海报
-
-<a href="https://x.com/AIwithSynthia/status/2048601383545577614"><img src="../../previews/gpt-image-strength-dumbbell-fitness-campaign-poster.jpg" width="360"></a>
-
-用一个超大道具加背景大字建立清晰的视觉层级,并逐一写明模特的肢体姿势。极简黑色影棚、反光地面和单一红色调让画面干净而有高级感。
-
-GPT Image 2 · 文生图 · 出处: [@AIwithSynthia on X](https://x.com/AIwithSynthia/status/2048601383545577614) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`fitness`](tags.md#tag-fitness) [`campaign`](tags.md#tag-campaign) [`typography`](tags.md#tag-typography) [`studio`](tags.md#tag-studio) [`red-black`](tags.md#tag-red-black)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Cinematic fitness campaign, oversized dumbbell placed diagonally like a statement prop, female model in red performance wear and white shorts seated on one side of the dumbbell, one leg bent, one extended, minimal black studio, reflective floor, bold word “STRENGTH” behind in large typography, sharp lighting, ultra-clean composition, luxury sports aesthetic, 1:1.
-```
-
-</details>
-
-<a id="gpt-image-surreal-anime-uncle-posters"></a>
-### 四张带日文标题的超现实动画海报
-
-<a href="https://x.com/aiehon_aya/status/2046499177916682600"><img src="../../previews/gpt-image-surreal-anime-uncle-posters.jpg" width="360"></a>
-
-要求一次生成四种变体并拼成一张图，把设定写成认真又荒诞的动画电影。指定日文标题和播出信息，让模型补全带署名与播出日期的完整海报排版。
-
-GPT Image 2 · 文生图 · 出处: [@aiehon_aya on X](https://x.com/aiehon_aya/status/2046499177916682600) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`movie-poster`](tags.md#tag-movie-poster) [`anime`](tags.md#tag-anime) [`japanese-typography`](tags.md#tag-japanese-typography) [`surreal`](tags.md#tag-surreal) [`grid`](tags.md#tag-grid)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-[中文]
-一个看似真实却微妙地古怪的女装大叔出现的电影海报，4 种。达到专业设计师制作的水平。 企划和设定本身就是那种“这种东西真要拍成电影吗？”的、认真却忍不住想笑的超现实动画。 标题和播出信息也要用日文显示的状态。
-
-[English]
-A movie poster featuring a seemingly realistic yet subtly bizarre cross-dressing older man, 4 variations. Reaching the level of a professional designer's production. The project and setting itself is a surreal animation of the "Are they really making a movie out of this?" kind, serious yet irresistibly funny. The title and broadcast information should also be displayed in Japanese.
-```
-
-</details>
-
-<a id="gpt-image-surreal-self-head-seat-campaign-poster"></a>
-### 坐在自己巨大头颅上的男子海报
-
-<a href="https://x.com/Shorelyn_/status/2060207260685791267"><img src="../../previews/gpt-image-surreal-self-head-seat-campaign-poster.jpg" width="360"></a>
-
-先点明唯一的超现实设定，再用构图、光线、风格分块来固定画面。排版文字逐行写明，包括被划掉的单词，让手写字落在留白处。
-
-GPT Image 2 · 文生图 · 出处: [@Shorelyn_ on X](https://x.com/Shorelyn_/status/2060207260685791267) · 发现于 [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
-
-[`surreal`](tags.md#tag-surreal) [`campaign`](tags.md#tag-campaign) [`streetwear`](tags.md#tag-streetwear) [`typography`](tags.md#tag-typography) [`studio-portrait`](tags.md#tag-studio-portrait)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Ultra-realistic conceptual portrait of a young man with curly hair and light stubble, wearing yellow-tinted rectangular sunglasses, a beige minimal t-shirt, blue jeans, and off-white sneakers. He is sitting casually with a relaxed posture.
-
-The twist: he is seated on a large, hyper-realistic version of his own detached head placed on the ground. The head is scaled up, lying sideways, with the same facial features and sunglasses, creating a surreal self-reflection concept.
-
-Composition: centered, full-body shot, neutral studio background with soft beige tones, minimal aesthetic. Clean negative space.
-
-Typography integrated into the background:
-
-* Handwritten-style text at the top: “HEAVY”
-* Below it, smaller text: “ON MY OWN MIND” with “MIND” crossed out
-* Large, rough, scribbled text in black: “HEAD”
-
-Lighting: soft diffused studio lighting, subtle shadows, high detail, fashion editorial quality.
-
-Style: blend of surrealism and modern streetwear campaign, minimal yet expressive, high-resolution, 8k, sharp focus, natural skin texture.
-
-Mood: introspective, mental weight, identity, self-awareness.
-```
-
-</details>
-
-<a id="gpt-image-teddy-bear-holiday-card"></a>
-### 旧泰迪熊怀旧圣诞贺卡
-
-<a href="https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card"><img src="../../previews/gpt-image-teddy-bear-holiday-card.jpg" width="360"></a>
-
-场景、情绪、风格和限制分成带标签的段落，各项指令互不干扰；贺卡文字逐字给出并限定为唯一文字，排版因此干净。孩子已长大这句设定让画面多了旧照片和手写便签等叙事细节。
-
-GPT Image 2.5 · 文生图 · 出处: [OpenAI image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting#design-a-holiday-card)
-
-[`christmas`](tags.md#tag-christmas) [`holiday`](tags.md#tag-holiday) [`card`](tags.md#tag-card) [`text-render`](tags.md#tag-text-render)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a Christmas holiday card illustration.
-
-Scene:
-a cozy Christmas scene with an old teddy bear sitting inside a keepsake box, slightly worn fur, soft stitching repairs, placed near a window with falling snow outside. The scene suggests the child has grown up, but the memories remain.
-
-Mood:
-Warm, nostalgic, gentle, emotional.
-
-Style:
-Premium holiday card photography, soft cinematic lighting,
-realistic textures, shallow depth of field,
-tasteful bokeh lights, high print-quality composition.
-
-Constraints:
-- Original artwork only
-- No trademarks
-- No watermarks
-- No logos
-
-Include ONLY this card text (verbatim):
-"Merry Christmas — some memories never fade."
-```
-
-</details>
-
-<a id="gpt-image-tennis-hydration-bottle-forced-perspective-ad"></a>
-### 网球运动员递出水瓶的强透视广告海报
-
-<a href="https://x.com/rovvmut_/status/2047245211517256054"><img src="../../previews/gpt-image-tennis-hydration-bottle-forced-perspective-ad.jpg" width="360"></a>
-
-极端广角的低机位让水瓶占据前景，每件服装和道具都写明颜色以保持画面可控。标题按大小层级写明并排在球场地面上，再重复放置标志和网址，得到完整的广告版式。
-
-GPT Image 2 · 文生图 · 出处: [@rovvmut_ on X](https://x.com/rovvmut_/status/2047245211517256054) · 发现于 [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
-
-[`ad-poster`](tags.md#tag-ad-poster) [`forced-perspective`](tags.md#tag-forced-perspective) [`sports`](tags.md#tag-sports) [`beverage`](tags.md#tag-beverage) [`wide-angle`](tags.md#tag-wide-angle)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a hyper-realistic sports advertising poster shot from an extreme wide-angle, low courtside perspective on a bright sunny day at an outdoor tennis court. In the extreme foreground, a male tennis player lunges dramatically toward the camera while thrusting a large matte cobalt-blue insulated water bottle toward the viewer, making the bottle the dominant object in the frame. The bottle is covered with visible condensation droplets and has a brushed metallic gold cap, with the white logo text Aqua printed near the bottom. The athlete wears a clean white athletic t-shirt, bright blue tennis shorts, white wristbands, white socks, and white tennis shoes. His other arm stretches back holding a black tennis racket, with 1 bright yellow-green tennis ball visible near the racket on the right side of the image. The pose should feel dynamic and athletic, with one leg bent deeply and the other extended in a wide lunge across the blue hard court. Use strong midday sunlight, crisp shadows, vivid saturated blues, and a clear cloudless sky, with green trees and a dark fence line in the distant background. Compose it like a premium hydration brand campaign, with sharp focus on the bottle and athlete, dramatic foreshortening, commercial polish, and energetic motion. Add clean white ad typography integrated onto the court surface in the lower half: a smaller line reading Play Hard, a very large bold line reading Hydrate Smart, and a smaller subheading reading Hydration that keeps up with every move.. Place the Aqua logo again in white at the top right, and a small website URL in white at the bottom right reading www.aqua.com.
 ```
 
 </details>

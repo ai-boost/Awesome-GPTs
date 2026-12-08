@@ -1,6 +1,6 @@
 # 特效与变身转场
 
-[返回目录](../../README_zh.md) · 全部 100 条
+[返回目录](../../README_zh.md) · 全部 103 条 · **1** · [2](video-vfx-2.md)
 
 <a id="veo-giant-girl-shibuya-crossing"></a>
 ### 巨型女孩跪在东京街口俯身触碰出租车
@@ -2754,6 +2754,25 @@ Seedance 2.5 · 文生视频 · 出处: [@itxabdullaa on X](https://x.com/itxabd
 
 </details>
 
+<a id="seedance-dart-greenhouse-single-take"></a>
+### 银色飞镖穿过维多利亚式温室
+
+<a href="https://x.com/Aqsahere_/status/2127386601680687114"><img src="../../previews/seedance-dart-greenhouse-single-take.jpg" width="360"></a>
+
+镜头始终保持在飞镖后方45厘米处并沿同一直线运动，形成无剪辑的一镜到底，每个障碍物（蝴蝶、水花、蜜蜂、花瓣、薄雾）都是清晰的节拍。通过引用 image1 固定人物的面部和服装，并明确禁止转向和瞬移，使运动路径保持物理上的一致。
+
+Seedance 2.5 · 参考生视频 · 出处: [@Aqsahere_ on X](https://x.com/Aqsahere_/status/2127386601680687114) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`tracking-shot`](tags.md#tag-tracking-shot) [`single-take`](tags.md#tag-single-take) [`greenhouse`](tags.md#tag-greenhouse) [`viral-trend`](tags.md#tag-viral-trend)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance and throws a small silver dart. The camera follows 45 cm behind the dart as it flies in a perfectly straight line along the center of the wet stone path. It passes through a gap in a cloud of monarch butterflies, cuts through a water arc, flies through a hanging flower planter, passes through dandelion seeds, bursts a tossed orange, slips safely through a swarm of bees, slices one falling rose petal and travels through sparkling mist that creates a small rainbow. Visitors and gardeners react with genuine surprise but remain unharmed, and no animals are hurt. Finally, the dart hits the center of a large round red-and-gold stained-glass flower window at the far end. The camera stops behind it as the window gently vibrates without breaking. Maintain the girl's exact face, hair and outfit from image1, consistent greenhouse layout, realistic physics, natural human reactions, soft daylight, vivid floral colors, detailed textures and smooth camera movement. Keep the dart and camera on the same straight path throughout, with no cuts, turns, teleportation or scene changes. Natural greenhouse ambience and realistic sound effects only, no music.
+```
+
+</details>
+
 <a id="seedance-frozen-time-diner-sequence"></a>
 ### 戴墨镜的光头男人坐在90年代餐厅卡座
 
@@ -3184,6 +3203,45 @@ A hyper-realistic cinematic shot in a dimly lit underground concrete parking gar
 
 </details>
 
+<a id="seedance-lol-kids-color-balls-paint-splash"></a>
+### 幼儿玩彩球，彩球爆开溅出颜料
+
+<a href="https://x.com/Zarnab_with_Ai/status/2109964438225002843"><img src="../../previews/seedance-lol-kids-color-balls-paint-splash.jpg" width="360"></a>
+
+把视频拆成六个编号场景，每段都重复同一节拍（跳上彩球、彩球爆开、开心反应），并固定镜头与角色描述，让六种颜色之间人物保持一致。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2109964438225002843) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`kids`](tags.md#tag-kids) [`3d-animation`](tags.md#tag-3d-animation) [`color-learning`](tags.md#tag-color-learning) [`paint-splash`](tags.md#tag-paint-splash)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a cute, colorful, high-quality 3D animated baby video in a vertical 9:16 format. A cheerful, adorable toddler with big sparkling eyes, soft brown hair, chubby cheeks, and a blue T-shirt with a colorful “LOL KIDS” logo plays with large, shiny colored balls in a bright, minimalist room with warm natural sunlight.
+
+Scene 1 – RED: The baby happily balances and jumps on a glossy red ball. Suddenly, the ball bursts into a spectacular splash of thick red liquid paint, spreading across the floor as the baby lands safely and smiles with excitement. Display the word “RED” in large, bold, white letters at the top.
+
+Scene 2 – BLUE: The baby jumps on a shiny blue ball, which bursts into a beautiful blue paint splash. The toddler laughs joyfully with arms spread wide. Display “BLUE” at the top.
+
+Scene 3 – YELLOW: The baby stands and jumps into a bright yellow paint puddle, creating a playful splash around the little feet. The baby smiles and giggles. Display “YELLOW” at the top.
+
+Scene 4 – GREEN: The baby excitedly jumps above a glossy green ball, raising both arms and smiling toward the camera. Display “GREEN” at the top.
+
+Scene 5 – ORANGE: The baby plays with a shiny orange ball, which bursts into a vibrant orange liquid splash. The toddler sits in the middle of the splash, looking delighted. Display “ORANGE” at the top.
+
+Scene 6 – PURPLE: The baby plays beside a glossy purple ball before jumping into a thick purple paint puddle. Purple liquid splashes dynamically in every direction. End with a close-up of the smiling baby sitting on the clean floor, looking directly at the camera.
+
+Visual Style: Premium 3D cartoon animation, adorable baby character, Pixar-inspired aesthetics, smooth realistic movements, expressive facial animations, vibrant primary and secondary colors, glossy spherical objects, realistic liquid physics, soft studio lighting, warm beige background, subtle floor reflections, cinematic composition, and crisp details.
+
+Camera and Motion: Fixed front-facing camera, full-body framing during each color scene, smooth natural animation, consistent character design, seamless transitions between colors, and a final close-up.
+
+Text Requirements: Show only the correct color name at the top of each scene in large, bold, white uppercase letters. Keep text readable and correctly spelled.
+
+Output: 9:16 vertical video, 1080 × 1920 resolution, approximately 18–20 seconds, cheerful child-friendly atmosphere, no dialogue, no additional text, and consistent character appearance throughout.
+```
+
+</details>
+
 <a id="seedance-magic-pen-boardwalk-vlog"></a>
 ### 夜晚海滨步道，手持发光魔法笔的第一视角
 
@@ -3297,6 +3355,117 @@ Visual: Tracking shot following her as a human hand draws a green crayon path on
 Visual: Air shot as she jumps off an open notebook, performing a trick mid-air over a computer keyboard and desk surface.
 00:25 - 00:30
 Visual: Close-up as she launches into the air, does a 360 spin with her board, and lands precisely back onto the gap between the two giant human fingertips where she started.
+```
+
+</details>
+
+<a id="seedance-miniature-weather-station-macro"></a>
+### 阳光书桌上的微型气象站微距镜头
+
+<a href="https://x.com/Sheldon056/status/2127992657708462458"><img src="../../previews/seedance-miniature-weather-station-macro.jpg" width="360"></a>
+
+开场以微距特写拍摄微型装置，再推镜头，在角色入画前先建立写实质感与尺度对比。每个时间段只配一个动作和一个明确的镜头运动，让长提示词更容易被模型执行。
+
+Seedance 2.5 · 文生视频 · 出处: [@Sheldon056 on X](https://x.com/Sheldon056/status/2127992657708462458) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`miniature`](tags.md#tag-miniature) [`macro`](tags.md#tag-macro) [`mixed-reality`](tags.md#tag-mixed-reality)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a visually spectacular 30-second animated short featuring a tiny hand-drawn 2D weather engineer interacting with a gigantic photorealistic living room.
+
+CHARACTER DESIGN AND CONSISTENCY
+
+A tiny adorable 2D hand-drawn boy with messy dark hair, oversized expressive goggles, a bright yellow raincoat, red scarf, tiny green rubber boots and a miniature weather-control backpack. He carries a silver remote with colorful buttons.
+
+Maintain exactly the same character design, proportions, clothing and facial features throughout the entire video.
+
+VISUAL STYLE
+
+Mixed-reality hybrid animation combining playful 2D hand-drawn character animation with an ultra-photorealistic environment. Whimsical stop-motion physics, expressive movements, realistic water simulations, volumetric clouds, cinematic lighting, exaggerated scale differences, shallow depth of field and charming visual comedy.
+
+30-SECOND SCENE BREAKDOWN
+
+0–4 SECONDS | THE SECRET INVENTION
+
+A gigantic sunlit living room. On an enormous wooden desk sits a miniature weather station made from bottle caps, wires and tiny mechanical parts. The tiny engineer walks in, adjusts his goggles and proudly switches on his machine.
+
+Macro close-up followed by a cinematic push-in.
+
+4–8 SECONDS | THE CLOUD EXPERIMENT
+
+He presses a blue button. A fluffy white cloud emerges and floats above him. He opens his miniature umbrella proudly. Suddenly, the cloud starts raining directly over him. He runs around desperately trying to escape the rain.
+
+Low-angle tracking shot with realistic raindrops.
+
+8–12 SECONDS | THE SNOW DISASTER
+
+He turns another dial. The cloud transforms into a snow machine. Beautiful snowflakes cover the desk. He starts building a tiny snowman, but suddenly an enormous snowball rolls toward him. He jumps onto a giant pencil just in time.
+
+Dynamic overhead camera transitioning into a fast tracking shot.
+
+12–17 SECONDS | THE TORNADO
+
+Panicking, he presses the red emergency button. A miniature tornado forms, sucking in papers, tissues and pencils. The tiny engineer grabs a giant paperclip and desperately holds on as his yellow raincoat flies in the wind.
+
+Dramatic cinematic orbit around the tornado.
+
+17–21 SECONDS | THE GREAT FLOOD
+
+The tornado disappears, but a giant water droplet crashes onto the desk. More droplets follow, creating a miniature flood. The engineer jumps onto a floating pencil and paddles through the water using another pencil.
+
+Water-level tracking shot with realistic reflections and splashes.
+
+21–25 SECONDS | THE FINAL RESCUE
+
+He spots an enormous emergency switch on top of a giant battery. He climbs a charging cable, reaches the switch and pulls it down with all his strength.
+
+Everything suddenly stops. The clouds disappear, the snow stops and the water becomes still. He stands proudly on the battery, exhausted but victorious.
+
+Dramatic cinematic push-in.
+
+25–30 SECONDS | THE COMEDIC TWIST
+
+A gigantic human hand enters the frame holding a glass of cold water and places it beside the tiny engineer.
+
+He freezes and looks up in terror.
+
+A condensation droplet slides down the glass and falls directly onto his weather-control backpack.
+
+The machine suddenly activates again. A tiny cloud appears above his head.
+
+He looks directly into the camera with a defeated expression.
+
+One tiny raindrop falls onto his goggles.
+
+Cut to black.
+
+CAMERA AND CINEMATOGRAPHY
+
+Professional macro cinematography, extreme close-ups, low-angle tracking shots, overhead perspectives, dynamic pans, cinematic push-ins, smooth camera movements, shallow depth of field and realistic environmental scale.
+
+LIGHTING
+
+Warm golden morning sunlight, realistic shadows, atmospheric particles, cinematic highlights and dramatic lightning illumination.
+
+AUDIO
+
+No dialogue and no narration. Use playful orchestral background music, tiny mechanical clicks, cloud formation sounds, rainfall, snow effects, whistling wind, cartoon impacts, thunder, water splashes and a perfectly timed comedic sound at the ending.
+
+STRICT GENERATION REQUIREMENTS
+
+* Total duration: EXACTLY 30 seconds.
+* Aspect ratio: 9:16 vertical.
+* Maintain identical character appearance throughout.
+* Character must remain hand-drawn 2D.
+* Environment must remain photorealistic.
+* Realistic physical interactions and consistent object positioning.
+* Smooth transitions and continuous visual storytelling.
+* No character morphing, flickering, distorted anatomy or random objects.
+* No subtitles, text overlays, logos or dialogue.
+
+CREATIVE DIRECTION: Every second should contain an interesting visual action. Make it feel like a high-budget animated short film with expressive comedy, spectacular miniature-scale interactions and a memorable final twist.
 ```
 
 </details>
@@ -4174,83 +4343,4 @@ Seedance 2.5 · 参考生视频 · 出处: [@leo_xiaolei on X](https://x.com/leo
 
 </details>
 
-<a id="seedance-witch-tea-spell-spat-back"></a>
-### 魔法茶过热，又被吐回杯中
-
-<a href="https://x.com/MahiraEhan/status/2112552026651668836"><img src="../../previews/seedance-witch-tea-spell-spat-back.jpg" width="360"></a>
-
-用一张身份参考图锁定角色，并按严格因果顺序编排动作：魔法细丝接触茶面，茶开始旋转，再到啜饮。明确写出把同一口茶吐回同一只杯子，并列出优先锁定项，让喜剧节奏清楚又不走向卡通物理。
-
-Seedance 2.5 · 参考生视频 · 出处: [@MahiraEhan on X](https://x.com/MahiraEhan/status/2112552026651668836) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`fantasy-comedy`](tags.md#tag-fantasy-comedy) [`magic-effects`](tags.md#tag-magic-effects) [`identity-lock`](tags.md#tag-identity-lock) [`macro-shot`](tags.md#tag-macro-shot)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Duration: 10s | Strict 16:9 Landscape | Native 4K UHD | 24fps. Genre: Cinematic Slice-of-Life Fantasy Comedy / Elemental Magic. Target: Ultra-realistic premium live-action fantasy cinema. Use @ image1 as the sole identity reference; preserve exactly as shown, ignoring only background, pose, framing, and text. Exactly one Character A, with no redesign, duplication, morphing, identity drift, outfit change, or hairstyle change. In an old witch’s kitchen, Character A attempts to make one cup of tea using elemental magic, but the spell becomes unexpectedly powerful. The scene begins with a table-level macro shot of a still ceramic cup of tea while Character A’s tired, unimpressed face remains softly blurred behind it. Character A reaches for the wand and raises it in profile. A thin orange-blue magical filament travels continuously from the wand tip through open space into the center of the tea, visibly making contact with the liquid and creating a subtle glowing ripple and warm reflection inside the cup; only after contact does the tea begin rotating. The stirring starts gently, then accelerates unnaturally fast, creating a small controlled whirlpool and a few droplets rising from the surface without splashing wildly. Character A watches with slightly widened eyes, then makes one quick reverse wand gesture to cancel the spell. The tea immediately becomes still. Character A lowers the wand onto the table, lifts the cup carefully, and takes one small sip. There is absolutely no disgust before tasting. After a brief beat, the excessive heat registers: Character A’s eyes narrow, brows pinch, nose wrinkles slightly, and the lips tighten into a restrained, exhausted grimace. Character A leans forward and spits the same mouthful of tea back into the same ceramic cup, keeping the lower face and cup visible together; show one small restrained spray of liquid leaving the mouth and landing back inside the cup, with no vomiting or excessive saliva. Character A then stares at the cup with quiet offended disbelief while lowering it toward the table, ending during the movement with no smile, camera look, victory pose, freeze frame, or fade. Camera language is cinematic macro depth with rack focus, tight profile, wand insert, readable over-the-shoulder magical contact, overhead tea-whirlpool detail, extreme eye close-up, and tight three-quarter reaction, maintaining consistent screen direction and avoiding chaotic camera shake or teleportation. Audio consists of quiet witch-kitchen ambience, wand ignition, a subtle magical hum, liquid swirling, cancellation sound, a small sip, restrained “ptuh,” soft liquid landing, and a disappointed exhale. Music is cozy, mischievous slice-of-life comedy using acoustic guitar, pizzicato strings, muted piano, playful clarinet, and brushed percussion, with no vocals; build gently during the magical stirring, briefly thin the score as the heat registers, then add one understated plucked accent when the tea lands back in the cup. Keep music below the sound effects and avoid boing sounds, circus music, meme sounds, or laugh tracks. Maintain strict causality: FILAMENT CONTACT → TEA STIRS → SPELL ESCALATES → SPELL CANCELLED → TEA STILL → SIP → HEAT REGISTERS → SAME MOUTHFUL SPAT BACK INTO SAME CUP → DEADPAN REGRET. Priority locks are identity, visible magical contact, continuous tea-state consistency, sip before reaction, the same mouthful visibly returning to the same cup, stable facial anatomy, restrained acting, realistic liquid physics, cinematic close-ups, and readable comedic timing. Negative prompt: duplicate character, duplicate cup, duplicate wand, duplicate tea, missing magical contact, magic hitting table or hand, reaction before sipping, new liquid appearing, whole cup spat out, vomiting, excessive saliva, broken mouth anatomy, premature stirring, instant violent whirlpool, large magical explosion, injury, identity drift, exaggerated acting, cartoon physics, anime, cheap CGI, plastic skin, discontinuity, frozen frames, subtitles, text, logo, watermark.
-```
-
-</details>
-
-<a id="seedance-woman-black-panther-jungle-transform"></a>
-### 身穿黑色紧身衣的女子站在丛林中
-
-<a href="https://x.com/itsSaira_1/status/2106596983565898079"><img src="../../previews/seedance-woman-black-panther-jungle-transform.jpg" width="360"></a>
-
-提示词按时间顺序写成分镜，依次是走动、眼部特写、俯拍倒地、爪子特写和最后的豹脸特写，让每个镜头在变身中都有明确位置。浅景深和负面提示词用来保持画面清晰，避免畸变。
-
-Seedance 2.5 · 文生视频 · 出处: [@itsSaira_1 on X](https://x.com/itsSaira_1/status/2106596983565898079) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`transformation`](tags.md#tag-transformation) [`panther`](tags.md#tag-panther) [`jungle`](tags.md#tag-jungle) [`morph`](tags.md#tag-morph)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Cinematic realistic jungle scene, misty rainforest, soft natural light. A tall woman with long black hair in a glossy black bodysuit walks forward, then crouches low. Extreme close-up of her eyes turning from brown-green to glowing yellow-green with slit pupils. Overhead shot: her body bends forward onto the leaf-covered ground as a black tail appears. Close-up of huge black paws with sharp claws pressing into dry leaves. Final close-up of a black panther's face with glowing green eyes staring at the camera. Smooth morph transformation, shallow depth of field, 4K, ultra detailed. Negative: blurry, deformed, extra limbs, text, watermark, cartoon.
-
-#AIArt #AIVideo #AITransformation #CinematicAI #VisualStorytelling
-```
-
-</details>
-
-<a id="seedance-woman-dragon-jacket-neon-night-market"></a>
-### 身穿龙纹夹克的女主角在霓虹夜市中淡定喝饮料
-
-<a href="https://x.com/Viniai_/status/2101202565321101780"><img src="../../previews/seedance-woman-dragon-jacket-neon-night-market.jpg" width="360"></a>
-
-把15秒拆成带时间码的分段节拍，每段都指定镜头与光线方向，并在各段重复人物与场景的锁定描述，让人物身份和霓虹光线在各镜头间保持一致。用明确的情绪对比描述，即角色镜头平静而人群镜头混乱，来组织画面。
-
-Seedance 2.5 · 文生视频 · 出处: [@Viniai_ on X](https://x.com/Viniai_/status/2101202565321101780) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
-
-[`night-market`](tags.md#tag-night-market) [`neon`](tags.md#tag-neon) [`creature-vfx`](tags.md#tag-creature-vfx) [`timed-beats`](tags.md#tag-timed-beats)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a hyperrealistic cinematic short video, 15 seconds long at 24fps, 1280x720 widescreen, in the visual style of a high-end supernatural-powers commercial/ad — grounded photoreal live-action look with heavy VFX, night-time neon lighting, and a deliberately understated, unbothered performance from the main character throughout.
-
-CHARACTER: A young woman in her mid-twenties with sleek jet-black hair pulled into a high ponytail with a few loose strands framing her face, sharp defined features, and warm olive skin. She wears a fitted crimson-red silk bomber jacket with gold embroidered dragon detailing over a black fitted turtleneck, slim black trousers, and delicate gold hoop earrings with a thin gold chain necklace. Her expression is calm, composed, and faintly amused even amid chaos. Render her with photoreal skin detail, natural proportions, and keep her exact face, hairstyle, and outfit fully consistent across every single shot and camera angle for the entire 15 seconds — no identity drift, no design changes between cuts.
-
-LOCATION: A rain-slicked night market street in a dense, towering Asian megacity — narrow lane packed with glowing neon signage in red, pink, and cyan, hanging paper lanterns, steam rising from food stalls, puddles reflecting the neon glow underfoot, and tightly packed multi-story buildings with illuminated windows rising into a hazy, overcast night sky. Keep this lighting, architecture, and atmosphere fully consistent across every shot.
-
-CREATURE: A massive bioluminescent alien insectoid monster with an iridescent green-teal-purple segmented carapace, multiple armored clawed legs, and wing-like appendages, crashing through a large market structure/scaffolding in the background and causing the surrounding crowd to flee in panic. Keep its design, color, and proportions consistent in every shot it appears in.
-
-ACTION SEQUENCE (chronological, 0:00-0:15, render the complete sequence in this order without skipping or shortening any beat):
-0:00-0:04 — Opens with the main character seen from behind and then in side profile, standing calmly amid a moving, bustling night-market crowd, casually sipping from a beverage can, while neon signage flickers and reflects in the wet street around her and the crowd moves past, establishing a normal, lively night-market atmosphere.
-0:04-0:07 — The giant creature crashes into the background market structure, sending sparks, steam, and debris flying; the surrounding crowd screams and flees in both foreground and background, but the main character remains still and unfazed, continuing to drink calmly even as the creature's massive leg looms close behind her.
-0:07-0:09 — Glowing electric-blue lightning veins begin spreading across her exposed skin (neck, hands, and jacket seams), her ponytail whips upward as if caught in a rising magical energy field, her eyes ignite into glowing electric blue-white with twin light-trails streaming down like glowing tears, and a faint translucent blue force-dome begins forming around her silhouette, reflecting in the wet pavement below.
-0:09-0:11 — She raises one arm and extends her open hand toward the creature, fingers illuminated with crackling light; a searing horizontal beam of white-blue energy erupts from her palm in an extreme close-up, then a wide shot shows the beam connecting directly down the narrow street into the creature in a blinding flash of white light that briefly washes out the neon signage, striking it down amid rising steam and smoke.
-0:11-0:13 — Aftermath beat: she lowers her arm and the lightning fades from her skin as the camera holds on her calm profile, neon reflections flickering back across the wet street; smoke and small ground fires smolder in the background where the creature was struck down, with radial scorch and burn marks fanning out across the wet pavement.
-0:13-0:15 (ending) — She turns and walks calmly away from the destruction with a neutral, unbothered expression, checking her phone casually mid-stride, and approaches a nearby night-market food stall in the foreground (steam rising, hanging lanterns, bottles on display) as smoke continues to rise behind her — the sequence ends on this casual walk-away shot, power fully deactivated, as if nothing happened.
-
-CAMERA WORK: A mix of close medium shots from behind and in profile during the calm opening beats, a wider reactive shot as the creature crashes in, tight close-ups on the skin/eye transformation during the power-activation beat, an extreme close-up on the glowing hand during the beam release, a wide shot for the beam impact, and a following medium shot for the final calm walk-away. Camera movement is subtle and handheld-cinematic, never rushed, contrasting calm framing on the character against chaotic framing of the crowd and creature.
-
-LIGHTING AND COLOR: Cool night ambient lighting throughout, with vivid red, pink, and cyan neon signage reflecting off wet pavement and glass, warm lantern light and food-stall steam in the background, contrasted against the electric blue-white glow of the character's powers and lightning veins, and warm orange fire/ember tones during the aftermath smoke and scorch marks. High dynamic range with strong rim lighting separating the character from the busy neon-lit background in every shot.
-
-STYLE AND QUALITY: Photoreal hyperrealistic rendering with cinematic film grain, physically-based materials, detailed skin and fabric texture, realistic hair and cloth physics, wet-street reflections, atmospheric steam and smoke particle simulation, sharp foreground focus with natural depth-of-field falloff on the crowd and background chaos, color-graded like a premium commercial, fine 4K-equivalent detail, a tonal contrast between calm character performance and chaotic surrounding energy sustained across the full 15 seconds.
-
-CONSISTENCY AND NEGATIVE CONSTRAINTS: Maintain strong frame-to-frame and shot-to-shot consistency in the main character's facial identity, hairstyle, outfit, and proportions, and in the creature's design, across every camera angle described above. Avoid identity drift, face morphing, warping, flickering, duplicated limbs, extra fingers, distorted anatomy, inconsistent clothing or color between cuts, mismatched lighting direction, unwanted text, logos, watermarks, subtitles, low-resolution artifacts, plastic or waxy skin texture, and unnatural or robotic motion. Preserve natural physics for hair, cloth, smoke, lightning, and light-beam effects throughout. Render the complete 15-second sequence exactly as timed above, from the opening calm shot through the final walk-away shot, without skipping, shortening, or rushing any beat.
-```
-
-</details>
+**1** · [2](video-vfx-2.md)

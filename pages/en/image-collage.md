@@ -1,6 +1,6 @@
 # Collage
 
-[Back to the list](../../README.md) · All 109 entries
+[Back to the list](../../README.md) · All 112 entries
 
 <a id="gpt-image-failed-photos-grid"></a>
 ### Nine accidental phone snapshots of any character
@@ -3205,6 +3205,59 @@ Masterpiece, ultra-realistic luxury fashion campaign, iconic athletic superstar,
 
 </details>
 
+<a id="gpt-image-2-6-new-york-polaroid-collage"></a>
+### Four New York Polaroid photos with handwritten captions
+
+<a href="https://x.com/Naiknelofar788/status/2128720834676359525"><img src="../../previews/gpt-image-2-6-new-york-polaroid-collage.jpg" width="360"></a>
+
+Each frame gets a numbered role (city view, landmark, architecture, hidden charm), and the rule against repeating a landmark keeps the four views distinct. Spelling out the caption style and small doodles builds the handmade scrapbook layer without extra scene description.
+
+GPT Image 2.6 · Text-to-image · Source: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2128720834676359525) · 59 likes on 2026-12-08
+
+[`polaroid`](tags.md#tag-polaroid) [`scrapbook`](tags.md#tag-scrapbook) [`travel`](tags.md#tag-travel) [`new-york`](tags.md#tag-new-york)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a beautiful vintage-inspired travel scrapbook collage celebrating [CITY / COUNTRY / LANDMARK NAME], presented as four authentic instant Polaroid photographs arranged in a clean 2×2 grid.
+
+Each Polaroid should have a distinct photograph capturing a different perspective of the destination.
+
+POLAROID 1 – The City View
+A scenic panoramic view of [DESTINATION], capturing its recognizable skyline, rooftops, surrounding landscape or city atmosphere.
+
+POLAROID 2 – The Iconic Landmark
+A beautiful photograph of the destination’s most famous monument, architectural masterpiece or historical attraction, photographed from an interesting angle.
+
+POLAROID 3 – Architectural Beauty
+A closer, detailed photograph highlighting the unique architectural character, textures, colours and craftsmanship of the destination.
+
+POLAROID 4 – The Hidden Charm
+An artistic photograph of another recognizable attraction, charming street, cultural detail or beautiful corner that represents the destination.
+
+POLAROID DESIGN
+
+Four separate white instant-film frames.
+Authentic vintage Polaroid proportions.
+Slightly imperfect handmade scrapbook arrangement.
+Each photograph has its own white bottom margin.
+Add tiny handwritten captions such as “happy :)”, “wish you were here”, little hearts, flowers, suns and playful stick-figure doodles.
+Subtle faded film texture and soft vintage colours.
+Natural daylight and realistic photography.
+
+OVERALL AESTHETIC
+
+A nostalgic travel-journal mood, like someone collecting beautiful memories from a dream vacation. Minimalist, charming, personal and artistic.
+
+Use a clean white or very pale cream background. Keep the four photographs as the main focus.
+
+IMPORTANT: All four photographs must show real, recognizable places belonging to [DESTINATION]. Do not repeat the same landmark in every frame. Preserve authentic architecture and geographical identity.
+
+Vertical 4:5 composition, high-resolution, realistic travel photography.
+```
+
+</details>
+
 <a id="gpt-image-cartoon-mural-portrait-yellow-streetwear"></a>
 ### Cartoon mural portrait behind yellow streetwear photo
 
@@ -3282,6 +3335,55 @@ Visual style: Ultra-realistic luxury fashion campaign, seamless warm ivory studi
 Composition: Exactly six equal-sized photographs in a clean 2 × 3 grid, uniform white gutters, consistent lighting and wardrobe, and perfectly aligned panels. Only the camera angle changes; maintain the same identity and believable anatomy throughout.
 
 No text, watermarks, logos, duplicated faces, artificial skin, or inconsistent character features.
+```
+
+</details>
+
+<a id="gpt-image-2-6-japan-travel-journal-spread"></a>
+### Japan travel journal spread with Polaroid photos
+
+<a href="https://x.com/Naiknelofar788/status/2129064618261967303"><img src="../../previews/gpt-image-2-6-japan-travel-journal-spread.jpg" width="360"></a>
+
+A fill-in template where the destination slot is replaced by a real place, followed by a detailed visual list that sets paper ruling, ink lettering, tilted Polaroids with white borders and washi tape to get a realistic keepsake look. The rule that every photo and doodle must come from the actual destination pulls in landmarks like the golden pavilion and the floating torii instead of generic travel imagery.
+
+GPT Image 2.6 · Text-to-image · Source: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2129064618261967303) · 53 likes on 2026-12-08
+
+[`travel-journal`](tags.md#tag-travel-journal) [`scrapbook`](tags.md#tag-scrapbook) [`polaroid`](tags.md#tag-polaroid) [`japan`](tags.md#tag-japan)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+GPT image 2.6
+
+PROMPT: A DAY IN [CITY / COUNTRY / LANDMARK]
+Create a beautifully detailed, handmade travel journal spread documenting a memorable day in [DESTINATION NAME], designed like a personal scrapbook diary in an open spiral-bound notebook.
+Show a two-page spread on cream-white lined notebook paper, filled with authentic handwritten journal entries, instant photographs, little sketches, decorative stickers and collected memories.
+LEFT PAGE – THE DAY
+•A handwritten heading: “A Day in [DESTINATION]”
+•A small date written underneath.
+•A personal diary entry describing the atmosphere, beauty and little experiences of the destination.
+•Two or three Polaroid-style photographs showing recognizable scenery, streets, landscapes or iconic architecture.
+•Small hand-drawn arrows pointing towards photographs with handwritten captions.
+•Cute illustrations inspired by the destination, such as its famous architecture, local food, flowers, cultural symbols or landmarks.
+•A tiny collected souvenir, postcard or keepsake placed on the page.
+RIGHT PAGE – LITTLE MEMORIES
+•More instant photographs capturing different perspectives of the destination.
+•A longer handwritten reflection about the experience.
+•A small heading such as “Little Things I Loved” or “Wish I Could Stay Longer”.
+•Tiny doodles, decorative washi tape, hearts, stars, arrows and playful handwritten annotations.
+•A few illustrated elements inspired by the local culture and identity of the destination.
+VISUAL DETAILS
+•Realistic spiral-bound notebook with visible paper texture and blue horizontal ruling.
+•Natural, imperfect handwritten black-ink lettering.
+•Polaroid photographs with white borders, slightly tilted and taped onto the pages.
+•Small colourful illustrations and hand-drawn details.
+•Soft vintage scrapbook aesthetic.
+•Warm natural daylight and subtle shadows.
+•A few pressed flowers or travel keepsakes around the notebook.
+•Authentic, personal, nostalgic and artistic composition.
+IMPORTANT: Every photograph, handwritten caption, illustration and decorative element must be inspired by the actual [DESTINATION]. Include its recognizable landmarks, architecture, landscapes and cultural identity. Avoid generic travel imagery and preserve the real appearance of famous places.
+The final image should look like a real traveller’s personal memory journal, lovingly created by hand, rather than a digitally designed travel poster.
+Top-down flat-lay photography, highly detailed, realistic mixed-media scrapbook aesthetic, vertical 4:5 composition.
 ```
 
 </details>
@@ -3374,6 +3476,73 @@ Nano Banana Pro · Edit · Source: [@Strength04_X on X](https://x.com/Strength04
     }
   }
 }
+```
+
+</details>
+
+<a id="gpt-image-2-6-united-kingdom-travel-scrapbook"></a>
+### United Kingdom polaroid scrapbook with London landmarks
+
+<a href="https://x.com/Naiknelofar788/status/2129458766630490500"><img src="../../previews/gpt-image-2-6-united-kingdom-travel-scrapbook.jpg" width="360"></a>
+
+Fill the template's destination slot with one country, then keep its fixed rules: 10 to 14 mixed polaroid and print frames, a central title card, handwritten phrases and an overhead 4:5 layout. The rule that every photo must show a real landmark keeps the picks specific instead of generic tourist shots.
+
+GPT Image 2.6 · Text-to-image · Source: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2129458766630490500) · 51 likes on 2026-12-08
+
+[`travel`](tags.md#tag-travel) [`scrapbook`](tags.md#tag-scrapbook) [`polaroid`](tags.md#tag-polaroid) [`united-kingdom`](tags.md#tag-united-kingdom)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+GPT image 2.6
+
+PROMPT: LITTLE MEMORIES FROM [CITY / COUNTRY / LANDMARK NAME]
+
+Create a beautiful, richly detailed travel memory scrapbook collage celebrating [DESTINATION NAME], designed like a personal collection of photographs, souvenirs and handwritten memories pinned onto a vintage scrapbook page.
+
+The composition should feel spontaneous, nostalgic, youthful and deeply personal, as if someone has collected their favourite moments from an unforgettable journey.
+
+PHOTOGRAPH COLLECTION
+
+Arrange 10–14 different photographs of varying sizes across a warm, pale beige or soft cream background.
+
+Include a beautiful mixture of:
+
+Iconic landmarks and famous architectural attractions.
+Beautiful city streets, colourful buildings and local neighbourhoods.
+Scenic landscapes, mountains, beaches or countryside.
+Local food, cafés, traditional markets and cultural experiences.
+Famous monuments photographed from different perspectives.
+Local transportation, street scenes and everyday life.
+Seasonal beauty, gardens, flowers and atmospheric views.
+Small travel moments that capture the personality of the destination.
+
+SCRAPBOOK DETAILS
+
+Mix Polaroid photographs, instant-film frames and small rectangular photo prints.
+Arrange photographs organically, with different sizes and slightly overlapping edges.
+Add handwritten captions, dates, little travel notes and personal observations around the pictures.
+Include tiny doodles of hearts, stars, flowers, smiley faces and arrows.
+Add destination-inspired stickers, miniature souvenirs, postcards, stamps and decorative illustrations.
+Include one central handwritten note or small paper card featuring the destination’s name.
+Add little phrases such as “Best day ever!”, “Wish I could stay”, “Little adventures”, “Memories forever” and “Until next time”.
+Use delicate washi tape, tiny paper clips and subtle scrapbook textures.
+
+VISUAL AESTHETIC
+
+A genuine handmade travel journal meets a nostalgic Pinterest scrapbook moodboard.
+
+Use natural-looking photographs, imperfect handwritten annotations, subtle paper shadows, vintage textures and a harmonious colour palette inspired by the destination.
+
+Keep the arrangement full of personality but visually balanced. Every photograph should feel like a different captured memory rather than a repetitive collection of tourist pictures.
+
+IMPORTANT
+
+Every photograph and decorative illustration must represent the actual [DESTINATION NAME]. Preserve the real appearance of its famous landmarks, architecture, cultural symbols and geographical features. Avoid imaginary attractions, generic buildings and repeated photographs.
+
+The final result should resemble a traveller’s personal memory collection, lovingly assembled over time.
+
+Top-down flat-lay composition, highly detailed, realistic photographic scrapbook, vertical 4:5 format, high resolution.
 ```
 
 </details>

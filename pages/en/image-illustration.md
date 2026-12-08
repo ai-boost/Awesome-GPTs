@@ -1,6 +1,6 @@
 # Illustration
 
-[Back to the list](../../README.md) · All 126 entries
+[Back to the list](../../README.md) · All 130 entries
 
 <a id="nano-banana-map-screenshot-anime-panorama-shibuya"></a>
 ### Anime style panorama of Shibuya Crossing from map screenshot
@@ -761,6 +761,25 @@ A vibrant colored-pencil illustration in portrait orientation. A lush field of w
 
 </details>
 
+<a id="nano-banana-lighthouse-screen-print-beam"></a>
+### Striped lighthouse under a sweeping yellow beam
+
+<a href="https://x.com/hakmgpt/status/2130184563087347898"><img src="../../previews/nano-banana-lighthouse-screen-print-beam.jpg" width="360"></a>
+
+Naming the print process, with halftone dots, rough paper texture and imperfect ink registration, sets the look before the subject is described. A limited retro CMYK palette with flat colour blocks keeps the lighthouse graphic, and the beam written as a huge curved arc fixes the composition.
+
+Nano Banana 2.1 · Text-to-image · Source: [@hakmgpt on X](https://x.com/hakmgpt/status/2130184563087347898) · 131 likes on 2026-12-08
+
+[`screen-print`](tags.md#tag-screen-print) [`lighthouse`](tags.md#tag-lighthouse) [`halftone`](tags.md#tag-halftone) [`retro`](tags.md#tag-retro)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky island in a vast nighttime ocean. The lighthouse has geometric blocks of cream, hot pink, yellow and cobalt blue, with a dark blue roof. Its powerful yellow beam sweeps across the sky in a huge curved arc. Deep blue ocean with stylized white waves fills the bottom of the image. Dense halftone dots cover every surface, with rough paper texture and imperfect ink registration. Limited retro CMYK palette, flat graphic shapes, 1970s children's storybook screen-print aesthetic, mysterious and magical atmosphere, no text, 16:9.
+```
+
+</details>
+
 <a id="nano-banana-gold-filigree-paper-quilling-fashion-bas-relief"></a>
 ### Gold filigree and paper relief fashion figure
 
@@ -1169,6 +1188,39 @@ Is koo b improve karoo
 
 </details>
 
+<a id="gpt-image-2-6-taipei-street-painting-market"></a>
+### Painted Taipei street with market vendors and shoppers
+
+<a href="https://x.com/kingofdairyque/status/2128003126351527955"><img src="../../previews/gpt-image-2-6-taipei-street-painting-market.jpg" width="360"></a>
+
+Asking for a shallow tilted painted stage instead of a centered vanishing point keeps the street open and lets foreground groups anchor the frame. Varied local activities with white breathing space between clusters give the scene a narrative rhythm without crowding the shopfronts.
+
+GPT Image 2.6 · Text-to-image · Source: [@kingofdairyque on X](https://x.com/kingofdairyque/status/2128003126351527955) · 81 likes on 2026-12-08
+
+[`street-scene`](tags.md#tag-street-scene) [`watercolor`](tags.md#tag-watercolor) [`taipei`](tags.md#tag-taipei) [`urban-life`](tags.md#tag-urban-life)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Made with GPT IMAGE 2.6
+
+Create a collectible narrative street painting of [Place] in [City]. Vertical 4:5.
+
+Make ordinary local people the main subject. Show varied believable activities that reveal the neighborhood’s character, using distinctive gestures and natural groupings.
+
+Preserve authentic shopfronts and street construction, but compress perspective into a shallow, gently tilted painted stage. Avoid a conventional centered vanishing-point corridor.
+
+Use economical human silhouettes, uneven painted edges and destination-inspired matte colors. Let small clothing accents connect the composition. Balance lively clusters with quiet pauses and white breathing spaces.
+
+Keep the observation affectionate and unsentimental, without caricature.
+
+Place “[City]” in very small uppercase SUIT-style sans-serif at the upper left, with clear space.
+
+Keep exposed paper pure white and signs blank. No other lettering, logos, borders, signatures, watermarks, models or dioramas.
+```
+
+</details>
+
 <a id="gpt-image-2-6-stained-glass-canal-clock-tower"></a>
 ### Stained glass canal house with clock tower at sunrise
 
@@ -1384,6 +1436,94 @@ GPT Image 2.5 · Text-to-image · Source: [@j_smeaton99 on X](https://x.com/j_sm
 
 ```text
 Create an original modern naïve art illustration as a premium designer poster. Feature a charming, whimsical character in a simple everyday setting, with playful proportions, expressive minimal facial features, and an imaginative composition. Use a minimalist hand-drawn aesthetic with imperfect pencil outlines, visible sketch marks, decorative doodles, and soft yet contrasting flat colors. Incorporate subtle paper texture and an authentic handmade feel, like an illustration drawn by an independent contemporary artist. Keep shapes organic, details intentionally imperfect, and the overall design artistic, warm, and visually distinctive. No shadows, gradients, photorealism, or 3D effects. Clean composition, balanced negative space, sophisticated color palette, gallery-worthy editorial design, high-quality print poster aesthetic. Generate the complete artwork from scratch without using or requiring any reference image.
+```
+
+</details>
+
+<a id="gpt-image-2-6-new-york-winter-storybook"></a>
+### Snowy New York Christmas storybook cityscape
+
+<a href="https://x.com/Goodmanprotocol/status/2128802440434852109"><img src="../../previews/gpt-image-2-6-new-york-winter-storybook.jpg" width="360"></a>
+
+This is a reusable template with the location slot filled in with New York, and it lays out the scene in layers: play in the foreground, streets and shops in the middle, and landmarks on the skyline behind. A fixed palette and a gouache and ink style keep the many small figures consistent across the tall frame.
+
+GPT Image 2.6 · Text-to-image · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2128802440434852109) · 32 likes on 2026-12-08
+
+[`christmas`](tags.md#tag-christmas) [`winter`](tags.md#tag-winter) [`storybook`](tags.md#tag-storybook) [`new-york`](tags.md#tag-new-york)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+UNIVERSAL PROMPT — A MAGICAL WINTER WONDERLAND | WHIMSICAL ILLUSTRATED STORYBOOK CITYSCAPE
+
+Create a breathtaking, highly detailed, whimsical winter storybook illustration depicting [CITY / LOCATION] transformed into a magical snowy wonderland. The artwork should resemble a premium hand-painted Christmas picture book, combining vintage European illustration, folk art, and charming miniature architectural details.
+
+1. CITYSCAPE & LANDMARKS
+
+Showcase an enchanting panoramic view of [CITY / LOCATION], featuring:
+
+- Its most iconic landmarks, monuments and recognizable architecture.
+- Famous bridges, towers, domes, historic buildings and distinctive skyline elements.
+- Beautiful traditional houses, charming shops, bookstores, sweet shops and cozy cafés.
+- Local architectural styles and recognizable streets.
+- Signature public transport or vehicles associated with the location.
+
+2. WINTER ATMOSPHERE
+
+Transform the entire location into a magical snowy landscape:
+
+- Thick, soft snow covering rooftops, trees, roads and sidewalks.
+- Thousands of delicate snowflakes falling throughout the composition.
+- Glowing golden lights shining through shop and house windows.
+- Snow-covered trees decorated with tiny sparkling details.
+- A dreamy icy-blue sky filled with tiny stars and intricate snowflakes.
+- Warm street lamps creating a cozy contrast against the cool blue surroundings.
+
+3. STORYTELLING & HUMAN DETAILS
+
+Fill the streets with charming miniature illustrated characters:
+
+- Children building snowmen and having snowball fights.
+- Families walking together in colorful winter clothing.
+- Children skating on a frozen outdoor ice rink.
+- People riding bicycles through snowy streets.
+- Dogs playing in the snow.
+- People sledging down small snowy hills.
+- Pedestrians carrying shopping bags and enjoying the winter atmosphere.
+
+Include subtle cultural details, local clothing, traditions and everyday activities that make the location instantly recognizable.
+
+4. ARTISTIC STYLE
+
+Use a sophisticated combination of:
+
+- Scandinavian folk-art illustration.
+- Vintage Christmas storybook aesthetics.
+- Hand-painted gouache and watercolor textures.
+- Delicate ink outlines and intricate decorative patterns.
+- Slightly imperfect hand-drawn architectural details.
+- Richly layered miniature storytelling.
+- Beautifully textured snow and atmospheric depth.
+
+5. COLOR PALETTE
+
+Use a harmonious winter palette dominated by icy blue, powder blue, turquoise, navy, snowy white and muted teal. Introduce warm golden-yellow window lights and carefully selected colorful accents for contrast.
+
+6. COMPOSITION & QUALITY
+
+Create a vertically oriented, densely detailed illustration with a strong sense of depth.
+
+- Foreground: playful winter activities and miniature characters.
+- Middle ground: charming streets, buildings, shops and local details.
+- Background: recognizable landmarks and the iconic skyline of [CITY / LOCATION].
+
+Make every section visually interesting, with countless tiny details that reward closer inspection. Maintain consistent illustration techniques, charming proportions and a cohesive artistic atmosphere.
+
+FINAL RESULT: An enchanting, nostalgic winter wonderland of [CITY / LOCATION], looking like a beautifully illustrated page from an expensive vintage Christmas storybook.
+
+Aspect ratio: 9:16 vertical.
+
+Important: No photography, no 3D rendering, no photorealism, no logos, no watermarks, no social media interface, no borders or screenshot elements.
 ```
 
 </details>
@@ -1641,6 +1781,84 @@ The beautiful peaceful Japanese New Year setting should contrast strongly with t
 - No 3D rendering.
 - No CGI.
 - No photorealism.
+```
+
+</details>
+
+<a id="gpt-image-2-6-vintage-christmas-postcard-portrait"></a>
+### Woman in fur hat on snowy vintage Christmas postcard
+
+<a href="https://x.com/Goodmanprotocol/status/2129082233818595672"><img src="../../previews/gpt-image-2-6-vintage-christmas-postcard-portrait.jpg" width="360"></a>
+
+The prompt fixes the format (3:4 vertical postcard with a red handwritten greeting) and then adds texture words like paper grain, distressed ink and aged parchment, which pull the model away from glossy digital rendering. The location is left as a [LOCATION / SETTING] slot, so one template works for any city or village.
+
+GPT Image 2.6 · Text-to-image · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2129082233818595672) · 26 likes on 2026-12-08
+
+[`christmas`](tags.md#tag-christmas) [`vintage`](tags.md#tag-vintage) [`winter-fashion`](tags.md#tag-winter-fashion)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+VINTAGE CHRISTMAS POSTCARD | WHIMSICAL WINTER FASHION ILLUSTRATION
+
+Create a beautiful, nostalgic vintage Christmas postcard illustration featuring a stylish young woman in a magical, snow-covered winter landscape. The artwork should resemble a traditional mid-century European Christmas greeting card, combining hand-painted storybook illustration, retro folk art, and textured vintage printmaking.
+
+1. MAIN CHARACTER
+
+- Feature a charming, stylish young woman positioned prominently in the center.
+- Give her an expressive face, delicate features, rosy cheeks, and a warm, natural smile.
+- Long, beautifully illustrated hair with natural movement.
+- Dress her in fashionable, cozy winter clothing, such as an oversized fluffy fur coat, elegant winter jacket, or knitted outerwear.
+- Add a stylish winter accessory such as a fluffy fur hat, knitted beanie, or wool scarf.
+- Use a relaxed, graceful pose that conveys warmth and personality.
+- Preserve natural proportions and create a charming illustrated character.
+
+2. BACKGROUND & ENVIRONMENT
+
+- Create a beautiful winter landscape inspired by [LOCATION / SETTING].
+- Incorporate recognizable architectural landmarks, scenic mountains, evergreen forests, charming streets, or other location-specific elements where appropriate.
+- Cover the surroundings with soft, fluffy snow.
+- Include a winding pathway, road, or picturesque foreground element to create depth.
+- Add delicate falling snowflakes throughout the composition.
+- Include small festive elements such as a snowman, wrapped Christmas presents, wooden fences, or winter berry branches.
+
+3. TYPOGRAPHY & CHRISTMAS DETAILS
+
+- Place prominent handwritten lettering in the upper portion of the composition reading "Merry Christmas!"
+- Use elegant vintage red brush-script typography with natural handwritten imperfections.
+- Add a small hand-drawn heart, decorative snowflakes, tiny stars, and festive dots around the lettering.
+- Keep the typography beautifully integrated into the illustration without obstructing the main character.
+- Maintain excellent readability and authentic vintage postcard styling.
+
+4. ART STYLE & TEXTURE
+
+- Vintage European Christmas greeting card aesthetic.
+- Hand-painted gouache and colored-pencil illustration.
+- Whimsical children's storybook artwork.
+- Retro folk-art influences and traditional printmaking techniques.
+- Visible paper grain, distressed ink, subtle screen-print imperfections, and aged parchment texture.
+- Slightly imperfect hand-drawn outlines and delicate sketch details.
+- Warm, muted color palette featuring forest green, creamy ivory, terracotta red, warm beige, and snowy white.
+- Soft, nostalgic, cozy winter atmosphere.
+- Authentic traditional printed postcard appearance.
+
+5. COMPOSITION & QUALITY
+
+- Vertical portrait composition, 3:4 aspect ratio.
+- Main character prominently occupying the central foreground.
+- Balanced placement of typography, background scenery, and festive decorations.
+- Adapt the environment and decorative elements naturally to the selected location.
+- Intricate details without making the composition visually crowded.
+- Beautifully layered depth and natural illustration proportions.
+- Premium-quality editorial illustration with a cohesive vintage color palette.
+
+FINAL RESULT
+
+An enchanting, nostalgic Christmas postcard that feels like a beautifully preserved vintage European holiday greeting card. Combine a fashionable illustrated character, a magical snowy setting, charming festive decorations, and elegant handwritten Christmas typography.
+
+IMPORTANT: Make the prompt adaptable to any person, winter outfit, city, village, mountain destination, or snowy landscape. Maintain the same cohesive vintage Christmas postcard aesthetic throughout.
+
+No photorealism, no 3D rendering, no glossy digital appearance, no watermarks, and no modern graphic-design elements.
 ```
 
 </details>

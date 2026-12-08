@@ -1,0 +1,31 @@
+id: nano-banana-man-desk-pastel-portrait
+title:
+  en: Man seated in luxury office beneath pastel portrait
+  zh: 男子坐在豪华办公室里 身后是粉彩肖像画
+model: Nano Banana 3
+mode: image-edit
+category: portrait
+tags:
+- portrait
+- face-reference
+- painterly
+- office
+source:
+  name: '@rowanali09 on X'
+  url: https://x.com/rowanali09/status/1993698796279345493
+  credit: Rowan
+  likes: 137
+  captured: '2026-12-08'
+  posted: '2025-11-26'
+notes:
+  en: The uploaded face photo is passed as a reference so the same man appears both in the live shot and in the painted wall portrait. Naming the palette, the full body centred framing and the left-side window light keeps the layout controlled.
+  zh: 上传的人脸照片作为参考，使同一人同时出现在实景和墙上的油画肖像中。提示词写明配色、全身居中的构图和左侧窗光，让画面布局可控。
+prompt: |
+  {
+    "prompt": "A stylish cinematic scene featuring a full-body man sitting confidently on a large wooden desk in his personal luxury office room. He has one leg casually crossed over the other, exuding quiet power and charisma. He is wearing a sophisticated **black suit** (oversized soft-colored blazer and tailored trousers). The background wall features a huge artistic portrait of the **same man**, painted with highly expressive, dynamic pastel brushstrokes, including muted pinks, warm peaches, soft beiges, and pale blues, creating energy and movement. Soft daylight filters through large windows on the left. The mood is high-fashion editorial, with sharp yet dreamy lighting and a clean, sophisticated composition. **Use the uploaded face as a reference for both the man and the painted portrait.**",
+    "style": "cinematic, high-fashion editorial, painterly brushstrokes for background art",
+    "colors": "black suit, pastel portrait (muted pinks, warm peaches, soft beiges, pale blues), warm wood tones, soft daylight",
+    "composition": "full-body shot, man centered, large artistic portrait dominating the background wall, clean lines, sharp yet soft focus",
+    "face_reference_image": "uploaded:31653.jpg",
+    "signature": "Shreya Yadav"
+  }

@@ -1,0 +1,82 @@
+id: gpt-image-2-6-vintage-christmas-postcard-portrait
+title:
+  en: Woman in fur hat on snowy vintage Christmas postcard
+  zh: 雪景复古圣诞明信片中戴毛绒帽的女子
+model: GPT Image 2.6
+mode: text-to-image
+category: illustration
+tags:
+- christmas
+- vintage
+- winter-fashion
+source:
+  name: '@Goodmanprotocol on X'
+  url: https://x.com/Goodmanprotocol/status/2129082233818595672
+  credit: Saul Goodman
+  likes: 26
+  captured: '2026-12-08'
+  posted: '2026-12-05'
+notes:
+  en: The prompt fixes the format (3:4 vertical postcard with a red handwritten greeting) and then adds texture words like paper grain, distressed ink and aged parchment, which pull the model away from glossy digital rendering. The location is left as a [LOCATION / SETTING] slot, so one template works for any city or village.
+  zh: 提示词先固定画幅（3:4 竖版）和红色手写体祝福语，再加入纸纹、褪色油墨、做旧米黄底等质感词，把模型从光滑的数字渲染拉回复古印刷风。地点写成 [LOCATION / SETTING] 占位，同一模板可以换成任何城市或村庄。
+prompt: |
+  VINTAGE CHRISTMAS POSTCARD | WHIMSICAL WINTER FASHION ILLUSTRATION
+
+  Create a beautiful, nostalgic vintage Christmas postcard illustration featuring a stylish young woman in a magical, snow-covered winter landscape. The artwork should resemble a traditional mid-century European Christmas greeting card, combining hand-painted storybook illustration, retro folk art, and textured vintage printmaking.
+
+  1. MAIN CHARACTER
+
+  - Feature a charming, stylish young woman positioned prominently in the center.
+  - Give her an expressive face, delicate features, rosy cheeks, and a warm, natural smile.
+  - Long, beautifully illustrated hair with natural movement.
+  - Dress her in fashionable, cozy winter clothing, such as an oversized fluffy fur coat, elegant winter jacket, or knitted outerwear.
+  - Add a stylish winter accessory such as a fluffy fur hat, knitted beanie, or wool scarf.
+  - Use a relaxed, graceful pose that conveys warmth and personality.
+  - Preserve natural proportions and create a charming illustrated character.
+
+  2. BACKGROUND & ENVIRONMENT
+
+  - Create a beautiful winter landscape inspired by [LOCATION / SETTING].
+  - Incorporate recognizable architectural landmarks, scenic mountains, evergreen forests, charming streets, or other location-specific elements where appropriate.
+  - Cover the surroundings with soft, fluffy snow.
+  - Include a winding pathway, road, or picturesque foreground element to create depth.
+  - Add delicate falling snowflakes throughout the composition.
+  - Include small festive elements such as a snowman, wrapped Christmas presents, wooden fences, or winter berry branches.
+
+  3. TYPOGRAPHY & CHRISTMAS DETAILS
+
+  - Place prominent handwritten lettering in the upper portion of the composition reading "Merry Christmas!"
+  - Use elegant vintage red brush-script typography with natural handwritten imperfections.
+  - Add a small hand-drawn heart, decorative snowflakes, tiny stars, and festive dots around the lettering.
+  - Keep the typography beautifully integrated into the illustration without obstructing the main character.
+  - Maintain excellent readability and authentic vintage postcard styling.
+
+  4. ART STYLE & TEXTURE
+
+  - Vintage European Christmas greeting card aesthetic.
+  - Hand-painted gouache and colored-pencil illustration.
+  - Whimsical children's storybook artwork.
+  - Retro folk-art influences and traditional printmaking techniques.
+  - Visible paper grain, distressed ink, subtle screen-print imperfections, and aged parchment texture.
+  - Slightly imperfect hand-drawn outlines and delicate sketch details.
+  - Warm, muted color palette featuring forest green, creamy ivory, terracotta red, warm beige, and snowy white.
+  - Soft, nostalgic, cozy winter atmosphere.
+  - Authentic traditional printed postcard appearance.
+
+  5. COMPOSITION & QUALITY
+
+  - Vertical portrait composition, 3:4 aspect ratio.
+  - Main character prominently occupying the central foreground.
+  - Balanced placement of typography, background scenery, and festive decorations.
+  - Adapt the environment and decorative elements naturally to the selected location.
+  - Intricate details without making the composition visually crowded.
+  - Beautifully layered depth and natural illustration proportions.
+  - Premium-quality editorial illustration with a cohesive vintage color palette.
+
+  FINAL RESULT
+
+  An enchanting, nostalgic Christmas postcard that feels like a beautifully preserved vintage European holiday greeting card. Combine a fashionable illustrated character, a magical snowy setting, charming festive decorations, and elegant handwritten Christmas typography.
+
+  IMPORTANT: Make the prompt adaptable to any person, winter outfit, city, village, mountain destination, or snowy landscape. Maintain the same cohesive vintage Christmas postcard aesthetic throughout.
+
+  No photorealism, no 3D rendering, no glossy digital appearance, no watermarks, and no modern graphic-design elements.

@@ -1,6 +1,6 @@
 # 动物与萌宠
 
-[返回目录](../../README_zh.md) · 全部 36 条
+[返回目录](../../README_zh.md) · 全部 39 条
 
 <a id="h3-tom-jerry-mac-desktop-icon-chaos"></a>
 ### 汤姆一个个把掉落的桌面图标放回原位
@@ -521,6 +521,25 @@ Cinematic emotional short film, live-action look, 16:9, 24 seconds, 24 fps. Char
 0:22.5-0:24 Close-up with sun flare: the ginger cat tenderly rubs his head against the calico's head. End.
 
 Style: dramatic zombie-movie tension turning into a heartwarming ending, shallow depth of field, realistic fur detail, warm golden-hour light in the second half, dark low-key lighting in the first half.
+```
+
+</details>
+
+<a id="seedance-archer-shoebill-slapstick"></a>
+### 弓箭手仰瞄树枝上的鲸头鹳
+
+<a href="https://x.com/beginnersblog1/status/2121238494244942296"><img src="../../previews/seedance-archer-shoebill-slapstick.jpg" width="360"></a>
+
+提示词用固定数值锁定比例和空间（人物135厘米，鸟27厘米，树枝离地4.2米），并用180度轴线稳定仰视的视线关系。每个镜头都按节拍定时，轮廓清晰、停顿明确，让喜剧动作一眼可读。
+
+Seedance 2.5 · 参考生视频 · 出处: [@beginnersblog1 on X](https://x.com/beginnersblog1/status/2121238494244942296) · 1,563 赞，统计于 2026-12-08
+
+[`slapstick`](tags.md#tag-slapstick) [`stylized-3d`](tags.md#tag-stylized-3d) [`bird`](tags.md#tag-bird) [`archer`](tags.md#tag-archer)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+# THE CONFIDENT BIRD: POTTLE VS. MORU Seedance 2.5 | 20.5 seconds | 9:16 portrait | 24 fps | Stylized 3D theatrical slapstick | No dialogue  ## SOURCE IMAGES AND CREATIVE OBJECTIVE Use ONLY uploaded still character references: POTTLE (human archer) and MORU (shoebill). Images define appearance, not actions. No video reference. Sequence: a pompous archer aims at a tiny high-perched bird; the bird laughs, openly taunts him and offers an easy target; he fires one arrow, misses, strikes the branch, and both collapse into comic distress. Comedy: huge human effort versus effortless bird confidence, followed by reversal. No added gags.  ## LOCKED CHARACTER IDENTITIES POTTLE: Match human reference: 135 cm tall, exaggerated pink projecting nose, prominent ears, thin moustache, balding wispy brown-gray hair, narrow neck, bony arms and legs, protruding round belly, mustard tunic, short dark olive vest, cropped brown trousers, leather belt, oversized worn brown shoes, back quiver with red-and-cream-feathered arrows. Pompous, insecure, dreadful archer. Animate chin, cheeks, brows, eye darts, belly bounce, trembling knees. Five fingers per hand. MORU: Match the uploaded shoebill's beak shape, pale eyes, swept feather crest, layered slate-blue plumage, folded wings, thin scaled legs and grasping toes. Moru is MINIATURE: exactly 27 cm tall, ONE-FIFTH Pottle's height. Uniformly scale reference anatomy, including enormous hooked beak. Moru is smug, calm, quietly insulting, then terrified by the near miss. Act through eyelids, pupil direction, neck compression, tiny bill movement, wing display and secondary feather motion. Bird feet only; no human hands, lips or eyebrows.  ## WORLD, SCALE AND SPATIAL LOCK One uncluttered woodland clearing in warm afternoon light. Flat dirt and grass. Single thick tree trunk at SCREEN-RIGHT. One sturdy horizontal branch, diameter 10 cm, extends LEFT from trunk at EXACTLY 4.2 m above ground. The branch is fixed and NEVER breaks or changes position. Moru stands on its upper surface 0.8 m LEFT of the trunk; both feet grip bark. Body upright, facing LEFT and looking DOWN-LEFT toward Pottle. Pottle begins on the ground at SCREEN-LEFT, facing RIGHT, 5.4 m horizontally from Moru. He stays there until he collapses onto knees at the ending. He never approaches or climbs. His eyes are approximately 1.2 m above ground, so the sightline to Moru rises approximately 30 degrees. His LEFT arm holds a vertical wooden bow UP-RIGHT at that angle; RIGHT hand draws string to cheek; arrow shaft and open aiming eye point directly toward Moru's upper body. This is a deliberately aimed shot, NOT horizontal firing or a bird at human height. Scale test in EVERY shared frame: human 135 cm; bird 27 cm; branch 420 cm above ground. Bird must appear a tiny distant subject, never equal in stature to Pottle. Wide: Pottle LOW-LEFT, tiny Moru HIGH-RIGHT, full branch-to-trunk connection visible. Close-ups enlarge Moru by framing only. Preserve landmarks, height and lighting. Props: ONE small wooden bow; ONE nocked wooden arrow with large harmless red suction tip; other arrows remain unused in quiver. Exactly ONE arrow is fired in the entire film. The arrow misses Moru and sticks to the UNDERSIDE of that branch 20 cm LEFT of his feet, until the end. No injuries or branch breakage.  ## CAMERA, COMEDY AND TIMING RULES Hold the 180-degree axis on the audience-facing side of the line from Pottle to tree. Pottle looks UP-RIGHT; Moru looks DOWN-LEFT. Maintain head direction during close-ups. Fixed cameras except a motivated cut; no random zooms, drone angles, tracking or reorientation. A 35 mm wide shows geography; 50 mm medium shows physical acting; 85 mm close-ups isolate emotion. Portrait framing must accommodate both ground and high branch in wide shots. Close-ups retain branch/toes or upward bow/eyeline as anchors. Act like precision-drawn classical slapstick: pose-to-pose construction, clear silhouettes, elastic anticipation, slow-in/slow-out, staggered overlapping action, one-to-three-frame smears only on explosive moves, strong holds after gags, double takes and delayed recognition. Do NOT apply uniform slow motion or constant-speed animation. Pottle acts broadly; Moru begins with tiny contemptuous motions, then an abrupt exaggerated fright take. Follow exact timing below.  ## SHOT 01 | 00:00–00:02.20 | 2.20s — THE GREAT ARCHER CAMERA: Static 35 mm wide/medium-long view from ground-level audience side. Pottle in lower-left; high branch and Moru at upper-right. Keep the tree trunk in frame and bird obviously small. 0.00–0.40 Pottle plants left shoe; belly swings forward and settles late. 0.40–0.90 He puffs chest, raises chin and brows, and assumes ludicrous dignity. 0.90–1.50 He raises bow diagonally UP-RIGHT, extends left arm, draws string with right hand to cheek. 1.50–1.90 He angles face upward, squints one eye along the arrow toward Moru; his nose nearly obstructs the sightline. 1.90–2.20 Hold his heroic aiming silhouette. Moru watches motionless from far above. SOUND: Shoe THUD, shirt creak, grand inhale, string tension. END: Arrow fully drawn and pointing up toward perched bird.  ## SHOT 02 | 00:02.20–00:04.20 | 2.00s — THE TARGET IS HIGH ABOVE CAMERA: Locked 35 mm over Pottle's LEFT shoulder; bow, drawn string and arrow in lower-left foreground, arrow line extending diagonally UP-RIGHT to tiny Moru on distant branch. Show trunk and open air below perch so height is undeniable. 2.20–2.80 Pottle makes a small upward aim correction without moving his planted shoes. 2.80–3.30 His long nose crowds the arrow, forcing a ridiculous head tilt. 3.30–3.85 Moru's pupils shift DOWN-LEFT toward the archer. 3.85–4.20 Bird makes a slow skeptical head tilt. Keep the arrow nocked; nobody fires. SOUND: Small wood/taut-string squeak and faint bird click. END: Clear eyeline and upward aim; cut on Moru's look.  ## SHOT 03 | 00:04.20–00:06.40 | 2.20s — THE FIRST LAUGH CAMERA: Static 85 mm Moru close-up at branch height, slightly three-quarter front, looking DOWN-LEFT. Show both toes gripping bark and the branch continuing right toward trunk. He is camera-magnified, not physically bigger. 4.20–4.60 Moru holds a piercing, unreadable stare. 4.60–5.00 One long half-lidded blink; bill tilts a few degrees. 5.00–5.40 His beak parts naturally; neck compresses as a dry bird chuckle escapes. 5.40–6.00 Three accelerating neck bobs; small crest feathers overlap a beat late and folded wings twitch. 6.00–6.40 He abruptly stops laughing, returning to a smug sideways stare. Toes stay clamped; body stays on the branch. SOUND: Three dry raspy chuckles then silence. END: Bird smirking with eyes only, looking down-left.  ## SHOT 04 | 00:06.40–00:07.30 | 0.90s — THE INSULT LANDS CAMERA: 85 mm Pottle face close-up from front-left, lower viewing angle; the diagonal bow edge remains visible and eyes look UP-RIGHT. 6.40–6.65 His open pupil darts higher, tracking Moru. 6.65–6.90 One eyebrow drops as the other springs up; nostrils flare and moustache twitches. 6.90–7.15 Cheeks inflate, lips tighten into offended sneer. 7.15–7.30 Hold furious squint. He does not release the arrow or lower the bow. SOUND: One affronted nasal snort. END: Angry face and still-drawn string.  ## SHOT 05 | 00:07.30–00:10.30 | 3.00s — MORU SHOWS OFF CAMERA: Static 50 mm medium view at the SAME branch, whole 27 cm bird, both gripping feet, some empty air below. No ground-level bird shot. 7.30–7.70 Moru glances DOWN-LEFT at Pottle. 7.70–8.10 He lifts his tiny chest and straightens neck with absurd confidence. 8.10–8.40 Quick anticipatory crouch, toe grip firms. 8.40–8.75 Wings fling open in a symmetrical broad display; feather tips overshoot and settle. 8.75–9.50 Three rhythmic triumphant bird laughs; beak naturally opens and head bobs, never forming human lips. 9.50–10.00 He leans back slightly, chest exposed, wings wide, daring Pottle to aim. 10.00–10.30 Hold that taunting display. SOUND: Feather WHOOSH, three raspy laugh pulses, light branch creak. END: Wings open, chest exposed, tiny bird confidently looking down.  ## SHOT 06 | 00:10.30–00:11.10 | 0.80s — ANGRY DOUBLE TAKE CAMERA: 85 mm close-up of Pottle, same upward eyeline and bow silhouette. 10.30–10.55 His head recoils slightly, both eyes jump open. 10.55–10.80 Eyelids squeeze into narrow slits; jaw projects forward, nose quivers. 10.80–11.10 He inhales sharply, regains exaggerated self-control and tightens his bow draw. Feet stay planted and the same arrow stays nocked. SOUND: Indignant huff and tight string squeal. END: Maximum determination.  ## SHOT 07 | 00:11.10–00:13.30 | 2.20s — THE BULLSEYE TAUNT CAMERA: Static 50 mm frontal medium shot of Moru on high branch, entire small bird and grasping feet visible; trunk on frame-right. Wings stay spread. 11.10–11.45 He extends wings to full width, balances carefully and puffs chest. 11.45–11.85 Eyes shift down to Pottle, then briefly toward his own chest. 11.85–12.20 Two smug chest bobs invite an easy shot. 12.20–12.90 Three thin RED concentric bullseye rings appear as a temporary, flat NONPHYSICAL cartoon graphic centered over Moru's chest; stay attached to his chest in this shot only, not painted onto feathers. 12.90–13.30 Moru closes his eyes, gives one loud mocking avian laugh and holds wings wide. Bullseye graphic disappears at the cut. SOUND: Two little bird clicks, soft graphic POP, rasping laugh. END: Moru at ease, chest exposed, feet gripping branch.  ## SHOT 08 | 00:13.30–00:14.25 | 0.95s — PRIDE BREAKS CAMERA: 50 mm Pottle waist-up, low frontal three-quarter angle, tree/sky above his right shoulder. Show the UP-RIGHT bow direction. 13.30–13.55 Mouth drops, brows rise in shame. 13.55–13.85 Shoulders sag and bow dips just a few centimeters; arrow remains nocked throughout. 13.85–14.10 Sudden two-frame recovery take: chin snaps up, eyebrows descend, left arm restores exact upward shooting angle, right hand draws to cheek. 14.10–14.25 Six-frame rigid anticipation hold. One arrow only. SOUND: Dead silence, then a short string creak. END: Fully drawn upward aim, ready to release.  ## SHOT 09 | 00:14.25–00:15.45 | 1.20s — THE MISS CAMERA: Return to original 35 mm wide establishing geography: Pottle LOW-LEFT, tiny Moru HIGH-RIGHT, full tree/branch relationship. Lock camera; show arrow motion in same composition. 14.25–14.43 Pottle finally releases the ONE arrow; right hand snaps back, belly recoils, brows lift. 14.43–14.85 The harmless practice arrow flies diagonally UP-RIGHT, but falls roughly 20 cm short BELOW Moru's body. 14.85–15.10 Its red suction tip adheres to UNDERSIDE of branch 20 cm LEFT of Moru's gripping feet; shaft hangs diagonally DOWN-LEFT. 15.10–15.45 Branch gives a subtle local vibration without moving or breaking; Moru's crest and wings jolt from the unexpected sound. Pottle freezes in his grand finishing pose. Bird unharmed. SOUND: Loud TWANG, swift ZIP, wooden THOCK and suction POP. END: Arrow remains fixed under branch, Moru startled, Pottle distant on ground.  ## SHOT 10 | 00:15.45–00:16.80 | 1.35s — CONFIDENCE CRUMBLES CAMERA: 85 mm Moru close-up, same branch and toe grip; arrow visible attached to branch underside left of his feet. 15.45–15.65 Bird's pupils dart toward impact. 15.65–15.85 Pupils tighten, beak shuts, crest springs upright, body FREEZES. 15.85–16.15 Delayed one-to-three-frame fright take: neck retracts, wings snap inward, body compresses into a crouch while toes hold fast. 16.15–16.45 Wings huddle close to his face, bill dips; wide eyes now show that he was genuinely scared. 16.45–16.80 Tiny tremors, soft panicked bird breathing. Do not imply injury or move bird off branch. SOUND: Small shocked squawk, feather flutter, wavering squeak. END: Tiny bird trembling on perch.  ## SHOT 11 | 00:16.80–00:17.80 | 1.00s — ARCHER DEFLATES CAMERA: 85 mm medium close of Pottle at ground level, eyes still looking UP-RIGHT toward branch; bow in LEFT hand. 16.80–17.05 He stares up in disbelief, mouth slightly open. 17.05–17.30 Chin drops, eyelids sink, eyebrows collapse, belly and shoulders deflate. 17.30–17.55 Big clear cartoon tears well up in both eyes. 17.55–17.80 Knees soften and torso begins lowering, motivating next wide shot. He does not teleport onto the ground. SOUND: One tiny defeated inhale and silence. END: Pottle visibly beginning to sink.  ## SHOT 12 | 00:17.80–00:20.50 | 2.70s — MATCHED MELTDOWN CAMERA: Locked 35 mm tall wide composition containing both full ground and high branch. Pottle LOW-LEFT, small Moru HIGH-RIGHT, tree trunk at far right; entire 4.2 m height relationship obvious. 17.80–18.15 Pottle buckles onto knees and places both hands on dirt, bow settling beside his LEFT hand; the movement is continuous from Shot 11. 18.15–18.55 His back arches and two impossibly oversized streams of stylized cartoon tears hit the ground. 18.55–19.00 Above him, Moru's startled bravado melts into an embarrassed whimper; he drapes his neck and chest over the branch while maintaining both toe grips. 19.00–19.50 Pottle shakes with two rhythmic sobs while Moru gives two tiny trembling wing flutters. 19.50–20.10 Moru's bill droops downward, feathers settle; Pottle's shoulders make two pathetic little aftershocks. 20.10–20.50 Hold the full vertical tableau: huge inconsolable archer on ground, tiny shaken bird high above, single arrow still stuck under branch. Cut sharply to black at 20.50. SOUND: Soft knee THUMP, ridiculous watery sob, tiny bird sniffle, sudden silence. END: Both retain positions; branch intact; no contact between characters.  ## ABSOLUTE OUTPUT CONSTRAINTS This prompt is SELF-CONTAINED: construct animation solely from uploaded STILL character images and these instructions. No source video, hidden motion reference, existing storyboard or unspecified actions. Original animation with classical slapstick timing. Moru remains 27 cm tall and 4.2 m HIGH on the same branch throughout. Pottle remains 135 cm tall and 5.4 m horizontally distant on ground. His upward gaze and diagonal bow/arrow must always converge on Moru. No ground-level bird; no oversized shoebill; no moving tree; no changing tree/branch geometry. ONE fired suction-tip arrow, anchored under Moru's branch until end. Preserve unspent arrows in quiver and all costume/anatomy details. No talking, music, subtitles, extra characters, blood, injury, or random effects beyond specified temporary bullseye rings and tears. Frame-accurate action/reaction continuity. TOTAL RUNTIME EXACTLY 20.50 SECONDS.
 ```
 
 </details>
@@ -1349,6 +1368,52 @@ The duckling stands alone at a calm pond, then jumps in with a splash, wings out
 
 </details>
 
+<a id="seedance-duckling-peach-orchard-short"></a>
+### 蓝围巾小鸭走过桃园溪边
+
+<a href="https://x.com/Zarnab_with_Ai/status/2104397688511103374"><img src="../../previews/seedance-duckling-peach-orchard-short.jpg" width="360"></a>
+
+把30秒拆成带时间码的分镜，每段只写一个动作和一个镜头运动，再用固定的角色描述块（黄色绒毛、橙色嘴和脚、蓝围巾）锁定小鸭外观，减少跨镜头变形。结尾的负面清单（无字幕、无logo、无多余肢体）让画面保持干净。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2104397688511103374) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`3d-animation`](tags.md#tag-3d-animation) [`character-consistency`](tags.md#tag-character-consistency) [`duckling`](tags.md#tag-duckling) [`orchard`](tags.md#tag-orchard)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a 30-second vertical 9:16 heartwarming 3D animated short film featuring an adorable fluffy yellow duckling wearing a soft blue scarf, exploring a beautiful peaceful peach orchard beside a sparkling stream.
+
+SCENE 1 — 0–6 sec:
+Show the cute yellow duckling walking happily through a lush green orchard beside a small crystal-clear stream. Peach trees are filled with ripe, juicy peaches, with colorful wildflowers and soft grass surrounding the area. The duckling looks around curiously, smiling and enjoying the sunny morning. Gentle cinematic camera movement, warm golden sunlight, soft depth of field.
+
+SCENE 2 — 6–12 sec:
+Cut to a close-up of a large ripe peach hanging from a tree branch. The peach gently sways in the breeze before falling naturally toward the shallow stream. Show detailed peach texture, soft leaves moving in the wind, sparkling water reflections and beautiful bokeh in the background.
+
+SCENE 3 — 12–18 sec:
+The duckling notices the peach floating in the shallow water. It happily waddles toward it and carefully picks it up with its little wings. Water droplets splash around its feet as it lifts the peach, creating a cute playful moment.
+
+SCENE 4 — 18–24 sec:
+The duckling sits beside the stream and prepares the peach in a large green leaf bowl. Show the duckling happily mixing and arranging fresh peach pieces with a tiny wooden spoon. Its blue scarf moves gently in the breeze. Keep the character design perfectly consistent.
+
+SCENE 5 — 24–30 sec:
+Close-up of the adorable duckling standing in the orchard, holding a fresh peach with both wings. It takes a happy bite and smiles directly toward the camera. Warm sunlight streams through the trees behind it, creating beautiful golden rays. The duckling looks joyful and satisfied.
+
+VISUAL STYLE:
+High-quality cinematic 3D animation, adorable family-friendly character design, soft fluffy feathers, expressive large glossy eyes, detailed orange beak and feet, realistic fur/feather texture, beautiful natural lighting, warm pastel colors, cinematic depth of field, soft volumetric sunlight, realistic water reflections, subtle wind movement, polished animated-movie quality.
+
+CAMERA:
+Smooth cinematic camera movements, gentle tracking shots, slow push-ins, close-ups, natural transitions, shallow depth of field, stable framing.
+
+MOOD:
+Cute, wholesome, peaceful, joyful, magical and heartwarming.
+
+IMPORTANT:
+Maintain the exact same duckling appearance, yellow fluffy feathers, large expressive eyes, orange beak, orange feet and blue scarf throughout the entire video. No text, no subtitles, no logos, no watermark, no character deformation, no extra limbs, no sudden style changes.
+```
+
+</details>
+
 <a id="seedance-five-animals-tiger-dance"></a>
 ### 五只猫和一只老虎同步跳舞
 
@@ -1646,6 +1711,49 @@ Seedance 2.5 · 文生视频 · 出处: [@SyntheSarah on X](https://x.com/Synthe
 
 ```text
 Create a completely original 15-second photorealistic comedy video set in a peaceful tropical forest. A young adult male hiker stands on a wooden observation platform, safely observing a realistic macaque monkey sitting on a nearby tree branch. 0–4 seconds: The hiker quietly notices the monkey and raises his camera to take a photograph. The monkey looks directly toward the camera with natural curiosity. 4–8 seconds: The hiker slowly lowers the camera. The monkey tilts its head to one side. The hiker tilts his own head slightly in the opposite direction. The monkey pauses, then tilts its head again in the same direction as the hiker. 8–12 seconds: The hiker changes his head position once more. The monkey watches carefully and repeats the movement. The hiker begins smiling, amused by the coincidence. 12–15 seconds: The monkey suddenly loses interest, turns around casually, and starts grooming itself. The hiker looks at the camera with a confused, amused expression, as if thinking, “Okay… never mind.” VISUAL STYLE 100% original visual presentation, photorealistic live-action appearance, natural wildlife photography, realistic macaque anatomy and fur, authentic tropical vegetation, soft natural daylight, realistic shadows, subtle camera movement, realistic depth of field, natural colors, detailed environmental textures. ANIMAL BEHAVIOR The monkey must behave like a genuine wild animal. No talking, no human clothing, no human-like walking, no exaggerated expressions, no physical contact with the person. The humor comes from the natural coincidence of the monkey copying the hiker's head movement. AUDIO Natural forest ambience, birds, insects and gentle leaves moving in the breeze. Very subtle original playful background music. No recognizable music or audio from existing media. RESTRICTIONS Do not reference or recreate any existing movie, television show, advertisement, viral video, fictional character, celebrity, copyrighted character, recognizable filmmaker's style, branded product, or existing media scene. No logos, no text, no subtitles, no watermark. No cartoon, no animation, no CGI appearance, no fantasy elements, no violence, no dangerous interaction. Create an entirely original, harmless, photorealistic wildlife comedy scene.
+```
+
+</details>
+
+<a id="seedance-otter-lotus-leaf-road"></a>
+### 胖水獭举着荷叶走在沙土路上
+
+<a href="https://x.com/Zarnab_with_Ai/status/2098952788835467439"><img src="../../previews/seedance-otter-lotus-leaf-road.jpg" width="360"></a>
+
+把主角外观写成固定的特征清单，并要求全片形象一致，可以让水獭在各个镜头中保持稳定。同时写明机位高度、景深和光线方向，让每个镜头都有清晰的电影感构图。
+
+Seedance 2.5 · 文生视频 · 出处: [@Zarnab_with_Ai on X](https://x.com/Zarnab_with_Ai/status/2098952788835467439) · 发现于 [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance)
+
+[`otter`](tags.md#tag-otter) [`3d-animation`](tags.md#tag-3d-animation) [`cinematic`](tags.md#tag-cinematic)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Create a cinematic, ultra-cute 3D animated short film in a bright, whimsical countryside watermelon field under a clear vivid blue sky.
+
+The main character is a small, chubby, adorable brown otter-like animal with soft plush fur, a round face, huge expressive glossy eyes, tiny ears, rosy cheeks, a small dark nose, and a cute blue patterned scarf tied around its neck. Keep the character design consistent throughout the entire video.
+
+Opening shot: the little character walks happily through a dry sandy path surrounded by a lush watermelon field. The warm morning sunlight creates soft cinematic shadows and beautiful highlights on its fur. A large green leaf provides shade above its head. Use a low-angle, child-friendly cinematic camera with shallow depth of field.
+
+The character discovers large ripe watermelons scattered throughout the field. It becomes excited, smiles brightly, and approaches one of the watermelons. Show detailed watermelon textures, realistic green stripes, tiny soil particles, grass, and natural environmental details.
+
+The character picks up a large watermelon slice and happily eats it. Capture close-up shots of its adorable facial expressions, sparkling eyes, tiny mouth movements, and joyful reactions. The watermelon slice should have juicy red flesh, black seeds, and a fresh realistic texture.
+
+Cut to a relaxing scene where the character sits comfortably under a colorful beach umbrella on a small woven lounge chair, wearing a cute straw hat and enjoying the sunny afternoon. The atmosphere is peaceful, warm, playful, and summery.
+
+Then show the character returning to the watermelon field and interacting with an enormous watermelon. Introduce a second adorable character: a small round fluffy blue animal with huge expressive eyes and soft plush fur. The blue character approaches curiously and interacts playfully with the brown character.
+
+The two characters share watermelon together. Show them sitting side by side, smiling, looking at each other, and enjoying the fruit. Include funny, heartwarming facial expressions and subtle body movements.
+
+Final shot: both adorable characters sit together in the watermelon field, each holding a juicy watermelon slice, smiling happily toward the camera. A giant watermelon and green vines fill the background. Warm golden sunlight, soft breeze, cinematic depth of field, vibrant colors, wholesome friendship atmosphere.
+
+Visual style: high-end cinematic 3D animation, Disney/Pixar-inspired quality without copying any specific character, ultra-detailed soft fur, expressive oversized eyes, realistic materials, polished character animation, beautiful global illumination, volumetric sunlight, soft shadows, vibrant but natural colors, detailed countryside environment, smooth camera movements, shallow depth of field, cinematic composition, charming facial animation, high production value.
+
+Camera: mix of wide establishing shots, low-angle tracking shots, medium character shots, extreme close-ups of facial expressions and watermelon, gentle camera push-ins, smooth cinematic transitions.
+
+Aspect ratio: 9:16 vertical.
+Mood: adorable, wholesome, funny, relaxing, heartwarming, sunny summer adventure.
+Quality: ultra-high-definition, polished cinematic animation, highly detailed, smooth motion, consistent characters throughout.
 ```
 
 </details>

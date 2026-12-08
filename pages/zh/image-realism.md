@@ -1,6 +1,6 @@
 # 写实照片
 
-[返回目录](../../README_zh.md) · 全部 143 条
+[返回目录](../../README_zh.md) · 全部 147 条 · **1** · [2](image-realism-2.md)
 
 <a id="gpt-image-coca-cola-tanker-leak-mentos-truck-dashcam"></a>
 ### 可口可乐罐车漏液，旁边是Mentos货车
@@ -1203,6 +1203,269 @@ Style: 35mm film aesthetic, cinematic grain, shallow depth of field, high contra
 
 </details>
 
+<a id="gpt-image-2-6-airplane-selfie-eye-patches"></a>
+### 机舱自拍，吐舌头，眼下贴着保湿眼膜
+
+<a href="https://x.com/filipugc/status/2129509352398889350"><img src="../../previews/gpt-image-2-6-airplane-selfie-eye-patches.jpg" width="360"></a>
+
+只明确改一处，即把内衣颜色换成浅粉色，并要求灯光、白平衡、白衬衫和眼贴都与参考图保持一致。配合详细的负面提示词和手机自拍构图，让画面更像随手拍，而不是广告。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@filipugc on X](https://x.com/filipugc/status/2129509352398889350) · 160 赞，统计于 2026-12-08
+
+[`selfie`](tags.md#tag-selfie) [`airplane`](tags.md#tag-airplane) [`lifestyle`](tags.md#tag-lifestyle)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+{
+  "image_type": "Ultra-photorealistic casual smartphone selfie captured inside a premium airplane cabin, authentic social media lifestyle photography with warm ambient lighting, natural imperfections and subtle smartphone processing.",
+  "aspect_ratio": "3:4 vertical",
+  "subject": {
+    "description": "Young adult woman with a deep golden-bronze complexion, long dark hair, defined feminine facial features and naturally curvy proportions, reclining inside a private business-class airplane seat while wearing under-eye skincare patches and making a playful facial expression.",
+    "face": {
+      "shape": "Soft oval face with prominent cheekbones, a gently tapered jawline and rounded chin.",
+      "eyes": "Almond-shaped hazel-brown eyes with subtle olive undertones, looking toward the upper-left side of the image rather than directly into the camera.",
+      "eyebrows": "Thick, dark brown, meticulously groomed eyebrows with a pronounced natural arch and individually visible hairs.",
+      "nose": "Slim, softly contoured nose with a rounded tip and strong reflective highlights along the bridge.",
+      "lips": "Full, defined lips with glossy dusty-pink nude lip gloss and realistic wet reflections.",
+      "expression": "Playful, spontaneous expression with the mouth slightly open and tongue sticking out toward the right corner of the lips.",
+      "skin": "Rich golden-bronze complexion with a dewy, slightly glossy finish, realistic pores, subtle natural tonal variations and small beauty marks near the forehead and chin.",
+      "facial_details": "Strong natural highlights on the forehead, nose bridge, cheekbones and lips, with realistic facial asymmetry."
+    },
+    "makeup": {
+      "style": "Polished warm-toned soft-glam makeup with a luminous finish.",
+      "foundation": "Warm bronze foundation with a natural dewy finish and visible skin texture.",
+      "eyeshadow": "Softly blended warm brown and muted terracotta eyeshadow.",
+      "eyelashes": "Long, dramatic, curled dark eyelashes with noticeable volume toward the outer corners.",
+      "eyeliner": "Subtle dark eyeliner concentrated along the upper lash line.",
+      "bronzer": "Warm golden bronzer across the forehead, temples and cheekbones.",
+      "highlighter": "Pronounced luminous highlights along the nose bridge, forehead and upper cheekbones.",
+      "lip_makeup": "Warm brown-pink lip liner blended into intensely glossy nude-rose lip gloss."
+    },
+    "hair": {
+      "color": "Deep espresso brown, almost black.",
+      "length": "Long hair extending below the shoulders.",
+      "texture": "Predominantly straight, smooth and silky with subtle natural bends.",
+      "hairstyle": "Clean center part with hair worn loose and tucked slightly behind the ears.",
+      "placement": "Hair falls along both sides of the face and rests naturally against the shoulders, shirt collar and airplane seat.",
+      "details": "Visible individual hair strands, natural density, subtle flyaways and soft reflections from the cabin lighting."
+    },
+    "skincare": {
+      "product": "Two large pale-pink under-eye hydrogel skincare patches.",
+      "shape": "Curved crescent-shaped patches with broader rounded outer ends and narrower inner ends.",
+      "placement": "Positioned directly beneath both eyes, extending outward across the upper cheekbones toward the temples.",
+      "color": "Very light translucent blush pink.",
+      "texture": "Thin, moist, slightly translucent hydrogel material with subtle wrinkles and realistic contact against the skin.",
+      "details": "The patches follow the natural contours of the cheeks, with slightly irregular edges and delicate surface reflections.",
+      "critical_requirement": "Both skincare patches must remain clearly visible and match the original reference in size, position, color and material."
+    }
+  },
+  "clothing": {
+    "outer_garment": {
+      "type": "Oversized white long-sleeved button-down shirt.",
+      "styling": "Worn casually open at the front with a wide spread collar and relaxed shoulders.",
+      "fabric": "Lightweight matte cotton or linen-blend fabric with fine natural wrinkles, folded seams and realistic draping.",
+      "color": "Soft cool white with subtle blue-gray shadows caused by the cabin lighting.",
+      "details": "Small white buttons visible along the open front placket, naturally folded collar and loosely draped sleeves."
+    },
+    "bra": {
+      "type": "Minimalist fitted scoop-neck bra with smooth, softly structured cups.",
+      "color": "Soft pastel baby pink with a subtle warm blush undertone.",
+      "fabric": "Smooth matte stretch fabric with delicate woven texture, realistic stitching and natural elasticity.",
+      "design": "Simple solid-colored construction with clean curved edges, without lace, patterns, embellishments or visible branding.",
+      "fit": "Natural close-fitting silhouette with realistic fabric tension and anatomically accurate proportions.",
+      "visibility": "Clearly visible beneath the open white button-down shirt, particularly around the lower portion of the photograph.",
+      "critical_requirement": "Replace only the original white bra with a pastel pink bra. Preserve its original shape, construction, neckline, fit and placement. The oversized outer shirt must remain white."
+    }
+  },
+  "accessories": {
+    "earbuds": {
+      "type": "Small white wireless in-ear earbud.",
+      "placement": "Visible in the ear on the right side of the image, partially surrounded by dark hair.",
+      "details": "Smooth white plastic surface with subtle realistic reflections."
+    },
+    "necklace": {
+      "type": "Fine delicate gold chain necklace.",
+      "pendant": "Tiny pale four-leaf clover-shaped pendant.",
+      "placement": "Resting naturally near the base of the neck.",
+      "details": "Subtle realistic metallic reflections and delicate natural draping."
+    },
+    "bracelets": {
+      "type": "Several stacked thin gold bangles around the raised wrist.",
+      "design": "Combination of polished smooth gold bands and a narrow textured or stone-set bracelet.",
+      "material": "Warm yellow-gold metal with realistic reflective highlights.",
+      "placement": "Stacked closely together near the lower portion of the raised forearm."
+    },
+    "nails": {
+      "length": "Long manicured nails.",
+      "shape": "Elegant almond shape with softly pointed tips.",
+      "design": "Classic French manicure with a glossy pale-pink base and crisp white tips.",
+      "details": "Realistic nail thickness, natural cuticles and delicate surface reflections."
+    },
+    "tattoo": {
+      "placement": "Outer edge of the raised hand and wrist.",
+      "design": "Small partially visible dark fine-line ornamental tattoo.",
+      "appearance": "Naturally embedded ink with subtle irregular edges and realistic skin interaction."
+    }
+  },
+  "pose": {
+    "body_position": "Seated and slightly reclined inside a spacious private airplane seat, upper torso facing the smartphone with a subtle diagonal rotation.",
+    "head_position": "Head tilted slightly toward the left side of the image, with the chin held naturally forward.",
+    "raised_arm": "Arm on the left side of the image bent upward, forearm occupying much of the left foreground.",
+    "hand_gesture": "Raised hand making a relaxed peace sign, with the index and middle fingers extended upward and separated into a V shape while the remaining fingers curl naturally toward the palm.",
+    "hand_placement": "Peace-sign gesture positioned beside the face at approximately cheek and eye level.",
+    "finger_details": "Natural finger curvature, realistic knuckle folds, anatomically correct hand proportions and clearly visible French-tip nails.",
+    "opposite_arm": "Extended toward the smartphone outside the right boundary of the image, consistent with a handheld selfie.",
+    "shoulders": "Relaxed, slightly asymmetrical shoulders resting against the airplane seat.",
+    "gaze": "Eyes directed toward the upper-left side of the image, avoiding direct eye contact with the camera.",
+    "overall_feeling": "Spontaneous, playful in-flight skincare selfie with casual body language and an unposed vacation atmosphere."
+  },
+  "environment": {
+    "location": "Private premium business-class or first-class suite inside a modern commercial passenger airplane.",
+    "seat": {
+      "upholstery": "Dark charcoal-gray or deep navy padded airplane seat with a broad supportive backrest.",
+      "position": "Directly behind the woman, partially concealed by her hair and shoulders.",
+      "details": "Subtle fabric texture, realistic seams and softly rounded cushioning."
+    },
+    "privacy_partition": {
+      "design": "Large sculptural airplane suite privacy shell with curved upper edges.",
+      "lower_section": "Dark charcoal-brown matte partition occupying much of the left background.",
+      "upper_section": "Broad curved ivory-white trim sweeping from the upper-left side toward the right.",
+      "decorative_detail": "Small circular beige-gold inset fixture on the dark partition near the left edge.",
+      "right_background": "Dark rectangular recessed wall panel surrounded by pale gray molded airplane interior surfaces.",
+      "texture": "Smooth matte composite material with subtle realistic reflections and natural shadows."
+    },
+    "ceiling": {
+      "structure": "Modern airplane cabin ceiling with large rectangular overhead panels and visible panel seams.",
+      "color": "Warm gray and muted beige.",
+      "lighting": "Long recessed strips of warm amber-orange LED mood lighting running horizontally across the ceiling.",
+      "fixtures": "Small rectangular overhead reading-light fixture near the upper center of the image.",
+      "perspective": "Ceiling panels and lighting strips recede diagonally into the background, creating realistic airplane cabin depth."
+    },
+    "additional_details": {
+      "left_foreground": "Partially visible beige airplane armrest or side console.",
+      "behind_subject": "Dark soft personal belongings or cushions resting near the back of the seat.",
+      "right_edge": "Light-gray vertical cabin partition with narrow recessed rectangular details."
+    },
+    "atmosphere": "Quiet, private, upscale airplane cabin during a long-haul flight, with warm mood lighting and a relaxed travel atmosphere."
+  },
+  "composition": {
+    "framing": "Vertical close-range upper-body selfie extending from the airplane ceiling panels to the lower torso.",
+    "subject_placement": "Woman positioned slightly right of center, occupying most of the lower three-quarters of the image.",
+    "face_placement": "Face centered approximately 47 percent across the image and 43 percent down from the top.",
+    "headroom": "Generous environmental space above the head, showing the sculptural privacy partition, overhead cabin panels and amber lighting.",
+    "foreground": "Raised forearm and peace-sign hand dominate the left side, while the open white shirt and pastel pink bra occupy the lower-right portion.",
+    "camera_angle": "Handheld frontal selfie perspective from approximately face level, with a subtle diagonal tilt.",
+    "camera_distance": "Approximately 50-70 centimeters from the subject.",
+    "perspective": "Natural smartphone wide-angle perspective with mild foreground enlargement of the raised hand and forearm.",
+    "background_visibility": "Airplane cabin architecture remains clearly recognizable and relatively detailed.",
+    "cropping": "Forearm extends beyond the bottom-left boundary, opposite arm extends outside the right edge and lower torso is cropped naturally.",
+    "depth_of_field": "Relatively deep smartphone focus with mild natural background softness.",
+    "orientation": "Slightly imperfect handheld framing with authentic asymmetry rather than professionally centered portrait composition."
+  },
+  "lighting": {
+    "primary_source": "Bright directional natural light entering from an unseen airplane window.",
+    "secondary_source": "Warm amber-orange recessed airplane cabin mood lighting.",
+    "direction": "Main illumination arriving from the front and slightly from the right side of the image, with warm ambient illumination from above.",
+    "quality": "Mixed directional daylight and soft warm interior illumination.",
+    "facial_lighting": "Strong luminous highlights across the forehead, cheekbones, nose bridge and glossy lips, with gentle shadows around the jawline and hair.",
+    "skincare_patch_lighting": "Soft pale reflections across the translucent pink hydrogel patches, maintaining their moist material appearance.",
+    "body_lighting": "Warm bronze highlights across exposed skin, with darker natural shadows toward the lower portion of the image.",
+    "shirt_lighting": "Cool white and faint lavender-gray shadows across the oversized white shirt, contrasting with the warm skin tones.",
+    "bra_lighting": "Soft natural illumination across the pastel pink bra, preserving its delicate blush color, realistic fabric texture and original shadow placement.",
+    "background_lighting": "Distinct glowing amber-orange ceiling strips combined with subdued charcoal and gray cabin surfaces.",
+    "exposure": "Face and upper body naturally brighter than the surrounding seat, with preserved highlights and moderately deep background shadows.",
+    "white_balance": "Mixed warm and neutral white balance, producing golden skin tones, orange cabin accents and slightly cool white fabric.",
+    "shadow_behavior": "Natural uneven illumination characteristic of a real airplane cabin rather than controlled studio lighting.",
+    "critical_requirement": "Match the original lighting, exposure, shadow placement and color grading exactly. Changing the bra color must not alter the complexion, white shirt, skincare patches or surrounding cabin illumination."
+  },
+  "camera_settings": {
+    "device": "Modern iPhone-style smartphone front-facing camera.",
+    "capture_method": "Handheld arm's-length selfie.",
+    "focal_length_equivalent": "Approximately 24-28mm wide-angle lens.",
+    "aperture_equivalent": "Approximately f/2.2.",
+    "focus": "Automatic smartphone focus prioritizing the woman's face and nearby raised hand.",
+    "sharpness": "Moderate natural smartphone sharpness with slight softness in fine details.",
+    "dynamic_range": "Typical smartphone dynamic range, preserving bright facial reflections while allowing darker cabin shadows.",
+    "image_texture": "Subtle digital noise, light JPEG compression, realistic smartphone processing and faint atmospheric haze.",
+    "resolution_character": "Authentic casually uploaded social media photograph rather than pristine commercial photography.",
+    "processing": "Minimal computational photography, no artificial portrait-mode background blur."
+  },
+  "color_grading": {
+    "style": "Warm, authentic in-flight smartphone lifestyle photography.",
+    "palette": [
+      "Deep golden-bronze skin tones",
+      "Glossy dusty-pink lips",
+      "Translucent pale-pink skincare patches",
+      "Soft pastel baby-pink bra",
+      "Deep espresso-brown hair",
+      "Cool ivory-white button-down shirt",
+      "Warm yellow-gold jewelry",
+      "Charcoal-gray airplane upholstery",
+      "Muted beige cabin ceiling",
+      "Glowing amber-orange mood lighting"
+    ],
+    "contrast": "Medium natural contrast with luminous skin highlights and moderately deep background shadows.",
+    "saturation": "Moderately warm saturation, particularly in the bronze complexion and amber cabin lighting.",
+    "highlights": "Bright, glossy and naturally reflective without excessive artificial HDR.",
+    "shadows": "Deep neutral-brown and cool gray shadows with retained environmental detail.",
+    "processing": "Minimal editing, no cinematic LUT, no artificial film grain, no dramatic color correction and no excessive beauty retouching.",
+    "critical_requirement": "Preserve the original photograph's color grading completely, introducing pastel pink only where the original white bra appears."
+  },
+  "realism_requirements": [
+    "Preserve the exact close-range vertical selfie composition.",
+    "Maintain the playful tongue-out expression and off-camera gaze.",
+    "Accurately reproduce the raised peace-sign gesture and French-tip manicure.",
+    "Preserve both pale-pink crescent-shaped under-eye skincare patches.",
+    "Maintain the long center-parted dark hair and visible white wireless earbud.",
+    "Preserve the open oversized white button-down shirt exactly as in the reference.",
+    "Change the original white bra to a soft pastel baby-pink bra without modifying its shape or fit.",
+    "Maintain the delicate clover necklace and stacked gold bracelets.",
+    "Include the small partially visible wrist tattoo.",
+    "Preserve the curved airplane privacy partition and dark premium seat.",
+    "Accurately reproduce the warm amber-orange overhead cabin lighting.",
+    "Maintain realistic glossy skin reflections, natural pores and subtle beauty marks.",
+    "Preserve the authentic smartphone perspective, slight digital softness and imperfect framing.",
+    "Do not introduce any additional pink tint into the white shirt or surrounding environment.",
+    "The bra color must be the only intentional visual change from the reference image.",
+    "The final result must resemble a spontaneous personal photograph taken during a flight, not a staged advertising campaign."
+  ],
+  "negative_prompt": [
+    "Text, lettering, captions, subtitles, watermarks, logos, buttons, interface elements",
+    "White bra, red bra, purple bra, hot-pink bra, neon-pink bra",
+    "Pink outer shirt, pink cabin lighting, pink color cast across the entire image",
+    "Lace bra, patterned bra, decorative lingerie, altered bra construction",
+    "CGI, 3D render, illustration, cartoon, anime",
+    "Plastic skin, waxy skin, excessive airbrushing, poreless skin",
+    "Artificial facial symmetry, exaggerated facial features",
+    "Unrealistic anatomy, distorted body proportions",
+    "Extra fingers, missing fingers, malformed hands",
+    "Incorrect peace-sign gesture, unnatural wrist position",
+    "Duplicated limbs, floating accessories",
+    "Missing under-eye patches, incorrect patch shape or color",
+    "Opaque facial mask, patches covering the eyes",
+    "Missing tongue-out expression, exaggerated open mouth",
+    "Direct eye contact with the camera",
+    "Short hair, curly hair, different hair color",
+    "Patterned shirt, closed shirt, missing white outer shirt",
+    "Missing jewelry, incorrect bracelets, oversized necklace",
+    "Missing wireless earbud",
+    "Economy-class airplane seating, domestic bedroom, hotel room",
+    "Incorrect cabin architecture, missing amber ceiling lights",
+    "Professional studio lighting, artificial rim lighting",
+    "Artificial background blur, excessive bokeh",
+    "Oversharpening, excessive HDR, extreme saturation",
+    "Altered exposure, altered white balance, different color grading",
+    "Cinematic teal-and-orange color grading",
+    "Professional editorial fashion photography",
+    "Perfectly symmetrical composition",
+    "Visible smartphone, selfie stick, camera reflection or tripod"
+  ]
+}
+```
+
+</details>
+
 <a id="nano-banana-novel-cover-woman-reading-candlelit-room"></a>
 ### 烛光古董房里读黑色丝绒小说的女子
 
@@ -2084,6 +2347,25 @@ Make the entire video visually rich, magical yet believable, with realistic anim
 
 </details>
 
+<a id="nano-banana-watchmaker-workshop-loupe"></a>
+### 绿灯下修理怀表的老钟表匠
+
+<a href="https://x.com/Inmerson/status/2130334358170968540"><img src="../../previews/nano-banana-watchmaker-workshop-loupe.jpg" width="360"></a>
+
+用具体的镜头位置（左肩后方）、50mm 镜头和胶片型号（Kodak Vision3 500T）定下纪实质感。把小道具及其确切文字（3:15 的钟、写着 No. 42 的标签）和镜中倒影逐一写明，让模型有具体内容可以安放。
+
+Nano Banana 3 · 文生图 · 出处: [@Inmerson on X](https://x.com/Inmerson/status/2130334358170968540) · 78 赞，统计于 2026-12-08
+
+[`documentary`](tags.md#tag-documentary) [`film-photo`](tags.md#tag-film-photo) [`mirror-reflection`](tags.md#tag-mirror-reflection) [`interior`](tags.md#tag-interior)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+A candid, cinematic 35mm photograph taken inside a cramped, dimly lit antique watchmaker's workshop on a snowy winter evening. Shot over the left shoulder of a young woman in the foreground wearing a chunky mustard-yellow knit scarf and round tortoiseshell glasses, resting her chin on her hand as she leans forward over a heavily scarred oak workbench. Facing her across the bench sits an elderly master watchmaker in his late 70s with weathered skin, visible hand veins, unkempt silver hair, and a worn brown tweed vest over a rolled-up linen shirt; a brass jeweler's loupe is fitted tightly over his right eye. Using fine steel tweezers in his right hand, he is delicately lowering a tiny golden cogwheel into an open, intricate mechanical pocket watch resting on a faded green cutting mat. On the workbench to the right stands a small vintage brass desk clock clearly showing 3:15 with crisp Roman numerals, next to a small cream paper repair tag with handwritten fountain-pen text reading "No. 42", and a half-full clear glass of water with a yellow wooden pencil leaning diagonally inside it, visibly refracted and shifted at the waterline. Directly behind the watchmaker on the dark wood-paneled wall hangs a foxed, tarnished antique mirror accurately reflecting the back of the watchmaker's head and the young woman's attentive face in her mustard scarf and glasses, with her hand resting on her chin as she looks down at the watch. Warm golden light from a low-hanging green-glass banker's lamp illuminates floating dust motes, tiny scattered watch screws, and rich natural textures, contrasting with the cold twilight blue of falling snow seen through a condensation-fogged shop window on the left with a blurred red neon sign outside. Natural Kodak Vision3 500T film grain, 50mm lens, shallow depth of field, raw authentic documentary realism, no artificial gloss or CGI smoothness.
+```
+
+</details>
+
 <a id="gpt-image-moonlit-firefly-path-city-skyline"></a>
 ### 月夜石板小径萤火虫与远方城市
 
@@ -2202,6 +2484,28 @@ Nano Banana Pro · 文生图 · 出处: [@AITalesNBH on X](https://x.com/AITales
     "flat lighting"
   ]
 }
+```
+
+</details>
+
+<a id="nano-banana-turkish-tea-seller-pouring-kemeralti"></a>
+### 老茶匠为茶杯斟茶的特写
+
+<a href="https://x.com/ozansihay/status/2130335900798222386"><img src="../../previews/nano-banana-turkish-tea-seller-pouring-kemeralti.jpg" width="360"></a>
+
+85mm 镜头、f/2 光圈和浅景深把焦点集中在双手上，老年斑、戒指和粗糙指尖增加了真实质感。逆光穿过蒸汽，加上炉火的橙色侧光，配合铜色、茶红和烟黑的配色，让画面统一。
+
+Nano Banana 3 · 文生图 · 出处: [@ozansihay on X](https://x.com/ozansihay/status/2130335900798222386) · 73 赞，统计于 2026-12-08
+
+[`turkish-tea`](tags.md#tag-turkish-tea) [`close-up`](tags.md#tag-close-up) [`shallow-depth-of-field`](tags.md#tag-shallow-depth-of-field)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Soldan sağa;
+Nano Banana 3 - Nano Banana 2.1 - GPT Image 2.6
+
+Prompt: Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.
 ```
 
 </details>
@@ -3484,6 +3788,47 @@ reaction GIFs were the last thing you had to search for.
 
 </details>
 
+<a id="gpt-image-2-6-winking-woman-alpine-blue-hour"></a>
+### 雪山黄昏中眨眼的女子
+
+<a href="https://x.com/simonecanciello/status/2130379137022075200"><img src="../../previews/gpt-image-2-6-winking-woman-alpine-blue-hour.jpg" width="360"></a>
+
+提示词用百分比固定人物头部和地平线的位置，并指定26mm手机镜头，画面因此像随手拍的照片。负面列表点名了塑料皮肤、美颜滤镜和过大的月亮等常见AI痕迹，使皮肤和光线保持自然。
+
+GPT Image 2.6 · 文生图 · 出处: [@simonecanciello on X](https://x.com/simonecanciello/status/2130379137022075200) · 3 赞，统计于 2026-12-08
+
+[`portrait`](tags.md#tag-portrait) [`smartphone photo`](tags.md#tag-smartphonephoto) [`blue hour`](tags.md#tag-bluehour) [`winter`](tags.md#tag-winter)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Generate an ultra-photorealistic candid smartphone photograph of a young woman in a snowy Alpine mountain landscape at dusk.
+
+COMPOSITION: Vertical 4:5 image, waist-up framing. The woman occupies the lower central-right portion, extending beyond the bottom and right edges. Her head starts approximately 42% down the image, with the mountain horizon at 55%. Vast twilight sky, generous negative space, slightly asymmetrical and spontaneous framing.
+
+SUBJECT: Naturally attractive woman in her mid-20s, long slightly messy dark chestnut-brown hair, oval face, soft cheekbones, light olive skin, brown eyes, naturally thick eyebrows and subtle pink lips. Visible pores, fine skin texture, minor imperfections, cold-flushed cheeks and nose, minimal makeup.
+
+Her head is slightly lowered and turned toward the camera, playfully winking with one eye while maintaining direct eye contact with the other. Subtle asymmetric closed-mouth smile, naturally compressed cheek and realistic expression lines.
+
+OUTFIT: Dark burgundy knitted beanie with a thick ribbed cuff, black reflective wraparound sports sunglasses resting across the beanie above her forehead. Oversized matte-black technical winter jacket zipped up to her chin, hood behind her neck, natural fabric folds and thick black gloves. Loose hair falling naturally over both shoulders. No branding.
+
+POSE: Torso angled three-quarters toward the right, face turned back toward the camera. Slightly hunched shoulders from the cold. One arm raised toward the right edge, partially cropped, with subtle motion blur around the glove and sleeve. Relaxed, playful, mid-gesture body language.
+
+ENVIRONMENT: Remote high-altitude Alpine landscape. Uneven compacted snow, subtle footprints, icy textures and blue-gray shadows. Sloping ridge on the left with exposed brown earth, rocks and sparse evergreen trees. Deep valley surrounded by multiple layers of rugged snow-covered mountains and dark forested slopes. No buildings, vehicles or other people.
+
+SKY: Vast clear twilight sky transitioning from desaturated slate blue to dusty lavender, pale peach and muted salmon pink near the horizon. Tiny pale-yellow waxing gibbous moon near the horizontal center, 4% below the top edge, slightly soft and naturally overexposed. No dramatic clouds or intense sunset colors.
+
+LIGHTING: Authentic blue-hour lighting shortly after sunset. Soft diffuse skylight, subtle residual warmth on her face, cool blue snow reflections and naturally dark clothing. Slight underexposure, imperfect shadow detail, natural shadows beneath the beanie and chin. No flash or artificial lighting.
+
+CAMERA: Handheld smartphone rear camera, 26mm equivalent lens, chest-to-eye-level perspective from approximately 1.5 meters away. Moderately deep depth of field, recognizable mountains softened by atmospheric perspective. Subtle handheld imperfections, localized motion blur, low-light softness, realistic sensor noise, fine luminance grain and mild digital compression.
+
+AESTHETIC: Muted nostalgic Pinterest travel photography. Low saturation, slightly faded colors, deep charcoal blacks, compressed shadows, soft tonal transitions and subtle analog-inspired grain. Intimate, spontaneous and emotionally warm despite the cold. An authentic personal winter memory casually captured by a friend, indistinguishable from a real smartphone photograph.
+
+NEGATIVES: No plastic skin, beauty filters, airbrushing, perfect symmetry, exaggerated expressions, distorted anatomy, extra fingers, duplicated accessories, artificial hair, CGI, cinematic lighting, professional fashion photography, excessive HDR, oversaturation, oversized moon, artificial bokeh, excessive sharpening, fake snow, text, watermarks or logos.
+```
+
+</details>
+
 <a id="gpt-image-2-6-paper-boat-bobbing-gif"></a>
 ### 蓝色水面上摇晃的白色纸船
 
@@ -4635,173 +4980,4 @@ Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://d
 
 </details>
 
-<a id="nano-banana-3-red-onion-plasmolysis-micrograph"></a>
-### 明场显微镜下质壁分离的红洋葱细胞
-
-<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-red-onion-plasmolysis-micrograph.jpg" width="360"></a>
-
-和气孔那条用同一个模板，换成明场和柯勒照明。液泡颜色按水彩色调逐一列出，粉紫色就显得柔和。
-
-Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
-
-[`nano-banana`](tags.md#tag-nano-banana) [`science`](tags.md#tag-science) [`microscope`](tags.md#tag-microscope) [`botany`](tags.md#tag-botany)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-16:9 widescreen authentic unprocessed raw brightfield wet-mount optical photomicrograph captured through a 40x glass microscope objective in soft warm pearlescent Köhler illumination, showing living red-onion (Allium cepa) epidermal cells undergoing gentle partial plasmolysis on a glass slide. Filling 100% of the canvas edge-to-edge (x=0-100%, y=0-100%) in luminous warm ivory-white water, elongated brick-like translucent double-layered plant cell walls frame softly rounded, pillowy central vacuoles tinted naturally in delicate watercolor shades of dusty orchid-violet, soft rose-plum, pale lilac, and translucent blush anthocyanin pigment, with faint round pale nuclei visible inside several cells while outer margin cells soften gently into shallow microscope optical blur! Optical aesthetics: gentle classroom-to-gallery wet-slide brightfield microscopy with soft diffraction-limited cell walls, smooth watercolor-like biological translucency, low natural contrast, and subtle analog grain. Strictly NO digital sharpening, NO harsh outlines, NO HDR overprocessing, zero scale bars, zero text, full-bleed edge-to-edge micrograph, no borders.
-```
-
-</details>
-
-<a id="nano-banana-3-socotra-dragon-blood-tree"></a>
-### 低机位仰拍索科特拉岛的龙血树
-
-<a href="https://deepmind.google/models/nano-banana/nano-banana-3/"><img src="../../previews/nano-banana-3-socotra-dragon-blood-tree.jpg" width="360"></a>
-
-16mm 超广角仰拍，物种和地点都写了真名。天空占画面六成以上，光线方向决定了影子朝哪边落。
-
-Nano Banana 3 · 文生图 · 出处: [Google DeepMind: Nano Banana 3](https://deepmind.google/models/nano-banana/nano-banana-3/)
-
-[`nano-banana`](tags.md#tag-nano-banana) [`landscape`](tags.md#tag-landscape) [`nature`](tags.md#tag-nature) [`wide-angle`](tags.md#tag-wide-angle)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-16:9 widescreen ultra-wide 16mm rectilinear botanical landscape photograph captured from a steep low worm's-eye limestone-ledge elevation on the sun-drenched Diksam Plateau of Socotra Island, Yemen, delivering razor-sharp deep focus across architectural pale forked branches, spiked sword-leaf canopies, and bleached white karst boulders against a dazzling bright turquoise-cerulean sky. Follow this exact spatial layout: luminous vibrant cerulean-blue sky grading downward into bright airy pale-aqua desert horizon light fills over 62% of the canvas across the left half (x=0-52%, y=0-76%) and upper sky margin (y=0-14%). Rising monumentally off-center right across x=34-94%, y=12-90% stands an authentic solitary ancient Socotra Dragon's Blood Tree (Dracaena cinnabari) viewed steeply upward from beneath its sculpted canopy so its unmistakable thick pale-grey bark trunk (x=58-70%, y=52-90%) splits explosively upward into a dense symmetrical upturned umbrella dome of hundreds of tightly packed pale-ochre dichotomous forked limbs capped by a crisp flat-topped cushion of spiky blue-green sword leaves spanning x=34-94%, y=12-48%. Across the lower foreground (y=72-100%) stretch sun-bleached chalky cream-white limestone slabs, terracotta gravel, and two smaller distant umbrella-crowned dragon trees dotting the bright arid ridge far left at x=12-28%, y=64-78% for unmistakable scale. Bright crisp morning Arabian Sea sunlight from upper-left at 10 o'clock blazes directly across the bleached limestone rocks and pale branch underside while casting crisp cool sapphire shadows strictly rightward across the plateau (x=68-100%, y=80-98%). Overall contrast is bright, crisp desert-sun clarity pairing sculptural ivory-grey branches and sage-emerald foliage against electric cerulean sky.
-```
-
-</details>
-
-<a id="seedream-5-5-donkey-fence-gap-ultra-wide"></a>
-### 超广角镜头下从篱笆缝里探头的驴
-
-<a href="https://seed.bytedance.com/en/seedream5_5"><img src="../../previews/seedream-5-5-donkey-fence-gap-ultra-wide.jpg" width="360"></a>
-
-超广角贴近拍，放大了口鼻，缩小了耳朵；提示词还指定了对焦位置，细毛和胡须就最清晰。
-
-Seedream 5.5 · 文生图 · 出处: [ByteDance Seed: Seedream 5.5](https://seed.bytedance.com/en/seedream5_5)
-
-[`seedream`](tags.md#tag-seedream) [`animal`](tags.md#tag-animal) [`ultra-wide-angle`](tags.md#tag-ultra-wide-angle) [`close-up`](tags.md#tag-close-up) [`fur-texture`](tags.md#tag-fur-texture)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A horizontal ultra-wide-angle photograph of a curious gray-brown donkey peering through a vertical gap in a weathered wooden fence. Its broad muzzle nearly touches the lens, while its eyes and long ears recede in exaggerated close-up perspective. Focus on the muzzle’s fine hair, whiskers and skin texture, with softly blurred fence boards, blue sky and grass beyond. Natural daylight creates a playful candid moment.
-```
-
-</details>
-
-<a id="seedream-5-5-european-bistro-diners-candid-evening"></a>
-### 夏夜欧洲小馆里用餐的两位老人
-
-<a href="https://seed.bytedance.com/en/seedream5_5"><img src="../../previews/seedream-5-5-european-bistro-diners-candid-evening.jpg" width="360"></a>
-
-面包屑、磨旧的桌椅这些使用痕迹，加上略微欠曝、高感光颗粒和前景遮挡，把画面推向一张随手拍下的照片。
-
-Seedream 5.5 · 文生图 · 出处: [ByteDance Seed: Seedream 5.5](https://seed.bytedance.com/en/seedream5_5)
-
-[`seedream`](tags.md#tag-seedream) [`candid`](tags.md#tag-candid) [`restaurant`](tags.md#tag-restaurant) [`high-iso-grain`](tags.md#tag-high-iso-grain) [`mixed-light`](tags.md#tag-mixed-light)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A candid horizontal snapshot inside a neighborhood bistro in Europe on a summer evening. Two older diners eat naturally at a table covered with cream linen, unaware of the camera. Glasses, cutlery, breadcrumbs and worn wooden furniture show everyday use. Warm pendant lights mix with traces of cool evening light. Slight underexposure, subtle high-ISO grain and foreground occlusion create an intimate, spontaneous atmosphere.
-```
-
-</details>
-
-<a id="seedream-5-5-lemon-wall-purple-door-street-corner"></a>
-### 柠檬黄墙、紫色木门和亚麻布，午后硬光
-
-<a href="https://seed.bytedance.com/en/seedream5_5"><img src="../../previews/seedream-5-5-lemon-wall-purple-door-street-corner.jpg" width="360"></a>
-
-提示词先定画幅，再用几块平涂的颜色搭出构图，最后列出硬光要照出的质感，从墙灰到铁锈再到花瓣。
-
-Seedream 5.5 · 文生图 · 出处: [ByteDance Seed: Seedream 5.5](https://seed.bytedance.com/en/seedream5_5)
-
-[`seedream`](tags.md#tag-seedream) [`street-photography`](tags.md#tag-street-photography) [`complementary-colors`](tags.md#tag-complementary-colors) [`hard-shadow`](tags.md#tag-hard-shadow) [`3-4-ratio`](tags.md#tag-3-4-ratio)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A vertical 3:4 street photograph of a southern European corner. A lemon-yellow limewashed wall, an old deep-purple wooden door and hanging royal-purple linen form a bold geometric composition. Golden flowers fill a weathered metal bucket at the lower right. Strong afternoon sunlight casts crisp shadows, revealing textured plaster, fabric folds, rust and layered petals in vivid complementary purple and yellow.
-```
-
-</details>
-
-<a id="seedream-5-5-rain-puddle-golden-building-reflection"></a>
-### 雨后水洼里倒映的金色建筑
-
-<a href="https://seed.bytedance.com/en/seedream5_5"><img src="../../previews/seedream-5-5-rain-puddle-golden-building-reflection.jpg" width="360"></a>
-
-建筑只以破碎的倒影出现，最后一句写明画面里只留哪些东西。模型只能透过水面、石缝和涟漪去画这个场景。
-
-Seedream 5.5 · 文生图 · 出处: [ByteDance Seed: Seedream 5.5](https://seed.bytedance.com/en/seedream5_5)
-
-[`seedream`](tags.md#tag-seedream) [`reflection`](tags.md#tag-reflection) [`after-rain`](tags.md#tag-after-rain) [`low-angle`](tags.md#tag-low-angle) [`3-4-ratio`](tags.md#tag-3-4-ratio)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A vertical 3:4 street photograph after rain, taken from a low angle looking down at wet paving stones and irregular puddles. Reflections of an old building’s golden carvings, window frames and colonnades are fragmented by exposed stones, puddle edges and ripples. Warm golden light contrasts with deep-blue reflections, preserving worn joints and wet surface textures. No full building, people or vehicles appear.
-```
-
-</details>
-
-<a id="seedream-5-5-subway-platform-commuters-motion-blur"></a>
-### 地铁站台上川流的通勤人群
-
-<a href="https://seed.bytedance.com/en/seedream5_5"><img src="../../previews/seedream-5-5-subway-platform-commuters-motion-blur.jpg" width="360"></a>
-
-中心透视让站台线条汇向一点，给出结构；人群的动态模糊给出速度；最后一句要求高光和暗部都保留细节。
-
-Seedream 5.5 · 文生图 · 出处: [ByteDance Seed: Seedream 5.5](https://seed.bytedance.com/en/seedream5_5)
-
-[`seedream`](tags.md#tag-seedream) [`subway`](tags.md#tag-subway) [`motion-blur`](tags.md#tag-motion-blur) [`central-perspective`](tags.md#tag-central-perspective) [`crowd`](tags.md#tag-crowd)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Photograph a busy modern city subway platform filled with Asian commuters walking briskly in orderly flows. Use central perspective, with the platform, yellow safety lines and overhead lights receding into the distance. Combine motion blur, soft diffuse light and a subtle glow while retaining highlight and shadow detail to convey the energy of urban life.
-```
-
-</details>
-
-<a id="seedream-5-5-water-droplets-spell-seedream-pool"></a>
-### 从迷你泳池提起的水珠拼出 seedream
-
-<a href="https://seed.bytedance.com/en/seedream5_5"><img src="../../previews/seedream-5-5-water-droplets-spell-seedream-pool.jpg" width="360"></a>
-
-这条很短也有效，因为一个超现实的点子撑起了整张图：用水珠拼出字母。风格上只补了鲜艳色彩和胶片质感。
-
-Seedream 5.5 · 文生图 · 出处: [ByteDance Seed: Seedream 5.5](https://seed.bytedance.com/en/seedream5_5)
-
-[`seedream`](tags.md#tag-seedream) [`surreal`](tags.md#tag-surreal) [`water`](tags.md#tag-water) [`lettering`](tags.md#tag-lettering) [`summer`](tags.md#tag-summer)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A hand lifts a string of water droplets from a miniature swimming pool. The droplets spell “seedream” vertically. Surreal summer photography with vivid colors and a film-like texture.
-```
-
-</details>
-
-<a id="seedream-5-5-white-cat-bar-flash-film"></a>
-### 夜晚酒吧瓶罐间的白猫，闪光灯胶片感
-
-<a href="https://seed.bytedance.com/en/seedream5_5"><img src="../../previews/seedream-5-5-white-cat-bar-flash-film.jpg" width="360"></a>
-
-低机位、倾斜构图、机顶闪光灯和指定胶片色彩，给了模型四个具体的拍摄决定，猫就像一张真实抓拍，高光硬朗，颗粒明显。
-
-Seedream 5.5 · 文生图 · 出处: [ByteDance Seed: Seedream 5.5](https://seed.bytedance.com/en/seedream5_5)
-
-[`seedream`](tags.md#tag-seedream) [`cat`](tags.md#tag-cat) [`flash-photography`](tags.md#tag-flash-photography) [`film-grain`](tags.md#tag-film-grain) [`night-bar`](tags.md#tag-night-bar)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-A white cat sits elegantly among bottles and glasses in a bar at night. Shoot from a low angle with a tilted composition, using flash, Fujifilm Provia colors and film grain. Capture dappled light, bright highlights and crisp detail for a vintage photographic feel.
-```
-
-</details>
+**1** · [2](image-realism-2.md)

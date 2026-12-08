@@ -1,0 +1,127 @@
+id: nano-banana-woman-gym-mirror-selfie-red-top
+title:
+  en: Woman kneeling in gym mirror selfie
+  zh: 健身房跪姿镜面自拍的女子
+model: Nano Banana 3
+mode: image-edit
+category: portrait
+tags:
+- fitness
+- mirror-selfie
+- gym
+- photorealistic
+source:
+  name: '@Ankit_patel211 on X'
+  url: https://x.com/Ankit_patel211/status/2002748754676596985
+  credit: ANKIT PATEL 🇮🇳 | AI
+  likes: 148
+  captured: '2026-12-08'
+  posted: '2025-12-21'
+notes:
+  en: A structured JSON prompt uses a reference_adherence constraint to lock the face to the input photo while wardrobe, pose, location and lighting are specified field by field. The mirror selfie angle and phone position sit in the composition block so the reflection and framing stay consistent.
+  zh: 使用结构化 JSON 提示词，通过 reference_adherence 约束将人脸锁定为输入照片，同时逐项指定服装、姿势、场地和光线。镜面自拍的机位与手机位置写在 composition 部分，使镜中反射和画面构图保持一致。
+prompt: |
+  {
+    "generation_request": {
+      "constraints": {
+        "reference_adherence": {
+          "facial_fidelity": "100% match",
+          "instruction": "Keep the exact same original face & facial details. "
+        }
+      },
+      "subject": {
+        "demographics": "Woman",
+        "body": {
+          "hair": {
+            "style": "Low ponytail",
+            "details": "Loose strands framing her face"
+          },
+          "expression": "Confident",
+          "head_pose": "Slight tilt",
+          "gaze": "Looking toward the camera"
+        },
+        "apparel": {
+          "upper_body": {
+            "item": "Ribbed long-sleeve crop top",
+            "color": "Dark Crimson red",
+            "details": [
+              "Thumbholes",
+              "Wide scoop neckline"
+            ],
+            "layering": "Matching thin-strap halter top visible underneath"
+          },
+          "lower_body": {
+            "item": "High-waisted athletic shorts",
+            "fit": "Tight-fitting",
+            "color": "Black"
+          },
+          "footwear": {
+            "shoes": "Athletic sneakers",
+            "color": "Black and white",
+            "socks": "White"
+          }
+        },
+        "accessories": {
+          "jewelry": [
+            "Delicate thin gold necklace with small pendant",
+            "Small gold hoop earrings"
+          ],
+          "tech": {
+            "device_model": "iPhone 16 Pro Max",
+            "device_color": "Silver",
+            "case_details": "Black with geometric pattern"
+          }
+        },
+        "pose_action": {
+          "posture": "Kneeling",
+          "type": "Mirror selfie",
+          "hands": {
+            "right_hand": "Holding phone up to capture reflection",
+            "left_hand": "Resting near knee"
+          }
+        }
+      },
+      "scene": {
+        "location": {
+          "type": "Modern commercial gym",
+          "architecture": [
+            "Grey walls",
+            "Exposed ceiling trusses",
+            "Polished dark floor"
+          ]
+        },
+        "background_elements": [
+          "Stationary bike with yellow accents",
+          "Treadmill",
+          "Weight machines"
+        ],
+        "lighting": {
+          "type": "Overhead industrial gym lighting",
+          "quality": "Bright, even",
+          "effects": "Clean highlights on skin and clothing"
+        }
+      },
+      "composition": {
+        "camera_setup": {
+          "type": "High-resolution mirror selfie",
+          "angle": "Slightly high angle",
+          "focus": "Sharp subject focus",
+          "depth_of_field": "Natural, slightly softened background"
+        },
+        "aesthetic_style": {
+          "genre": "Photorealistic digital photography",
+          "theme": "Fitness and lifestyle social media content",
+          "visual_characteristics": [
+            "Clean",
+            "Sharp",
+            "Modern",
+            "Vibrant skin tones",
+            "Detailed fabric textures"
+          ]
+        }
+      },
+      "parameters": {
+        "aspect_ratio": "3:4"
+      }
+    }
+  }

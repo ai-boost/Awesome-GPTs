@@ -1,0 +1,24 @@
+id: nano-banana-lighthouse-screen-print-beam
+title:
+  en: Striped lighthouse under a sweeping yellow beam
+  zh: 条纹灯塔与扫过夜空的黄色光束
+model: Nano Banana 2.1
+mode: text-to-image
+category: illustration
+tags:
+- screen-print
+- lighthouse
+- halftone
+- retro
+source:
+  name: '@hakmgpt on X'
+  url: https://x.com/hakmgpt/status/2130184563087347898
+  credit: Hakm
+  likes: 131
+  captured: '2026-12-08'
+  posted: '2026-10-06'
+notes:
+  en: Naming the print process, with halftone dots, rough paper texture and imperfect ink registration, sets the look before the subject is described. A limited retro CMYK palette with flat colour blocks keeps the lighthouse graphic, and the beam written as a huge curved arc fixes the composition.
+  zh: 先点明复古丝网印刷、半色调网点、粗糙纸纹和套印不准等工艺，风格就定下来了，再描述主体。限定复古 CMYK 配色和平面色块让灯塔保持图形感，把光束写成大幅弧线则固定了构图。
+prompt: |
+  A spectacular vintage screen-print illustration of a tall colorful lighthouse standing alone on a dark rocky island in a vast nighttime ocean. The lighthouse has geometric blocks of cream, hot pink, yellow and cobalt blue, with a dark blue roof. Its powerful yellow beam sweeps across the sky in a huge curved arc. Deep blue ocean with stylized white waves fills the bottom of the image. Dense halftone dots cover every surface, with rough paper texture and imperfect ink registration. Limited retro CMYK palette, flat graphic shapes, 1970s children's storybook screen-print aesthetic, mysterious and magical atmosphere, no text, 16:9.

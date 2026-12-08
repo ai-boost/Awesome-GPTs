@@ -1,0 +1,97 @@
+id: gpt-image-2-6-grace-horse-glass-ribbon-poster
+title:
+  en: White horse beside glass ribbon, GRACE headline
+  zh: 白马、玻璃丝带与 GRACE 大标题
+model: GPT Image 2.6
+mode: image-edit
+category: poster
+tags:
+- fine-art
+- glass-sculpture
+- typography
+- horse
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2129546275297132827
+  credit: Sharon Riley
+  likes: 370
+  captured: '2026-12-08'
+  posted: '2026-12-06'
+notes:
+  en: 'A fixed editorial template with an uploaded photo: it sets a 3:4 vertical layout, a Didone title word chosen from the photo''s mood, and a glass sculpture with Fresnel microgrooves that overlaps the subject. Asking that 70 to 85 percent of the subject stay clear keeps the glass from taking over the photo.'
+  zh: 固定的杂志封面模板配合上传的照片：限定 3:4 竖版构图、由照片氛围选出的 Didone 衬线大标题，以及与主体交错的菲涅尔细纹玻璃装置。要求主体 70% 到 85% 保持清晰，避免玻璃抢走照片的主角地位。
+prompt: |
+  Using the uploaded photograph, create an exceptionally beautiful, poetic, and luxurious fine-art editorial poster in a vertical 3:4 aspect ratio.
+  Combine realistic photography, sculptural transparent glass, delicate Fresnel-inspired optical geometry, elegant typography, and contemporary minimalist art direction.
+  The finished artwork should feel romantic, timeless, visually captivating, and worthy of a prestigious international art exhibition.
+  01 — Discover the Beauty Within
+  Carefully study the uploaded photograph and identify its most beautiful visual element, emotional atmosphere, natural movement, distinctive silhouette, and color palette.
+  Develop a unique artistic concept inspired by the photograph itself.
+  Every composition should feel individually designed rather than generated from a repetitive template.
+  02 — A Sculptural Vertical Composition
+  Create an elegant, asymmetrical vertical composition against a warm ivory, soft cream, or delicately tinted paper background selected to complement the original photograph.
+  Position the photographic subject naturally within approximately 65–80% of the canvas, leaving carefully balanced negative space for typography and artistic breathing room.
+  Introduce a magnificent, elongated transparent optical sculpture beside and partially in front of the subject.
+  The sculpture should extend vertically through the composition, resembling a beautifully curved architectural glass installation with delicate Fresnel-inspired concentric microgrooves.
+  Its silhouette may be elongated, gently arched, crescent-shaped, organically curved, or elliptical, depending on the photograph.
+  Avoid dividing the composition into separate panels. Photography, glass, typography, and negative space must coexist as one harmonious artwork.
+  03 — Preserve Photographic Beauty
+  Faithfully preserve the original subject's identity, expression, natural proportions, pose, clothing, textures, and distinctive visual characteristics.
+  Maintain realistic skin, hair, petals, feathers, architectural materials, or natural environmental details.
+  Enhance the photograph only through delicate cinematic color grading, soft directional lighting, refined contrast, and subtle tonal adjustments.
+  The original subject must remain the most beautiful and emotionally compelling element of the artwork.
+  Do not sacrifice photographic beauty for optical experimentation.
+  04 — The Sculpture of Light
+  Create a breathtaking transparent optical sculpture inspired by fine crystal, precision-engineered Fresnel lenses, and contemporary glass installations.
+  The sculpture should feature exceptionally fine concentric grooves that gently catch and redirect natural light.
+  Incorporate delicate curved reflections, translucent champagne highlights, soft pearlescent tones, subtle magnification, and beautifully refracted fragments of the original photograph.
+  Allow selected areas of the subject to appear through the transparent sculpture, creating an elegant interplay between clarity and abstraction.
+  The optical effect should remain localized and carefully controlled.
+  Keep approximately 70–85% of the photographic subject visually clear and recognizable.
+  The sculpture must enhance the photograph rather than dominate it.
+  Avoid aggressive distortion, thick circular patterns, excessive rainbow dispersion, plastic textures, and artificial digital effects.
+  05 — Artistic Interaction
+  Allow the photographic subject and optical sculpture to interact naturally.
+  For human portraits, let strands of hair, flowing fabric, or delicate accessories overlap the transparent optical structure.
+  For flowers, allow petals and botanical details to extend beyond its curved boundaries.
+  For animals, let feathers, fur, or natural silhouettes interact with delicate optical reflections.
+  For architecture, use the sculpture to reinterpret selected structural curves and details.
+  For landscapes, allow natural light, mountains, water, or atmospheric colors to appear as delicate refracted reflections within the sculpture.
+  Create subtle layers of depth by placing some photographic elements in front of the optical sculpture and others behind it.
+  The result should feel like a carefully photographed physical art installation.
+  06 — Delicate Artistic Details
+  Introduce a small number of exceptionally fine decorative details inspired exclusively by the original photograph.
+  These may include delicate engraved botanical contours, thin champagne-colored curves, subtle translucent silhouettes, microscopic optical markings, or elegant line illustrations.
+  Keep these elements sparse, intentional, and sophisticated.
+  Allow generous areas of untouched negative space.
+  Every artistic detail should contribute to the emotional atmosphere of the photograph.
+  Do not overcrowd the composition.
+  07 — Poetic Typography
+  Automatically generate one meaningful English word that expresses the deeper emotional essence of the photograph.
+  Examples of possible titles include:
+  REVERIE · BLOOM · SERENITY · LUMIÈRE · GRACE · ECHO · ELYSIAN · AURA · ETHEREAL · WHISPER
+  Use oversized, elegant, high-contrast Didone serif typography with beautifully refined letterforms.
+  Position the title naturally within the composition, allowing selected letters to sit behind the transparent optical sculpture or partially behind the photographic subject.
+  Where appropriate, allow the glass to gently refract small portions of the typography.
+  Add an original two-line English poem in a miniature, understated serif or typewriter font.
+  The poem must be inspired by the photograph's unique emotional atmosphere.
+  For example:
+  Even the quietest light
+  Leaves something beautiful behind.
+  Or:
+  Some things are not meant to be held,
+  Only felt.
+  Generate entirely new wording for each photograph.
+  08 — Color and Emotional Atmosphere
+  Develop a refined color palette directly from the uploaded photograph.
+  Combine its natural colors with warm ivory, muted champagne, delicate pearl, soft beige, or other complementary tones.
+  Use luminous highlights, gentle shadows, realistic glass transparency, and subtle photographic grain.
+  The overall atmosphere should feel soft, dreamy, graceful, romantic, and quietly luxurious.
+  Avoid harsh contrast, oversaturated colors, neon lighting, heavy metallic effects, and excessive visual complexity.
+  09 — Final Artistic Direction
+  Create an artwork that feels like a collaboration between a luxury fashion photographer, a contemporary glass sculptor, a poet, and an exceptional editorial designer.
+  The viewer should notice the beauty of the photograph first, discover the optical sculpture second, and appreciate the poetic meaning last.
+  Prioritize emotional beauty over technical complexity.
+  The final composition must feel effortless, delicate, sophisticated, and visually unforgettable.
+  Strict negative constraints: No split-screen layout, no diptych panels, no full-image distortion, no repetitive circular overlays, no vinyl record patterns, no fingerprints, no excessive optical effects, no clutter, no artificial glow, no distorted facial features, no duplicated subjects, and no watermarks.
+  Output: One independent 3:4 vertical fine-art poster per uploaded photograph, ultra-high resolution, exquisite photographic realism, delicate optical sculpture, poetic typography, and premium gallery-quality aesthetics.

@@ -1,6 +1,145 @@
 # Portraits
 
-[Back to the list](../../README.md) · All 297 entries · [1](image-portrait.md) · [2](image-portrait-2.md) · **3**
+[Back to the list](../../README.md) · All 300 entries · [1](image-portrait.md) · [2](image-portrait-2.md) · **3**
+
+<a id="gpt-image-2-6-seated-hanfu-woman-lotus-pond"></a>
+### Seated hanfu woman by lotus pond at sunset
+
+<a href="https://x.com/fengnian_ai/status/2118386725676552194"><img src="../../previews/gpt-image-2-6-seated-hanfu-woman-lotus-pond.jpg" width="360"></a>
+
+Naming the lakeside stone, willow framing and warm backlight sets up a layered scene with depth. Spelling out the silver embroidery and modest neckline keeps the costume detail sharp and the look elegant.
+
+GPT Image 2.6 · Text-to-image · Source: [@fengnian_ai on X](https://x.com/fengnian_ai/status/2118386725676552194)
+
+[`hanfu`](tags.md#tag-hanfu) [`portrait`](tags.md#tag-portrait) [`golden-hour`](tags.md#tag-golden-hour) [`lotus`](tags.md#tag-lotus)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+An original cinematic semi-realistic fantasy portrait of a clearly adult East Asian woman, age 28, seated on a lakeside stone beneath trailing willow branches at golden hour. Long black hair with delicate pale lotus ornaments, elegant silver-blue embroidered silk hanfu with opaque bodice and modest neckline, airy outer sleeves, long skirt naturally draped over her legs. Three-quarter seated composition, vertical 9:16 framing. Warm golden backlight through leaves, soft mist, distant mountain silhouettes, a tranquil reflective pond and small pink lotus blossoms. Natural skin texture, individual hair strands, intricate silver embroidery, believable hands and anatomy, soft atmospheric depth. No text, no watermark, no logos.
+```
+
+</details>
+
+<a id="gpt-image-2-6-sunset-beach-look-back"></a>
+### Woman turning back on sunset beach
+
+<a href="https://x.com/sonny_eacc/status/2118216234445791408"><img src="../../previews/gpt-image-2-6-sunset-beach-look-back.jpg" width="360"></a>
+
+The prompt sets 4:5 vertical framing, a candid action and expression (turning back, one hand on windblown hair, just starting to laugh), and sunset light from behind to outline the hair. Realism cues like skin texture, fabric creases and a snapshot feel keep it from looking posed.
+
+GPT Image 2.6 · Text-to-image · Source: [@sonny_eacc on X](https://x.com/sonny_eacc/status/2118216234445791408)
+
+[`portrait`](tags.md#tag-portrait) [`beach`](tags.md#tag-beach) [`sunset`](tags.md#tag-sunset) [`golden-hour`](tags.md#tag-golden-hour)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+【首图】
+生成一张4:5竖版写实人像照片。一位25岁的成年东亚美女，黑色长发，五官精致，身材修长匀称，穿黑色连体泳衣，外搭敞开的白色亚麻衬衫。傍晚赤脚走在海边浅水中，被身后的人叫住，回头看向镜头，露出刚开始笑的自然表情，一只手轻轻按住被海风吹起的头发。拍到大腿，人物占画面主体，前景有细碎浪花，夕阳从侧后方照亮发丝。像旅行时偶然拍到的漂亮瞬间，保留真实皮肤纹理、衣料褶皱和轻微抓拍感，色彩自然，无文字、水印。
+
+【续图方法】
+上传首图作参考，保持同一成年女性的五官、发型、服装、海边夕阳和真实肤质。每次单独生成一张，分别追加：
+①近景：胸口以上，拨头发，轻轻微笑。
+②全身：赤脚走在浅水里，低头看浪花。
+③坐姿：白衬衫扣好，坐在海边岩石上，半身构图，自然大笑。
+```
+
+</details>
+
+<a id="gpt-image-backlit-backless-gown-window-portrait"></a>
+### Backlit backless gown portrait by a window
+
+<a href="https://x.com/MrLarus/status/2058131948904599860"><img src="../../previews/gpt-image-backlit-backless-gown-window-portrait.jpg" width="360"></a>
+
+The prompt is a labeled checklist covering pose, backless structure, fabric, scene, light, framing and mood, with the back as the single visual anchor. Backlight and window light are written to rim the shoulder blades and waist, and a long negative list keeps the skin and fabric looking like real film.
+
+GPT Image 2 · Text-to-image · Source: [@MrLarus on X](https://x.com/MrLarus/status/2058131948904599860) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`backlight`](tags.md#tag-backlight) [`portrait`](tags.md#tag-portrait) [`window-light`](tags.md#tag-window-light) [`film-look`](tags.md#tag-film-look) [`evening-gown`](tags.md#tag-evening-gown)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+请生成一张竖版高质感女性情绪写真，主题为「逆光美背·女性情绪写真」。
+
+核心要求：
+画面的绝对重点是“美背”，通过露背结构、肩颈线条、肩胛骨、脊柱中线、腰背曲线和逆光轮廓来呈现女性美。请避免普通女性写真或普通穿搭图的处理方式，背部必须是主视觉核心，脸只作为辅助。
+
+人物设定：
+成年女性，真实自然，气质可为温柔、清冷、慵懒、文艺、轻熟或安静。人物不要网红脸，不要塑料感，不要夸张妆容。可侧脸、回眸、低头或闭眼，但正脸不是重点。
+
+姿态要求：
+姿态必须服务于背部展示，例如背对镜头微微回头、侧身站立、侧坐、抬手整理头发、低头蜷身、斜倚窗边、半躺回眸、披衣下滑等。动作自然，不要僵硬摆拍，不要正面直视镜头。
+
+露背结构：
+必须有明确的露背设计，可为低背长裙、吊带裙、露背礼服、针织外套滑落、薄纱披肩、浴袍半披、宽松衬衫滑肩、丝质罩衫半落等。重点表现肩线、肩胛骨、背中线、腰背收束和布料与肌肤之间的高级过渡。
+
+服装与材质：
+服装选择轻柔、垂坠、带有透光感和褶皱感的材质，如薄纱、真丝、针织、棉麻、细闪纱、浴袍质地、软垂感长裙。布料要参与构图，形成半遮半露、滑落、包裹、垂挂的层次，但不能厚重。
+
+场景：
+场景为卧室、窗边、床上、白墙房间、民宿、酒店房间、木质空间或复古公寓。背景简洁克制，少量床品、窗帘、木椅、花束、地板等元素即可，不能喧宾夺主。
+
+光线要求：
+采用自然光或柔和暖光，以逆光、侧逆光、窗边光为主。重点是让光打到背部，勾出肩颈边缘、肩胛骨轮廓、腰线和发丝高光。可使用晨光、黄昏金光、柔雾散射光或冷白窗光，但背部受光状态必须成立。
+
+构图：
+竖版构图，画幅可为 9:16、3:4 或 4:5。人物是绝对主角，视觉重心放在背部、肩颈和腰背曲线上。可采用半身、七分身、近景或全身，但不要让场景抢走主体。
+
+氛围：
+整体氛围安静、柔软、私密、克制、高级，像真实摄影师拍摄的电影感情绪写真。重点避免直白性感，改用“美背 + 逆光 + 柔软布料 + 自然姿态”表达女性美。
+
+画质要求：
+真实摄影感、电影感、柔雾胶片感、细腻肤色、真实皮肤质感、浅景深、轻微颗粒感、画面通透自然。不要 AI 塑料感，不要 CG 感，不要错误手指，不要肢体畸形，不要低俗色情化表达，不要文字、水印、Logo、边框。
+
+最终效果：
+一张以“美背”为主视觉核心的高完成度女性情绪写真，通过露背结构、肩颈背部线条、柔光逆光和柔软布料来呈现克制而高级的女性美。
+```
+
+</details>
+
+<a id="gpt-image-bangkok-sunny-street-selfie"></a>
+### Sunny Bangkok Street Selfie of Young Woman
+
+<a href="https://x.com/Stonic_AI/status/2069649170429075962"><img src="../../previews/gpt-image-bangkok-sunny-street-selfie.jpg" width="360"></a>
+
+The prompt sets a phone selfie with a low angle, an extended arm and harsh direct sunlight. It then lists hair, makeup, accessories and outfit one by one, and places the Bangkok street details on one side of the frame so the result reads as a real photo.
+
+GPT Image 2 · Text-to-image · Source: [@Stonic_AI on X](https://x.com/Stonic_AI/status/2069649170429075962) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`selfie`](tags.md#tag-selfie) [`street-photography`](tags.md#tag-street-photography) [`bangkok`](tags.md#tag-bangkok) [`harsh-sunlight`](tags.md#tag-harsh-sunlight) [`photorealistic`](tags.md#tag-photorealistic)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Hyper-realistic 8K close self-shot, young European woman, slightly low angle, arm extended holding phone, bright sunny daytime, direct harsh sunlight, sharp facial shadows, artistic high-contrast light and shadow, energetic intense atmosphere, slight gentle smile, fair pink-toned glowing smooth skin. Long waist-length curly hair, no bangs, naturally flowing curls at ends, gold hair clip. Thin winged eyeliner, full long lashes, soft peach blush, defined brows, glossy light pink ombre lips. Cream smartwatch, dainty gold necklace. Loose casual camisole top, high-waisted pleated midi skirt, lightweight knitted fringed shawl. Slightly tilted posture, squinting gently against sunlight, one hand raised to block glare. Outdoor Bangkok city background, right side filled with urban scenery, lush green trees, crosswalk, bus stop bench, ultra-detailed, photorealistic.9：16
+```
+
+</details>
+
+<a id="gpt-image-burgundy-studio-bearded-man-sunglasses-portrait"></a>
+### Burgundy studio portrait of bearded man in sunglasses
+
+<a href="https://x.com/iamsofiaijaz/status/2090294894187413883"><img src="../../previews/gpt-image-burgundy-studio-bearded-man-sunglasses-portrait.jpg" width="360"></a>
+
+The prompt anchors identity to a reference image, then separates the amber key light from the crimson rim light and the wine gradient background. Lens and aperture (85mm, f/1.8) plus a list of skin, beard and suede textures keep the close up realistic.
+
+GPT Image 2 · Edit · Source: [@iamsofiaijaz on X](https://x.com/iamsofiaijaz/status/2090294894187413883) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`fashion-portrait`](tags.md#tag-fashion-portrait) [`studio-lighting`](tags.md#tag-studio-lighting) [`face-reference`](tags.md#tag-face-reference) [`menswear`](tags.md#tag-menswear) [`cinematic`](tags.md#tag-cinematic)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+A cinematic, ultra-realistic close-up portrait of a stylish man, using the provided image as an accurate face reference. Preserve his natural facial identity, thick naturally curly dark brown hair, neatly trimmed salt-and-pepper beard, strong masculine facial structure, and realistic facial proportions. He wears sophisticated round vintage amber-brown sunglasses and a premium deep burgundy suede jacket over a fitted black silk-knit shirt, creating a refined luxury fashion aesthetic.
+
+Warm cinematic studio lighting with a soft amber-golden key light illuminating the face from the front-left, complemented by a subtle crimson-red rim light outlining the hair and shoulders. The background is a rich burgundy, wine-red, and dark plum gradient, with soft atmospheric haze and subtle diffused light creating depth without distracting from the subject. Elegant warm highlights contrast beautifully against the dark clothing.
+
+Extremely detailed natural skin texture, individual beard hairs, realistic pores, subtle facial imperfections, sharp eyes visible behind slightly tinted lenses, natural reflections on the sunglasses, rich dimensional shadows, realistic fabric and suede texture, shallow depth of field. Sophisticated luxury fashion campaign, mysterious and confident mood, premium men's editorial photography, cinematic color grading, photorealistic, HDR, professional studio photography, 85mm portrait lens, f/1.8, crisp facial details, soft background bokeh, centered composition, head-and-shoulders framing, powerful masculine presence, understated elegance, 3:4 aspect ratio.
+```
+
+</details>
 
 <a id="gpt-image-candid-coastal-abbey-travel-portrait"></a>
 ### Candid travel portrait before a coastal abbey

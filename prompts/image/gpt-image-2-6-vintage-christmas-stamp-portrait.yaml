@@ -1,0 +1,81 @@
+id: gpt-image-2-6-vintage-christmas-stamp-portrait
+title:
+  en: Seated man in vintage Christmas 2027 stamp
+  zh: 坐在红椅上的男士，复古圣诞2027邮票肖像
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- christmas
+- vintage
+- postage-stamp
+source:
+  name: '@Goodmanprotocol on X'
+  url: https://x.com/Goodmanprotocol/status/2127984355532583405
+  credit: Saul Goodman
+  likes: 41
+  captured: '2026-12-08'
+  posted: '2026-12-02'
+notes:
+  en: The prompt fixes the identity reference first, then assigns each decoration a set zone (tree on the left, holly top left, bow and bell bottom right) so the stamp layout stays predictable. Spelling the exact caption and asking for it to be clearly readable keeps the calligraphy and the year accurate.
+  zh: 提示词先锁定人物身份参考，再把装饰固定到各自的位置（左侧圣诞树、左上角冬青、右下角红丝带和铃铛），让邮票版式更可控。明确写出文字内容并要求清晰可读，使书法字和年份保持准确。
+prompt: |
+  VINTAGE CHRISTMAS POSTAGE STAMP PORTRAIT | 2027 HOLIDAY EDITION
+
+  Create a beautiful, nostalgic Christmas-themed vintage postage stamp illustration using the uploaded reference photograph of the person as the exact identity reference.
+
+  1. SUBJECT & IDENTITY PRESERVATION
+
+  Use the uploaded photograph as the primary reference. Preserve the person's recognizable facial identity, facial structure, eyes, nose, lips, skin tone, hairstyle, and natural proportions. Maintain realistic facial details while transforming the overall image into a sophisticated vintage painted portrait. Do not change or beautify the person's identity.
+
+  2. POSE & COMPOSITION
+
+  Create an elegant, waist-up portrait of the subject seated comfortably in a classic vintage red wooden chair. The subject leans slightly toward one side, with one arm resting naturally over the chair's backrest. Maintain a relaxed, graceful expression with gentle eye contact toward the viewer.
+
+  Dress the subject in a luxurious black winter coat over a cream knitted sweater, featuring visible ribbed cuffs and realistic wool textures.
+
+  3. CHRISTMAS BACKGROUND
+
+  Create a rich deep navy-blue Christmas night background featuring:
+
+  - A beautifully decorated, snow-covered Christmas tree on the left.
+  - Golden eight-point vintage Christmas stars scattered across the background.
+  - Holly leaves and bright red berries in the upper-left corner.
+  - Festive evergreen branches, red berries, and a large red satin ribbon bow with a golden bell in the lower-right corner.
+  - Subtle falling snowflakes throughout the composition.
+
+  4. VINTAGE POSTAGE STAMP DESIGN
+
+  Frame the entire artwork as an authentic oversized vintage Christmas postage stamp.
+
+  Include:
+
+  - Classic cream-colored perforated postage stamp edges.
+  - A thin double red border surrounding the artwork.
+  - Large elegant cream-colored handwritten calligraphy reading "Christmas" across the upper portion.
+  - The year "2027" displayed prominently in elegant cream-colored vintage typography in the upper-right corner.
+  - A small golden star decoration near the lettering.
+
+  5. ARTISTIC STYLE & TEXTURE
+
+  Use a sophisticated combination of:
+
+  - Vintage mid-century Christmas greeting card aesthetics.
+  - Traditional European Christmas illustration.
+  - Hand-painted oil and gouache textures.
+  - Subtle aged paper grain and authentic print imperfections.
+  - Rich navy blue, warm ivory, festive red, evergreen, and antique gold color palette.
+
+  The portrait should have a beautiful painterly finish while retaining recognizable facial details. Add delicate printed texture, subtle film grain, and slightly weathered ink to recreate the appearance of a collectible vintage Christmas stamp.
+
+  6. LIGHTING & ATMOSPHERE
+
+  Soft, warm golden illumination on the subject's face, balanced with cool winter-blue tones in the background. Create a cozy, magical, nostalgic Christmas atmosphere.
+
+  7. FINAL OUTPUT
+
+  Ultra-detailed, premium vintage Christmas postage stamp artwork, elegant editorial composition, authentic perforated edges, beautiful festive decorations, balanced typography, realistic fabric textures, and sophisticated traditional illustration.
+
+  Aspect ratio: 3:4 portrait.
+
+  Important: Keep the person's identity recognizable. Do not introduce additional people, unnecessary text, logos, watermarks, or modern graphic elements. Ensure "Christmas 2027" is spelled correctly and clearly readable.

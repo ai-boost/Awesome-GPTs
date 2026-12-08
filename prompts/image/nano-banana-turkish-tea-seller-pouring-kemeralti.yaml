@@ -1,0 +1,26 @@
+id: nano-banana-turkish-tea-seller-pouring-kemeralti
+title:
+  en: Old tea seller pouring tea into glasses
+  zh: 老茶匠为茶杯斟茶的特写
+model: Nano Banana 3
+mode: text-to-image
+category: realism
+tags:
+- turkish-tea
+- close-up
+- shallow-depth-of-field
+source:
+  name: '@ozansihay on X'
+  url: https://x.com/ozansihay/status/2130335900798222386
+  credit: Ozan Sihay
+  likes: 73
+  captured: '2026-12-08'
+  posted: '2026-12-08'
+notes:
+  en: The 85mm f/2 close-up with a shallow depth of field isolates the hands, and the spotted skin, ring and calloused fingertips add real-life texture. Back light through the steam and the stove's orange side light set the mood, while the copper, tea red and soot black palette keeps the color consistent.
+  zh: 85mm 镜头、f/2 光圈和浅景深把焦点集中在双手上，老年斑、戒指和粗糙指尖增加了真实质感。逆光穿过蒸汽，加上炉火的橙色侧光，配合铜色、茶红和烟黑的配色，让画面统一。
+prompt: |
+  Soldan sağa;
+  Nano Banana 3 - Nano Banana 2.1 - GPT Image 2.6
+
+  Prompt: Kemeraltı'nda bir çay ocağında 60 yaşlarında bir çaycının elleri yakın plan. Sağ elinin parmakları arasında 2 dolu ince belli bardak taşıyor, bardakların tabakları yok. Sol eliyle demliği eğip üçüncü bardağa çay dolduruyor, buhar yükseliyor. Elde yaşlılık lekeleri, bir yüzük, nasırlı parmak uçları. 85mm lens, f/2, sığ alan derinliği. Arkadan gelen ışıkla buhar parlıyor, ocak ateşinin turuncu yan ışığı. Palet: bakır, demli çay kırmızısı, isli siyah.

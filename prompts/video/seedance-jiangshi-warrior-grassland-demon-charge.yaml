@@ -1,0 +1,56 @@
+id: seedance-jiangshi-warrior-grassland-demon-charge
+title:
+  en: Jiangshi warrior sprints through grass toward demon horde
+  zh: 僵尸女战士冲向妖兽大军
+model: Seedance 2.5
+mode: text-to-video
+category: action
+tags:
+- jiangshi
+- chinese-fantasy
+- lightning
+- slow-motion
+source:
+  name: '@itsshara_ai on X'
+  url: https://x.com/itsshara_ai/status/2128814137581125744
+  credit: itsshara_ai
+  captured: '2026-12-08'
+  posted: '2026-12-04'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/itsshara_ai/status/2128814137581125744
+notes:
+  en: The character and style lock is pasted at the top of both 15 second parts so the jiangshi's look stays consistent across shots. Each part is a timed shot list with a separate AUDIO line for sound design, which keeps the action readable over the full 30 seconds.
+  zh: 在两段 15 秒的提示词开头重复同一段角色与风格锁定，保证女僵尸的造型在各镜头间保持一致。每段都按时间码列出分镜，并单独写明 AUDIO 声音设计，让 30 秒的动作节奏清楚可控。
+prompt: |
+  CHARACTER + STYLE LOCK (paste at the top of both parts)
+  Photorealistic Chinese fantasy action film, AAA game-cinematic quality (Black Myth: Wukong look), ARRI Alexa anamorphic lens, stormy overcast sky with dark blue-grey clouds, cold teal colour grade with bright electric-blue lightning and warm golden talisman light as accent colours, heavy wind, flying grass, dust and paper, film grain, fast dynamic handheld and drone camera, slow-motion impact moments, hyper-detailed.
+
+  CHARACTER: a young female jiangshi (Chinese hopping vampire) warrior: very pale white skin, long straight black hair blowing in the wind, a yellow paper talisman with red ink calligraphy stuck on her forehead covering part of her face, dark lips; wears a Qing-dynasty official's robe in deep navy blue with a square embroidered mandarin badge on the chest, crimson-red inner robe and wide sleeves, a black round Qing official hat with a red tassel top; her hands crackle with electric-blue lightning.
+  ENEMIES: a massive horde of dark demon beasts — hulking black wolf-ox monsters, horned demons with glowing eyes — charging across a grassland.
+  LOCATION: wide windswept green grassland in a valley ringed by dark mountains, and a ruined ancient stone plaza with broken carved stone pillars, a Chinese pavilion in the distance.
+  No text, no subtitles, no watermark, no logo, no cartoon, no anime look.
+
+  Negative prompt: cartoon, anime, 2D, plastic skin, modern clothes, missing talisman, blurry face, extra fingers, text, watermark, logo, oversaturated, flat lighting, morphing face
+
+  PART 1 (0:00–0:15)
+  [CHARACTER + STYLE LOCK]
+  Shot 1 (0-1.5s): Low ground-level tracking shot from behind: the jiangshi girl sprints through tall green grass toward the demon horde, robe and hair whipping; a black demon beast slams into frame and knocks her rolling across the grass.
+  Shot 2 (1.5-3.5s): She rises on one knee and fires a blast of electric-blue lightning from her palm; it hits the beasts and an explosion of hundreds of burning yellow paper talismans and orange sparks bursts toward the camera.
+  Shot 3 (3.5-5s): A giant black beast tackles her; the screen goes dark with dust; cut to the ruined stone plaza where she lies face-down on cracked stone slabs glowing with teal-cyan energy cracks.
+  Shot 4 (5-7.5s): She stands up slowly, blue lightning around her fists; behind her a wall of thousands of yellow paper talismans lines up in the sky in a perfect grid, glowing gold.
+  Shot 5 (7.5-10s): A huge white spiral tornado of water and wind erupts behind her and spins toward the beasts; she walks forward through it, face lit blue, talisman fluttering on her forehead.
+  Shot 6 (10-11.5s): A massive dark-teal shockwave of earth and rock explodes from the ground around her, debris flying.
+  Shot 7 (11.5-13s): Back on the grassland, she kneels and slams one hand into the ground; blue lightning cracks spread out across the grass.
+  Shot 8 (13-15s): Extreme wide: a gigantic golden glowing Bagua array (octagonal Taoist diagram with trigrams and runes) appears in the sky over the entire battlefield like a dome; a white tornado and bolts of lightning strike down into the demon army while she stands tiny in the middle.
+  AUDIO: running footsteps, wind, monster roars, electric crackle, paper fluttering, explosion booms, deep epic Chinese drums with erhu and choir. Loud, crisp, full-range.
+  PART 2 (0:15–0:30)
+  [CHARACTER + STYLE LOCK]
+  Shot 1 (0-2s): Low FPV drone rushing over the grass through the stampeding black demon horde at high speed.
+  Shot 2 (2-3s): Top-down: a glowing golden Bagua circle forms on the ground around the girl, the beasts closing in.
+  Shot 3 (3-5s): Wide: a golden glowing Taoist barrier with pillars of light rises around the plaza, trapping hundreds of demons inside; lightning strikes down inside it.
+  Shot 4 (5-7s): Ultra-wide: dozens of white lightning bolts rain down across the whole battlefield, the screen almost white, the tiny girl in the centre.
+  Shot 5 (7-9s): Close tracking: she runs through black smoke and fire, blue lightning on both hands, demons exploding around her.
+  Shot 6 (9-10s): Whip-pan blur as a beast swings at her.
+  Shot 7 (10-13s): On the ruined stone plaza she kneels on cracked glowing-teal stone, then rises holding a single yellow talisman between two fingers in front of her face; branching blue lightning shoots across the ground around her; broken stone pillars and mountains behind.
+  Shot 8 (13-15s): She raises one arm to the sky; the clouds spin into a giant storm vortex with lightning; the camera flies up into the eye of the vortex, which turns into a glowing green-teal Bagua tunnel of Chinese rune characters, ending in a pure white flash.
+  AUDIO: stampede thunder, lightning cracks, choir rising, talisman whoosh, giant thunderclap, final bright boom fading into wind.

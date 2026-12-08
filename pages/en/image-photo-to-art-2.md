@@ -1,6 +1,161 @@
 # Photo to art
 
-[Back to the list](../../README.md) · All 130 entries · [1](image-photo-to-art.md) · **2**
+[Back to the list](../../README.md) · All 133 entries · [1](image-photo-to-art.md) · **2**
+
+<a id="gpt-image-doodle-fashion-chibi-striped-sweater"></a>
+### Hand drawn doodle chibi in striped sweater
+
+<a href="https://x.com/Sairah_0/status/2092473965927334071"><img src="../../previews/gpt-image-doodle-fashion-chibi-striped-sweater.jpg" width="360"></a>
+
+Starts from a reference image and keeps its identity cues, then specifies the character proportions as a list: oversized head, dot eyes, rosy blush. Separate art style bullets for loose ink lines, light crayon colour and negative space keep the result looking handmade rather than vector.
+
+GPT Image 2 · Edit · Source: [@Sairah_0 on X](https://x.com/Sairah_0/status/2092473965927334071) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`doodle`](tags.md#tag-doodle) [`chibi`](tags.md#tag-chibi) [`fashion-sketch`](tags.md#tag-fashion-sketch) [`hand-drawn`](tags.md#tag-hand-drawn) [`character`](tags.md#tag-character)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Transform the subject from the reference image into a cute, quirky hand-drawn doodle illustration.
+
+Use a minimalist children’s storybook / fashion sketch aesthetic with loose, imperfect black ink lines, visible scribbly pencil strokes, subtle cross-hatching, and a charming handmade feel. Keep the character’s recognizable facial features, hairstyle, face shape, clothing, accessories, and overall identity from the reference while simplifying them into a cute illustrated character.
+
+Character design:
+- Oversized head and small simplified body
+- Simple dot-like eyes and tiny minimal mouth
+- Soft rounded facial features
+- Slight rosy pink blush on the cheeks
+- Messy, expressive hand-drawn hair with many loose sketch lines
+- Slightly exaggerated, playful proportions
+- Natural, relaxed pose with a whimsical fashion-illustration feel
+
+Art style:
+- Black-and-white pencil/ink doodle drawing
+- Rough, imperfect sketch lines rather than clean digital outlines
+- Dense scribbled hair and clothing details
+- Light hand-colored accents
+- Subtle watercolor/crayon-like coloring
+- Minimal shading
+- White or off-white clean background
+- Lots of negative space
+- Cute, innocent, playful, cozy aesthetic
+- Looks like an original handmade notebook/fashion doodle illustration
+
+Preserve the important details of the reference image while converting everything into this consistent doodle-art style. The final image should feel hand-sketched, slightly imperfect, adorable, expressive, and effortlessly stylish, not like polished vector art or 3D cartoon art.
+```
+
+</details>
+
+<a id="gpt-image-exaggerated-anime-subject-redraw"></a>
+### Exaggerated anime girl and fluffy dog redraw
+
+<a href="https://x.com/Zyrellix/status/2052766810500649197"><img src="../../previews/gpt-image-exaggerated-anime-subject-redraw.jpg" width="360"></a>
+
+The prompt names the line work, flat cel shadows and stretched anatomy, then asks for a warped environment with playful perspective. Because it starts from an uploaded subject, the style transfers while the character stays recognisable.
+
+GPT Image 2 · Edit · Source: [@Zyrellix on X](https://x.com/Zyrellix/status/2052766810500649197) · found via [freestylefly/awesome-gpt-image-2](https://github.com/freestylefly/awesome-gpt-image-2)
+
+[`anime`](tags.md#tag-anime) [`cel-shading`](tags.md#tag-cel-shading) [`exaggerated`](tags.md#tag-exaggerated) [`perspective-distortion`](tags.md#tag-perspective-distortion) [`subject-redraw`](tags.md#tag-subject-redraw)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a trending anime art style image from the uploaded subject. Use confident line-work with slight variation and minimal cel shading using flat shadow shapes. Use bright, saturated colors and clean graphic lighting. The style is defined by exaggerated, cartoonish character proportions featuring highly expressive, simplistic facial features that allow for immense emotional range, with highly varied stretched anatomy.Transform the environment into a slightly warped space with playful perspective distortion and simplified objects. Composition and tone should be energetic, lively, and comedic in a fully stylized, non-realistic world
+```
+
+</details>
+
+<a id="gpt-image-impasto-miniature-split-poster"></a>
+### Family photo paired with impasto painted miniature
+
+<a href="https://x.com/Goodmanprotocol/status/2094347150251655199"><img src="../../previews/gpt-image-impasto-miniature-split-poster.jpg" width="360"></a>
+
+The poster is split into two equal halves, with the original photo locked in place on top and a reimagined thick impasto diorama on white paper below. Exact percentages for the painted area, named palette colors, a list of tactile paint marks and a long avoid list keep the texture physical and the typography in the white space.
+
+GPT Image 2 · Edit · Source: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2094347150251655199) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`split-frame`](tags.md#tag-split-frame) [`impasto`](tags.md#tag-impasto) [`diorama`](tags.md#tag-diorama) [`editorial-poster`](tags.md#tag-editorial-poster) [`oil-painting`](tags.md#tag-oil-painting)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Create a high-end editorial art poster in strict 3:4 vertical format, divided horizontally into two equal 50% halves, with either a seamless join or a very thin divider.
+
+TOP — ORIGINAL PHOTO
+
+Preserve the photograph exactly: identity, faces, clothing, proportions, poses, expressions, and subject relationships must remain unchanged. Apply only a warm fine-art film grade with soft contrast, lifted shadows, warm highlights, natural vivid color, and subtle grain. Extend the background naturally if needed, without distorting subjects. Generous environmental space is encouraged.
+
+BOTTOM — IMPASTO MINIATURE WORLD
+
+Reimagine the same scene as a poetic miniature diorama made from extremely thick impasto oil paint on pure white textured paper. Keep subjects recognizable but make them tiny, figurine-like, preserving their poses, clothing colors, and key features.
+
+The painted world should occupy 60–75% of the lower half, surrounded by generous white negative space. Use organic, irregular, feathered paint edges, never a rectangular frame.
+
+Include sculptural palette-knife clouds, reflective water or a natural path, small flowers, grass, foliage, rocks, birds, distant scenery, and atmospheric light where appropriate. The environment may become slightly more idyllic and dreamlike.
+
+Make the paint thick, tactile, raised, and three-dimensional, with visible brush and palette-knife marks, paint ridges, drag textures, tiny shadows, and subtle translucent glazes. Keep the paper grain clearly visible.
+
+TYPOGRAPHY
+
+Place elegant typography only in the white space: a large handwritten calligraphy title, a short poetic subtitle, and a small reference number. Use refined olive green, warm gray, or soft blue-gray tones. Keep typography understated.
+
+COLOR & MOOD
+
+Use vivid, natural colors inspired by the photograph: sky blue, lake blue, green, warm yellow, coral, cherry red, peach, cream, and warm white. The overall feeling should be sunny, fresh, warm, joyful, relaxed, and dreamlike.
+
+Avoid: muted or muddy colors, sepia, dark-brown filters, fluorescent tones, flat digital art, smooth airbrush effects, plastic 3D rendering, hard borders, generic fonts, text over subjects, and distorted figures.
+```
+
+</details>
+
+<a id="gpt-image-ink-sketchbook-zine-russian-doodles"></a>
+### Ink Sketchbook Zine Page with Russian Doodles
+
+<a href="https://x.com/ChillaiKalan__/status/2055161056495014250"><img src="../../previews/gpt-image-ink-sketchbook-zine-russian-doodles.jpg" width="360"></a>
+
+Turns any reference photo into a main figure plus smaller side view and detail studies, with hand drawn hearts, stars and Russian captions around it. Pen nib, hatching and ink bleed terms combine with a tilted overhead flatlay camera and window light to make the page look photographed.
+
+GPT Image 2 · Edit · Source: [@ChillaiKalan__ on X](https://x.com/ChillaiKalan__/status/2055161056495014250) · found via [YouMind-OpenLab/awesome-gpt-image-2](https://github.com/YouMind-OpenLab/awesome-gpt-image-2)
+
+[`ink-sketch`](tags.md#tag-ink-sketch) [`sketchbook`](tags.md#tag-sketchbook) [`zine`](tags.md#tag-zine) [`fineliner`](tags.md#tag-fineliner) [`flatlay`](tags.md#tag-flatlay)
+
+<details><summary><b>Prompt</b></summary>
+
+```text
+Transform any provided reference photo into a vertical 4:5 stylized ink-drawn sketchbook illustration.
+
+Use the person, outfit, pose, accessories, pet, objects, mood, and overall character from the reference photo as the main subject. Do not copy fixed clothing or fixed phrases from previous examples. Adapt all visual details to the new reference image.
+
+Create a high-detail black ink and fineliner illustration on a white sketchbook page. The drawing should fill almost the entire frame, with no fabric element, no colored cloth, and no extra textile foreground.
+
+Composition:
+- one main full-body or main portrait illustration based on the reference photo;
+- 1-3 additional smaller sketch studies inspired by the same subject, such as side view, back view, close-up portrait, accessory detail, pet/object detail, or gesture pose;
+- small hand-drawn decorative elements around the subject: hearts, stars, sparkles, arrows, leaves, dots, mood symbols, tiny doodles;
+- balanced but dense sketchbook layout, editorial zine feeling.
+
+All handwritten text must be in Russian only.
+The text should be random, natural, and relevant to the mood, outfit, season, activity, personality, or atmosphere of the reference photo.
+Do not repeat the same phrases every time.
+Art style:
+expressive handmade sketchbook aesthetic, nostalgic indie zine warmth, high-detail manga-influenced editorial line art, rich black India ink, fineliner, marker and brush-pen hatching, cross-hatching, varied pen nib strokes, subtle ink bleed, visible sketch construction lines.
+
+Render textures from the reference carefully: fabric folds, hair, accessories, shoes, bags, jewelry, pets, objects, skin shadows, material surfaces, and distinctive silhouette.
+
+Camera and format:
+vertical 4:5 format, close-up overhead flatlay photo of a white sketchbook page, slightly tilted top-down angle around 20 degrees, centered composition, drawing filling the screen, visible paper grain and sketchbook edge.
+
+Lighting:
+soft natural diffused morning daylight from a window, even cool-key illumination, subtle diagonal page shadow, gentle softbox fill, neutral whites, deep blacks.
+
+Image quality:
+high-resolution print-quality output, 300 DPI, ultra-crisp ink detail, slight warm tone adjustment, contrast +15, clarity +10, subtle vignette, selective sharpening on ink strokes, minimal noise reduction to preserve paper texture.
+
+Final look:
+contemporary sketchbook photography meets editorial zine illustration, clean, polished, high-fidelity, suitable for print and portfolio presentation.
+```
+
+</details>
 
 <a id="gpt-image-isometric-thick-paint-photo-poster"></a>
 ### Photo and isometric thick paint miniature poster

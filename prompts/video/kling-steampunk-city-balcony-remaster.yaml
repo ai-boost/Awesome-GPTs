@@ -1,0 +1,29 @@
+id: kling-steampunk-city-balcony-remaster
+title:
+  en: Steampunk city balcony with airship and train
+  zh: 蒸汽朋克城市阳台与飞艇火车
+model: Kling 4.0
+mode: video-edit
+category: scifi-fantasy
+tags:
+- remaster
+- upscale
+- steampunk
+- 1080p
+source:
+  name: '@antibokeh_ on X'
+  url: https://x.com/antibokeh_/status/2122009890436636795
+  credit: AntiBokeh
+  likes: 838
+  captured: '2026-12-08'
+  posted: '2026-11-15'
+video: https://x.com/antibokeh_/status/2122009890436636795
+notes:
+  en: Video 1 is the timing master and a clean still of the set is the look reference, so the 1080p rebuild keeps the same camera path and does not invent a new room. The prompt also forbids copying source noise or waxy skin and requires first and last frames to match video 1.
+  zh: 视频1作为时间与运镜的唯一依据，一张干净的场景静帧作为质感参考，使1080p重建保持相同的镜头路径，不会凭空生成新的房间。提示词还禁止复制源视频的噪点和蜡质皮肤，并要求首尾帧与视频1一致。
+prompt: |
+  remaster video 1 as a clean, photorealistic 1080p shot. video 1 is the master for everything that happens: same camera path, same timing, same framing, every movement at the same moment and speed. do not add, remove or reorder anything. first and last frame must match video 1.
+
+  video 1 is a low-res, noisy source. do not copy its noise, blur, compression or waxy skin. rebuild every surface with real detail, using image 1 as the true look of the place.
+
+  image 1 is a clean still of the set. it's what stops kling from inventing its own room.

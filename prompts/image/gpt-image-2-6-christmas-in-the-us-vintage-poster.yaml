@@ -1,0 +1,63 @@
+id: gpt-image-2-6-christmas-in-the-us-vintage-poster
+title:
+  en: Vintage Christmas travel poster of New York City
+  zh: 纽约圣诞复古旅行海报
+model: GPT Image 2.6
+mode: text-to-image
+category: poster
+tags:
+- christmas
+- vintage-postcard
+- new-york
+- watercolor
+source:
+  name: '@Naiknelofar788 on X'
+  url: https://x.com/Naiknelofar788/status/2129790917641187490
+  credit: simeon-sanai
+  likes: 57
+  captured: '2026-12-08'
+  posted: '2026-12-07'
+notes:
+  en: 'A structured template keeps the layout consistent: headline, handwritten subtitle, stamps, art style and full-bleed 9:16 format are each specified, and the place name fills one slot. Naming real landmarks and street details such as the Empire State Building, Chrysler Building and yellow cabs anchors the scene, while the ban on distorted landmarks and generic fantasy architecture keeps it recognisable.'
+  zh: 用结构化模板统一版式：标题、手写副标题、邮票、画风和全幅 9:16 格式逐项写明，地名只替换一处。点名帝国大厦、克莱斯勒大厦、黄色出租车等真实地标，让场景可识别，同时禁止变形地标和虚构建筑，避免画面跑偏。
+prompt: |
+  Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.
+
+  PLACE IDENTITY
+
+  Incorporate authentic elements that make [PLACE NAME] instantly recognisable:
+
+  * Famous landmarks and distinctive architecture.
+  * Local culture, traditions and regional details.
+  * Authentic buildings, streets and landscapes.
+  * Traditional festive customs where applicable.
+  * Subtle regional or national flag details.
+  * Tiny people enjoying the Christmas atmosphere.
+
+  CHRISTMAS ELEMENTS
+
+  Include beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.
+
+  EDITORIAL DESIGN
+
+  At the top, write the destination name in elegant vintage typography:
+
+  “CHRISTMAS IN [PLACE NAME]”
+
+  Add a delicate handwritten subtitle:
+
+  “A Little Winter Magic From [PLACE NAME]”
+
+  Include vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.
+
+  ART STYLE
+
+  Exquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.
+
+  Use a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.
+
+  FINAL PRESENTATION
+
+  Premium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.
+
+  FORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture.

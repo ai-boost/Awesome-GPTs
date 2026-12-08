@@ -1,0 +1,29 @@
+id: nano-banana-whiteboard-deep-learning
+title:
+  en: Whiteboard diagram of deep learning concepts
+  zh: 白板上的深度学习概念示意图
+model: Nano Banana 3
+mode: text-to-image
+category: infographic
+tags:
+- whiteboard
+- diagram
+- deep-learning
+- education
+source:
+  name: '@flowersslop on X'
+  url: https://x.com/flowersslop/status/1988285148715249971
+  credit: Flowers ☾
+  likes: 456
+  captured: '2026-12-08'
+  posted: '2025-11-11'
+notes:
+  en: Placing the subject on a real whiteboard gives the model a concrete frame, and schematically depicted makes it fill the board with boxes, arrows and labels instead of a scene. The labels are readable but the connections are loose, so it works best as a quick concept sketch.
+  zh: 把主题放在真实的白板上，给模型一个具体画面，再加上示意图这一要求，它就会画满方框、箭头和标注，而不是普通场景。标注可以辨认，但连线关系较随意，适合作快速概念草图。
+prompt: |
+  a whiteboard on which deep learning is schematically depicted
+
+  1) Grok imagine
+  2) Nano Banana
+  3) Midjourney
+  4) GPT-4o

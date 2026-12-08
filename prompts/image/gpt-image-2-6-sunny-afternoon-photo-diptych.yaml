@@ -1,0 +1,34 @@
+id: gpt-image-2-6-sunny-afternoon-photo-diptych
+title:
+  en: Sunny afternoon photo over nine vintage illustrated miniatures
+  zh: 上半实拍照片，下半九格复古插画
+model: GPT Image 2.6
+mode: image-edit
+category: photo-to-art
+tags:
+- diptych
+- vintage-illustration
+- editorial-layout
+- paper-grain
+source:
+  name: '@Just_sharon7 on X'
+  url: https://x.com/Just_sharon7/status/2126295921642397833
+  credit: Sharon Riley
+  likes: 155
+  captured: '2026-12-08'
+  posted: '2026-11-27'
+notes:
+  en: The prompt splits the canvas into a photo half that must keep the original look and a paper half with a 3x3 grid of miniatures drawn from that same photo, so both halves share one palette. Limited flat colours, free ink outlines and paper grain give the grid a handmade feel, while the slender type and symbols on the side margins supply the editorial frame.
+  zh: 提示词把画面分成两部分：上半部分保留原照片的真实质感，下半部分是从同一张照片提取元素绘制的 3×3 九宫格小插画，两者共用一套配色。限定的平涂色、自由的墨线和纸纹让插画带有手工感，两侧的细体字与符号则构成杂志式的版面框架。
+prompt: |
+  Transform the uploaded photograph into a 3:4 vertical diptych art poster with two stacked sections.
+
+  Upper Half: Preserve the original photograph's authentic photographic appearance, composition, colors, lighting, and natural atmosphere.
+
+  Lower Half: Use a warm off-white paper background featuring a 3×3 grid of Japanese-inspired vintage hand-drawn illustrations. Extract the main subjects, objects, natural textures, and distinctive visual elements from the photograph, transforming them into nine unique, playful miniature illustrations.
+
+  Use free-flowing black ink outlines, a limited flat color palette, organic color shapes, and subtle paper grain to create an authentic handcrafted aesthetic.
+
+  Maintain generous artistic negative space around the central nine-panel grid. Incorporate slender English typography, microtext, delicate lines, and geometric symbols along the left and right sides.
+
+  The overall composition should reflect a clean, sophisticated Swiss editorial design combined with nostalgic Japanese retro illustration, balancing playful visual storytelling with minimalist graphic aesthetics.

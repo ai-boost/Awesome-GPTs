@@ -1,6 +1,6 @@
 # 海报与编辑排版
 
-[返回目录](../../README_zh.md) · 全部 225 条 · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
+[返回目录](../../README_zh.md) · 全部 230 条 · **1** · [2](image-poster-2.md) · [3](image-poster-3.md)
 
 <a id="gpt-image-flat-vector-city-travel-poster-template"></a>
 ### 适用任意城市的扁平矢量旅行海报模板
@@ -1122,6 +1122,37 @@ Creator: @hermes_agent_kr on Threads
 
 </details>
 
+<a id="gpt-image-2-6-sea-boat-split-poster"></a>
+### 上方海上日落照片，下方船只符号
+
+<a href="https://x.com/Ziha_ai/status/2129816542179443076"><img src="../../previews/gpt-image-2-6-sea-boat-split-poster.jpg" width="360"></a>
+
+将画面在正中精确一分为二，上半部分保留照片的真实质感，下半部分把最具辨识度的元素，即地平线上的船，提炼为平面图形。明确指定网点和套印偏移等印刷效果，让下半部分呈现为印刷存档页面。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@Ziha_ai on X](https://x.com/Ziha_ai/status/2129816542179443076) · 449 赞，统计于 2026-12-08
+
+[`split-layout`](tags.md#tag-split-layout) [`risograph`](tags.md#tag-risograph) [`editorial`](tags.md#tag-editorial) [`poster`](tags.md#tag-poster)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Transform the uploaded photo into a standalone 3:4 vertical poster. Divide the canvas horizontally through the exact center, allocating 50% to the top and 50% to the bottom; the two sections should abut directly, with no borders or gaps.
+
+Top Section | Photography
+Based on the original photo, preserve the structure, proportions, pose, authentic textures, natural lighting, and original color palette of the subject(s). If multiple subjects are present, maintain their relative positioning, gaze, and interactions. To accommodate the vertical format, the background may be extended naturally, ensuring the subjects themselves are not distorted or stretched. The color grading should be subtle and restrained, evoking the aesthetic of an independent photography publication.
+
+Bottom Section | Symbol
+Identify the defining characteristics that make the photo instantly recognizable—whether it be a distinctive silhouette, a recurring structural pattern, or the specific spatial relationship or pose between subjects. Select one or two key elements and distill them into an abstract symbol composed of geometric color blocks, structural lines, and negative space. Omit the full scene and secondary details, while ensuring the connection between the symbol and the original photograph remains clear.
+
+Composition and Color
+Place the symbol in the center—or slightly off-center—of a warm-white or off-white paper background, surrounded by ample negative space. Extract two to three representative colors from the original photo, with the option to include a small, localized accent color. Drawing inspiration from deconstructivist Swiss graphic design and experimental brand identity, incorporate fine arcs, nodes, or tiny file reference numbers—positioned specifically to echo the structure of the subject. Maintain a single visual focal point; avoid large headlines, dense iconography, or commercial-style gradients.
+
+Print Texture
+Apply subtle paper grain, Risograph ink stippling, and slight registration shifts to the bottom section. While the geometric structures remain precise, the edges of the ink should bear the subtle imperfections characteristic of manual printing. The final piece should resemble a page from a design archive: the top section preserving a fleeting moment from the photograph, and the bottom section serving as a unique signature or "imprint" for that specific image.
+```
+
+</details>
+
 <a id="gpt-image-bw-panels-color-cutout-fashion-poster"></a>
 ### 黑白分格背景上的彩色人像时尚海报
 
@@ -1381,6 +1412,98 @@ Optional small subtext: **[UAE]**
 
 </details>
 
+<a id="gpt-image-2-6-grace-horse-glass-ribbon-poster"></a>
+### 白马、玻璃丝带与 GRACE 大标题
+
+<a href="https://x.com/Just_sharon7/status/2129546275297132827"><img src="../../previews/gpt-image-2-6-grace-horse-glass-ribbon-poster.jpg" width="360"></a>
+
+固定的杂志封面模板配合上传的照片：限定 3:4 竖版构图、由照片氛围选出的 Didone 衬线大标题，以及与主体交错的菲涅尔细纹玻璃装置。要求主体 70% 到 85% 保持清晰，避免玻璃抢走照片的主角地位。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2129546275297132827) · 370 赞，统计于 2026-12-08
+
+[`fine-art`](tags.md#tag-fine-art) [`glass-sculpture`](tags.md#tag-glass-sculpture) [`typography`](tags.md#tag-typography) [`horse`](tags.md#tag-horse)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Using the uploaded photograph, create an exceptionally beautiful, poetic, and luxurious fine-art editorial poster in a vertical 3:4 aspect ratio.
+Combine realistic photography, sculptural transparent glass, delicate Fresnel-inspired optical geometry, elegant typography, and contemporary minimalist art direction.
+The finished artwork should feel romantic, timeless, visually captivating, and worthy of a prestigious international art exhibition.
+01 — Discover the Beauty Within
+Carefully study the uploaded photograph and identify its most beautiful visual element, emotional atmosphere, natural movement, distinctive silhouette, and color palette.
+Develop a unique artistic concept inspired by the photograph itself.
+Every composition should feel individually designed rather than generated from a repetitive template.
+02 — A Sculptural Vertical Composition
+Create an elegant, asymmetrical vertical composition against a warm ivory, soft cream, or delicately tinted paper background selected to complement the original photograph.
+Position the photographic subject naturally within approximately 65–80% of the canvas, leaving carefully balanced negative space for typography and artistic breathing room.
+Introduce a magnificent, elongated transparent optical sculpture beside and partially in front of the subject.
+The sculpture should extend vertically through the composition, resembling a beautifully curved architectural glass installation with delicate Fresnel-inspired concentric microgrooves.
+Its silhouette may be elongated, gently arched, crescent-shaped, organically curved, or elliptical, depending on the photograph.
+Avoid dividing the composition into separate panels. Photography, glass, typography, and negative space must coexist as one harmonious artwork.
+03 — Preserve Photographic Beauty
+Faithfully preserve the original subject's identity, expression, natural proportions, pose, clothing, textures, and distinctive visual characteristics.
+Maintain realistic skin, hair, petals, feathers, architectural materials, or natural environmental details.
+Enhance the photograph only through delicate cinematic color grading, soft directional lighting, refined contrast, and subtle tonal adjustments.
+The original subject must remain the most beautiful and emotionally compelling element of the artwork.
+Do not sacrifice photographic beauty for optical experimentation.
+04 — The Sculpture of Light
+Create a breathtaking transparent optical sculpture inspired by fine crystal, precision-engineered Fresnel lenses, and contemporary glass installations.
+The sculpture should feature exceptionally fine concentric grooves that gently catch and redirect natural light.
+Incorporate delicate curved reflections, translucent champagne highlights, soft pearlescent tones, subtle magnification, and beautifully refracted fragments of the original photograph.
+Allow selected areas of the subject to appear through the transparent sculpture, creating an elegant interplay between clarity and abstraction.
+The optical effect should remain localized and carefully controlled.
+Keep approximately 70–85% of the photographic subject visually clear and recognizable.
+The sculpture must enhance the photograph rather than dominate it.
+Avoid aggressive distortion, thick circular patterns, excessive rainbow dispersion, plastic textures, and artificial digital effects.
+05 — Artistic Interaction
+Allow the photographic subject and optical sculpture to interact naturally.
+For human portraits, let strands of hair, flowing fabric, or delicate accessories overlap the transparent optical structure.
+For flowers, allow petals and botanical details to extend beyond its curved boundaries.
+For animals, let feathers, fur, or natural silhouettes interact with delicate optical reflections.
+For architecture, use the sculpture to reinterpret selected structural curves and details.
+For landscapes, allow natural light, mountains, water, or atmospheric colors to appear as delicate refracted reflections within the sculpture.
+Create subtle layers of depth by placing some photographic elements in front of the optical sculpture and others behind it.
+The result should feel like a carefully photographed physical art installation.
+06 — Delicate Artistic Details
+Introduce a small number of exceptionally fine decorative details inspired exclusively by the original photograph.
+These may include delicate engraved botanical contours, thin champagne-colored curves, subtle translucent silhouettes, microscopic optical markings, or elegant line illustrations.
+Keep these elements sparse, intentional, and sophisticated.
+Allow generous areas of untouched negative space.
+Every artistic detail should contribute to the emotional atmosphere of the photograph.
+Do not overcrowd the composition.
+07 — Poetic Typography
+Automatically generate one meaningful English word that expresses the deeper emotional essence of the photograph.
+Examples of possible titles include:
+REVERIE · BLOOM · SERENITY · LUMIÈRE · GRACE · ECHO · ELYSIAN · AURA · ETHEREAL · WHISPER
+Use oversized, elegant, high-contrast Didone serif typography with beautifully refined letterforms.
+Position the title naturally within the composition, allowing selected letters to sit behind the transparent optical sculpture or partially behind the photographic subject.
+Where appropriate, allow the glass to gently refract small portions of the typography.
+Add an original two-line English poem in a miniature, understated serif or typewriter font.
+The poem must be inspired by the photograph's unique emotional atmosphere.
+For example:
+Even the quietest light
+Leaves something beautiful behind.
+Or:
+Some things are not meant to be held,
+Only felt.
+Generate entirely new wording for each photograph.
+08 — Color and Emotional Atmosphere
+Develop a refined color palette directly from the uploaded photograph.
+Combine its natural colors with warm ivory, muted champagne, delicate pearl, soft beige, or other complementary tones.
+Use luminous highlights, gentle shadows, realistic glass transparency, and subtle photographic grain.
+The overall atmosphere should feel soft, dreamy, graceful, romantic, and quietly luxurious.
+Avoid harsh contrast, oversaturated colors, neon lighting, heavy metallic effects, and excessive visual complexity.
+09 — Final Artistic Direction
+Create an artwork that feels like a collaboration between a luxury fashion photographer, a contemporary glass sculptor, a poet, and an exceptional editorial designer.
+The viewer should notice the beauty of the photograph first, discover the optical sculpture second, and appreciate the poetic meaning last.
+Prioritize emotional beauty over technical complexity.
+The final composition must feel effortless, delicate, sophisticated, and visually unforgettable.
+Strict negative constraints: No split-screen layout, no diptych panels, no full-image distortion, no repetitive circular overlays, no vinyl record patterns, no fingerprints, no excessive optical effects, no clutter, no artificial glow, no distorted facial features, no duplicated subjects, and no watermarks.
+Output: One independent 3:4 vertical fine-art poster per uploaded photograph, ultra-high resolution, exquisite photographic realism, delicate optical sculpture, poetic typography, and premium gallery-quality aesthetics.
+```
+
+</details>
+
 <a id="gpt-image-mood-sky-low-angle-portrait-poster"></a>
 ### 仰拍天空海报与弧形日期文字
 
@@ -1547,6 +1670,51 @@ Nano Banana 2 · 文生图 · 出处: [@Naiknelofar788 on X](https://x.com/Naikn
 
 ```text
 Minimalist ultra-high-resolution travel sketch poster of New York City, on clean white sketchbook paper with subtle paper grain texture. Style: refined pen drawing + loose watercolor sketch. Delicate black ink linework, airy watercolor washes, elegant urban details. Show a calm everyday NYC street scene — small cafés, yellow taxis, bicycles, crosswalks, brownstone buildings, subtle local signage, fashionable pedestrians, soft morning light. Spacious editorial composition with generous negative space. Mood: calm, modern, sophisticated, poetic. Typography: “[NEW YORK]” “Everyday Urban Rhythm” Premium travel sketch aesthetic, minimal and stylish, ultra-realistic watercolor + ink travel journal style, ultra-high-resolution, 9:16.
+```
+
+</details>
+
+<a id="gpt-image-2-6-straw-hat-solace-poster"></a>
+### 戴巨型草帽的女子与 SOLACE 复古海报
+
+<a href="https://x.com/Just_sharon7/status/2129176345209123215"><img src="../../previews/gpt-image-2-6-straw-hat-solace-poster.jpg" width="360"></a>
+
+提示词用分步指令固定版式：顶部三分之一留白放两行打字机诗句，居中一个大号衬线单词，人物从字母前方穿过。要求保留未修改的原图缩略图并标注 ORIGINAL，再加上网点密度规则，让照片保持可辨认。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2129176345209123215) · 342 赞，统计于 2026-12-08
+
+[`vintage-poster`](tags.md#tag-vintage-poster) [`typography`](tags.md#tag-typography) [`fashion`](tags.md#tag-fashion) [`summer`](tags.md#tag-summer)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Using the uploaded photo, create a poetic, vintage print-style poster in a vertical 3:4 aspect ratio.
+
+First, study the photo carefully and choose the subject that is most distinctive and lends itself naturally to extending upward. Preserve the key scene, viewpoint, pose, and relationships between subjects in the original photo, and do not add unnecessary objects.
+
+Make the top third of the image a clean area of negative space in a warm off-white paper color. Place a short English poem in two lines that echoes the mood of the photo, using a small, understated typewriter font.
+
+In the center of the image, choose one short English word that fits the photo’s theme and set it in large uppercase serif letters with strong thick-and-thin contrast, large enough to span the image.
+
+Have the realistic photographic subject extend naturally upward from the original scene at the bottom, crossing the large letters and partially obscuring some of their strokes, then clearly extend beyond the tops of the letters into the off-white negative space.
+
+The subject must remain connected to the original scene and retain natural proportions. Prioritize adjusting the letter placement and framing. Do not unnaturally stretch the head or neck, distort the body, or create floating objects. Keep the letters only partially obscured so the word remains legible.
+
+Finish the entire poster as one continuous visual. Use the subject’s outlines, lighting, background colors, and halftone dot density to create a natural transition between the photo and the negative space between the letters and around the subject. Avoid compositing that looks like a rectangle split into upper and lower sections, straight boundaries, white edges from cutouts, and unnatural gradients.
+
+Choose the color of the large letters from colors present in the original photo, such as flower petals, fruit, branches and leaves, walls, feathers, or water. Harmonize it with the dominant colors across the image while ensuring sufficient legibility and contrast. It does not have to be blue. Use a darker shade of the same color family for the short poem and labels for details.
+
+While emphasizing the mood created by the lighting and colors in keeping with the original photo, preserve its distinctive characteristics and recognizability.
+
+Add fine, densely packed, clearly visible circular color printing halftone dots within the large letters and the stylized photo. You may introduce slight misregistration in the cyan, magenta, yellow, and other ink dots. Make the dots dense in dark areas and sparse in light areas.
+
+Finish the whole image to resemble vintage magazine color halftone printing, rather than merely looking like noise or scratches. Preserve the realistic photographic texture of the subject, and keep the off-white negative space at the top relatively clean.
+
+In the upper right, place a thumbnail of the original photo measuring approximately 15–18% of the image width. Display the entire original photo without cropping or color correction, maintaining its aspect ratio. Add a thin border and an accurate “ORIGINAL” label, positioning it so it does not overlap the poem or subject.
+
+Finish the overall design as understated, refined, and poetic. Ensure the English text is accurate, and do not add unnecessary titles, new watermarks, or unrelated decorations.
+
+Output only one finished poster. Do not present it as a collage or mockup.
 ```
 
 </details>
@@ -4673,6 +4841,124 @@ PALETTE: pure black, charcoal, soft white, pearl grey. Graphic poster feel, mini
 
 </details>
 
+<a id="gpt-image-2-6-fern-spiral-editorial-poster"></a>
+### 蕨类卷叶编辑风海报，带注释和色板
+
+<a href="https://x.com/Just_sharon7/status/2129456256448692273"><img src="../../previews/gpt-image-2-6-fern-spiral-editorial-poster.jpg" width="360"></a>
+
+提示词把海报拆成标题、编号注释、段落、手写句和色板等明确区块，让模型有清晰的版式可填。要求每条文字都必须与照片中的真实细节相关，使文字有意义而非装饰。
+
+GPT Image 2.6 · 上传图改图 · 出处: [@Just_sharon7 on X](https://x.com/Just_sharon7/status/2129456256448692273) · 153 赞，统计于 2026-12-08
+
+[`editorial-poster`](tags.md#tag-editorial-poster) [`typography`](tags.md#tag-typography) [`annotation`](tags.md#tag-annotation) [`nature`](tags.md#tag-nature)
+
+<details><summary><b>提示词</b></summary>
+
+```text
+Using the uploaded photograph, create an exceptionally sophisticated, intellectually engaging, and aesthetically refined editorial art poster in a vertical 3:4 aspect ratio.
+The photograph itself must become a visual canvas for meaningful storytelling through intelligent typography, conceptual annotations, subtle illustrations, and artistic graphic design.
+01 — Intelligent Image Analysis
+Before designing the poster, deeply analyze the uploaded photograph and identify:
+The primary subject and its distinctive characteristics.
+The emotional atmosphere and visual symbolism.
+The relationship between the subject and its surroundings.
+Interesting scientific, cultural, philosophical, or artistic associations.
+Subtle details that an ordinary viewer might overlook.
+The dominant colors, textures, lighting, and compositional direction.
+Determine what makes this particular photograph meaningful, beautiful, or intellectually interesting.
+Never apply generic motivational quotes or unrelated text. Every written element must have a meaningful connection to the photograph.
+02 — Photograph as the Canvas
+Use the original photograph as a full-bleed background covering the entire poster.
+Preserve the original subject, facial identity where applicable, natural proportions, environmental relationships, authentic textures, and photographic realism.
+Apply subtle cinematic color grading inspired by premium independent art magazines and contemporary museum publications.
+Do not place the photograph inside a rectangular frame or separate it from the typography.
+The text and graphic elements must exist directly within the photographic environment.
+03 — Intelligent Headline Generation
+Automatically generate a powerful, original English headline containing approximately three to seven words, inspired by the deeper meaning of the photograph.
+The headline should encourage the viewer to see the subject from an entirely different perspective.
+For example:
+Butterfly: BECOMING IS A BEAUTIFUL PROCESS
+Ocean: THE ARCHITECTURE OF ENDLESS MOTION
+Old tree: TIME WRITES WITHOUT WORDS
+Flower: THE GEOMETRY OF GROWTH
+Mountain: THE SILENCE THAT OUTLIVES US
+Architecture: SPACE IS A FORM OF LANGUAGE
+Human portrait: A THOUSAND UNWRITTEN STORIES
+These are conceptual examples only. Generate completely original wording for each uploaded photograph.
+Use a sophisticated combination of oversized high-contrast serif typography and delicate italic lettering.
+Allow selected letters to pass naturally behind the photographic subject while other letters remain in front, creating an immersive sense of visual depth.
+04 — The Language of Details
+Identify three to five visually interesting details within the photograph.
+Connect these details to small, beautifully arranged editorial annotations using exceptionally thin lines, miniature circles, delicate arrows, and understated reference numbers.
+Each annotation should reveal something meaningful about the selected detail.
+Depending on the photograph, these may include:
+Scientific observations.
+Natural patterns and geometry.
+Material characteristics.
+Artistic interpretations.
+Environmental relationships.
+Philosophical symbolism.
+Keep factual information accurate. Do not invent scientific measurements, species identifications, historical dates, or technical claims.
+Use poetic interpretations when factual identification is uncertain.
+05 — Typography That Follows Nature
+Do not arrange all text in conventional horizontal blocks.
+Instead, allow selected words and short sentences to follow the natural contours, movement, and structural direction of the photographic subject.
+For example, typography may curve around flower petals, follow the movement of ocean waves, trace the silhouette of a mountain, travel along architectural curves, or follow the graceful movement of fabric.
+The typography should feel as though it belongs to the photograph rather than being placed on top of it afterward.
+Maintain exceptional readability and elegant spacing.
+06 — The Invisible Geometry
+Extract the hidden visual patterns from the original photograph and selectively reveal them through delicate graphic overlays.
+Depending on the subject, incorporate organic growth lines, circular rhythms, botanical structures, architectural axes, flowing movement paths, or naturally occurring geometric relationships.
+Use extremely fine lines, translucent ink, subtle dotted patterns, and delicate hand-drawn contours.
+These overlays should help the viewer understand the photograph from a new perspective.
+Never add arbitrary mathematical diagrams or decorative geometry without a meaningful visual connection.
+07 — The Editorial Story
+Generate a short, original English paragraph of approximately 25–40 words that captures the photograph's deeper significance.
+Combine intelligent observation with poetic storytelling.
+Place this paragraph directly over a visually quiet portion of the photograph using a refined, small serif or monospaced typeface.
+The paragraph should feel like an excerpt from an exceptionally beautiful art book, philosophical essay, or natural history publication.
+Avoid clichés, repetitive language, and generic inspirational statements.
+08 — A Handwritten Human Touch
+Introduce one short handwritten sentence containing approximately four to eight words.
+The sentence should express the most intimate or unexpected interpretation of the photograph.
+Use elegant, naturally imperfect handwritten lettering, as though an artist has personally annotated the photograph inside a private visual journal.
+Position it organically near a meaningful photographic detail.
+Keep this handwritten element subtle and emotionally expressive.
+09 — Adaptive Color and Typography
+Extract three to five dominant colors directly from the uploaded photograph.
+Automatically select typography colors that create beautiful contrast while remaining harmonious with the original scene.
+Use combinations of warm ivory, muted gold, deep charcoal, faded cream, or photograph-inspired accent colors where appropriate.
+For dark photographs, use luminous ivory typography and delicate pale annotations.
+For bright photographs, use rich dark typography and restrained colored accents.
+Adapt the entire graphic composition to the photograph rather than forcing every image into the same design template.
+10 — Editorial Color Palette Archive
+Near one corner of the poster, introduce a miniature horizontal arrangement of four small color swatches extracted directly from the photograph.
+Give each color an original, poetic name inspired by its appearance and emotional atmosphere.
+For example:
+Morning Mist · Silent Moss · Faded Sun · Earth Memory
+Use exceptionally small, refined typography beneath the swatches.
+The palette should resemble a sophisticated visual research note rather than a conventional color chart.
+11 — Authentic Print Aesthetics
+Introduce subtle tactile printing qualities throughout the composition:
+Fine photographic film grain.
+Delicate paper texture.
+Vintage ink absorption.
+Extremely subtle halftone patterns.
+Softly faded editorial markings.
+Fine engraved illustration details.
+Preserve the photographic clarity and realism of the original subject.
+Avoid excessive vintage filters, artificial distressing, heavy textures, or effects that obscure important details.
+12 — Final Art Direction
+Combine the aesthetics of Swiss editorial design, Japanese art magazines, contemporary museum exhibition posters, antique scientific journals, luxury fashion publications, and conceptual photographic storytelling.
+The finished poster must feel like an intelligent visual essay in which photography, typography, knowledge, emotion, and artistic interpretation coexist seamlessly.
+Establish a clear visual hierarchy between the main headline, photographic subject, educational annotations, poetic paragraph, and handwritten details.
+Every written word must be accurately spelled, meaningful, and specifically generated for the uploaded photograph.
+No generic quotes, fixed templates, meaningless text, random illustrations, excessive decoration, watermarks, borders, or presentation mockups.
+Output only one exceptionally refined, high-resolution editorial art poster in a vertical 3:4 aspect ratio.
+```
+
+</details>
+
 <a id="nano-banana-vintage-country-travel-poster-template"></a>
 ### 适用于任意国家的复古羊皮纸旅行海报
 
@@ -6444,228 +6730,6 @@ Final Output
 A visually striking, information-rich street culture poster with authentic vintage print aesthetics and strong stop-scroll impact.
 
 Full-bleed 9:16 composition. Avoid generic layouts, glossy 3D effects, plastic skin, meaningless text, excessive clutter, and watermarks.
-```
-
-</details>
-
-<a id="nano-banana-beef-chow-fun-layers"></a>
-### 厨师颠锅把干炒河粉拆成六层标注
-
-<a href="https://x.com/lxfater/status/1993185897337024648"><img src="../../previews/nano-banana-beef-chow-fun-layers.jpg" width="360"></a>
-
-按出锅后的顺序列出各层，并先描述锅内完整成品，让模型生成清晰的分层爆炸图。每层配一组中英双语标签且与层数一一对应，使两种文字都清楚可读。
-
-Nano Banana Pro · 文生图 · 出处: [@lxfater on X](https://x.com/lxfater/status/1993185897337024648) · 115 赞，统计于 2026-11-10
-
-[`food`](tags.md#tag-food) [`chinese-food`](tags.md#tag-chinese-food) [`exploded-view`](tags.md#tag-exploded-view) [`infographic`](tags.md#tag-infographic)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-0) Think first / 先思考再输出 菜品核心组成识别（干炒河牛 / Beef Chow Fun）： 主食：河粉（宽扁米粉） 主蛋白：牛肉片（腌制滑炒） 关键调味：生抽/老抽、蚝油、糖、白胡椒、绍兴酒（或料酒） 典型配菜：豆芽、洋葱、葱段 油与香气：花生油/菜籽油、锅气（wok hei） 最终点缀：葱花、少量胡椒或香油提香 拆分实物层数 N（不含空白层）：典型炒粉结构 → N = 6 层 解构叙事顺序（从颠出来的顶端开始）： 香气/调味粉香 → 顶部点缀 → 牛肉主体 → 配菜脆爽层 → 河粉主食层 → 酱油油润与锅气油层 每层包含：食材名 + 颜色/形态 + 质感/状态 + 风味作用 锅具中的“整体成品”先出现 → 颠锅抛起后解构成悬浮层 最后输出“成品层（Final Bowl）” 画面叙事： 黑色背景 + 顶端金色标题 人物正面朝向观者，手中颠锅 锅里是完整成品，锅上方是分层悬浮 1) 顶端标题输入（金色字） 标题文字（中文/或双语）： 铁锤人独立开发终点：卖炒粉 标题视觉（固定要求）： 金色标题 / golden title text, metallic gold foil or brushed gold, subtle glow, high contrast on black 排版建议： 置于画面最顶端，居中或略偏上居中。 不压住人物头部与悬浮层。 可一行主标题 + 小一号副标题（可选）。 约束： 标题已提供，直接使用，不要擅自改写。 2) 画面与人物输入（黑背景 + 颠锅动作版） 背景设定： 黑色背景 / deep black studio background, matte subtle texture, high contrast spotlight 用户头像要求（必须先让用户提供）： 请用户上传清晰正脸头像（光线均匀、无遮挡、无夸张滤镜）。未提供头像时不要生成具体人物。 厨师化处理（基于用户头像｜必须像本人）： 严格保留用户五官比例、脸型、皮肤质感与年龄特征（不改变性别/种族/身份特征）。 禁止“换脸/重塑成陌生人”；相似度优先。 专业厨师造型：厨师帽、厨师服/围裙（干净、利落）。 可加入自然厨师道具，但不喧宾夺主。 表情与气质：自信、友好、专注。 灯光：人物顶侧柔光 + 轮廓光，使其从黑背景中清晰分离。 人物朝向与姿态（关键）： 人物正面朝向观者（面向“我”），双手操纵锅具/餐具做颠锅动作。 锅具/餐具指定（必填）： 【指定锅具/餐具名称：如炒锅 / wok】 材质与颜色：【铸铁/碳钢 + 深色金属哑光】 动作叙事（已修正的逻辑）： 锅内：完整成品（合体状态）清晰可见。 颠出瞬间：成品从锅里被抛起，立刻开始解构。 锅上方：Layer 1…6 依次悬浮展开，保持重力方向一致、间距清晰。 人物与锅在下方“托举/颠出”，分层在上方“展开叙事”。 3) 菜品基本信息 主题菜品（中文）：干炒河牛 主题菜品（English）：Dry-Fried Beef Chow Fun (Beef Chow Fun) 菜系/风味关键词（可选）：粤式 / wok hei / 咸鲜 / 酱香 / 油润 4) 锅内整体（Whole Dish in Pan / Base State｜固定层） 锅内整体名称：干炒河牛 / Beef Chow Fun 锅内整体描述： 宽河粉裹着深浅相间的酱油色泽，牛肉片油亮嫩滑，豆芽与洋葱夹杂其间，葱段点缀；整体呈现干香咸鲜、带明显锅气的合体成品。 受光与质感： 锅内可见油光与酱色反射，河粉边缘微焦，牛肉表面润泽，热气轻薄上升。 与动作关系： 成品正处于被颠起的瞬间，锅内仍完整，锅上方即将展开分层解构。 5) 实物分层（Layer 1…6｜从颠出来的顶端开始） 总实物层数：N = 6 Layer 1（香气/调味层｜Aroma & Seasoning） 食材：白胡椒粉、微量糖粉、少许炒香蒜末碎 颜色/形态：淡米白/浅金色粉末与细碎颗粒 质感/状态：干燥轻盈、颗粒细小、带热香 作用/风味（可选）：提香、增鲜、制造“干炒”的香气顶端冲击 备注（可选）：胡椒与蒜香形成第一波锅气嗅觉 Layer 2（顶部点缀层｜Top Garnish） 食材：葱花、葱段 颜色/形态：鲜绿色小段/细碎 质感/状态：清新脆嫩、轻微油润 作用/风味（可选）：清香提亮、对比深色酱香 备注（可选）：随热气微微卷曲悬浮 Layer 3（牛肉主体层｜Beef Protein Layer） 食材：滑炒牛肉片、少量酱色包裹 颜色/形态：深棕至红褐色薄片，边缘油亮 质感/状态：嫩滑多汁、微焦香 作用/风味（可选）：主蛋白鲜味来源、与酱香结合 备注（可选）：腌制含生抽、料酒、淀粉形成滑嫩口感 Layer 4（配菜脆爽层｜Vegetable Crunch Layer） 食材：豆芽、洋葱丝、韭黄（可选） 颜色/形态：豆芽乳白带黄头、洋葱半透明浅紫白丝 质感/状态：爽脆多汁、轻微热熟 作用/风味（可选）：增加清甜与脆感，对比主食柔软 备注（可选）：保持短炒，避免出水 Layer 5（河粉主食层｜Rice Noodle Base） 食材：宽河粉 颜色/形态：酱油棕色宽扁带状、部分边缘微焦 质感/状态：柔韧滑弹、干身不粘、带锅气焦香 作用/风味（可选）：承载酱香与油香的主结构 备注（可选）：高温快炒形成“wok hei” Layer 6（汤/酱/油层｜Sauce & Oil / Wok Hei Layer） 食材：生抽、老抽、蚝油混合酱汁、热油薄雾 颜色/形态：深琥珀至黑棕色油亮薄膜/雾化油点 质感/状态：油润浓香、薄而均匀附着 作用/风味（可选）：咸鲜酱香核心、带微甜收口与锅气 备注（可选）：液体层负责把所有实体层“合体”成最终味型 6) 成品层（Finished Dish / Final Bowl） 成品名称：干炒河牛 / Beef Chow Fun 组成描述： 河粉、牛肉、豆芽洋葱与酱油油香在高温锅气中合并成干香咸鲜的一体成品。 主体表现： 宽河粉被酱油与热油均匀包裹，表面油亮、局部微焦；牛肉片嵌入其间，嫩滑带酱香。 顶部点缀： 葱花与葱段落回顶部，形成绿色对比与清香尾韵。 热气/新鲜感（可选）： 现出锅的轻薄蒸汽与油香热雾可见。 容器归位： 成品最终落回指定炒锅/餐具中，形成“解构→合体”的定格。 7) 食物标签（Bilingual Labels｜Layer 对应 + 中英对齐） 胡椒蒜香顶味 / Pepper-Garlic Aroma Crown 对应图层：Layer 1 对齐要点：中英都指向“胡椒粉+蒜末碎”的顶端香气层。 青葱清香点缀 / Fresh Scallion Garnish 对应图层：Layer 2 对齐要点：同步概括“葱花/葱段”的绿色清香装饰层。 滑嫩酱香牛肉 / Tender Soy-Glazed Beef 对应图层：Layer 3 对齐要点：中英一致描述“嫩滑牛肉片+酱色包裹”的主蛋白。 豆芽洋葱脆爽 / Crunchy Bean Sprouts & Onion 对应图层：Layer 4 对齐要点：双语对齐“豆芽+洋葱”带来的脆爽配菜层。 宽河粉锅气主食 / Wok-Hei Flat Rice Noodles 对应图层：Layer 5 对齐要点：中英都强调“宽河粉”与“锅气焦香”主食层。 酱油油润核心 / Soy Sauce Oil Gloss 对应图层：Layer 6 对齐要点：一致指向“生抽老抽蚝油+热油”的酱/油融合层。 干炒河牛合体成品 / Final Beef Chow Fun 对应图层：Finished Dish 对齐要点：整体标签中英一致指向所有层合并后的最终成品。 8) 快速自检  N = 6 合理覆盖灵魂元素（河粉、牛肉、酱油油香、豆芽洋葱、葱、胡椒蒜香、锅气）  包含：主体、关键调味、典型配菜、汤/酱/油、终极点缀  已先写“锅内整体”，再写“颠出来的分层”  分层顺序符合“风味→点缀→主体→配菜→主食→液体酱油油层→合体”  成品层包含所有层的合并结果  标题为用户输入且金色字效果已明确  人物相似度教练检查（需用户头像后执行）： 是否严格保留用户脸型/五官/年龄？→ 待用户头像 相似度是否达到“像本人”？→ 待用户头像 若不够像：减少风格化/回退真实头像特征。  标签对齐检查： Layer 1…6 关键词已列，Labels 全覆盖 中英文语义一致、图层编号真实存在 无遗漏，无需补充
-```
-
-</details>
-
-<a id="gpt-image-architectural-passport-travel-poster"></a>
-### 东京雷门彩铅建筑护照旅行海报
-
-<a href="https://x.com/Naiknelofar788/status/2105486629586796891"><img src="../../previews/gpt-image-architectural-passport-travel-poster.jpg" width="360"></a>
-
-靠对比起效：地标满色且细节密集，城市地图、尺寸标注和立面草图则淡如幽灵地留在象牙色纸面上。简短的配色清单、城市与地标的方括号占位符，以及污迹和擦除construction线等瑕疵清单，共同保住手绘质感。
-
-GPT Image 2.5 · 文生图 · 出处: [@Naiknelofar788 on X](https://x.com/Naiknelofar788/status/2105486629586796891) · 113 赞，统计于 2026-10-28
-
-[`travel-poster`](tags.md#tag-travel-poster) [`colored-pencil`](tags.md#tag-colored-pencil) [`architecture`](tags.md#tag-architecture) [`sketchbook`](tags.md#tag-sketchbook) [`template`](tags.md#tag-template)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a highly detailed “Architectural Passport” travel poster for [CITY / LANDMARK], designed to look like a premium collectible art print that blends colored-pencil illustration, fine ink drawing, vintage architectural documentation, and subtle watercolor texture.
-
-Place the landmark as the dramatic hero, drawn with intricate hand-rendered details, realistic perspective, delicate pencil hatching, visible paper grain, and carefully controlled pops of natural color. Surround it with a faint city map, street names, architectural measurements, tiny elevation sketches, construction lines, botanical details, directional arrows, and miniature diagrammatic studies.
-
-Use an elegant warm ivory paper background with mostly muted graphite, charcoal, terracotta, olive green, dusty blue, and warm beige tones. Keep the background extremely clean and editorial, allowing the landmark to visually emerge from the page.
-
-Add sophisticated typography:
-[CITY]
-[LANDMARK NAME]
-small coordinates, founding/construction date, architectural style, neighborhood name, and tiny archival annotations.
-
-Include one or two miniature architectural detail drawings beside the main structure, as if taken from an architect’s sketchbook. Add subtle imperfections: pencil smudges, uneven ink pressure, erased construction marks, paper fibers, faint halftone texture, and hand-drawn annotation marks.
-
-The composition should feel like a cross between a vintage travel poster, an architectural magazine cover, a museum exhibition print, and a designer’s sketchbook.
-
-Visual hook: make the landmark extremely detailed and colorful while the surrounding city information remains almost ghost-like, creating a striking contrast between “the place” and “the blueprint of the place.”
-
-Vertical 4:5 composition, premium editorial design, sophisticated negative space, ultra-detailed hand illustration, realistic architectural perspective, tactile paper texture, collectible poster aesthetic, visually striking at thumbnail size, no photorealistic rendering, no 3D CGI look.
-```
-
-</details>
-
-<a id="gpt-image-golden-thread-travel-poster-template"></a>
-### 金线串联城市实景与水墨速写的旅行海报
-
-<a href="https://x.com/Goodmanprotocol/status/2105230944617775113"><img src="../../previews/gpt-image-golden-thread-travel-poster-template.jpg" width="360"></a>
-
-一根金线从上方电影感实景中的地标延伸到下方象牙纸上的小幅水墨插画，让两种风格连成一幅画面，而不是生硬的分屏。替换占位符或最后一行的目的地即可，示例图生成的是上海。
-
-GPT Image 2.5 · 文生图 · 出处: [@Goodmanprotocol on X](https://x.com/Goodmanprotocol/status/2105230944617775113) · 113 赞，统计于 2026-10-28
-
-[`travel-poster`](tags.md#tag-travel-poster) [`golden-thread`](tags.md#tag-golden-thread) [`ink-illustration`](tags.md#tag-ink-illustration) [`template`](tags.md#tag-template) [`cinematic`](tags.md#tag-cinematic)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a premium 4:5 vertical conceptual travel-art poster for [COUNTRY / CITY / LOCATION / SUBJECT].
-
-TEXT-TO-IMAGE ONLY — generate the entire artwork from [COUNTRY / CITY / LOCATION / SUBJECT] alone.
-
-CORE CONCEPT
-Create a poetic travel memory in which a cinematic realistic destination scene gradually transforms into a delicate hand-drawn illustration through one continuous golden thread.
-
-UPPER SCENE
-Create a breathtaking, highly realistic cinematic view of the most iconic location associated with [COUNTRY / CITY / LOCATION / SUBJECT]. Automatically choose the most atmospheric lighting—sunrise, sunset, golden hour, or blue hour.
-
-Show authentic architecture, landscape, proportions, recognizable local details, realistic materials, atmospheric depth, natural light, subtle film grain, and sophisticated editorial travel-photography composition.
-
-GOLDEN THREAD
-Choose one meaningful visual element from the scene—such as the sun, tower, dome, window, streetlight, mountain peak, river, bridge, cable, or architectural detail—and transform it into one thin golden thread that naturally extends downward from the scene.
-
-The thread should remain continuous, delicate, slightly imperfect, and elegant as it travels into the open space below.
-
-LOWER STORY
-On warm ivory textured paper, let the golden thread evolve into a tiny minimalist ink illustration inspired by [COUNTRY / CITY / LOCATION / SUBJECT].
-
-Automatically choose one meaningful local symbol, traveler, traditional object, miniature landmark, street scene, boat, train, flower, map element, or cultural detail. Draw it with fine black ink lines, subtle hatching, tiny golden accents, and very little detail.
-
-Keep the illustration small and surrounded by generous negative space. It should feel like a quiet continuation of the upper scene rather than a separate picture.
-
-TYPOGRAPHY
-Add minimal refined editorial typography based on [COUNTRY / CITY / LOCATION / SUBJECT]. Use a small destination name, landmark name, or short poetic phrase. Keep the typography subtle and secondary.
-
-FINAL AESTHETIC
-Cinematic travel photography × delicate ink illustration × continuous golden thread × warm ivory paper × poetic visual storytelling × premium editorial art print.
-
-The upper scene should feel authentic and visually dominant, while the lower illustration feels like a beautiful hand-drawn memory emerging naturally from the destination.
-
-Avoid split-screen rigidity, collage clutter, disconnected illustration, random objects, cartoon styling, distorted architecture, excessive text, logos, watermarks, heavy vintage effects, or generic travel imagery.
-
-FORMAT: 4:5 vertical, sophisticated museum-quality travel artwork, generous negative space. Generate for new york
-```
-
-</details>
-
-<a id="nano-banana-messi-argentina-travel-poster"></a>
-### 梅西外套内嵌阿根廷地标旅游海报
-
-<a href="https://x.com/sipteaandcoffee/status/2062690114497851717"><img src="../../previews/nano-banana-messi-argentina-travel-poster.jpg" width="360"></a>
-
-把地标拼贴叠加在人物的夹克和背包上，形成双重曝光效果。纯色米色背景、向上的视线，以及右侧醒目的字标和口号，让版面干净、具有广告感。
-
-Nano Banana 2 · 文生图 · 出处: [@sipteaandcoffee on X](https://x.com/sipteaandcoffee/status/2062690114497851717) · 113 赞，统计于 2026-10-29
-
-[`double-exposure`](tags.md#tag-double-exposure) [`travel-poster`](tags.md#tag-travel-poster) [`typography`](tags.md#tag-typography) [`celebrity`](tags.md#tag-celebrity)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Nano Banana 2 on Higgsfield
-
-Prompt: Ultra-premium travel tourism poster featuring Lionel Messi, designed in a sophisticated double-exposure style. A highly detailed cinematic portrait of Lionel Messi standing confidently against a warm beige minimalist background, wearing a sleek black bomber jacket and backpack, holding a smartphone in one hand. His gaze is directed upward with a determined and inspirational expression.
-Inside his silhouette, a breathtaking montage of Argentina's iconic landscapes and landmarks is seamlessly blended, including the colorful houses of La Boca in Buenos Aires, the majestic Perito Moreno Glacier in Patagonia, dramatic Andean mountains, the iconic Obelisco, vibrant tango streets, golden-hour reflections on the Río de la Plata, and the thundering Iguazu Falls. Small birds fly across the sunset sky, enhancing the sense of freedom and discovery.
-Elegant modern typography on the right side reads "ARGENTINA" in large bold letters with subtle Argentine flag accents (light blue and white). Premium tourism campaign branding includes motivational travel slogans such as "Move. Explore. Feel." and "Time to Discover." Clean luxury advertising layout, high-end magazine cover aesthetic, soft golden lighting, realistic skin texture, ultra-sharp details, cinematic color grading, professional commercial photography, destination marketing campaign, award-winning graphic design, photorealistic double exposure, depth, atmosphere, and storytelling.
-Style Keywords:
-Double exposure, luxury tourism poster, cinematic portrait photography, travel advertisement, premium branding, photorealistic, ultra-detailed, warm beige tones, golden hour lighting, editorial design, modern typography, inspirational travel campaign, 8K quality, masterpiece composition.
-```
-
-</details>
-
-<a id="gpt-image-photo-scratchboard-diary-poster"></a>
-### 上半旋转木马照片，下半刮画墨线日记海报
-
-<a href="https://x.com/harboriis/status/2113153634833993796"><img src="../../previews/gpt-image-photo-scratchboard-diary-poster.jpg" width="360"></a>
-
-海报由一条笔直分割线分成等高上下两半：上半为铺满的参考照片，下半把同一主体重绘为黑色墨块，内部白色刻线，墨块外延伸为象牙纸上的黑色钢笔线条。严格限定的配色与手写字体分区（标题、经纬度、日记说明）让版式稳定统一。
-
-GPT Image 2.5 · 上传图改图 · 出处: [@harboriis on X](https://x.com/harboriis/status/2113153634833993796) · 111 赞，统计于 2026-10-29
-
-[`scratchboard`](tags.md#tag-scratchboard) [`editorial-poster`](tags.md#tag-editorial-poster) [`photo-to-illustration`](tags.md#tag-photo-to-illustration) [`monochrome`](tags.md#tag-monochrome) [`handwritten-type`](tags.md#tag-handwritten-type)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a high-resolution, vertical 2:3 editorial art poster using the uploaded reference photo.
-
-TOP HALF: Use the original photograph full bleed, preserving the subject's identity, appearance, natural lighting, and photographic quality. Crop carefully if needed. No borders or margins.
-
-BOTTOM HALF: On textured ivory paper, create a monochrome scratchboard illustration of only the main subject and essential accessories. Place a large, rough-edged black ink block in the center. The figure must be larger than the block, with roughly two-thirds inside it and the lower third breaking out onto the ivory paper. Add loose horizontal ink strokes beneath the feet for grounding.
-
-Inside the black block, use fine white and light-grey etched linework. Outside it, continue the same figure in expressive black pen strokes on ivory. Ensure a seamless transition between both tonal styles. Avoid excessive hatching and unnecessary background details.
-
-COLORS: The bottom half must use only black, white, and ivory, with subtle paper grain.
-
-TYPOGRAPHY: Use rough, upright handwritten lettering.
-
-- Top left: a 2 to 4 word title across two lines, followed by three short lowercase verbs separated by periods.
-- Top right: latitude and longitude on two lines only.
-- Bottom left: the location or theme followed by “DIARY.”, with a short descriptive sentence beneath.
-- Keep all typography black on ivory, natural and imperfect, never cursive.
-
-FINAL COMPOSITION: Exactly one standalone poster with two equal horizontal halves and one perfectly straight dividing line. Preserve the original subject's identity and proportions. Maintain generous negative space and a restrained, collectible editorial aesthetic, combining documentary photography with expressive hand-printed illustration. Print quality, 2:3 vertical aspect ratio.
-```
-
-</details>
-
-<a id="gpt-image-titanic-still-handmade-paper-poster"></a>
-### 上方电影剧照，下方小幅纸面素描与 TITANIC 字样
-
-<a href="https://x.com/weiinberg/status/2102985897625239876"><img src="../../previews/gpt-image-titanic-still-handmade-paper-poster.jpg" width="360"></a>
-
-将画面分为照片区和下方的小幅插画区，照片保持写实，插画只占很小一部分并留出米白空白。限定四种取样色并要求边缘不规则，让插画保持平面手绘质感，而不是精致的数码感。
-
-GPT Image 2.5 · 上传图改图 · 出处: [@weiinberg on X](https://x.com/weiinberg/status/2102985897625239876) · 109 赞，统计于 2026-10-29
-
-[`editorial-poster`](tags.md#tag-editorial-poster) [`handmade-paper`](tags.md#tag-handmade-paper) [`film-still`](tags.md#tag-film-still) [`minimal-typography`](tags.md#tag-minimal-typography)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-Create a sophisticated 3:4 vertical editorial art poster based directly on the uploaded photograph. Divide the composition into two equal horizontal panels.
-
-Upper panel: retain the photograph as the primary visual, preserving the people, facial appearance, pose, wardrobe, props, lighting, atmosphere, colors, and photographic realism. Do not reinterpret or substantially alter the scene. Apply only a restrained, high-end editorial grade with subtle tonal refinement and natural film-like texture.
-
-Lower panel: create a very small, centered handmade-paper interpretation of the key visual relationship from the photograph. Reduce the recognizable figures and essential gesture into an understated graphic illustration made from delicate, slightly irregular hand-drawn contours and a few strong, flat acrylic-style shapes. Use organic imperfections, softly fibrous paper texture, and naturally uneven edges. Limit the artwork to a maximum of four colors sampled or closely derived from the original photograph.
-
-Keep this illustrated element intentionally tiny—approximately 10–20% of the lower panel—and surround it with generous warm ivory/off-white negative space. If typography is included, use only restrained, sophisticated editorial type with minimal visual weight.
-
-The finished piece should resemble a quiet independent art-book cover or gallery print: poetic, restrained, tactile, elegant, and premium. Favor simplicity, subtle imperfections, and visual breathing room over decoration.
-
-Avoid: cartoon aesthetics, watercolor effects, colored-pencil rendering, 3D elements, glossy finishes, excessive detail, busy compositions, commercial advertising aesthetics, or overly polished digital illustration.
-```
-
-</details>
-
-<a id="nano-banana-messi-argentina-double-exposure-poster"></a>
-### 梅西与阿根廷城市全景双重曝光海报
-
-<a href="https://x.com/sipteaandcoffee/status/2063691460529258660"><img src="../../previews/nano-banana-messi-argentina-double-exposure-poster.jpg" width="360"></a>
-
-结构化字段先指定主体和画幅比例，再把城市景观置入人像轮廓内形成双重曝光。晨光、薄雾和体积光束让融合感更像电影画面，而不是拼贴。
-
-Nano Banana 2 · 文生图 · 出处: [@sipteaandcoffee on X](https://x.com/sipteaandcoffee/status/2063691460529258660) · 107 赞，统计于 2026-10-29
-
-[`double-exposure`](tags.md#tag-double-exposure) [`portrait`](tags.md#tag-portrait) [`sports`](tags.md#tag-sports) [`travel`](tags.md#tag-travel) [`poster`](tags.md#tag-poster)
-
-<details><summary><b>提示词</b></summary>
-
-```text
-{
-"PLAYER": "Lionel Messi",
-"COUNTRY": "Argentina",
-"aspect_ratio": "4:5",
-"prompt": "Ultra-premium cinematic double-exposure poster featuring an elite football icon Lionel Messi, captured in a powerful three-quarter pose with a calm yet determined gaze. The portrait dominates the composition, showcasing striking facial features, expressive eyes, and ultra-realistic skin detail. Inside his silhouette unfolds an immersive world of travel, culture, and football excellence. Seamlessly integrate a breathtaking Argentina panorama within the portrait, featuring elegant boulevards, illuminated bridges, modern architectural masterpieces, historic districts, vibrant waterfronts, cultural landmarks, and a world-class football arena. The cityscape should feel organically woven into the athlete's identity, symbolizing ambition, movement, and global influence. Atmospheric dawn lighting with warm amber sunlight breaking through soft clouds, cinematic haze, volumetric beams, subtle lens reflections, and realistic environmental depth. Dynamic layers of architecture, urban textures, and distant skylines create a sense of scale and discovery. Flowing motion elements, wind-swept hair, and subtle energy trails add elegance and momentum. Luxury fashion campaign aesthetic combined with elite sports storytelling, premium tourism advertisement quality, sophisticated editorial art direction, minimal high-fashion typography placement, refined composition, rich contrast, cinematic color grading, photorealistic rendering, hyper-detailed textures, realistic reflections, magazine-cover sophistication, global superstar energy, inspiring travel narrative, contemporary luxury branding, blockbuster promotional artwork, award-winning visual design, masterpiece quality, ultra-high resolution, 8K."
-}
 ```
 
 </details>

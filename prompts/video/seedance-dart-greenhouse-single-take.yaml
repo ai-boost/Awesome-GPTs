@@ -1,0 +1,25 @@
+id: seedance-dart-greenhouse-single-take
+title:
+  en: Silver dart flies through a Victorian greenhouse
+  zh: 银色飞镖穿过维多利亚式温室
+model: Seedance 2.5
+mode: reference-to-video
+category: vfx
+tags:
+- tracking-shot
+- single-take
+- greenhouse
+- viral-trend
+source:
+  name: '@Aqsahere_ on X'
+  url: https://x.com/Aqsahere_/status/2127386601680687114
+  credit: Aqsahere_
+  captured: '2026-12-08'
+  posted: '2026-11-30'
+  via: https://github.com/LearnPrompt/awesome-seedance
+video: https://x.com/Aqsahere_/status/2127386601680687114
+notes:
+  en: The camera stays 45 cm behind the dart on one straight line, so the single take has no cuts and each obstacle (butterflies, water arc, bees, petals, mist) lands as a clear beat. Referencing image1 keeps the girl's face and outfit fixed, while the prompt forbids turns and teleportation to keep the path physically consistent.
+  zh: 镜头始终保持在飞镖后方45厘米处并沿同一直线运动，形成无剪辑的一镜到底，每个障碍物（蝴蝶、水花、蜜蜂、花瓣、薄雾）都是清晰的节拍。通过引用 image1 固定人物的面部和服装，并明确禁止转向和瞬移，使运动路径保持物理上的一致。
+prompt: |
+  Create an exactly 30-second, vertical 9:16 photorealistic cinematic video at 24fps in one continuous take. Inside a giant Victorian glass greenhouse filled with palms, orchids, ferns and colorful flowers, the girl from image1 stands at the entrance and throws a small silver dart. The camera follows 45 cm behind the dart as it flies in a perfectly straight line along the center of the wet stone path. It passes through a gap in a cloud of monarch butterflies, cuts through a water arc, flies through a hanging flower planter, passes through dandelion seeds, bursts a tossed orange, slips safely through a swarm of bees, slices one falling rose petal and travels through sparkling mist that creates a small rainbow. Visitors and gardeners react with genuine surprise but remain unharmed, and no animals are hurt. Finally, the dart hits the center of a large round red-and-gold stained-glass flower window at the far end. The camera stops behind it as the window gently vibrates without breaking. Maintain the girl's exact face, hair and outfit from image1, consistent greenhouse layout, realistic physics, natural human reactions, soft daylight, vivid floral colors, detailed textures and smooth camera movement. Keep the dart and camera on the same straight path throughout, with no cuts, turns, teleportation or scene changes. Natural greenhouse ambience and realistic sound effects only, no music.
