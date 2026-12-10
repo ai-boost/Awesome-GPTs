@@ -691,7 +691,7 @@ A cute little child in a comfy taxi-yellow hoodie, denim shorts and white sneake
 
 Nano Banana 2 · 文生图 · 出处: [@iamrealsnow on X](https://x.com/iamrealsnow/status/2052677376128196975) · 88 赞，统计于 2026-10-29
 
-[`fashion`](tags.md#tag-fashion) [`editorial`](tags.md#tag-editorial) [`tech-overlay`](tags.md#tag-tech-overlay) [`magazine`](tags.md#tag-magazine)
+[`fashion`](tags.md#tag-fashion) [`editorial`](tags.md#tag-editorial) [`tech-overlay`](tags.md#tag-tech-overlay) [`magazine`](tags.md#tag-magazine) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 

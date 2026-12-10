@@ -4548,7 +4548,7 @@ Avant-garde sports fashion, advertising, a huge tennis ball set up like a monume
 
 Nano Banana 2 · 文生图 · 出处: [@Ozayrr_irl on X](https://x.com/Ozayrr_irl/status/2050214923100368911) · 168 赞，统计于 2026-10-29
 
-[`sneaker-ad`](tags.md#tag-sneaker-ad) [`typography`](tags.md#tag-typography) [`lifestyle`](tags.md#tag-lifestyle) [`editorial`](tags.md#tag-editorial)
+[`sneaker-ad`](tags.md#tag-sneaker-ad) [`typography`](tags.md#tag-typography) [`lifestyle`](tags.md#tag-lifestyle) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 

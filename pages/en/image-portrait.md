@@ -2923,7 +2923,7 @@ Camera body, lighting backdrop and a named wardrobe list give the model concrete
 
 Nano Banana Pro · Edit · Source: [@harboriis on X](https://x.com/harboriis/status/2003353808710283751) · 180 likes on 2026-10-29
 
-[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`winter`](tags.md#tag-winter)
+[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`winter`](tags.md#tag-winter) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2946,7 +2946,7 @@ Splitting the pose into body angle and head direction, then naming the prop in e
 
 Nano Banana 2 · Text-to-image · Source: [@rovvmut_ on X](https://x.com/rovvmut_/status/2061464975408021993) · 177 likes on 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`studio-lighting`](tags.md#tag-studio-lighting) [`chiaroscuro`](tags.md#tag-chiaroscuro) [`creative-professional`](tags.md#tag-creative-professional)
+[`portrait`](tags.md#tag-portrait) [`studio-lighting`](tags.md#tag-studio-lighting) [`chiaroscuro`](tags.md#tag-chiaroscuro) [`creative-professional`](tags.md#tag-creative-professional) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -3107,7 +3107,7 @@ The prompt lists the face, eyewear, clothing and props in separate sentences, th
 
 Nano Banana 2 · Text-to-image · Source: [@rovvmut_ on X](https://x.com/rovvmut_/status/2052273526758121636) · 163 likes on 2026-10-28
 
-[`portrait`](tags.md#tag-portrait) [`sunglasses`](tags.md#tag-sunglasses) [`knitwear`](tags.md#tag-knitwear) [`street-style`](tags.md#tag-street-style) [`cinematic`](tags.md#tag-cinematic)
+[`portrait`](tags.md#tag-portrait) [`sunglasses`](tags.md#tag-sunglasses) [`knitwear`](tags.md#tag-knitwear) [`street-style`](tags.md#tag-street-style) [`cinematic`](tags.md#tag-cinematic) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -3270,7 +3270,7 @@ Locking the subject into a centered, symmetrical medium shot with a flat grey wa
 
 Nano Banana 2 · Text-to-image · Source: [@rovvmut_ on X](https://x.com/rovvmut_/status/2063619957573963785) · 156 likes on 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`motion-blur`](tags.md#tag-motion-blur) [`editorial`](tags.md#tag-editorial) [`headphones`](tags.md#tag-headphones)
+[`portrait`](tags.md#tag-portrait) [`motion-blur`](tags.md#tag-motion-blur) [`editorial`](tags.md#tag-editorial) [`headphones`](tags.md#tag-headphones) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -3352,7 +3352,7 @@ A structured JSON prompt locks identity to the reference photo, then layers mons
 
 Nano Banana Pro · Edit · Source: [@ecommartinez on X](https://x.com/ecommartinez/status/1995250288073302501) · 155 likes on 2026-10-29
 
-[`christmas`](tags.md#tag-christmas) [`pop-art`](tags.md#tag-pop-art) [`portrait`](tags.md#tag-portrait) [`json-prompt`](tags.md#tag-json-prompt)
+[`christmas`](tags.md#tag-christmas) [`pop-art`](tags.md#tag-pop-art) [`portrait`](tags.md#tag-portrait) [`json-prompt`](tags.md#tag-json-prompt) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -3992,7 +3992,7 @@ Identity is locked to a reference photo, and pose, lighting, lens and wardrobe a
 
 Nano Banana 2 · Edit · Source: [@frametheory058 on X](https://x.com/frametheory058/status/2037368955548152058) · 138 likes on 2026-10-29
 
-[`json-prompt`](tags.md#tag-json-prompt) [`reference-image`](tags.md#tag-reference-image) [`studio-portrait`](tags.md#tag-studio-portrait)
+[`json-prompt`](tags.md#tag-json-prompt) [`reference-image`](tags.md#tag-reference-image) [`studio-portrait`](tags.md#tag-studio-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -4149,7 +4149,7 @@ The uploaded face photo is passed as a reference so the same man appears both in
 
 Nano Banana 3 · Edit · Source: [@rowanali09 on X](https://x.com/rowanali09/status/1993698796279345493) · 137 likes on 2026-12-08
 
-[`portrait`](tags.md#tag-portrait) [`face-reference`](tags.md#tag-face-reference) [`painterly`](tags.md#tag-painterly) [`office`](tags.md#tag-office)
+[`portrait`](tags.md#tag-portrait) [`face-reference`](tags.md#tag-face-reference) [`painterly`](tags.md#tag-painterly) [`office`](tags.md#tag-office) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -4430,7 +4430,7 @@ A single hard directional light from the front left window sets the contrast, an
 
 Nano Banana 2 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2050852588833132762) · 124 likes on 2026-10-29
 
-[`golden-hour`](tags.md#tag-golden-hour) [`automotive`](tags.md#tag-automotive) [`lighting`](tags.md#tag-lighting) [`lifestyle`](tags.md#tag-lifestyle)
+[`golden-hour`](tags.md#tag-golden-hour) [`automotive`](tags.md#tag-automotive) [`lighting`](tags.md#tag-lighting) [`lifestyle`](tags.md#tag-lifestyle) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -4688,7 +4688,7 @@ An identity reference image plus an explicit feature checklist locks the subject
 
 Nano Banana 2 · Edit · Source: [@weiinberg on X](https://x.com/weiinberg/status/2080518616131469475) · 121 likes on 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`identity-reference`](tags.md#tag-identity-reference) [`studio-lighting`](tags.md#tag-studio-lighting) [`blue-light`](tags.md#tag-blue-light)
+[`portrait`](tags.md#tag-portrait) [`identity-reference`](tags.md#tag-identity-reference) [`studio-lighting`](tags.md#tag-studio-lighting) [`blue-light`](tags.md#tag-blue-light) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -4893,7 +4893,7 @@ Names the subject, expression and wardrobe, then sets teal and magenta lighting 
 
 Nano Banana 2 · Text-to-image · Source: [@Sheldon056 on X](https://x.com/Sheldon056/status/2033335996889379057) · 117 likes on 2026-10-28
 
-[`portrait`](tags.md#tag-portrait) [`neon`](tags.md#tag-neon) [`cyberpunk`](tags.md#tag-cyberpunk) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses)
+[`portrait`](tags.md#tag-portrait) [`neon`](tags.md#tag-neon) [`cyberpunk`](tags.md#tag-cyberpunk) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 

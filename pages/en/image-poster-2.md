@@ -691,7 +691,7 @@ Layering a HUD overlay with tracking labels and a bold masthead over a studio fa
 
 Nano Banana 2 · Text-to-image · Source: [@iamrealsnow on X](https://x.com/iamrealsnow/status/2052677376128196975) · 88 likes on 2026-10-29
 
-[`fashion`](tags.md#tag-fashion) [`editorial`](tags.md#tag-editorial) [`tech-overlay`](tags.md#tag-tech-overlay) [`magazine`](tags.md#tag-magazine)
+[`fashion`](tags.md#tag-fashion) [`editorial`](tags.md#tag-editorial) [`tech-overlay`](tags.md#tag-tech-overlay) [`magazine`](tags.md#tag-magazine) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 

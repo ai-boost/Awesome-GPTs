@@ -3155,7 +3155,7 @@ ffmpeg -i samples/night-train-ticket.mp4 -filter_complex "
 
 [`portrait`](pages/zh/tags.md#tag-portrait) 254 · [`fashion`](pages/zh/tags.md#tag-fashion) 168 · [`multi-shot`](pages/zh/tags.md#tag-multi-shot) 144 · [`anime`](pages/zh/tags.md#tag-anime) 136 · [`template`](pages/zh/tags.md#tag-template) 125 · [`typography`](pages/zh/tags.md#tag-typography) 120 · [`cinematic`](pages/zh/tags.md#tag-cinematic) 114 · [`handheld`](pages/zh/tags.md#tag-handheld) 112 · [`editorial`](pages/zh/tags.md#tag-editorial) 100 · [`golden-hour`](pages/zh/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/zh/tags.md#tag-dialogue) 96 · [`character-consistency`](pages/zh/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/zh/tags.md#tag-photorealistic) 88 · [`reference-image`](pages/zh/tags.md#tag-reference-image) 85 · [`christmas`](pages/zh/tags.md#tag-christmas) 85 · [`fantasy`](pages/zh/tags.md#tag-fantasy) 83 · [`macro`](pages/zh/tags.md#tag-macro) 81 · [`vlog`](pages/zh/tags.md#tag-vlog) 70 · [`photo-edit`](pages/zh/tags.md#tag-photo-edit) 69 · [`infographic`](pages/zh/tags.md#tag-infographic) 69 · [`storyboard`](pages/zh/tags.md#tag-storyboard) 66 · [`action`](pages/zh/tags.md#tag-action) 65 · [`json-prompt`](pages/zh/tags.md#tag-json-prompt) 65 · [`collage`](pages/zh/tags.md#tag-collage) 62 · [`selfie`](pages/zh/tags.md#tag-selfie) 61 · [`miniature`](pages/zh/tags.md#tag-miniature) 60 · [`3d-animation`](pages/zh/tags.md#tag-3d-animation) 57 · [`comedy`](pages/zh/tags.md#tag-comedy) 57 · [`reference-images`](pages/zh/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/zh/tags.md#tag-martial-arts) 53
 
-**[全部 3228 个标签](pages/zh/tags.md)**
+**[全部 3229 个标签](pages/zh/tags.md)**
 
 <a id="contributing"></a>
 ## 投稿

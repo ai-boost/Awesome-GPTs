@@ -2923,7 +2923,7 @@ Negative Prompt: sharp focus, overly detailed pores, harsh contrast, HDR, oversa
 
 Nano Banana Pro · 上传图改图 · 出处: [@harboriis on X](https://x.com/harboriis/status/2003353808710283751) · 180 赞，统计于 2026-10-29
 
-[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`winter`](tags.md#tag-winter)
+[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`winter`](tags.md#tag-winter) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2946,7 +2946,7 @@ Use the face from the uploaded photo.
 
 Nano Banana 2 · 文生图 · 出处: [@rovvmut_ on X](https://x.com/rovvmut_/status/2061464975408021993) · 177 赞，统计于 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`studio-lighting`](tags.md#tag-studio-lighting) [`chiaroscuro`](tags.md#tag-chiaroscuro) [`creative-professional`](tags.md#tag-creative-professional)
+[`portrait`](tags.md#tag-portrait) [`studio-lighting`](tags.md#tag-studio-lighting) [`chiaroscuro`](tags.md#tag-chiaroscuro) [`creative-professional`](tags.md#tag-creative-professional) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -3107,7 +3107,7 @@ Ultra-realistic cinematic portrait of a young man sitting at a wooden desk in a 
 
 Nano Banana 2 · 文生图 · 出处: [@rovvmut_ on X](https://x.com/rovvmut_/status/2052273526758121636) · 163 赞，统计于 2026-10-28
 
-[`portrait`](tags.md#tag-portrait) [`sunglasses`](tags.md#tag-sunglasses) [`knitwear`](tags.md#tag-knitwear) [`street-style`](tags.md#tag-street-style) [`cinematic`](tags.md#tag-cinematic)
+[`portrait`](tags.md#tag-portrait) [`sunglasses`](tags.md#tag-sunglasses) [`knitwear`](tags.md#tag-knitwear) [`street-style`](tags.md#tag-street-style) [`cinematic`](tags.md#tag-cinematic) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -3270,7 +3270,7 @@ Keep the Chryzleen branding physically integrated into the jewelry and visually 
 
 Nano Banana 2 · 文生图 · 出处: [@rovvmut_ on X](https://x.com/rovvmut_/status/2063619957573963785) · 156 赞，统计于 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`motion-blur`](tags.md#tag-motion-blur) [`editorial`](tags.md#tag-editorial) [`headphones`](tags.md#tag-headphones)
+[`portrait`](tags.md#tag-portrait) [`motion-blur`](tags.md#tag-motion-blur) [`editorial`](tags.md#tag-editorial) [`headphones`](tags.md#tag-headphones) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -3352,7 +3352,7 @@ Prompt: Create a highly cinematic and realistic photo of a person using the face
 
 Nano Banana Pro · 上传图改图 · 出处: [@ecommartinez on X](https://x.com/ecommartinez/status/1995250288073302501) · 155 赞，统计于 2026-10-29
 
-[`christmas`](tags.md#tag-christmas) [`pop-art`](tags.md#tag-pop-art) [`portrait`](tags.md#tag-portrait) [`json-prompt`](tags.md#tag-json-prompt)
+[`christmas`](tags.md#tag-christmas) [`pop-art`](tags.md#tag-pop-art) [`portrait`](tags.md#tag-portrait) [`json-prompt`](tags.md#tag-json-prompt) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -3992,7 +3992,7 @@ Nano Banana Pro · 文生图 · 出处: [@xmliisu on X](https://x.com/xmliisu/st
 
 Nano Banana 2 · 上传图改图 · 出处: [@frametheory058 on X](https://x.com/frametheory058/status/2037368955548152058) · 138 赞，统计于 2026-10-29
 
-[`json-prompt`](tags.md#tag-json-prompt) [`reference-image`](tags.md#tag-reference-image) [`studio-portrait`](tags.md#tag-studio-portrait)
+[`json-prompt`](tags.md#tag-json-prompt) [`reference-image`](tags.md#tag-reference-image) [`studio-portrait`](tags.md#tag-studio-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -4149,7 +4149,7 @@ altered face, different identity, plastic skin, over-smoothed skin, cinematic ef
 
 Nano Banana 3 · 上传图改图 · 出处: [@rowanali09 on X](https://x.com/rowanali09/status/1993698796279345493) · 137 赞，统计于 2026-12-08
 
-[`portrait`](tags.md#tag-portrait) [`face-reference`](tags.md#tag-face-reference) [`painterly`](tags.md#tag-painterly) [`office`](tags.md#tag-office)
+[`portrait`](tags.md#tag-portrait) [`face-reference`](tags.md#tag-face-reference) [`painterly`](tags.md#tag-painterly) [`office`](tags.md#tag-office) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -4430,7 +4430,7 @@ Edit the provided image using my uploaded face photo as the only facial identity
 
 Nano Banana 2 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2050852588833132762) · 124 赞，统计于 2026-10-29
 
-[`golden-hour`](tags.md#tag-golden-hour) [`automotive`](tags.md#tag-automotive) [`lighting`](tags.md#tag-lighting) [`lifestyle`](tags.md#tag-lifestyle)
+[`golden-hour`](tags.md#tag-golden-hour) [`automotive`](tags.md#tag-automotive) [`lighting`](tags.md#tag-lighting) [`lifestyle`](tags.md#tag-lifestyle) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -4688,7 +4688,7 @@ Nano Banana 2.1 · 文生图 · 出处: [@KeorUnreal on X](https://x.com/KeorUnr
 
 Nano Banana 2 · 上传图改图 · 出处: [@weiinberg on X](https://x.com/weiinberg/status/2080518616131469475) · 121 赞，统计于 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`identity-reference`](tags.md#tag-identity-reference) [`studio-lighting`](tags.md#tag-studio-lighting) [`blue-light`](tags.md#tag-blue-light)
+[`portrait`](tags.md#tag-portrait) [`identity-reference`](tags.md#tag-identity-reference) [`studio-lighting`](tags.md#tag-studio-lighting) [`blue-light`](tags.md#tag-blue-light) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -4893,7 +4893,7 @@ Ultra-realistic high-resolution outdoor selfie portrait of a young adult woman, 
 
 Nano Banana 2 · 文生图 · 出处: [@Sheldon056 on X](https://x.com/Sheldon056/status/2033335996889379057) · 117 赞，统计于 2026-10-28
 
-[`portrait`](tags.md#tag-portrait) [`neon`](tags.md#tag-neon) [`cyberpunk`](tags.md#tag-cyberpunk) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses)
+[`portrait`](tags.md#tag-portrait) [`neon`](tags.md#tag-neon) [`cyberpunk`](tags.md#tag-cyberpunk) [`studio-lighting`](tags.md#tag-studio-lighting) [`sunglasses`](tags.md#tag-sunglasses) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -4916,7 +4916,7 @@ Prompt: Create a bold, cinematic portrait 8k ultra HD high details resulation of
 
 Nano Banana 2 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2060272145377235381) · 117 赞，统计于 2026-10-29
 
-[`venice`](tags.md#tag-venice) [`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`editorial`](tags.md#tag-editorial)
+[`venice`](tags.md#tag-venice) [`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 

@@ -4548,7 +4548,7 @@ A low camera angle and an oversized terracotta headline placed behind the figure
 
 Nano Banana 2 · Text-to-image · Source: [@Ozayrr_irl on X](https://x.com/Ozayrr_irl/status/2050214923100368911) · 168 likes on 2026-10-29
 
-[`sneaker-ad`](tags.md#tag-sneaker-ad) [`typography`](tags.md#tag-typography) [`lifestyle`](tags.md#tag-lifestyle) [`editorial`](tags.md#tag-editorial)
+[`sneaker-ad`](tags.md#tag-sneaker-ad) [`typography`](tags.md#tag-typography) [`lifestyle`](tags.md#tag-lifestyle) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 

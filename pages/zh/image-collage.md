@@ -2085,7 +2085,7 @@ A cinematic three-panel vertical collage featuring a stylish young man at a sere
 
 Nano Banana 2 · 文生图 · 出处: [@MrDasCreates on X](https://x.com/MrDasCreates/status/2040639446044102992) · 101 赞，统计于 2026-10-29
 
-[`collage`](tags.md#tag-collage) [`portrait`](tags.md#tag-portrait) [`consistency`](tags.md#tag-consistency) [`fashion`](tags.md#tag-fashion)
+[`collage`](tags.md#tag-collage) [`portrait`](tags.md#tag-portrait) [`consistency`](tags.md#tag-consistency) [`fashion`](tags.md#tag-fashion) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2992,7 +2992,7 @@ Nano Banana 2 · 上传图改图 · 出处: [@astronomerozge1 on X](https://x.co
 
 Nano Banana 2 · 上传图改图 · 出处: [@DilshadAI1 on X](https://x.com/DilshadAI1/status/2075045041287168048) · 66 赞，统计于 2026-10-29
 
-[`fashion`](tags.md#tag-fashion) [`collage`](tags.md#tag-collage) [`poster`](tags.md#tag-poster) [`reference-face`](tags.md#tag-reference-face)
+[`fashion`](tags.md#tag-fashion) [`collage`](tags.md#tag-collage) [`poster`](tags.md#tag-poster) [`reference-face`](tags.md#tag-reference-face) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 

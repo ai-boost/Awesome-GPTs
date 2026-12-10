@@ -11,7 +11,7 @@ Each foreground, midground and background layer is named by material and positio
 
 Nano Banana 2 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2060272145377235381) · 117 likes on 2026-10-29
 
-[`venice`](tags.md#tag-venice) [`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`editorial`](tags.md#tag-editorial)
+[`venice`](tags.md#tag-venice) [`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -303,7 +303,7 @@ Starts with a reference picture to keep the subject's face, then lists wardrobe,
 
 Nano Banana 2 · Edit · Source: [@auqibhabib on X](https://x.com/auqibhabib/status/2029721401033384149) · 111 likes on 2026-10-28
 
-[`reference-image`](tags.md#tag-reference-image) [`luxury`](tags.md#tag-luxury) [`cinematic-lighting`](tags.md#tag-cinematic-lighting) [`animal`](tags.md#tag-animal) [`portrait`](tags.md#tag-portrait)
+[`reference-image`](tags.md#tag-reference-image) [`luxury`](tags.md#tag-luxury) [`cinematic-lighting`](tags.md#tag-cinematic-lighting) [`animal`](tags.md#tag-animal) [`portrait`](tags.md#tag-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -623,7 +623,7 @@ A reference face is locked in with an explicit identity instruction, then each s
 
 Nano Banana 2 · Edit · Source: [@Ozayrr_irl on X](https://x.com/Ozayrr_irl/status/2050471266843582688) · 100 likes on 2026-10-29
 
-[`mirror-shards`](tags.md#tag-mirror-shards) [`reflections`](tags.md#tag-reflections) [`identity-lock`](tags.md#tag-identity-lock) [`cinematic-portrait`](tags.md#tag-cinematic-portrait)
+[`mirror-shards`](tags.md#tag-mirror-shards) [`reflections`](tags.md#tag-reflections) [`identity-lock`](tags.md#tag-identity-lock) [`cinematic-portrait`](tags.md#tag-cinematic-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -642,7 +642,7 @@ A structured JSON prompt splits the shot into composition, color profile, lighti
 
 Nano Banana 2 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2032375474999964121) · 100 likes on 2026-10-28
 
-[`street-photography`](tags.md#tag-street-photography) [`json-prompt`](tags.md#tag-json-prompt) [`fashion`](tags.md#tag-fashion) [`moody-lighting`](tags.md#tag-moody-lighting) [`editorial`](tags.md#tag-editorial)
+[`street-photography`](tags.md#tag-street-photography) [`json-prompt`](tags.md#tag-json-prompt) [`fashion`](tags.md#tag-fashion) [`moody-lighting`](tags.md#tag-moody-lighting) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -1165,7 +1165,7 @@ The prompt fixes the pose with specific limb placement (left hand on thigh, righ
 
 Nano Banana 2 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2061848357283266661) · 92 likes on 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`golden-hour`](tags.md#tag-golden-hour) [`rome`](tags.md#tag-rome) [`menswear`](tags.md#tag-menswear)
+[`portrait`](tags.md#tag-portrait) [`golden-hour`](tags.md#tag-golden-hour) [`rome`](tags.md#tag-rome) [`menswear`](tags.md#tag-menswear) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -1874,7 +1874,7 @@ The prompt fixes the crop, frame angle and foreground blur in concrete terms, th
 
 Nano Banana 2 · Edit · Source: [@AiWithTariq on X](https://x.com/AiWithTariq/status/2068925139111358658) · 75 likes on 2026-10-29
 
-[`sunflower`](tags.md#tag-sunflower) [`portrait`](tags.md#tag-portrait) [`soft-focus`](tags.md#tag-soft-focus) [`framing`](tags.md#tag-framing)
+[`sunflower`](tags.md#tag-sunflower) [`portrait`](tags.md#tag-portrait) [`soft-focus`](tags.md#tag-soft-focus) [`framing`](tags.md#tag-framing) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2155,7 +2155,7 @@ A realistic foreground subject is paired with a mural of the same person in cel 
 
 Nano Banana 2 · Text-to-image · Source: [@Minahil42298354 on X](https://x.com/Minahil42298354/status/2032956520057414135) · 70 likes on 2026-10-29
 
-[`graffiti`](tags.md#tag-graffiti) [`anime-mural`](tags.md#tag-anime-mural) [`mixed-style`](tags.md#tag-mixed-style) [`street-art`](tags.md#tag-street-art) [`portrait`](tags.md#tag-portrait)
+[`graffiti`](tags.md#tag-graffiti) [`anime-mural`](tags.md#tag-anime-mural) [`mixed-style`](tags.md#tag-mixed-style) [`street-art`](tags.md#tag-street-art) [`portrait`](tags.md#tag-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2245,7 +2245,7 @@ A matched pair of prompts reuses identical framing, light direction and backgrou
 
 Nano Banana 2.1 · Text-to-image · Source: [@ozansihay on X](https://x.com/ozansihay/status/2107565033186083128) · 68 likes on 2026-10-28
 
-[`golden-hour`](tags.md#tag-golden-hour) [`portrait`](tags.md#tag-portrait) [`film-still`](tags.md#tag-film-still) [`backlight`](tags.md#tag-backlight) [`photoreal`](tags.md#tag-photoreal)
+[`golden-hour`](tags.md#tag-golden-hour) [`portrait`](tags.md#tag-portrait) [`film-still`](tags.md#tag-film-still) [`backlight`](tags.md#tag-backlight) [`photoreal`](tags.md#tag-photoreal) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2268,7 +2268,7 @@ The prompt pins wardrobe, accessories, each hand's position and the lamp's place
 
 Nano Banana 2 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2071140707377512953) · 68 likes on 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`lifestyle`](tags.md#tag-lifestyle) [`interior`](tags.md#tag-interior) [`leather-sofa`](tags.md#tag-leather-sofa)
+[`portrait`](tags.md#tag-portrait) [`lifestyle`](tags.md#tag-lifestyle) [`interior`](tags.md#tag-interior) [`leather-sofa`](tags.md#tag-leather-sofa) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2350,7 +2350,7 @@ Uploading a reference photo and stating preserve likeness exactly fixes the face
 
 Nano Banana Pro · Edit · Source: [@doctorwasif on X](https://x.com/doctorwasif/status/2021905485847531762) · 67 likes on 2026-11-11
 
-[`valentines-day`](tags.md#tag-valentines-day) [`portrait`](tags.md#tag-portrait) [`chocolate`](tags.md#tag-chocolate) [`roses`](tags.md#tag-roses)
+[`valentines-day`](tags.md#tag-valentines-day) [`portrait`](tags.md#tag-portrait) [`chocolate`](tags.md#tag-chocolate) [`roses`](tags.md#tag-roses) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2415,7 +2415,7 @@ Repeating the front facing, centered framing and naming the coat colour and snow
 
 Nano Banana Pro · Edit · Source: [@NanoBanana_labs on X](https://x.com/NanoBanana_labs/status/1999139019075227982) · 63 likes on 2026-10-29
 
-[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`snow`](tags.md#tag-snow) [`christmas-market`](tags.md#tag-christmas-market)
+[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`snow`](tags.md#tag-snow) [`christmas-market`](tags.md#tag-christmas-market) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2499,7 +2499,7 @@ The prompt describes pose, hair, clothing and hand placement in detail, then lay
 
 Nano Banana 2.1 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2110646359300649048) · 59 likes on 2026-10-28
 
-[`street-portrait`](tags.md#tag-street-portrait) [`male-model`](tags.md#tag-male-model) [`overcast`](tags.md#tag-overcast) [`camera-settings`](tags.md#tag-camera-settings) [`coastal`](tags.md#tag-coastal)
+[`street-portrait`](tags.md#tag-street-portrait) [`male-model`](tags.md#tag-male-model) [`overcast`](tags.md#tag-overcast) [`camera-settings`](tags.md#tag-camera-settings) [`coastal`](tags.md#tag-coastal) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2518,7 +2518,7 @@ The prompt describes the scene in layers: foreground table, subject, midground o
 
 Nano Banana 2.1 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2109559194890502544) · 58 likes on 2026-10-28
 
-[`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`photography`](tags.md#tag-photography) [`lifestyle`](tags.md#tag-lifestyle) [`85mm`](tags.md#tag-85mm)
+[`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`photography`](tags.md#tag-photography) [`lifestyle`](tags.md#tag-lifestyle) [`85mm`](tags.md#tag-85mm) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2679,7 +2679,7 @@ The prompt fixes pose, hand placement, hair texture and the steel elevator setti
 
 Nano Banana 2.1 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2110283970508398966) · 55 likes on 2026-10-29
 
-[`selfie`](tags.md#tag-selfie) [`elevator`](tags.md#tag-elevator) [`monochrome`](tags.md#tag-monochrome) [`realistic-portrait`](tags.md#tag-realistic-portrait) [`vertical`](tags.md#tag-vertical)
+[`selfie`](tags.md#tag-selfie) [`elevator`](tags.md#tag-elevator) [`monochrome`](tags.md#tag-monochrome) [`realistic-portrait`](tags.md#tag-realistic-portrait) [`vertical`](tags.md#tag-vertical) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2846,7 +2846,7 @@ The prompt moves in order from subject, pose and styling to setting, light direc
 
 Nano Banana 2.1 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2111733521924456499) · 53 likes on 2026-10-29
 
-[`street-fashion`](tags.md#tag-street-fashion) [`paris`](tags.md#tag-paris) [`hard-light`](tags.md#tag-hard-light) [`85mm`](tags.md#tag-85mm) [`vertical`](tags.md#tag-vertical)
+[`street-fashion`](tags.md#tag-street-fashion) [`paris`](tags.md#tag-paris) [`hard-light`](tags.md#tag-hard-light) [`85mm`](tags.md#tag-85mm) [`vertical`](tags.md#tag-vertical) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2894,7 +2894,7 @@ The prompt places the subject on the right third and balances him with a foregro
 
 Nano Banana 2.1 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2114995012962234778) · 52 likes on 2026-10-29
 
-[`old-money`](tags.md#tag-old-money) [`golden-hour`](tags.md#tag-golden-hour) [`editorial-portrait`](tags.md#tag-editorial-portrait) [`menswear`](tags.md#tag-menswear) [`travel-photography`](tags.md#tag-travel-photography)
+[`old-money`](tags.md#tag-old-money) [`golden-hour`](tags.md#tag-golden-hour) [`editorial-portrait`](tags.md#tag-editorial-portrait) [`menswear`](tags.md#tag-menswear) [`travel-photography`](tags.md#tag-travel-photography) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -3093,7 +3093,7 @@ The prompt pins exact hex colours for skin, coat and gloves, then names the lens
 
 Nano Banana 2.1 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2119706055076942142) · 44 likes on 2026-11-10
 
-[`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`winter`](tags.md#tag-winter) [`editorial`](tags.md#tag-editorial)
+[`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`winter`](tags.md#tag-winter) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -4244,33 +4244,6 @@ GPT Image 2.6 · Edit · Source: [@PromptUniverse7 on X](https://x.com/PromptUni
 ```text
 Background: Beautiful outdoor garden with soft green foliage, pink flowers, and creamy blurred background.
 Photography: Professional DSLR portrait, soft natural daylight, cinematic depth of field, realistic skin texture, dreamy aesthetic, 85mm lens, high detail, 4K quality.
-```
-
-</details>
-
-<a id="gpt-image-2-6-kneeling-lace-camisole-backlight"></a>
-### Kneeling woman in lace camisole by backlit window
-
-<a href="https://x.com/nicknickai/status/2118620807148851439"><img src="../../previews/gpt-image-2-6-kneeling-lace-camisole-backlight.jpg" width="360"></a>
-
-Phone portrait framing with visible grain, soft focus and crushed shadows sells the candid, unretouched look. Backlight from a side window separates the figure from a dark room, and the cool blue grade sets the mood.
-
-GPT Image 2.6 · Text-to-image · Source: [@nicknickai on X](https://x.com/nicknickai/status/2118620807148851439)
-
-[`portrait`](tags.md#tag-portrait) [`lace`](tags.md#tag-lace) [`backlight`](tags.md#tag-backlight) [`moody`](tags.md#tag-moody)
-
-<details><summary><b>Prompt</b></summary>
-
-```text
-一张室内生活感的手机人像照片，构图略随意，仿佛按下快门前的一瞬间，带有朦胧柔焦、轻微噪点、暗部压低的低清随拍质感，整体画面充满氛围感，无文字无水印。
-
-画面主体是一位冷白皮的年轻亚洲女子，跪坐在昏暗房间的地板上。她身形极瘦，但胸部丰满圆润，形成强烈的视觉反差。她的面容精致漂亮，皮肤超级白皙且光滑细腻，散发着冷白皮的质感。头发整齐地扎起，露出修长的颈部线条，妆容为清纯淡妆，唇色水嫩，神情清冷安静，目光直视镜头，眼神中带着一丝疏离与纯欲交织的复杂情绪。
-
-她身穿一件低胸紧身贴肤的超薄白色吊带，边缘饰有精致的蕾丝，紧紧包裹着丰满的胸部，凸显出深邃的乳沟和圆润的曲线。下身穿着白色蕾丝款式的丝袜，蕾丝花纹细腻，包裹着纤细的双腿，跪姿使得大腿与小腿线条更加紧致，丝袜的质感在暗调中若隐若现。
-
-场景位于一间光线较暗的室内，窗外明亮的自然光照入室内，形成强烈的明暗对比。光源来自侧后方的窗户，明亮的逆光勾勒出人物身体的轮廓，并在空气中形成柔和的光晕。人物处于阴影与亮光的交界处，面部和胸部受到柔和的漫反射光照明，皮肤呈现出通透的光泽，而背景则陷入深沉的暗影中，突出了人物的主体地位。
-
-镜头采用手机前置或后置人像模式拍摄，景深较浅，背景虚化明显，焦点集中在人物的面部和上半身。画面整体色调偏冷，带有轻微的蓝色调，增强了清冷寂静的氛围。噪点颗粒感均匀分布，模拟了高感光度下的拍摄效果，赋予照片一种真实、私密且未经修饰的随性美感。人物的姿态自然放松，双手自然垂放或轻触膝盖，身体重心略微前倾，展现出一种脆弱而迷人的纯欲风格。
 ```
 
 </details>

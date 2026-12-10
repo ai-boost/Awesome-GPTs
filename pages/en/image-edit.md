@@ -309,7 +309,7 @@ Two texture reference images are passed alongside the character sheet, and the p
 
 Nano Banana 2.1 · Edit · Source: [@Kiber_Alla on X](https://x.com/Kiber_Alla/status/2116291838852141297) · 199 likes on 2026-11-03
 
-[`seedream`](tags.md#tag-seedream) [`character-sheet`](tags.md#tag-character-sheet) [`skin-texture`](tags.md#tag-skin-texture) [`hair-texture`](tags.md#tag-hair-texture) [`photo-edit`](tags.md#tag-photo-edit) [`photo-restyle`](tags.md#tag-photo-restyle)
+[`seedream`](tags.md#tag-seedream) [`character-sheet`](tags.md#tag-character-sheet) [`skin-texture`](tags.md#tag-skin-texture) [`hair-texture`](tags.md#tag-hair-texture) [`photo-edit`](tags.md#tag-photo-edit) [`photo-restyle`](tags.md#tag-photo-restyle) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 

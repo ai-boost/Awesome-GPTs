@@ -476,7 +476,7 @@ Overlay Elements: (Stylish Japanese game UI HUD, minimap, character portrait, sk
 
 Nano Banana 2 · 文生图 · 出处: [@Emmma___0 on X](https://x.com/Emmma___0/status/2029025071009022334) · 338 赞，统计于 2026-10-28
 
-[`3d-cartoon`](tags.md#tag-3d-cartoon) [`sketchbook`](tags.md#tag-sketchbook) [`character`](tags.md#tag-character) [`bokeh`](tags.md#tag-bokeh) [`cozy`](tags.md#tag-cozy)
+[`3d-cartoon`](tags.md#tag-3d-cartoon) [`sketchbook`](tags.md#tag-sketchbook) [`character`](tags.md#tag-character) [`bokeh`](tags.md#tag-bokeh) [`cozy`](tags.md#tag-cozy) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -960,7 +960,7 @@ Do not add watermarks, logos, social media handles or promotional text.
 
 Nano Banana 2 · 上传图改图 · 出处: [@Sheldon056 on X](https://x.com/Sheldon056/status/2029351307451260938) · 160 赞，统计于 2026-10-29
 
-[`pixar-style`](tags.md#tag-pixar-style) [`reference-image`](tags.md#tag-reference-image) [`identity-lock`](tags.md#tag-identity-lock) [`studio-portrait`](tags.md#tag-studio-portrait) [`negative-prompt`](tags.md#tag-negative-prompt)
+[`pixar-style`](tags.md#tag-pixar-style) [`reference-image`](tags.md#tag-reference-image) [`identity-lock`](tags.md#tag-identity-lock) [`studio-portrait`](tags.md#tag-studio-portrait) [`negative-prompt`](tags.md#tag-negative-prompt) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -1599,7 +1599,7 @@ loop=0, duration=duration_ms, disposal=2, transparency=255, optimize=True)
 
 Nano Banana 2 · 文生图 · 出处: [@auqibhabib on X](https://x.com/auqibhabib/status/2045326450795094091) · 95 赞，统计于 2026-10-29
 
-[`pixar-style`](tags.md#tag-pixar-style) [`3d-render`](tags.md#tag-3d-render) [`character`](tags.md#tag-character) [`negative-space`](tags.md#tag-negative-space)
+[`pixar-style`](tags.md#tag-pixar-style) [`3d-render`](tags.md#tag-3d-render) [`character`](tags.md#tag-character) [`negative-space`](tags.md#tag-negative-space) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2286,7 +2286,7 @@ GPT Image 2.6 · 上传图改图 · 出处: [@uzuyanurp on X](https://x.com/uzuy
 
 Nano Banana 2 · 上传图改图 · 出处: [@arsalannazir07 on X](https://x.com/arsalannazir07/status/2035948877019316516) · 18 赞，统计于 2026-10-29
 
-[`claymation`](tags.md#tag-claymation) [`gothic`](tags.md#tag-gothic) [`fashion`](tags.md#tag-fashion) [`stop-motion`](tags.md#tag-stop-motion)
+[`claymation`](tags.md#tag-claymation) [`gothic`](tags.md#tag-gothic) [`fashion`](tags.md#tag-fashion) [`stop-motion`](tags.md#tag-stop-motion) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 

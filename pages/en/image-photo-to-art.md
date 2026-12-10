@@ -4135,7 +4135,7 @@ The prompt separates the source from the style: the uploaded photo fixes subject
 
 Nano Banana 2.1 · Edit · Source: [@Faeiz4Ai on X](https://x.com/Faeiz4Ai/status/2121853208205181417) · 67 likes on 2026-11-17
 
-[`watercolor`](tags.md#tag-watercolor) [`ink-sketch`](tags.md#tag-ink-sketch) [`style-reference`](tags.md#tag-style-reference) [`portrait`](tags.md#tag-portrait)
+[`watercolor`](tags.md#tag-watercolor) [`ink-sketch`](tags.md#tag-ink-sketch) [`style-reference`](tags.md#tag-style-reference) [`portrait`](tags.md#tag-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 

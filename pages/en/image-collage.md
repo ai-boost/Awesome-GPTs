@@ -2085,7 +2085,7 @@ Repeating one fixed face description and saying it comes from the same reference
 
 Nano Banana 2 · Text-to-image · Source: [@MrDasCreates on X](https://x.com/MrDasCreates/status/2040639446044102992) · 101 likes on 2026-10-29
 
-[`collage`](tags.md#tag-collage) [`portrait`](tags.md#tag-portrait) [`consistency`](tags.md#tag-consistency) [`fashion`](tags.md#tag-fashion)
+[`collage`](tags.md#tag-collage) [`portrait`](tags.md#tag-portrait) [`consistency`](tags.md#tag-consistency) [`fashion`](tags.md#tag-fashion) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2992,7 +2992,7 @@ Each panel gets its own pose, wardrobe and lighting cue, while the reference fac
 
 Nano Banana 2 · Edit · Source: [@DilshadAI1 on X](https://x.com/DilshadAI1/status/2075045041287168048) · 66 likes on 2026-10-29
 
-[`fashion`](tags.md#tag-fashion) [`collage`](tags.md#tag-collage) [`poster`](tags.md#tag-poster) [`reference-face`](tags.md#tag-reference-face)
+[`fashion`](tags.md#tag-fashion) [`collage`](tags.md#tag-collage) [`poster`](tags.md#tag-poster) [`reference-face`](tags.md#tag-reference-face) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 

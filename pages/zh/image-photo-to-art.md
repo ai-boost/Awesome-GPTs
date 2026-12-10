@@ -4135,7 +4135,7 @@ Overall, the result should feel poetic, airy, elegant, and premium, with the vie
 
 Nano Banana 2.1 · 上传图改图 · 出处: [@Faeiz4Ai on X](https://x.com/Faeiz4Ai/status/2121853208205181417) · 67 赞，统计于 2026-11-17
 
-[`watercolor`](tags.md#tag-watercolor) [`ink-sketch`](tags.md#tag-ink-sketch) [`style-reference`](tags.md#tag-style-reference) [`portrait`](tags.md#tag-portrait)
+[`watercolor`](tags.md#tag-watercolor) [`ink-sketch`](tags.md#tag-ink-sketch) [`style-reference`](tags.md#tag-style-reference) [`portrait`](tags.md#tag-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 

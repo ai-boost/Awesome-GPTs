@@ -264,7 +264,7 @@ Cyber-core editorial photography of [your details] wearing [clothing], walking t
 
 Nano Banana 2 · 上传图改图 · 出处: [@auqibhabib on X](https://x.com/auqibhabib/status/2029721401033384149) · 111 赞，统计于 2026-10-28
 
-[`reference-image`](tags.md#tag-reference-image) [`luxury`](tags.md#tag-luxury) [`cinematic-lighting`](tags.md#tag-cinematic-lighting) [`animal`](tags.md#tag-animal) [`portrait`](tags.md#tag-portrait)
+[`reference-image`](tags.md#tag-reference-image) [`luxury`](tags.md#tag-luxury) [`cinematic-lighting`](tags.md#tag-cinematic-lighting) [`animal`](tags.md#tag-animal) [`portrait`](tags.md#tag-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -584,7 +584,7 @@ low quality, blurry, overprocessed skin, heavy makeup, exaggerated facial featur
 
 Nano Banana 2 · 上传图改图 · 出处: [@Ozayrr_irl on X](https://x.com/Ozayrr_irl/status/2050471266843582688) · 100 赞，统计于 2026-10-29
 
-[`mirror-shards`](tags.md#tag-mirror-shards) [`reflections`](tags.md#tag-reflections) [`identity-lock`](tags.md#tag-identity-lock) [`cinematic-portrait`](tags.md#tag-cinematic-portrait)
+[`mirror-shards`](tags.md#tag-mirror-shards) [`reflections`](tags.md#tag-reflections) [`identity-lock`](tags.md#tag-identity-lock) [`cinematic-portrait`](tags.md#tag-cinematic-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -603,7 +603,7 @@ Nano Banana 2 · 上传图改图 · 出处: [@Ozayrr_irl on X](https://x.com/Oza
 
 Nano Banana 2 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2032375474999964121) · 100 赞，统计于 2026-10-28
 
-[`street-photography`](tags.md#tag-street-photography) [`json-prompt`](tags.md#tag-json-prompt) [`fashion`](tags.md#tag-fashion) [`moody-lighting`](tags.md#tag-moody-lighting) [`editorial`](tags.md#tag-editorial)
+[`street-photography`](tags.md#tag-street-photography) [`json-prompt`](tags.md#tag-json-prompt) [`fashion`](tags.md#tag-fashion) [`moody-lighting`](tags.md#tag-moody-lighting) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -1126,7 +1126,7 @@ Add a chocolate plaque beside the girl with the text “Girls Make Life Sweeter 
 
 Nano Banana 2 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2061848357283266661) · 92 赞，统计于 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`golden-hour`](tags.md#tag-golden-hour) [`rome`](tags.md#tag-rome) [`menswear`](tags.md#tag-menswear)
+[`portrait`](tags.md#tag-portrait) [`golden-hour`](tags.md#tag-golden-hour) [`rome`](tags.md#tag-rome) [`menswear`](tags.md#tag-menswear) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -1835,7 +1835,7 @@ Nano Banana Pro · 文生图 · 出处: [@astronomerozge1 on X](https://x.com/as
 
 Nano Banana 2 · 上传图改图 · 出处: [@AiWithTariq on X](https://x.com/AiWithTariq/status/2068925139111358658) · 75 赞，统计于 2026-10-29
 
-[`sunflower`](tags.md#tag-sunflower) [`portrait`](tags.md#tag-portrait) [`soft-focus`](tags.md#tag-soft-focus) [`framing`](tags.md#tag-framing)
+[`sunflower`](tags.md#tag-sunflower) [`portrait`](tags.md#tag-portrait) [`soft-focus`](tags.md#tag-soft-focus) [`framing`](tags.md#tag-framing) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2116,7 +2116,7 @@ Editing Rule: Change the subject's proportions only. Preserve everything else fr
 
 Nano Banana 2 · 文生图 · 出处: [@Minahil42298354 on X](https://x.com/Minahil42298354/status/2032956520057414135) · 70 赞，统计于 2026-10-29
 
-[`graffiti`](tags.md#tag-graffiti) [`anime-mural`](tags.md#tag-anime-mural) [`mixed-style`](tags.md#tag-mixed-style) [`street-art`](tags.md#tag-street-art) [`portrait`](tags.md#tag-portrait)
+[`graffiti`](tags.md#tag-graffiti) [`anime-mural`](tags.md#tag-anime-mural) [`mixed-style`](tags.md#tag-mixed-style) [`street-art`](tags.md#tag-street-art) [`portrait`](tags.md#tag-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2206,7 +2206,7 @@ A confident handsome male in his late twenties or early thirties stands in a cla
 
 Nano Banana 2.1 · 文生图 · 出处: [@ozansihay on X](https://x.com/ozansihay/status/2107565033186083128) · 68 赞，统计于 2026-10-28
 
-[`golden-hour`](tags.md#tag-golden-hour) [`portrait`](tags.md#tag-portrait) [`film-still`](tags.md#tag-film-still) [`backlight`](tags.md#tag-backlight) [`photoreal`](tags.md#tag-photoreal)
+[`golden-hour`](tags.md#tag-golden-hour) [`portrait`](tags.md#tag-portrait) [`film-still`](tags.md#tag-film-still) [`backlight`](tags.md#tag-backlight) [`photoreal`](tags.md#tag-photoreal) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2229,7 +2229,7 @@ Cinematic outdoor close-up at golden hour of a handsome man in his early 30s, st
 
 Nano Banana 2 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2071140707377512953) · 68 赞，统计于 2026-10-29
 
-[`portrait`](tags.md#tag-portrait) [`lifestyle`](tags.md#tag-lifestyle) [`interior`](tags.md#tag-interior) [`leather-sofa`](tags.md#tag-leather-sofa)
+[`portrait`](tags.md#tag-portrait) [`lifestyle`](tags.md#tag-lifestyle) [`interior`](tags.md#tag-interior) [`leather-sofa`](tags.md#tag-leather-sofa) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2311,7 +2311,7 @@ A handsome, sophisticated man with sharp facial features, a strong jawline, and 
 
 Nano Banana Pro · 上传图改图 · 出处: [@doctorwasif on X](https://x.com/doctorwasif/status/2021905485847531762) · 67 赞，统计于 2026-11-11
 
-[`valentines-day`](tags.md#tag-valentines-day) [`portrait`](tags.md#tag-portrait) [`chocolate`](tags.md#tag-chocolate) [`roses`](tags.md#tag-roses)
+[`valentines-day`](tags.md#tag-valentines-day) [`portrait`](tags.md#tag-portrait) [`chocolate`](tags.md#tag-chocolate) [`roses`](tags.md#tag-roses) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2376,7 +2376,7 @@ Avant-garde high-fashion photography of a female model in an editorial pose. She
 
 Nano Banana Pro · 上传图改图 · 出处: [@NanoBanana_labs on X](https://x.com/NanoBanana_labs/status/1999139019075227982) · 63 赞，统计于 2026-10-29
 
-[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`snow`](tags.md#tag-snow) [`christmas-market`](tags.md#tag-christmas-market)
+[`christmas`](tags.md#tag-christmas) [`portrait`](tags.md#tag-portrait) [`snow`](tags.md#tag-snow) [`christmas-market`](tags.md#tag-christmas-market) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2460,7 +2460,7 @@ Ultra-realistic front-facing fashion portrait of a trendy young woman sitting co
 
 Nano Banana 2.1 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2110646359300649048) · 59 赞，统计于 2026-10-28
 
-[`street-portrait`](tags.md#tag-street-portrait) [`male-model`](tags.md#tag-male-model) [`overcast`](tags.md#tag-overcast) [`camera-settings`](tags.md#tag-camera-settings) [`coastal`](tags.md#tag-coastal)
+[`street-portrait`](tags.md#tag-street-portrait) [`male-model`](tags.md#tag-male-model) [`overcast`](tags.md#tag-overcast) [`camera-settings`](tags.md#tag-camera-settings) [`coastal`](tags.md#tag-coastal) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2479,7 +2479,7 @@ A young male adult stands asymmetrically placed with a serious, posed expression
 
 Nano Banana 2.1 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2109559194890502544) · 58 赞，统计于 2026-10-28
 
-[`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`photography`](tags.md#tag-photography) [`lifestyle`](tags.md#tag-lifestyle) [`85mm`](tags.md#tag-85mm)
+[`portrait`](tags.md#tag-portrait) [`realism`](tags.md#tag-realism) [`photography`](tags.md#tag-photography) [`lifestyle`](tags.md#tag-lifestyle) [`85mm`](tags.md#tag-85mm) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2640,7 +2640,7 @@ COLOR GRADE — EXACT: Sepia-grey monochrome background sketch contrasted with a
 
 Nano Banana 2.1 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2110283970508398966) · 55 赞，统计于 2026-10-29
 
-[`selfie`](tags.md#tag-selfie) [`elevator`](tags.md#tag-elevator) [`monochrome`](tags.md#tag-monochrome) [`realistic-portrait`](tags.md#tag-realistic-portrait) [`vertical`](tags.md#tag-vertical)
+[`selfie`](tags.md#tag-selfie) [`elevator`](tags.md#tag-elevator) [`monochrome`](tags.md#tag-monochrome) [`realistic-portrait`](tags.md#tag-realistic-portrait) [`vertical`](tags.md#tag-vertical) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2807,7 +2807,7 @@ Overall mood and style are cozy, playful, and affectionate, evoking a Christmas 
 
 Nano Banana 2.1 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2111733521924456499) · 53 赞，统计于 2026-10-29
 
-[`street-fashion`](tags.md#tag-street-fashion) [`paris`](tags.md#tag-paris) [`hard-light`](tags.md#tag-hard-light) [`85mm`](tags.md#tag-85mm) [`vertical`](tags.md#tag-vertical)
+[`street-fashion`](tags.md#tag-street-fashion) [`paris`](tags.md#tag-paris) [`hard-light`](tags.md#tag-hard-light) [`85mm`](tags.md#tag-85mm) [`vertical`](tags.md#tag-vertical) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -2855,7 +2855,7 @@ Avoid: cartoon rendering, CGI, plastic skin, excessive retouching, oversaturated
 
 Nano Banana 2.1 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2114995012962234778) · 52 赞，统计于 2026-10-29
 
-[`old-money`](tags.md#tag-old-money) [`golden-hour`](tags.md#tag-golden-hour) [`editorial-portrait`](tags.md#tag-editorial-portrait) [`menswear`](tags.md#tag-menswear) [`travel-photography`](tags.md#tag-travel-photography)
+[`old-money`](tags.md#tag-old-money) [`golden-hour`](tags.md#tag-golden-hour) [`editorial-portrait`](tags.md#tag-editorial-portrait) [`menswear`](tags.md#tag-menswear) [`travel-photography`](tags.md#tag-travel-photography) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 
@@ -3054,7 +3054,7 @@ Shot as a real luxury fashion campaign on a full-frame camera, 24mm wide-angle l
 
 Nano Banana 2.1 · 文生图 · 出处: [@pictsbyai on X](https://x.com/pictsbyai/status/2119706055076942142) · 44 赞，统计于 2026-11-10
 
-[`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`winter`](tags.md#tag-winter) [`editorial`](tags.md#tag-editorial)
+[`portrait`](tags.md#tag-portrait) [`menswear`](tags.md#tag-menswear) [`winter`](tags.md#tag-winter) [`editorial`](tags.md#tag-editorial) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>提示词</b></summary>
 

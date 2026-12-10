@@ -3155,7 +3155,7 @@ Recipes for building 3D scenes with coding agents (Blender MCP, three.js) are in
 
 [`portrait`](pages/en/tags.md#tag-portrait) 254 · [`fashion`](pages/en/tags.md#tag-fashion) 168 · [`multi-shot`](pages/en/tags.md#tag-multi-shot) 144 · [`anime`](pages/en/tags.md#tag-anime) 136 · [`template`](pages/en/tags.md#tag-template) 125 · [`typography`](pages/en/tags.md#tag-typography) 120 · [`cinematic`](pages/en/tags.md#tag-cinematic) 114 · [`handheld`](pages/en/tags.md#tag-handheld) 112 · [`editorial`](pages/en/tags.md#tag-editorial) 100 · [`golden-hour`](pages/en/tags.md#tag-golden-hour) 98 · [`dialogue`](pages/en/tags.md#tag-dialogue) 96 · [`character-consistency`](pages/en/tags.md#tag-character-consistency) 92 · [`photorealistic`](pages/en/tags.md#tag-photorealistic) 88 · [`reference-image`](pages/en/tags.md#tag-reference-image) 85 · [`christmas`](pages/en/tags.md#tag-christmas) 85 · [`fantasy`](pages/en/tags.md#tag-fantasy) 83 · [`macro`](pages/en/tags.md#tag-macro) 81 · [`vlog`](pages/en/tags.md#tag-vlog) 70 · [`photo-edit`](pages/en/tags.md#tag-photo-edit) 69 · [`infographic`](pages/en/tags.md#tag-infographic) 69 · [`storyboard`](pages/en/tags.md#tag-storyboard) 66 · [`action`](pages/en/tags.md#tag-action) 65 · [`json-prompt`](pages/en/tags.md#tag-json-prompt) 65 · [`collage`](pages/en/tags.md#tag-collage) 62 · [`selfie`](pages/en/tags.md#tag-selfie) 61 · [`miniature`](pages/en/tags.md#tag-miniature) 60 · [`3d-animation`](pages/en/tags.md#tag-3d-animation) 57 · [`comedy`](pages/en/tags.md#tag-comedy) 57 · [`reference-images`](pages/en/tags.md#tag-reference-images) 56 · [`martial-arts`](pages/en/tags.md#tag-martial-arts) 53
 
-**[All 3228 tags](pages/en/tags.md)**
+**[All 3229 tags](pages/en/tags.md)**
 
 <a id="contributing"></a>
 ## Contributing

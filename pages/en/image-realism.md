@@ -1914,7 +1914,7 @@ Camera and lighting specs (ISO 100, 1/1000s, 5500K, f/8 to f/11, straight-on) ar
 
 Nano Banana 2 · Text-to-image · Source: [@pictsbyai on X](https://x.com/pictsbyai/status/2052064741917417687) · 114 likes on 2026-10-29
 
-[`lifestyle`](tags.md#tag-lifestyle) [`car`](tags.md#tag-car) [`mediterranean`](tags.md#tag-mediterranean) [`portrait`](tags.md#tag-portrait)
+[`lifestyle`](tags.md#tag-lifestyle) [`car`](tags.md#tag-car) [`mediterranean`](tags.md#tag-mediterranean) [`portrait`](tags.md#tag-portrait) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
@@ -2600,7 +2600,7 @@ An uploaded reference photo paired with an explicit identity lock keeps the face
 
 Nano Banana 2 · Edit · Source: [@AiWithTariq on X](https://x.com/AiWithTariq/status/2071038196461212153) · 65 likes on 2026-10-29
 
-[`identity-lock`](tags.md#tag-identity-lock) [`supermarket`](tags.md#tag-supermarket) [`pet`](tags.md#tag-pet) [`lifestyle`](tags.md#tag-lifestyle)
+[`identity-lock`](tags.md#tag-identity-lock) [`supermarket`](tags.md#tag-supermarket) [`pet`](tags.md#tag-pet) [`lifestyle`](tags.md#tag-lifestyle) [`boys-photo`](tags.md#tag-boys-photo)
 
 <details><summary><b>Prompt</b></summary>
 
